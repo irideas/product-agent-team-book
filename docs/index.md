@@ -60,6 +60,8 @@
 
 **从专业依据找答案。** 先看一个判断怎样从[输入错误](./development/fields.md#web-input)追到[完整任务](./development/fields.md#web-claim)，或从[规格改动](./development/requirements.md#spec-delta)追到[旧版兼容](./development/delivery.md#compatibility-window)。需要查原义时，再按[标准、方法、工具与示例](./lookup/sources.md#scope)选择资料。
 
+**应用示例。** 想看同一件事在不同阶段怎样判断，可以从 [Discover 的会议室预订](./development/discover.md#booking-discover) 开始，展开示例，沿“下一例”读到 Iterate。也可以跳过这些教学推演，顺读各章。
+
 **随书宣讲。** 打开[九阶段宣讲](./talks/web.md#talk-web)，从[开场](./talks/web.md#slide-01)、[九阶段关系](./talks/web.md#slide-03)和[两侧分工图](./talks/web.md#slide-05)出发，追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
 
 **从错误后果往回查。** 从[多扣的一笔订阅费](./evolution/service.md#correction)回到[专业意见怎样传递](./organization/responsibility.md#advice-transfer)，再看[自动操作何时需要暂停](./evolution/autonomy.md#adjustment)。这条读路可用来区分事实有误、传达失真和越权行动。
