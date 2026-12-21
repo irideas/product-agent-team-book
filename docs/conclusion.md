@@ -8,7 +8,7 @@
 
 ## 讲过许多次，为什么还得重讲 {#after-intent}
 
-提出愿望的人清楚自己为难在哪里。接手的人却可能只记住了他随口说的一种办法。下一次讨论从这项办法开始，原来的困难就得重讲。
+设想有人说起一次让他着急的等待，随口提到可以做个进度页面。若团队只记住了页面，下一次讨论就会从页面有哪些功能开始。等到有人追问用户究竟要赶在什么时候作什么决定，最初的困难又得重讲。
 
 在 [Discover](./development/discover.md#basis-work-discover)，担任 Delegate 的 Personal Agent 可以先找回上次取舍的理由，分清已经查到的事实、尚有分歧的解释和只有本人能补足的背景。遇到会改变方向的未知，[带着对后果的理解主动问](./organization/owner.md#inquiry)。到 [Define](./development/define.md#basis-work-define)，Product Owner 要让团队知道这一次究竟答应了谁什么，什么情形下原来的办法可以放弃。
 
@@ -32,15 +32,21 @@
 
 在 [Design 向实施团队交接](./development/design.md#basis-work-design)时，Chief 要从下一步依赖的决定往回看。哪些业务规则已经明确？接口怎样配合？谁能解释异常时如何保护用户？哪些限制会改变原来的产品承诺？
 
-若根本没人承接这些相互依赖的判断，就要[安排专业分工](./organization/team.md#staffing)，把缺失的责任和所需能力补上。若已有约定，就在 [Plan](./development/plan.md#phase-plan) 依据承担者实际拿得到的方案、资料和环境安排工作。两种情形要动的地方不同。
+如果没人负责把设计选择合成一套可实施的方案，Chief 就得[安排专业分工](./organization/team.md#staffing)，让相关人员一起解决接口、权限和风险之间的冲突。若已有明确约定，记录却只写着“设计已完成”，就在 [Plan](./development/plan.md#ready-work) 找到承接者实际可以使用的那份方案。拿不到时，先补交缺件，暂缓依赖它的工作。
 
-缺少真实接口时，团队仍可以继续已经获准的交互试验。依赖真实接口的保证则须保留为未知。接手者能指出今天可做哪一部分，哪一部分还差谁提供什么，工作才不会在一片“已经安排好”的答复中停下来。
+缺少真实接口时，团队仍可以继续已经获准的交互试验。依赖真实接口的保证则须保留为未知。
+
+## 消息一直在来，工作却停了 {#after-interruption}
+
+若方案齐备，负责实施的人却用不了指定环境，Chief 首先要[查明受限范围](./development/plan.md#ready-work)。只有当前成员无法访问，另一位已获准的专业人员可能今天就能接上。若限制适用于整组人，换人接单只会多一次等待。
+
+Delegate 应把受阻的工作和已经承诺的结果联系起来。原授权内可以调整分工的，由 Chief 组织。若替代方案将改变资料用途或用户权益，就把影响和可选办法交给有权者决定。[没有等到回复](./organization/owner.md#silence)时，原来获准且不受影响的工作仍可继续。要判断是否还需介入，Delegate 得弄清原先卡住的那一步由谁接手，已经做到了哪里，还有哪项条件需要补足。
 
 ## 团队做过了，用户仍然用不上 {#after-use}
 
 从 [Build](./development/build.md#basis-work-build) 交出的软件和配置，能解释开发人员跑通了什么。到了 [Verify](./development/verify.md#basis-work-verify)，质量、业务和运行人员要分别说明，这组结果能支持哪些用户、用途和环境。若依据只来自开发环境，有权决定开放的人就能看见还缺哪一段。
 
-即便已经开放，[Launch](./development/launch.md#basis-work-launch) 还要查目标用户实际从哪里进入，谁仍在使用原来的路径。[Operate](./development/operate.md#basis-work-operate) 要继续追到此前受阻的人能否办完事情。若承诺已经兑现，他们的困难却依然存在，[Iterate](./development/iterate.md#basis-work-iterate) 就要把这个发现带回最初的产品选择。
+[Launch](./development/launch.md#basis-work-launch) 要查获准范围与实际影响是否相符，目标用户从哪里进入，哪些人还在走旧路径。[Operate](./development/operate.md#basis-work-operate) 要追到此前受阻的用户能否办完事情。即使他们终于能用上新功能，最初的困难也可能依然存在。这时，[Iterate](./development/iterate.md#basis-work-iterate) 要重新比较实际收益和当初愿意投入的理由。
 
 这也给了我们一个判断合作有没有改善的办法。下一次，你能不能只带着一个还没想清楚的问题来，和团队一起弄清它，又在离开会话之后，让专业工作继续？等你回来时，团队也许建议停下，也许已经交出了可用的改变。重要的是，你能看见他们凭什么这样判断，谁的处境真的变了，还有哪项取舍需要你。
 
