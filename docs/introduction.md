@@ -78,4 +78,6 @@
 
 现在，回想一个你也想过“能不能做个产品来解决”的麻烦。如果只能先弄清一件事，什么发现会让你放弃原来的办法，却更接近想要的结果？
 
+[宣讲 02 · 进度写着完成，开发人员拿什么动手？](./talks/web.md#slide-02)
+
 接着读　[Discover　发现值得投入的机会](./development/discover.md#phase-discover)　·　[全书目录](./index.md#contents)

@@ -47,6 +47,8 @@ Design 要把承诺转化为可以建设的方案。两套方案平常用起来�
 
 设计人员应把试过的方案、观察条件、哪些行为出乎意料、最终保留或舍弃什么交给接手者。若两种设计都让人误判，放弃两者、避免一次代价更高的建设，也是有价值的成果。若模拟隐藏了关键差异，就要说明还不能选，下一步只补足能看出差异的部分。
 
+[宣讲 19 · 做出原型以后，哪项选择会改变？](../talks/web.md#slide-19)
+
 ### 从交互试验到可以实施的设计 {#prototype-handoff}
 
 本书采用的 Amazon Web Services（AWS）产品研发样例把 [Interactive Prototype（交互原型）](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md) 放在 Design，由 [UI/UX Designer（界面与用户体验设计师）](../organization/team.md#role-ui-ux-designer) 主责。设计师从用户历程、设计草案和可用性研究计划中挑出风险最高的交互，请真正符合目标人群条件的使用者试做。让人能从头走完核心路径，也能遇到关键分支和错误状态。内容要贴近实际，每一版注明想弄清的问题和仍未模拟的部分。
@@ -68,6 +70,8 @@ Design 要把承诺转化为可以建设的方案。两套方案平常用起来�
 本书在讨论 **Minimum Viable Product（最小可行产品，MVP）** 时，关心在有限范围里用什么办法向真实使用者提供价值、从使用中检验产品假设。若试做的目的已经是让旅客实际换票，即使只开放一条线路，团队也得承担票款、失败恢复与支持责任。若只是试验按钮，还不能以此声称旅客已经换到了票。
 
 **Increment（产品增量）** 要能同已有产品一起工作，满足约定的完成条件。即使原型代码值得继续使用，团队仍要在 [Build](./build.md#basis-work-build) 处理真实依赖、数据、权限与异常，在 [Verify](./verify.md#phase-verify) 说明适用范围。原型做得精细不构成越界，功能少也不会自动使一套系统成为原型。区别在于别人能拿这份成果作什么决定、依靠它完成什么工作。参见[原型方法的适用范围](../lookup/sources.md#prototype-source)。
+
+[宣讲 20 · 体验选对了，怎样让实现不走样？](../talks/web.md#slide-20)　·　[宣讲 32 · 部件部署后，用户能否办完一件事](../talks/web.md#slide-32)
 
 ## 自建、购买与责任边界
 

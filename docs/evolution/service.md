@@ -98,6 +98,6 @@ Product Owner 还需判断，这项纠正能否由现有团队持续承担，还
 
 **回到研发工作**　[Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
 
-[宣讲 61 · 让实际所得改变下一次选择](../talks/web.md#slide-61)
+[宣讲 64 · 团队已经做出来了，用户用上了吗？](../talks/web.md#slide-64)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
