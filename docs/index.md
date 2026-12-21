@@ -24,6 +24,12 @@
 
 沿右侧虚线逆向看，用户仍受阻时，既要问原来的产品选择是否有价值，也要查工程上是否兑现了承诺。前者可能改变目标和投入，后者可能改变方法、分工或正在运行的服务。两种纠正可以同时发生。
 
+## 从关系图进入工程判断 {#routes}
+
+**准备交付一项改变。** 从[仍要保护的旧行为](./development/product.md#change)出发，查[方法需要哪些条件](./development/engineering.md#practice)、[谁能在这些条件下独立判断](./organization/team.md#performance)。接着核对[当前候选和原始观察](./development/lifecycle.md#decision)，辨明哪些工作可以继续，哪些还不能据此放行。
+
+**现场问题看起来已经解决。** 先分清[服务恢复与旧事项结清](./evolution/service.md#outstanding)，查[换任后的有效处置人](./organization/team.md#succession)，再辨认[共用方法是否需要改变](./development/engineering.md#transfer)。一次成功补救，可能同时留下未完的产品责任、团队能力缺口和一条值得别的团队采用的经验。
+
 ## 目录与选读 {#contents}
 
 **第一篇　产品责任与专业组织**　人要对产品作出选择，也要使专业异议能够改变选择。[共同履责与主动提问](./organization/owner.md#owner)解释哪些工作值得交给个人智能体。[团队组织与独立判断](./organization/team.md#team)说明团队怎样承担整体责任，为什么要分别研究工程体系、团队建设和持续研发。

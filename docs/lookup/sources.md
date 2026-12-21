@@ -24,4 +24,12 @@
 
 [WCAG 2.2 的错误识别](https://www.w3.org/TR/WCAG22/#error-identification)和[状态消息](https://www.w3.org/TR/WCAG22/#status-messages)在[体验与质量](../development/fields.md#access)分别用于判断错误内容和技术可感知性。[WAI 表单提示教程](https://www.w3.org/WAI/tutorials/forms/notifications/)提供错误清单等实现思路，具体办法还要在目标环境验证。
 
+## 工程交接与效果归因 {#sources-practice}
+
+**团队判断。** Anthropic 的 [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) 区分执行评测的设施和让智能体实际工作的环境。评测观察到的是模型与工作环境共同产生的表现。本书进一步区分[首次交件、他人帮助和最后结果](../organization/team.md#performance)，用来判断哪些工作还需支持。这种判断不自行产生岗位授权。
+
+**运行交接。** AWS 固定样例的 [Steady-state operating handoff](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/steady-state-operating-handoff.md) 把各领域有负责人、日常安排已运行及项目收尾等列为完成条件。Google 的 [Managing Incidents](https://sre.google/sre-book/managing-incidents/) 另强调事件指挥交接双方明确确认并告知参与者。前者关乎常态责任，后者关乎异常期间谁在指挥。[换任判断](../organization/team.md#succession)借鉴两者，另查接手方有无实际处置能力。两种安排没有相互替代。
+
+**发布与复用。** Google 的 [Canarying Releases](https://sre.google/workbook/canarying-releases/) 指出基础设施差异和共同故障都可能干扰观察。[受控开放](../development/fields.md#canary)把它用于说明何时不能从两组数据推断因果。AWS 的 [Lessons learned repository](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/lessons-learned-repository.md) 强调保留情境、建议和可检索的经验。本书再以[另一产品的实际采用](../development/engineering.md#transfer)检验方法的迁移价值。
+
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](./terms.md#terms)

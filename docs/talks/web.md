@@ -20,6 +20,14 @@
 
 现在再看浏览器。浏览器支持打开文档的技术，只能回答实现的一个前提。还要让获准的审核人从自己的入口取得正确版本，在需要纠错时能发现提示、完成操作。到这里，我们才有条件回到最初的愿望，解释谁已经得到什么，还有谁没有。
 
+## 送审意见已经提交，依据还在不在 {#web-proof}
+
+让听众先看一条结果。审核页面显示“提交成功”，作者也看到了意见。现在把编辑中的内容改掉，再从原意见返回。若出现新稿，先前的成功究竟证明了什么？
+
+它可能准确证明意见已经存好。它还没证明接收者能核对当时依据的内容。换一位审核人，即使他能找到旧稿，也要查现在是否获准查看。请团队把送审、取得内容、留下意见三处的记录对起来，再给一份故意缺少中间记录的材料。能指出哪一句结论必须收回，才说明这项检查能识别缺证。
+
+如果问题只发生在更新之后，先查[受检组合](../development/fields.md#configuration)。如果每次都要原作者亲自指出该看哪份记录，就要查[方法是否可供他人使用](../development/engineering.md#transfer)。如果已换班，还要找出[谁在处理未结事项](../organization/team.md#succession)。同一处困惑，把我们带回了三项不同的研发责任。
+
 **书内延伸**　[产品责任](../organization/owner.md#owner) · [团队与工程方法](../organization/team.md#evidence) · [业务状态](../development/fields.md#state) · [可访问性](../development/fields.md#access) · [实际受益](../evolution/service.md#effects)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

@@ -18,6 +18,12 @@
 
 **PDLC** 从产品开发生命周期观察相互依赖的工作。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
+## 工程实践与运行证据 {#terms-practice}
+
+**Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
+
+**Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
+
 ## 自主与监督 {#terms-control}
 
 **Autonomy** 说明在指定条件下哪些判断和行动可以独立完成。**Handoff** 关注责任如何从原承担者转移。只有收到告警，尚不能判断交接是否成立。见[自主范围](../evolution/autonomy.md#limits)与[恢复条件](../evolution/service.md#recovery)。
