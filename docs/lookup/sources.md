@@ -151,6 +151,14 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 **采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的个人智能体与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
 
+### 隐私评估的两种依据 {#privacy-basis}
+
+AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/privacy-impact-assessment.md)对精简开发仍保留处理个人数据时的评估工作。[爱尔兰数据保护委员会的 DPIA 指引](https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-impact-assessments)解释欧盟通用数据保护条例下的触发条件、处理前评估、控制者责任、必要性、相称性与无法缓解高风险时的事先咨询。[用途改变](../development/define.md#privacy-scope)用前者组织工程工作，用后者辨认特定制度下的义务。评分方案是本书假设，并未据此断定某个真实项目的法律结论。
+
+### 风险意见与执行决定 {#release-basis}
+
+同一 AWS 修订的[生产就绪签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)、[合规判断](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/compliance-go-no-go.md)、[已知问题与风险接受](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-known-issues-risk-acceptance.md)各有判断对象。[开放决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)可以同意、不同意或附条件。[分批放行](../development/verify.md#release-boundary)借此区分专业意见和实际执行，具体的时限、替代路径和退回条件来自所设产品情境。样例给出的签认安排不能授予本地项目人员权限。
+
 ### 精简工作与投入的区别 {#aws-choice}
 
 **AWS AI-PDLC 固定样例。** 以下对应同一修订，合读才能解释[不同承诺为何分开](../development/lifecycle.md#commitments)。

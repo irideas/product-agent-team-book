@@ -10,12 +10,29 @@ const source = ch => 'docs/'+(ch.link.slice(1)||'index')+'.md'
 const location = ch => ch.link==='/' ? '/index.html' : ch.link+'.html'
 const pages = new Map(chapters.map(ch=>[location(ch),file(root+location(ch).slice(1))]))
 const url = 'https://book.invalid'
+const pdf = '/team-development.pdf'
+const pdfFile = readFileSync(root+pdf.slice(1))
+const manuscript = file('docs/talks/web.md').replaceAll('\r','')
+const digest = createHash('sha256').update(manuscript).digest('hex')
+const sheetCount = [...manuscript.matchAll(/^### \d+　/gm)].length
+if (!sheetCount || !pdfFile.equals(readFileSync('docs/public'+pdf)) ||
+    !pdfFile.includes('source-'+digest+'-pages-'+sheetCount) ||
+    !pdfFile.subarray(0,5).equals(Buffer.from('%PDF-'))) throw Error('Rebuild PDF with scripts/talk.py')
 let checked = 0
+const slides = new Set()
 for(const [path, html] of pages){
   for(const [,raw] of html.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)){
     const target = new URL(raw,url+path)
     if(target.origin!==url) continue
     const key = target.pathname==='/'?'/index.html':target.pathname
+    if(key===pdf){
+      if(target.hash){
+        const n=Number(target.hash.slice(6))
+        if(target.hash!=='#page='+n || !Number.isInteger(n) || n<1 || n>sheetCount) throw Error(raw)
+        slides.add(n)
+      }
+      continue
+    }
     const dest = pages.get(key)
     if(!dest) throw Error(path+' broken destination '+raw)
     const id = decodeURIComponent(target.hash.slice(1))
@@ -23,6 +40,7 @@ for(const [path, html] of pages){
     checked++
   }
 }
+if(slides.size !== sheetCount) throw Error('PDF page references')
 const step=(ch,dir)=>ch?'<a href="#'+ch.id+'">'+dir+' · '+ch.text+'</a>':''
 const content = chapters.map((ch,i)=>{
   const md = file(source(ch))
@@ -31,6 +49,7 @@ const content = chapters.map((ch,i)=>{
   if(!ids.includes(ch.id))throw Error(source(ch)+' missing chapter anchor')
   for(const id of ids) if(html.split('id="'+id+'"').length!==2)throw Error('site '+id)
   let body=reader.render(md).replace(/href="\.{1,2}\/[^"#]*#([^"]+)"/g,'href="#$1"')
+  body = body.replaceAll('href="/team-development.pdf', 'href="site/team-development.pdf')
   for (const [,path,name] of body.matchAll(/src="((?:\.\.?\/)+public\/([\w-]+\.svg))"/g)){
     const svg = readFileSync(root+name)
     if(!html.includes('/'+name) || !svg.equals(readFileSync('docs/public/'+name)))throw Error(name)
@@ -40,6 +59,7 @@ const content = chapters.map((ch,i)=>{
   return '<section>'+body+'<nav>'+step(chapters[i-1],'上一章')+step(chapters[i+1],'下一章')+'</nav></section>'
 }).join('\n')
 for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
+  if(dest.split('#')[0]==='site'+pdf) continue
   if(dest.startsWith('https://')) continue
   if(!dest.startsWith('#')||content.split('id="'+decodeURIComponent(dest.slice(1))+'"').length!==2)throw Error('offline target '+dest)
 }
@@ -58,7 +78,7 @@ writeFileSync('review-dist/chapters.html',page.replace('</style>',chapterStyle+'
 const paths=readdirSync('review-dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='SHA256SUMS').map(f=>(f.parentPath+'/'+f.name).replaceAll('\\','/').replace(/^review-dist\//,'')).sort()
 const manifest = paths.map(p=>{
   const data=readFileSync('review-dist/'+p)
-  if(/\.map$|\.pdf$|\.zip$|(?:^|\/)\./i.test(p)||/libfile_|libdir_|Sentinel_|\/workspace\/|\/Users\/|[A-Z]:\\Users\\/i.test(data.toString()))throw Error('unexpected content '+p)
+  if((/\.pdf$/i.test(p) && p!=='site'+pdf)||/\.map$|\.zip$|(?:^|\/)\./i.test(p)||/libfile_|libdir_|Sentinel_|\/workspace\/|\/Users\/|[A-Z]:\\Users\\/i.test(data.toString()))throw Error('unexpected content '+p)
   return createHash('sha256').update(data).digest('hex')+'  '+p
 }).join('\n')+'\n'
 writeFileSync('review-dist/SHA256SUMS',manifest)

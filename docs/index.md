@@ -46,7 +46,7 @@
 
 **从专业依据找答案。** 先看一个判断怎样从[输入错误](./development/fields.md#web-input)追到[完整任务](./development/fields.md#web-claim)，或从[规格改动](./development/requirements.md#spec-delta)追到[旧版兼容](./development/delivery.md#compatibility-window)。需要查原义时，再按[标准、方法、工具与示例](./lookup/sources.md#scope)选择资料。
 
-**随书宣讲。** 通过[九阶段串读稿](./talks/web.md#talk-web)追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
+**随书宣讲。** 打开[九阶段宣讲](./talks/web.md#talk-web)，从[开场](./talks/web.md#slide-01)、[九阶段关系](./talks/web.md#slide-03)和[两侧分工图](./talks/web.md#slide-05)出发，追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
 
 ## 全书关系图 {#map}
 
@@ -70,4 +70,4 @@
 
 **第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。沿[回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)回看同一岗位，分清哪些专业选择能交出，哪些现场后果还须人及时控制。
 
-**查阅与讲解**　[领域术语](./lookup/terms.md#terms)连接不同章节对同一对象的解释。[来源与取舍](./lookup/sources.md#scope)区分规范、行业样例和本书设计。当前安排一份[随书宣讲](./talks/web.md#talk-web)，先提供文字串读稿。演示题名、逐页设计与整份 PDF 待正文稳定后完成。
+**查阅与讲解**　[领域术语](./lookup/terms.md#terms)连接不同章节对同一对象的解释。[来源与取舍](./lookup/sources.md#scope)区分规范、行业样例和本书设计。[随书宣讲](./talks/web.md#talk-web)提供逐页讲解、正文对照和[完整 PDF](/team-development.pdf)。
