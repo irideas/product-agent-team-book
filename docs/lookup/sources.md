@@ -78,6 +78,8 @@
 
 ### 原型与设计选择 {#prototype-source}
 
+本书在 [Design](../development/design.md#prototype-handoff) 采用 [AWS 交互原型卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md) 的专业分工、试验内容与成果用途。其精简路径允许工程人员能更快用代码模拟界面时省去单独的交互原型。是否另作一份交件，与关键交互风险是否得到解释，仍要分别判断。
+
 英国政府服务手册的 [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes) 说明草图和交互式代码都能用于探索设计，原型代码也有不同于生产服务的使用条件。[Design](../development/design.md#prototype-purpose) 借此说明怎样按要解决的疑问选择表现方式。改期情境为本书假设，手册针对政府服务的阶段要求不作为所有团队的统一规定。
 
 ### 工程体系与专业判断的依据 {#engineering-basis}

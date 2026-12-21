@@ -65,4 +65,6 @@
 
 [宣讲 48 · 处置事故时，先分清三种责任](../talks/web.md#slide-48)
 
+接着读　[结语　把工作托付出去以后](../conclusion.md#conclusion)
+
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

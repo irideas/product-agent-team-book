@@ -84,6 +84,7 @@
 - **第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration) · [共同履责与主动提问](./organization/owner.md#owner) · [团队组织、十四种角色与独立判断](./organization/team.md#team) · [跨阶段的职责与交接](./organization/responsibility.md#responsibility)
 - **第三篇　产品定义与开发体系**　[产品模型与有效约定](./development/product.md#product) · [通用工程体系与项目采用](./development/engineering.md#system) · [需求与规格](./development/requirements.md#requirements) · [架构与设计](./development/architecture.md#architecture) · [交付与运行](./development/delivery.md#delivery) · [生命周期与联合成果](./development/lifecycle.md#outcomes) · [跨阶段的专业判断](./development/fields.md#disciplines)
 - **第四篇　持续履行与自主性**　[现场判断、纠偏与恢复](./evolution/service.md#service) · [自主范围与能力保持](./evolution/autonomy.md#autonomy) · [回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)
+- **结语**　[把工作托付出去以后](./conclusion.md#conclusion)
 - **术语与出处**　[按领域查术语](./lookup/terms.md#terms) · [来源与取舍](./lookup/sources.md#scope)
 - **宣讲附录**　[随书宣讲 · 从愿望到可用的 Web 产品](./talks/web.md#talk-web)
 
@@ -96,5 +97,7 @@
 **第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[通用工程体系](./development/engineering.md#system)中区分哪些方法可以跨产品复用、本项目采用了什么、团队实际怎样履行。沿[需求与规格](./development/requirements.md#requirements)查应保护的对象，从[架构与设计](./development/architecture.md#architecture)辨认谁能提供保证，再到[交付与运行](./development/delivery.md#delivery)判断用户手里的组合和遗留责任。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 
 **第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。沿[回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)回看同一岗位，分清哪些专业选择能交出，哪些现场后果还须人及时控制。
+
+**结语**　[把工作托付出去以后](./conclusion.md#conclusion)回到引言中的困难，分辨哪一处需要重做设计，哪一处需要补足职责，哪一处要回到使用现场。
 
 **查阅与讲解**　[领域术语](./lookup/terms.md#terms)连接不同章节对同一对象的解释。[来源与取舍](./lookup/sources.md#scope)区分规范、行业样例和本书设计。[随书宣讲](./talks/web.md#talk-web)提供逐页讲解、正文对照和[完整 PDF](/team-development.pdf)。
