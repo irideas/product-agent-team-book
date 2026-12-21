@@ -150,6 +150,8 @@ Role 描述专业作用。Post 是持续承担职责的岗位，空缺时责任�
 
 再问一句，这份回归判断是谁做的？工程师自己选风险、用普通程序跑测试，属于本书的 L0。Agent 帮忙整理用例，工程师仍要指出旧邀请受影响，是 L1。Agent 能从共享解析器的变化自己选出旧邀请，取得独立原稿并解释错误，工程师仍需主动寻找遗漏，就有了 L2 的分工。三次报告的签名可以完全相同。见[回归判断从哪里开始](../evolution/professional-autonomy.md#regression-duty)。
 
+如果表单在中文选字时就发出意见，服务器可以正确地保存一段人还没有决定提交的文字。先问谁能证明提交意图，再看[输入方式和错误恢复](../development/fields.md#web-input)。同一份结果还能让我们分清[用户接受与生产就绪](../development/verify.md#basis-work-verify)分别有哪些条件。
+
 **对照正文**　用[可推翻结论的观察](../development/verify.md#phase-verify)限定报告。下一项放行若超出受检范围，就需退回补足依据或收窄。
 
 ## Launch　从放行决定到实际开放

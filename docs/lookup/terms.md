@@ -36,6 +36,12 @@
 
 **Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
 
+**WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。**IME（输入法）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
+
+**Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。**Entry criteria（进入条件）** 说明开始工作的前提。**Exit signal（达成信号）** 指原样例用来辨认结果已经成立的观察。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
+
+**UAT（用户验收测试）** 看业务使用者能否按接受条件完成工作。**PRR（生产就绪评议）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
+
 ## 自主与监督 {#terms-control}
 
 **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。

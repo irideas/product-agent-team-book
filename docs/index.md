@@ -2,6 +2,10 @@
 
 ## 总纲　产品责任与专业研发 {#overview}
 
+**初读从[发现机会](./development/discover.md#phase-discover)开始。** 还没有明确的产品目标时，先看怎样从愿望走到值得调查的问题。已有产品的读者也可以直接从[交付后出了偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[重议产品方向](./development/iterate.md#basis-work-iterate)。
+
+**想弄清人和智能体怎样分工**，可以先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。下文的 Agent 指能在给定范围内判断和行动的智能体。多个岗位怎样组成团队、谁能改变承诺、谁接手例外，是不同的问题。
+
 软件产品开发要持续回答两类问题。一类关乎价值。产品要改善谁的处境，哪些利益值得投入，哪些承诺必须守住。另一类关乎实现。团队怎样辨明问题的成因，选择可行的设计，把它交到用户手里，并在条件改变后继续提供可靠的服务。
 
 这两类判断会相互改变。一个看似值得投入的目标，可能建立在对用户的误解上。专业团队查明原因，产品负责人就有理由改变方向。反过来，产品一旦向特定人群作出承诺，设计、验证和运行就都要能说明这群人实际得到什么。功能做完了，承诺仍可能落空。
@@ -16,7 +20,7 @@
 
 **Product Agent Team（产品智能体团队）** 持续承担专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
 
-**产品开发生命周期（Product Development Life Cycle，PDLC）** 在本书中沿用 [AWS 样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
+**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 在本书中沿用 [Amazon Web Services（AWS）产品团队样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
 
 **[Discover　机会与投入](./development/discover.md#phase-discover)**　从用户处境、市场环境、已有选择和战略目标判断问题是否值得解决。带着机会大小、风险、替代办法和[投入建议](./organization/owner.md#recommendation)，决定继续定义、暂缓或停止。
 
@@ -38,7 +42,9 @@
 
 **沿专业关系读。** 一项[产品约定](./development/product.md#agreement)可以同时约束多个阶段。可以从[专业判断](./development/fields.md#disciplines)追到[岗位和权限](./organization/team.md#professional-posts)，再从现场反查[工程方法和岗位能力](./evolution/service.md#learning)。立项是一组与投入和授权有关的治理决定，可沿[产品、团队和临时项目](./development/product.md#initiation)追查效力。
 
-**沿工程交接读。** 从[一项业务规则](./development/requirements.md#requirements-handoff)看架构和质量人员为何要改变工作，再看[同一项设计怎样交给建设与运行](./development/architecture.md#design-handoff)。如果用户仍然受阻，可从[运行后果](./development/delivery.md#engineering-feedback)反查应改要求、专业能力还是共用办法。
+**沿工程交接读。** 先按[专业问题选择实践](./development/engineering.md#practice-families)，再从[一项业务规则](./development/requirements.md#requirements-handoff)看架构和质量人员为何要改变工作，再看[同一项设计怎样交给建设与运行](./development/architecture.md#design-handoff)。如果用户仍然受阻，可从[运行后果](./development/delivery.md#engineering-feedback)反查应改要求、专业能力还是共用办法。
+
+**从专业依据找答案。** 先看一个判断怎样从[输入错误](./development/fields.md#web-input)追到[完整任务](./development/fields.md#web-claim)，或从[规格改动](./development/requirements.md#spec-delta)追到[旧版兼容](./development/delivery.md#compatibility-window)。需要查原义时，再按[标准、方法、工具与示例](./lookup/sources.md#scope)选择资料。
 
 **随书宣讲。** 通过[九阶段串读稿](./talks/web.md#talk-web)追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
 
