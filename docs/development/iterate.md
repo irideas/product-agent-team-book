@@ -1,6 +1,6 @@
 # Iterate　用真实结果重议方向 {#phase-iterate}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Iterate
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Iterate
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -27,7 +27,7 @@ Iterate 比较预期和真实结果，找出应当修复的偏差、仍需查证
 当修复与新需求一起提出，先查哪些承诺早已对用户生效。旧承诺所欠的补救不会因为新目标预期收益高而消失。两项改变可以共同部署，是否可以分别接受和开放，见[一次发布中的两项承诺](./lifecycle.md#parallel-changes)。
 
 <details id="booking-iterate">
-<summary>应用示例　会议室预订 · 少了电话，是否也少了白跑？</summary>
+<summary>应用示例　会议室预订（选读） · 少了电话，是否也少了白跑？</summary>
 
 **教学推演**　如果团队起初希望参会人在 13:30 出发前就能作出安排，统计 A 会议室 14:00 场次的咨询电话只能回答一小部分问题。
 
@@ -126,6 +126,6 @@ AWS 样例区分收益差距的成因、投入预测的修订和是否采纳预�
 
 </details>
 
-前一阶段　[Operate　维持服务与持续价值](./operate.md#phase-operate)　·　重新调查时回到　[Discover　发现值得投入的机会](./discover.md#phase-discover)
+如果新的问题值得调查，回到 [Discover](./discover.md#phase-discover)。沿全书继续读，下一篇转向[个人与团队怎样分工](../organization/collaboration.md#collaboration)。面对同一项新发现，哪些事可以交给 Personal Agent，哪些取舍仍要由人来做？
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

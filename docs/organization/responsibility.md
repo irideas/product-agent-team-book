@@ -1,6 +1,6 @@
 # 跨阶段的职责与交接 {#responsibility}
 
-[全书总纲](../index.md#overview)　/　第二篇　产品责任与专业组织　/　跨阶段的职责与交接
+[全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　跨阶段的职责与交接
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -72,6 +72,8 @@
 
 **Delegate 负责让产品判断不走样。** 它要分清已生效的承诺、专业建议和仍待决定的选择。委托明确要求按原文传递时，原文与解释分列。出现更正时，把具体差异带给实际使用者，说明哪些工作要停、哪些可以继续。若合同解释有争议或需要追加补偿，Delegate 把可选做法、影响范围和最晚决定时间交给相应的有权者。它不能把 Chief 的建议升级为调价许可。
 
+**“没有批准过”和“批准后撤回”会怎样改变补救？** 如果有权者从未批准扩大范围，就要纠正“已经获准”的误传，追查从第一笔起哪些操作依赖了它。若另一次调价确实获准，后来才被撤回，就要按原许可的适用范围、撤回生效时间和在途约定逐笔判断。撤回前符合约定的收费，不能仅因今天已停止调价就认定为错扣。查不到当时的决定时，先限制依赖它的动作，保留尚未查明的部分。
+
 分工是否有效，最终要看[计费、客服与渠道各自改了什么](../evolution/service.md#correction)。专业意见已经更正，仍可能有人在按旧摘要扣款。
 
 ## 换任、恢复和下一轮选择 {#continuing-responsibility}
@@ -88,6 +90,6 @@
 
 [Iterate](../development/iterate.md#phase-iterate) 时，两侧据同一事件作不同修正。若现行方法没有处理迟到回执，维护方要修订方法，并让采用者判断哪些旧意见受影响。若方法明确、资料可取，承担者却混淆受理与完成，团队应改进分工和训练。若两者都正确，人们依旧赶不上外部办理期限，Product Owner 就该重议原目标及合作条件。三种原因可以同时存在，不能用一份复盘证明它们都已解决。
 
-沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。
+沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。第三篇从[产品模型与有效约定](../development/product.md#product)接着看，一项承诺怎样落实到规格、设计和运行。
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

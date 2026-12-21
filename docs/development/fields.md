@@ -1,6 +1,6 @@
 # 跨阶段的专业判断 {#disciplines}
 
-[全书总纲](../index.md#overview)　/　第三篇　产品定义与开发体系　/　跨阶段的专业判断
+[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　跨阶段的专业判断
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 

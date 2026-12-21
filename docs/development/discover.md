@@ -1,8 +1,8 @@
 # Discover　发现值得投入的机会 {#phase-discover}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Discover
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Discover
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [查术语 · 产品与阶段](../lookup/terms.md#terms-product) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　用户抱怨同一个步骤，可能有不同成因。先找能区分这些解释的事实，再决定是否值得投入，或只资助下一次调查。
 
@@ -33,7 +33,7 @@ AWS 样例允许在愿景与结果假设已经说清机会时，省去单独的�
 [宣讲 08 · 六成自助，分母究竟是谁](../talks/web.md#slide-08)
 
 <details id="booking-discover">
-<summary>应用示例　会议室预订 · 出发前还要打电话，究竟缺什么？</summary>
+<summary>应用示例　会议室预订（选读） · 出发前还要打电话，究竟缺什么？</summary>
 
 **教学推演**　组织者申请了今天 14:00 至 15:00 的 A 会议室。参会人要在 13:30 出发。日历里已经有了地点，组织者却又给设施方打了电话。有人建议做一个订房页面，省掉这通电话。
 

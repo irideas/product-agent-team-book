@@ -1,6 +1,6 @@
 # 团队组织与独立判断 {#team}
 
-[全书总纲](../index.md#overview)　/　第二篇　产品责任与专业组织　/　团队组织与独立判断
+[全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　团队组织与独立判断
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 

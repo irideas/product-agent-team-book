@@ -1,6 +1,6 @@
 # Build　交出能共同工作的增量 {#phase-build}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Build
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Build
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -31,7 +31,7 @@
 Amazon Web Services（AWS）的样例把增量接受单列为结果。Product Owner（产品负责人） 可以接纳已经可用的部分，把退回项连同原因放回后续工作。若缺少的恰是防止误报的必要行为，就不能把两部分拆开声称可用。进入 [Verify](./verify.md#basis-work-verify) 的组合、已知缺口和本次可讨论的用途应当相符。
 
 <details id="booking-build">
-<summary>应用示例　会议室预订 · 同一笔申请重试，设施方收到了几笔？</summary>
+<summary>应用示例　会议室预订（选读） · 同一笔申请重试，设施方收到了几笔？</summary>
 
 **教学推演**　组织者申请今天 14:00 至 15:00 的 A 会议室。设施方已经收件，回复却在途中丢失。组织者点了“重试”。即使页面只显示一条申请，设施方也可能收到两笔。
 

@@ -1,6 +1,6 @@
 # Verify　判断准备开放的范围 {#phase-verify}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Verify
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Verify
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -23,7 +23,7 @@
 [迁移演练](./delivery.md#migration)要能暴露总数相同却发生逐笔错配的问题。没有存量和迁移责任时，这一项可以不适用。
 
 <details id="booking-verify">
-<summary>应用示例　会议室预订 · 演示通过，组织者能放心通知大家吗？</summary>
+<summary>应用示例　会议室预订（选读） · 演示通过，组织者能放心通知大家吗？</summary>
 
 **教学推演**　组织者必须在 13:30 前决定是否让大家去 A 会议室参加 14:00 的会议。产品负责代交申请和转达答复，由设施方决定把房间分给谁。演示时，开发人员替模拟的设施方点了“同意”，页面随即显示“已订妥”。这次演示只说明页面会响应这条消息。
 

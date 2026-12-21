@@ -1,6 +1,6 @@
 # 交付与运行 {#delivery}
 
-[全书总纲](../index.md#overview)　/　第三篇　产品定义与开发体系　/　[通用工程体系](./engineering.md#engineering-paths)　/　交付与运行
+[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　[通用工程体系](./engineering.md#engineering-paths)　/　交付与运行
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 

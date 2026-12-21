@@ -1,6 +1,6 @@
 # Define　确定要兑现的产品承诺 {#phase-define}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Define
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Define
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -47,7 +47,7 @@
 例如，一位仍在职的员工能查到自己有权使用的资料，说明这次访问成功。若还要求失去资格后不得再次取用，前一项成功就没有回答权限变化。把控制条件交给[设计人员](./design.md#basis-work-design)，他们才知道要在哪个时点重新判断。AWS 样例把获准的要求与跨专业确认分列，后者须能查到各方的保留意见及处置。即使采用精简评议，也要知道谁能接受尚未消除的风险。
 
 <details id="booking-define">
-<summary>应用示例　会议室预订 · 出发前，产品能答应组织者什么？</summary>
+<summary>应用示例　会议室预订（选读） · 出发前，产品能答应组织者什么？</summary>
 
 **教学推演**　组织者申请今天 14:00 至 15:00 的 A 会议室，参会人要在 13:30 出发。组织者说“出发前得有个准信”。他需要随时查到申请进展，还是需要设施方保证有房？
 

@@ -1,8 +1,8 @@
 # 现场判断、纠偏与恢复 {#service}
 
-[全书总纲](../index.md#overview)　/　第四篇　持续履行与自主性　/　现场判断、纠偏与恢复
+[全书总纲](../index.md#overview)　/　[第四篇　持续履行与自主性](../index.md#part-service)　/　现场判断、纠偏与恢复
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [查术语 · 回退与恢复](../lookup/terms.md#terms-revision) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　先控制继续造成的影响，再分清哪些人已恢复、哪些仍待补救。重开服务要同时有保护生效的证据和恢复权限。
 

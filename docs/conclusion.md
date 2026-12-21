@@ -1,16 +1,16 @@
 # 结语　把工作托付出去以后 {#conclusion}
 
-[总纲与全书地图](./index.md#overview)　/　结语
+[总纲与全书地图](./index.md#overview)　/　结语　·　[查术语](./lookup/terms.md#terms)
 
 回到[引言](./introduction.md#introduction)里那个让人疲惫的时刻。你已经把想法讲了好几遍，也听说工作有了进展。可一到要用的时候，还是得自己查清到底做了什么，再把不同的人叫到一起解释一遍。
 
-读到这里，我们可以把那几次落差分开了。以下是依据前文提出的另一种做法。它们能改变当时的判断，至于放到下一款产品上能否奏效，还要看实际结果。
+先看当初的[协作基线](./introduction.md#intro-cooperation)。大家共同确认了什么目的、要求、职责和规则？接下来的人拿到成果，能据此做什么？把这两个问题分开，才能看出哪一次欠的是共同约定，哪一次约定已经清楚，实际工作却没跟上。下面用书中提出的做法重新判断当时的困难，效果还要在实践中检验。
 
 ## 讲过许多次，为什么还得重讲 {#after-intent}
 
 设想有人说起一次让他着急的等待，随口提到可以做个进度页面。若团队只记住了页面，下一次讨论就会从页面有哪些功能开始。等到有人追问用户究竟要赶在什么时候作什么决定，最初的困难又得重讲。
 
-在 [Discover](./development/discover.md#basis-work-discover)，担任 Delegate 的 Personal Agent 可以先找回上次取舍的理由，分清已经查到的事实、尚有分歧的解释和只有本人能补足的背景。遇到会改变方向的未知，[带着对后果的理解主动问](./organization/owner.md#inquiry)。到 [Define](./development/define.md#basis-work-define)，Product Owner 要让团队知道这一次究竟答应了谁什么，什么情形下原来的办法可以放弃。
+产品方向需要有人持续负责。人可以直接组织团队，也可以与 Personal Agent（个人智能体）共同履行 [Product Owner 的责任](./lookup/terms.md#terms-owner)。在 [Discover](./development/discover.md#basis-work-discover)，受任为 Delegate（受托代表）的 Personal Agent 可以先找回上次取舍的理由，分清已经查到的事实、尚有分歧的解释和只有本人能补足的背景。遇到会改变方向的未知，[带着对后果的理解主动问](./organization/owner.md#inquiry)。到 [Define](./development/define.md#basis-work-define)，Product Owner 要让团队知道这一次究竟答应了谁什么，什么情形下原来的办法可以放弃。
 
 这样，面对一个新建议，团队就能分辨它改变的是实现手段，还是原先答应给用户的结果。前者可以在授权内改进，后者须把影响和选择交给有决定权的人。人还会被问到重要的问题，却不必重建整个来龙去脉。
 
@@ -30,9 +30,11 @@
 
 ## 工作已经分了，下一位却接不下去 {#after-handoff}
 
-在 [Design 向实施团队交接](./development/design.md#basis-work-design)时，Chief 要从下一步依赖的决定往回看。哪些业务规则已经明确？接口怎样配合？谁能解释异常时如何保护用户？哪些限制会改变原来的产品承诺？
+在 [Design 向实施团队交接](./development/design.md#basis-work-design)时，Chief（团队负责人）要从下一步依赖的决定往回看。哪些业务规则已经明确？接口怎样配合？谁能解释异常时如何保护用户？哪些限制会改变原来的产品承诺？
 
 如果没人负责把设计选择合成一套可实施的方案，Chief 就得[安排专业分工](./organization/team.md#staffing)，让相关人员一起解决接口、权限和风险之间的冲突。若已有明确约定，记录却只写着“设计已完成”，就在 [Plan](./development/plan.md#ready-work) 找到承接者实际可以使用的那份方案。拿不到时，先补交缺件，暂缓依赖它的工作。
+
+开发人员拿到足以动手的设计，说明这一步的交件有了用处。设计人员仍要解释取舍。若负责解释的人也要换，就要另行确认[谁接下这项责任](./organization/team.md#handoff)、能否查到原决定、有没有处置例外的权限。
 
 缺少真实接口时，团队仍可以继续已经获准的交互试验。依赖真实接口的保证则须保留为未知。
 

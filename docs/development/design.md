@@ -1,6 +1,6 @@
 # Design　形成能够建设的方案 {#phase-design}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Design
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Design
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -19,7 +19,7 @@ Design 要把承诺转化为可以建设的方案。两套方案平常用起来�
 质量人员要指出[哪两种后果不能共用一个状态](../organization/responsibility.md#post-work)。同一接口可能传回受理和决定，同一决定又可能经多条途径送达。若接收方分不清，设计人员就要重看[业务交换和技术通道](./architecture.md#boundary-exchange)的约定。
 
 <details id="booking-design">
-<summary>应用示例　会议室预订 · 迟到的取消消息，撤掉了哪一笔？</summary>
+<summary>应用示例　会议室预订（选读） · 迟到的取消消息，撤掉了哪一笔？</summary>
 
 **教学推演**　为了同一场会议，组织者两次申请 A 会议室，时段都是今天 14:00 至 15:00。只有设施方能分配房间，产品只代交申请、查询并转达结果。这里约定，设施方在正式记录中作出的分配和撤销即时生效，同一时段最多有一笔有效预约。
 

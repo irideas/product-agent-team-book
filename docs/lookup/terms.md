@@ -8,9 +8,9 @@
 
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
 
-- [个人与委托](#terms-owner)　Human Owner、Personal Agent、Delegate
-- [组织与任职](#terms-team)　Role、Post、Member、Membership
-- [产品与投入](#terms-product)　Need、Business Case、Product Goal、PDLC
+- [个人与委托](#terms-owner)　Product Owner、Human Owner、Personal Agent、Delegate、Bot、协作基线
+- [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Handoff
+- [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
 - [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
 - [版本与回退](#terms-revision)　Revision、Rollback
 - [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT、PRR
@@ -22,13 +22,21 @@
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
+**协作基线** 是参与者为一项工作共同确认的目的、要求、职责和适用规则。只获准调查时，可以先约定要查清的疑点、资料范围和停止条件。产品目标仍可在调查中形成。与下文的 [Baseline](#terms-product) 相比，这里强调参与者按什么约定共事。要认定某版规格已经正式采用，仍须找到有权者作出的决定。见[引言](../introduction.md#intro-cooperation)与[产品判断的接续](../organization/owner.md#stewardship)。
+
 **意图与授权**　意图说明想保护什么。授权说明谁可以在什么条件下代表人行动。Personal Agent 能够从长期合作中推断偏好，这份推断仍然可能出错。人的一次纠正可以只适用于当前工作，详见[长期协作中的纠正与控制](../organization/collaboration.md#control)。
 
 ## 专业组织与任职 {#terms-team}
 
 **Role（角色）** 描述专业职责，**Post（岗位）** 在组织中承载职责。**Member（成员）** 是参与者，**Membership（成员关系）** 说明参与者以何种身份加入组织。在 W3C 的组织本体中，**holds** 从任职者指向 Post，**heldBy** 从 Post 指回任职者。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority（权限）** 则限定可以作哪些决定、采取哪些行动。
 
+本书所说的 **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
+
+**Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
+
 **Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责，**Worker（专业工作承担者）** 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+
+**Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。见[从任职到可靠接续](../organization/team.md#handoff)。
 
 ## 产品、工程与交付 {#terms-product}
 
@@ -72,10 +80,10 @@
 
 **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
 
-**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。**Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。**Takeover（接管）** 要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
+**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。与一般的 [Handoff](#terms-team) 相比，**Takeover（接管）** 还要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
 
 **Fallback（失效时的后备处置）** 指原安排已无法可靠继续时，采取替代行动将影响限制在允许范围内。它可能保留旧服务、暂停使用新结果或改由人处理。须在[影响发生处](../evolution/professional-autonomy.md#takeover-window)核实。恢复正常工作另查[恢复条件](../evolution/service.md#recovery)。
 
 **Shadow operation（影子运行）** 在不改变正式处理结果的条件下，同步形成可对照的独立判断。可发现[人在替 Agent 补什么](../evolution/autonomy.md#complete-work)，不能证明现场处置已经奏效。[各术语采用的参照及边界](./sources.md#autonomy-sources)说明哪些是本书的设计。
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](#terms)
+[返回全书目录](../index.md#contents)　·　[返回术语分组](#terms)

@@ -1,8 +1,8 @@
 # 产品模型与有效约定 {#product}
 
-[全书总纲](../index.md#overview)　/　第三篇　产品定义与开发体系　/　产品模型与有效约定
+[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　产品模型与有效约定
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [查术语 · 产品与约定](../lookup/terms.md#terms-product) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　直接操作产品的人、得到好处的人和承担代价的人可能不同。先认清各方，再查哪项约定对这次使用有效。
 

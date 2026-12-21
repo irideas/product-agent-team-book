@@ -1,6 +1,6 @@
 # Operate　维持服务与持续价值 {#phase-operate}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Operate
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Operate
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -25,7 +25,7 @@ Launch 期间作出的安排会随人员、环境和负载而改变，原先的�
 在商业服务中，Customer Support / Success（客户支持与客户成功）还要分清三类信息。用户是否持续使用，要看启用、活跃和流失等指标。客户表达续约或扩大使用的意向，只是跟进线索。要认定已经成交，须查实际合同、金额与期限。AWS 原表第 624 行还列出 Sales & Marketing（销售与市场）。共同维护记录不会自动产生谈判、让利或签约权。内部产品没有续约业务时，保留实际采用、用户负担和持续成本，供[重估投入](./iterate.md#basis-work-iterate)使用，不把登录次数换算成销售价值。
 
 <details id="booking-operate">
-<summary>应用示例　会议室预订 · 预约有效，人却进不了门</summary>
+<summary>应用示例　会议室预订（选读） · 预约有效，人却进不了门</summary>
 
 **教学推演**　14:00，组织者在 A 会议室门口刷卡失败。支持人员向设施方核实，新的预约 R2 仍然有效。此时可以明确回答“房间分给了谁”，还不能回答“为什么进不去”。
 

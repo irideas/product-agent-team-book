@@ -1,6 +1,6 @@
 # Launch　使用户取得服务并稳定初期运行 {#phase-launch}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Launch
+[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Launch
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
@@ -35,7 +35,7 @@ Product Owner 要把允许开放的人群、渠道和已有义务讲给负责执
 架构人员能判断旧程序是否还读得懂新写入的数据。即使技术上能退，回退是否会中断已开始的用户工作，还要由有权者权衡。本次实际选择、所依据的信号、已通知的范围与待恢复事项，要随[日常服务责任](./operate.md#basis-work-operate)交给接手方。
 
 <details id="booking-launch">
-<summary>应用示例　会议室预订 · 首批用户走的是哪条路？</summary>
+<summary>应用示例　会议室预订（选读） · 首批用户走的是哪条路？</summary>
 
 **教学推演**　假设团队已能核对设施方的同笔记录，受测版本通过了相应验证，有权者也同意先向一组会议组织者开放。设施方已经把 14:00 的 A 会议室重新分配给申请人。发布人员用管理账号能查到有效预约 R2。首批员工从日历点进去，却只能看到“申请已收到”。
 

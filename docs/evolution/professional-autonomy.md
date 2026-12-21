@@ -1,6 +1,6 @@
 # 回归判断、发布建议与运行接管 {#professional-autonomy}
 
-[全书总纲](../index.md#overview)　/　第四篇　持续履行与自主性　/　回归判断、发布建议与运行接管
+[全书总纲](../index.md#overview)　/　[第四篇　持续履行与自主性](../index.md#part-service)　/　回归判断、发布建议与运行接管
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 

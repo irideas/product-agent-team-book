@@ -1,6 +1,6 @@
 # 自主范围与能力保持 {#autonomy}
 
-[全书总纲](../index.md#overview)　/　第四篇　持续履行与自主性　/　自主范围与能力保持
+[全书总纲](../index.md#overview)　/　[第四篇　持续履行与自主性](../index.md#part-service)　/　自主范围与能力保持
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
