@@ -7,6 +7,9 @@ export default defineConfig({
   description: '产品责任、专业团队与用户实际所得之间的关系',
   base: '/', lastUpdated: false, appearance: false,
   srcExclude: ['talks/booking.md'],
+  transformPageData(page) {
+    if (page.relativePath === 'talks/web.md') page.frontmatter.outline = {level:2,label:'宣讲章节'}
+  },
   markdown: {
     config(md) {
       // Relative paths in the repository, site-root paths in the published HTML.
@@ -15,18 +18,20 @@ export default defineConfig({
         const token = tokens[index]
         const src = token.attrGet('src')
         if (src?.includes('/public/')) token.attrSet('src', '/' + src.split('/public/')[1])
-        return image(tokens, index, options, env, self)
+        const tag = image(tokens, index, options, env, self)
+        return src?.includes('/public/') ? '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">' + tag + '</span>' : tag
       }
     }
   },
   head: [['meta', {name: 'robots', content:'noindex,nofollow'}]],
   themeConfig: {
+    sidebarMenuLabel: '全书目录', outlineTitle: '本页结构',
     siteTitle: '自主产品开发',
     sidebar: chapters.map(g=>({text:g.text, items:g.items.map(({link,text})=>({link,text}))})),
     nav: [{text:'总纲与目录',link:'/'},{text:'术语',link:'/lookup/terms'},{text:'来源',link:'/lookup/sources'},
-      {text:'九阶段',link:'/development/discover'},{text:'宣讲导读',link:'/talks/web'}],
+      {text:'九阶段',items:chapters[1].items.map(({link,text})=>({link,text}))},{text:'随书宣讲',link:'/talks/web'}],
     search: {provider:'local'},
-    outline: {level:[2,3],label:'本页结构'}, outlineTitle:'本页结构',
+    outline: {level:[2,3],label:'本页结构'},
     docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,
     returnToTopLabel:'返回顶部', darkModeSwitchLabel:'切换主题'
   }

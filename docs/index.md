@@ -2,6 +2,8 @@
 
 ## 总纲　产品责任与专业研发 {#overview}
 
+[按阶段选章](#routes)　·　[查专业术语](./lookup/terms.md#terms)　·　[辨明来源与用法](./lookup/sources.md#scope)　·　[逐页讲解与 PDF](./talks/web.md#talk-web)
+
 **初读从[发现机会](./development/discover.md#phase-discover)开始。** 还没有明确的产品目标时，先看怎样从愿望走到值得调查的问题。已有产品的读者也可以直接从[交付后出了偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[重议产品方向](./development/iterate.md#basis-work-iterate)。
 
 **想弄清人和智能体怎样分工**，可以先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。下文的 Agent 指能在给定范围内判断和行动的智能体。多个岗位怎样组成团队、谁能改变承诺、谁接手例外，是不同的问题。
@@ -18,7 +20,7 @@
 
 人可以直接组织团队，也可以和持续协助个人工作的 **Personal Agent（个人智能体）** 一起履行 **Product Owner（产品负责人）** 的职责。人作为 **Human Owner（人类负责人）** 提供关键背景并作出保留的选择。个人智能体可以只补充资料，也可以在约定范围内担任 **Delegate（受托代表）**，查明意图、比较产品选择、组织团队并跟进使用结果。
 
-**Product Agent Team（产品智能体团队）** 持续承担专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
+**Product Agent Team（产品智能体团队）** 持续承担专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[十四种专业角色](./organization/team.md#aws-roles)可按贡献反查阶段工作。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
 
 **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 在本书中沿用 [Amazon Web Services（AWS）产品团队样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
 

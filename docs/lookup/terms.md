@@ -12,7 +12,7 @@
 
 ## 专业组织与任职 {#terms-team}
 
-**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 ## 产品、工程与交付 {#terms-product}
 
@@ -25,6 +25,10 @@
 **PDLC** 从产品开发生命周期观察相互依赖的工作。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
+
+**AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
+
+**DPIA（数据保护影响评估）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。**WCAG（Web 内容无障碍指南）** 提供可检验的无障碍要求。两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
 
 **Specification（规格）** 围绕一个确定对象组织要求与适用条件。**Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
 

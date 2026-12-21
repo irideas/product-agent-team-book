@@ -1,0 +1,55 @@
+.book-figure {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.book-figure:focus-visible, summary:focus-visible {
+  outline: 3px solid #1260ae;
+  outline-offset: 3px;
+}
+.book-figure img {
+  display: block;
+  height: auto;
+  width: 100%;
+  min-width: 620px;
+}
+.book-figure:has(img[alt*="组织"]) img { min-width: 740px; }
+details summary { cursor: pointer; color: #164c85; font-weight: 600; padding: .5em 0; }
+@media (max-width: 710px) {
+  .book-figure::before {
+    content: "左右滑动查看全图，也可聚焦后用方向键移动";
+    position: sticky;
+    left: 0;
+    display: block;
+    font-size: .82rem;
+    color: #385676;
+  }
+  :is(main, .vp-doc) details table, details tbody { display:block; width:100%; }
+  details thead {
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip-path:inset(50%);
+  }
+  :is(main, .vp-doc) details tr {
+    display:block;
+    border:1px solid #ccdceb;
+    margin-bottom:.8em;
+    border-radius:6px;
+  }
+  :is(main, .vp-doc) details td {
+    display:grid;
+    grid-template-columns:5em minmax(0,1fr);
+    min-width:0;
+    padding:.35em .7em;
+    border:0;
+    overflow-wrap:anywhere;
+  }
+  details td::before { color:#395471; font-size:.92em; }
+  details td:nth-child(1)::before { content:"专业活动"; }
+  details td:nth-child(2)::before { content:"样例主责"; }
+  details td:nth-child(3)::before { content:"成果卡"; }
+  details td:nth-child(4)::before { content:"原表行号"; }
+}
