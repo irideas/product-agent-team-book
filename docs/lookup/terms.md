@@ -6,7 +6,7 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只补充资料。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[三种分工](../organization/owner.md#owner)和[代表所依据的信息](../organization/owner.md#stewardship)。
+**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[三种分工](../organization/owner.md#fit)和[代表所依据的信息](../organization/owner.md#stewardship)。
 
 ## 专业组织与任职 {#terms-team}
 

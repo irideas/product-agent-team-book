@@ -32,7 +32,7 @@
 
 ## 目录与选读 {#contents}
 
-**第一篇　产品责任与专业组织**　人要对产品作出选择，也要使专业异议能够改变选择。[共同履责与主动提问](./organization/owner.md#owner)解释哪些工作值得交给个人智能体。[团队组织与独立判断](./organization/team.md#team)说明团队怎样承担整体责任，为什么要分别研究工程体系、团队建设和持续研发。
+**第一篇　产品责任与专业组织**　人要对产品作出选择，也要使专业异议能够改变选择。[共同履责与主动提问](./organization/owner.md#owner)解释哪些工作值得交给个人智能体，以及在什么条件下应当[缩小代表范围](./evolution/autonomy.md#reduce)。[团队组织与独立判断](./organization/team.md#team)说明团队怎样承担整体责任，为什么要分别研究工程体系、团队建设和持续研发。
 
 **第二篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[工程体系](./development/engineering.md#system)中选择可用的方法。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 
