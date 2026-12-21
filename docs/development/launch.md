@@ -2,27 +2,46 @@
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Launch
 
-候选有了适用范围明确的专业意见，接下来要让获准的用户真正取得服务。以一款把指定修订交给审核人的服务为例，错误路由可能让旧邀请打开作者刚刚修改的新版。发布范围由有权者决定，开放则要靠现场动作实现。
+Launch 让获准的产品在真实渠道向目标人群提供服务，并让使用者和承担服务的人都能开始工作。它接收 Verify 的准备判断、候选与限制、可接受风险、开放条件和拟定日期。要交给日常运行的，是已经发生的服务事实、初期表现和仍需保护的责任。
 
-按获准范围开放入口，通知有关用户，确认支持人员能处理问题，记录初始表现并照看开放后的集中风险。若旧邀请仍走未经核实的路径，停止扩大开放与继续照看已有用户可以同时发生。
+## 从决定材料到执行
 
-## 开放时真正改变了什么
+AWS 样例将项目负责人汇集的决定材料归在 Outcome，另列一项是否开放的决定。前者可以包含就绪依据、已知问题、风险和回退办法。后者才表达继续、暂不开放或带条件同意。原卡将 Product Owner 列为主责，发布负责人、赞助人参与。实际组织须查谁获权作决定、条件是否满足、谁能发起切换或回退。决定可能导致执行、延后或取消。已排日期和批准记录都不能证明切换已经发生。
 
-先核决定。获准给某个部门、通过指定入口试用，不包含所有旧邀请。带条件同意而条件未满足，仍不能据此开放。再看动作。发布人员实际切换了哪条路由，配置何时生效，旧请求会到哪里？最后回到用户。指定人员是否真的找到了原附件，能否完成意见提交？
+产品负责一侧要把允许开放的人群、渠道和已有义务讲给负责执行的人。受任代表可以指出遗漏的群体，不能自行同意扩大范围。发布负责人协调时序与部署，架构人员判断回退对数据和依赖是否安全，可靠性人员观察真实流量、容量与异常。Chief 综合实际风险，给出继续、收窄或退回的专业意见。若变更已产生外部后果，退回旧程序也不会自动撤销它们。
 
-若新入口全部成功，另有一批旧链接仍在支持期内却指向最新附件，不能靠只看新入口宣布稳定。支持人员要能解释两条路径的差异，提出不误导人的临时安排。取用失败、误供、求助和未完成事项构成初始观察，供后续运行比较。必要时沿[小范围发布](./fields.md#canary)核对两组是否可比。
+## 用户、市场与支持同时进入新安排
 
-## 收窄与接管
+产品已经运行，用户还可能不知道怎么进入，销售人员可能仍按旧价格承诺，支持人员也可能只能查看过期规则。商业发布要让价格和包装、销售受理、用户通知、使用指南、演示、人员培训和支持方式与开放范围相符。对外声明还须满足相应的法律和合规条件。内部产品可以不做媒体活动，仍要让受影响者知道新旧渠道的关系，谁接手尚未办完的工作。
 
-发布负责人依预先授权限制扩大，专业团队查错误是否已进入下游判断。Delegate 可核对受影响者与原承诺，组织有权者解决改期或替代服务。Chief 必须确认谁能实际阻断错误路径并接续争议。把用户通知发出去不能代替这项工作。
+开放前保留可比较的原有表现，开放后确认指标确实从正式入口产生，比较受益、失败与求助在不同人群中的分布。初期集中支持期间，发现偏差要区分候选问题、投放不符与使用条件变化。只看选中的新入口容易漏掉仍在支持期内的旧路径。见[小范围开放的比较条件](./fields.md#canary)。
 
-初期支持退出前，要把已开放范围、异常率与平常的比较基准、仍依赖临时安排的人和未结问题交给常态运行方。若值班者能接收工单却不能暂停错误提供，特别支持仍有一项不可替代的作用。应补齐[实际接手条件](../organization/team.md#handoff)，或保留有能力的承担者。
+## 初期稳定和常态承接
 
-## 从集中支持转入常态运行
+当主要入口按约工作、关键异常受到控制、常态团队能够辨认并接手未结事项，集中支持才可以退出。Operate 接收真实组合、初始基线、有效的沟通与处置权限，以及仍依赖过渡措施的人。若接收方能收工单却无权暂停不当提供，应先落实[接手条件](../organization/team.md#handoff)，或保留有能力的承担者。即使是同一支团队，也要辨明临时资源撤走后谁仍能处置。
 
-实际开放人群、运行组合、现场表现和未决问题交给 Operate。一次带条件的批准、一次成功部署和一名用户确实取得正确附件，三者不能相互替代。
+## 应用边界　旧邀请仍指向最新稿 {#example-launch}
 
-发布负责人核对[实际配置](./fields.md#review-build)。路由与受检组合不符时，纠正路由或重开适用范围的验证。
+一款送审服务获准在某部门试用。新入口返回固定修订，旧邀请却仍取最新版。先查旧邀请是否在本次切换范围、是否仍受旧承诺保护，再沿[实际配置](./fields.md#review-build)查路由和开关。试点之外的旧服务仍可能负有义务。此时可以暂停扩大，继续支持旧用户，并把受影响的意见交给获准处置的人。新入口稳定并没有解决旧邀请上的争议。
+
+## 来源与应用范围 {#basis-launch}
+
+[Launch 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/README.md) · [固定流程原表第 536–566 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L536-L566) · [全书对照与取舍](../lookup/sources.md#sources-phases)
+
+<details>
+<summary>查阅 AWS 样例中本阶段的原件（22 项工作产物，9 项结果）</summary>
+
+以下以中文释义定位原卡，分类和各组内部的次序沿用固定来源。具体采用条件及权限取决于产品和组织。
+
+**Artifact · 可查的工作产物**
+
+[投资相关方沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/board-investor-launch-narrative.md) · [内部通知](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/internal-launch-announcement.md) · [外部报道](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/analyst-press-coverage.md) · [架构信号](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/architectural-launch-signals.md) · [发布日安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-run-of-show.md) · [实际发布沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/executed-launch-comms.md) · [上线前基线](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/pre-launch-metrics-baseline.md) · [版本说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/release-notes.md) · [正式提供的产品](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md) · [现场核实](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/production-validation.md) · [功能说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/feature-documentation.md) · [使用指南](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/user-guides.md) · [市场材料](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/marketing-collateral.md) · [发布公告](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement.md) · [价格与服务组合](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/pricing-packaging-plan.md) · [销售支持人员已准备](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/trained-sales-support-teams.md) · [用户通知](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement-emails-notices.md) · [演示资料](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/demo-assets.md) · [指标采集接通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/connected-kpi-data-pipeline.md) · [工作方式切换](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/rolled-out-process-changes.md) · [支持过程启用](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-support-processes.md) · [销售过程启用](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-sales-processes.md)
+
+**Outcome · 决定与状态等结果**
+
+[当天实际状态](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/live-launch-day-status.md) · [继续或回退](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/continue-rollback-decision.md) · [经验与贡献](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/recognized-team-captured-wins.md) · [回退安全认可](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/rollback-safety-sign-off.md) · [决定所需材料](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision-package.md) · [放行决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md) · [法律认可](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/legal-approval.md) · [初期运行稳定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/stabilized-launch-window.md) · [实时指标看板](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/live-launch-kpi-dashboard.md)
+
+</details>
 
 前一阶段　[Verify　判断准备开放的范围](./verify.md#phase-verify)　·　接着读　[Operate　维持服务与持续价值](./operate.md#phase-operate)
 

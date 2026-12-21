@@ -14,27 +14,27 @@
 
 先看一款产品需要完成的工作。人可以直接承担产品责任，组织团队。本书探索的另一种安排，是由人和 Personal Agent（个人智能体）共同承担 Product Owner（产品负责人）的工作。个人智能体可以受任为 Delegate，代表人组织和推动产品工作。Product Agent Team（产品智能体团队）内部由 Chief 组织 Workers 作独立专业判断。受任范围与实际权力要逐事辨认。两种安排都离不开这里的九项研发目的。
 
-以一个跨越全书的专业问题为例。作者把一份方案送审，随后继续修改。**审核人到底该看到哪一稿，后来的意见又能用于哪一项决定？** 以下九阶段沿用 [AWS 固定样例](./lookup/sources.md#sources-phases)的次序。每一项都可以进入正文，查前提、产出、去向以及足以让团队回头的证据。专业工作可以交叠，产品走到运行期也可能要重开最初的选择。
+**产品开发生命周期（Product Development Life Cycle，PDLC）** 在本书中沿用 [AWS 样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
 
-**[Discover　发现使用困难](./development/discover.md#phase-discover)**　产品负责一侧与研究人员查明，共同编辑要跟上修改，正式审核却要固定依据。把两类需要分开，才有理由向有权者提出[投入建议](./organization/owner.md#recommendation)。
+**[Discover　机会与投入](./development/discover.md#phase-discover)**　从用户处境、市场环境、已有选择和战略目标判断问题是否值得解决。带着机会大小、风险、替代办法和[投入建议](./organization/owner.md#recommendation)，决定继续定义、暂缓或停止。
 
-**[Define　确定承诺](./development/define.md#phase-define)**　业务分析人员与使用者厘清受审对象。正文固定，附件是否也固定？[产品范围与有效授权](./development/lifecycle.md#commitments)给设计提供边界。
+**[Define　要求与承诺](./development/define.md#phase-define)**　把选定的机会变成有范围、有代价、可以判断是否兑现的要求。明确商业安排、监管约束、成功尺度与[有效授权](./development/lifecycle.md#commitments)，使方案有取舍依据。
 
-**[Design　选择可建的方案](./development/design.md#phase-design)**　架构人员查明附件来源只供最新版。团队要取得可保留的版本，或重议范围。[离线与撤权](./development/fields.md#review-conflict)还会改变方案。
+**[Design　方案与可建设性](./development/design.md#phase-design)**　把体验、业务规则、架构、数据、接口与防护设计放在一起检验。留下被采用的方案、放弃其他办法的理由和仍需解决的依赖，供工程团队安排建设。
 
-**[Plan　落实工作条件](./development/plan.md#phase-plan)**　Chief 组织承办者落实预算、访问、环境与测试条件。哪些能先做，哪些还要等外方，取决于[实际承接](./organization/team.md#accepting-work)。
+**[Plan　工作与资源就绪](./development/plan.md#phase-plan)**　落实人、资金、环境、交付通路和测试条件，把设计分解成[有人能够承办](./organization/team.md#accepting-work)的改变。明确哪些工作可以开始，哪些还须补条件。
 
-**[Build　构建可用增量](./development/build.md#phase-build)**　实现人员让审核人取得原稿，意见能写回同一次送审。若两个窗口会串件，必须修正[写入条件](./development/fields.md#review-implementation)。
+**[Build　可用的增量](./development/build.md#phase-build)**　实现、集成、评议和持续测试，让新旧能力共同工作。交出可辨认、能运行、能观察的候选，以及足以说明它实现了什么的依据。
 
-**[Verify　判断开放准备](./development/verify.md#phase-verify)**　质量人员在作者改稿后查回原稿与附件，对照实际意见。核不出旧入口行为，就不能把它列入[已证范围](./development/fields.md#review-quality)。
+**[Verify　开放准备与风险](./development/verify.md#phase-verify)**　在有代表性的条件下核实要求、用户任务、迁移、运行支持、合规与说明。把能支持的范围、缺陷和剩余风险交给有权决定开放的人。
 
-**[Launch　开放与稳定](./development/launch.md#phase-launch)**　发布与支持人员查用户实际走哪条路径。若旧邀请仍取最新版，[放行决定与实际提供](./development/lifecycle.md#decision)必须分别重查。
+**[Launch　实际开放与初期运行](./development/launch.md#phase-launch)**　执行[放行决定](./development/lifecycle.md#decision)，让目标用户取得服务，让支持与业务人员接住真实工作。用现场表现决定继续、限制或回退，向常态运行移交基线和遗留责任。
 
-**[Operate　持续履行](./development/operate.md#phase-operate)**　运行与支持人员追查谁可能已据错稿作出决定。修复链接后仍要处理[未结责任](./evolution/service.md#outstanding)。
+**[Operate　服务与持续价值](./development/operate.md#phase-operate)**　维持可靠、安全、合规的服务，处理用户困难与[未结事项](./evolution/service.md#outstanding)。把使用、留存、实际收益、成本和风险放在一起，为下一项投入提供证据。
 
-**[Iterate　重议产品方向](./development/iterate.md#phase-iterate)**　产品负责一侧与团队按使用结果重估投入。若用户真正需要协作改稿，应重开调查。若固定送审仍有价值，须查[工程方法和岗位能力](./evolution/service.md#learning)哪里需要改变。
+**[Iterate　方向与下一轮机会](./development/iterate.md#phase-iterate)**　对照投入理由，解释实际结果与预期为何有差距。决定继续改进、转向、增加投入或有序停止，把已经学到的限制与仍待查明的问题交给下一轮发现。
 
-**横向读同一项工作。** [八种专业判断](./development/fields.md#review-promise)共同保护送审承诺。[谁能承担这些判断](./organization/team.md#professional-posts)取决于实际分工和能力。立项是治理决定的通称，可沿[产品、团队和临时项目](./development/product.md#initiation)查依据，不另占一个研发阶段。
+**沿专业关系读。** 一项[产品约定](./development/product.md#agreement)可以同时约束多个阶段。可以从[专业判断](./development/fields.md#disciplines)追到[岗位和权限](./organization/team.md#professional-posts)，再从现场反查[工程方法和岗位能力](./evolution/service.md#learning)。立项是一组与投入和授权有关的治理决定，可沿[产品、团队和临时项目](./development/product.md#initiation)追查效力。
 
 **随书宣讲。** 通过[九阶段串读稿](./talks/web.md#talk-web)追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
 

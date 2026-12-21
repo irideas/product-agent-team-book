@@ -62,6 +62,19 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 **从可实施到实际服务。** QA/Tester 在[测试计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/test-plan.md)中安排观察条件，在[回归结果](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md)中说明哪些行为得以保持。其间 Build 仍可能需要业务分析人员[澄清要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/clarified-requirements.md)。开放后的[现场支持](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-support-processes.md)和[事件复盘](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/incident-postmortem.md)能使支持与可靠性岗位发现此前未知的依赖。[架构路线修订](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/updated-architecture-roadmap.md)把这些发现用于后续选择。这些是专业贡献的例子，组织内如何[设置岗位与任职](../organization/team.md#professional-posts)另有依据。
 
+## 阶段原件与其他专业依据 {#discipline-sources}
+
+[固定流程总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)中，九阶段活动对应的 286 项结果各有一份原件，其中 233 项归入 Artifact，53 项归入 Outcome。第一篇每章末尾按这两类提供可展开的原件定位。中文短名便于查找，原题、原作者分工及具体适用要求见相应来源。分类只说明样例怎样组织材料。它把发布决定所用的资料包也归为 Outcome，读者仍须另查是否有权者已经作出决定、是否已实施。
+
+**采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的个人智能体与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
+
+- **机会与市场。** 美国小企业管理局的[市场研究和竞争分析](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis)从需求、规模、可达人群、市场饱和度和现有价格看机会。[Discover](../development/discover.md#phase-discover)借用这些问题，内部服务另查实际替代渠道与负担。
+- **数据使用与风险。** 法国数据保护机构 CNIL 的[隐私影响评估说明](https://www.cnil.fr/en/privacy-impact-assessment-pia)指出，在其说明的适用框架下，处理活动可能对自然人的权利和自由造成高风险时，控制者须评估影响。[Define](../development/define.md#phase-define)用它区分资料清点、评估义务与风险判断，不据此断定所有产品适用同一法律。
+- **工程选择。** NASA《系统工程手册》[§4.4](https://www.nasa.gov/reference/4-4-design-solution-definition/)讨论如何从要求形成备选设计并确定适用方案。[§5.3](https://www.nasa.gov/reference/5-3-product-verification/) 与 [§5.4](https://www.nasa.gov/reference/5-4-product-validation/) 分别看符合规格和在预期使用环境满足相关方需要。[Design](../development/design.md#phase-design)与 [Verify](../development/verify.md#phase-verify)借用这些区分，项目治理不照搬。
+- **服务与交付。** Google SRE 的[服务水平目标](https://sre.google/sre-book/service-level-objectives/)区分实际观察的指标与期望达到的水平，[可靠发布](https://sre.google/sre-book/reliable-product-launches/)讨论按发布风险协调工程准备。它们分别用于 [Plan](../development/plan.md#phase-plan) 和 [Launch](../development/launch.md#phase-launch)。具体目标值、停止条件和授权由本地决定。
+- **软件防护。** NIST [SP 800-218，SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)建议将安全开发实践融入已有生命周期。[Build](../development/build.md#phase-build)据此将防护工作放在日常实现与评议中。采取一项措施不能证明整个框架都已落实。
+- **从维护到改进。** GOV.UK [服务标准第 8 项](https://www.gov.uk/service-manual/service-standard/point-8-iterate-and-improve-frequently)指出持续改进还要处理使用困难的成因。[Operate](../development/operate.md#phase-operate)保留当前服务责任，[Iterate](../development/iterate.md#phase-iterate)另查继续投入的价值。方向选择仍须由实际有权者决定。
+
 ## 送审内容与交付证据 {#sources-review}
 
 [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) 讨论需求工程的过程与信息内容。[ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) 给出产品质量模型，帮助说明和度量产品哪些性质。本书仅据两份公开摘要区分要求的表达与产品质量的评价，未据全文判定符合性。哪些人需要固定送审仍要[调查](../development/fields.md#review-requirements)。

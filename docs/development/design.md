@@ -2,27 +2,48 @@
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Design
 
-产品负责一侧已承诺，作者继续编辑不应改变审核人看到的送审内容。这项承诺既包含正文，也包含约定的附件。
+Design 要把已认可的业务与质量要求转化为可以建设、可以评价的整体方案。输入还包括范围限制、数据使用条件、预算和未决风险。设计完成时，实施者应能说明各部分为何这样分工，使用者如何完成任务，关键依赖失效时会发生什么。
 
-体验、架构、数据、接口和防御性安全设计要能共同成立。界面承诺能回到原附件，外部接口却只能返回最新附件，工程人员就没有理由接受这套设计。Chief 组织专业人员比较获准保留副本、改用可指定修订的接口或缩小支持范围。改变承诺的选项要交回有权者。
+## 同一项要求的几种实现
 
-## 设计为什么必须解释失败路径
+设计人员通过用户历程、服务蓝图与原型观察人怎样理解信息、完成操作、发现错误并恢复。信息架构决定用户在哪里找到对象，交互规格说明操作会产生什么后果。视觉稿能说明页面表现，无法独自证明使用者可以完成任务。可用性研究和可访问性评议有机会在实现以前推翻错误假设。
 
-当审核人从邀请返回时，系统怎样取得送审修订并判断今天还能不能看？引用提供方的固定修订，依赖它在承诺期内保留内容和标识。保存受控快照，依赖保管权、删除安排和恢复能力。哪一个成本低，取决于保存量、期限和外方保证。若提供方只支持最新内容，本方也无权留存，两条路径都不成立。
+架构人员把业务对象、数据关系、接口、外部服务和部署边界连起来，说明每项决定由谁作出、哪个来源保存事实、消息迟到或依赖中断时如何限制影响。安全与合规人员分析需要保护的数据与权限，评价防护方式和外部依赖。质量人员同时设计能使几种方案表现出差异的观察。业务分析人员检查哪些要求还没有设计承接，哪些新限制其实已改变使用范围。
 
-交互设计应允许审核人辨认修订、从错选恢复，并理解暂不可查与已经撤权的区别。数据设计保留送审与修订之间的对应。接口要能表达缺失、拒绝与暂时无法判定。防御性安全评议还须把附件直达、旧邀请和备份恢复纳入服务边界。各专业说明由谁提供保证、何时失效，再决定方案是否可建设。
+## 自建、购买与责任边界
 
-## 技术选择在哪儿止步
+自建需要持续维护的能力。采购可能缩短建设，却引入供应期限、数据转移、可查证性和退出条件。若供方只保证自己的接口可用，却不承诺保存下游办事依据，采购并未解决这项责任。比较时应说明备选方案、技术和业务代价、失去的选择以及重开决定的条件。参见[从要求比较设计方案](../lookup/sources.md#discipline-sources)。
 
-当离线使用会妨碍即时撤权，技术团队可以提出在线限定。未经同意就取消一群人赖以工作的方式，会改变产品范围。人或其获准的代表应带回真实影响、替代方案及需要谁同意。若范围不变，Chief 可在委派内调整实现。拿到这些条件，策划人员才能估出真实的外部依赖和验证成本。
+AWS 样例把工程评议与架构、预算、风险和供方合作等决定分别列出。涉及供方才需要相应的选择与约定。Chief 可以组织技术论证，在获准范围内确定做法。改变人群、权益、预算或风险承担时，产品负责一侧要把影响带给有相应权力的人。人或受任助手能核对先前承诺，不能以业务偏好代替工程认可。
 
-工程评议要交代正常取用、撤权、外方失联和恢复四种情形下，各服务相信什么。最容易遗漏的是“外方昨天说有效，今天没有答复”。若服务仍可凭昨天的答复提供材料，系统已经替业务方选择了权限有效期。此处的工程反证必须能改变接口或产品约定。见[事实、所知与行动](./fields.md#state)。
+## 可交给计划的设计
 
-## 工程评议的交件
+获认可的设计应使各方能沿要求找到业务规则、交互、数据、接口、保护办法、验法和剩余依赖。决策记录保留方案为何成立和何时会失效。Plan 用这些信息估计技能、工作量、试验环境、供方日期和交付路径。设计评议通过说明方案在这些条件下可建，尚未说明人员到位，更没有取得正式开放许可。
 
-经过专业评议的交互、对象关系、接口约定、风险处置与剩余依赖，交给 Plan 估算工作并落实条件。工程认可解决可建设性问题，无须把每个方案取舍都另作一个项目。
+## 应用边界　保留原件与即时撤权 {#example-design}
 
-在[体验选择](./fields.md#review-experience)与[服务边界](./fields.md#review-architecture)对照时，若谁有权提供附件尚不明确，返回 Define。
+送审要求固定正文与附件。引用外部固定修订，需要供方按期保留内容和标识。保存受控快照，需要本方有权保管、删除和恢复。若外方只提供最新版，本方也无权留存，两条方案都不能成立。若有权取回旧稿，也不能从昨天允许访问推断今天仍能提供。
+
+审核人还需要离线工作，某类附件却禁止保存在个人设备。技术团队可建议仅在线取用受限材料。若限制使原定用户无法履职，须回到 Define 重议范围。将[用户的选择](./fields.md#review-experience)、[服务边界](./fields.md#review-architecture)与[当前所知](./fields.md#state)合读，能看清需要退回哪个决定。
+
+## 来源与应用范围 {#basis-design}
+
+[Design 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/README.md) · [固定流程原表第 242–276 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L242-L276) · [全书对照与取舍](../lookup/sources.md#sources-phases)
+
+<details>
+<summary>查阅 AWS 样例中本阶段的原件（24 项工作产物，11 项结果）</summary>
+
+以下以中文释义定位原卡，分类和各组内部的次序沿用固定来源。具体采用条件及权限取决于产品和组织。
+
+**Artifact · 可查的工作产物**
+
+[业务价值核对](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/validated-business-value-alignment.md) · [技术选择](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/technical-options-assessment.md) · [架构说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md) · [集成关系](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/integration-map.md) · [数据模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/data-model.md) · [接口约定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/api-specification.md) · [风险建模](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/threat-model.md) · [用户历程与服务蓝图](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/journey-map-service-blueprint.md) · [信息架构](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/ia-spec.md) · [交互规格](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-specification.md) · [视觉方案](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/visual-design-mockups.md) · [可操作原型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md) · [可用性发现](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/usability-findings.md) · [可访问性设计](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/accessibility-design-report.md) · [工程实施依据](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/build-ready-package.md) · [要求符合性](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-requirements-validation.md) · [追溯更新](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-traceability-matrix.md) · [供方比较](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-evaluation-scorecard.md) · [业务规则](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/business-rules-catalog.md) · [修订收益估计](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-roi-model.md) · [测试设计修订](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md) · [供方风险](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-risk-assessment.md) · [设计工作安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-phase-plan.md) · [供方选择依据](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-selection-process-outputs.md)
+
+**Outcome · 决定与状态等结果**
+
+[自建或购买](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/build-vs-buy-decision.md) · [架构决策获准](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/architecture-executive-approval.md) · [范围预算或变更](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/confirmed-scope-budget-or-change-request.md) · [风险决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/ratified-risk-decisions.md) · [供方合作确定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/vendor-partnership-agreement.md) · [治理审议](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/steering-checkpoint.md) · [设计决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log.md) · [防护方案获准](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/approved-security-patterns.md) · [安全与合规认可](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/security-compliance-approval.md) · [设计包获准](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/approved-design-package.md) · [评议决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log-from-design-reviews.md)
+
+</details>
 
 前一阶段　[Define　确定要兑现的产品承诺](./define.md#phase-define)　·　接着读　[Plan　落实执行与服务条件](./plan.md#phase-plan)
 

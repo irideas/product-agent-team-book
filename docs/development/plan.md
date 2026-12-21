@@ -2,27 +2,48 @@
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#routes)　/　Plan
 
-本阶段接住已经过专业认可的设计。团队负责人 Chief 协调专业资源。人若委托个人助手代表产品一侧，这个岗位称为 Delegate，它要保护约定的目标与利益。
+Plan 把可建设的方案变成一组现在有人、有条件着手的工作。上游提供已认可的设计、范围、预算约束、外部承诺和剩余风险。本阶段要把所需技能、资源、环境、交付途径和验证安排落实到同一份可执行的计划，说明偏差发生时谁能处理。
 
-Chief 把设计落实到实际承办者、可用资金、环境、构建与交付途径、测试策略和可着手的任务。**Service Level Objective（服务水平目标，SLO）** 说明服务在给定观察范围应达到的水平。例如在一项必须按原稿提供正文与附件的送审服务里，可以约定获准取用的成功率，同时保留不得向已撤权者提供内容的独立限制。高成功率不能抵消一次错误提供。
+## 最小可交付范围与资源承诺
 
-## 从资源承诺到工作就绪
+产品负责人按价值和依赖排出先后顺序。项目负责人组织迭代，落实人员、里程碑、经费、外部日程和沟通安排。架构人员辨认必须先完成的技术准备，指出需要哪些专业能力。把任务分给几个人并不能证明他们有条件同时工作。若两组都依赖同一个稀缺环境，排在同一天只会把等待藏起来。
 
-一笔预算已经获准，但负责附件的外部团队只承诺下月提供试用环境。安排上要分清可以先行的工作和仍不能证明的结果。可以用受控材料构建内容比对与纠错界面。验证外部保留期限、跨机构撤权和真实附件取用，必须等对方按适用范围履行，或获得足够的替代依据。
+先选一项可以独立使用的改变，沿使用路径分解到实现、验证、投放和支持。若某项工作依赖未到的材料，要知道它能否先在隔离条件下推进，哪些判断必须等原件。AWS 的产品赞助人确认资源、优先级、工期与投入基线。实际组织也可在持续授权内安排一项改变。工作依赖改变时，要看它影响本次任务还是整个履约日期。
 
-项目负责人落实投入和依赖日期，质量岗位准备正常与异常数据，可靠性岗位约定失败怎样被观察，发布岗位确认候选可重建、开关可辨认。服务目标若以“成功返回”为分子，还需明确拒绝无权请求是否计入。否则提高成功率可能奖励错误提供。
+## 可以建设，也要有条件发现失败
 
-## 工作落到谁手里
+可靠性工程人员落实环境和持续集成、交付通路。架构人员设计观测与功能开关，质量人员安排测试数据、预期依据、独立性和代表性环境，发布人员准备分批开放与回退。安全与合规工作要说明交付通路怎样受保护，必要的证据由谁形成，发生异常时谁能及时接手。它们彼此制约。能关闭新入口，却无法限制已在途的动作，就不能把这个开关当成完整的保护。
 
-Chief 要确认具备判断能力的承担者实际能查到约定版本和独立原据，明确出现分歧谁有权决定。Delegate 可查资源迟到是否改变对用户承诺的日期，提出保留旧入口或缩小上线范围的取舍。它不能用一条“人员已安排”的通知代替[真实履职条件](../organization/team.md#performance)。
+**Service Level Indicator（服务水平指标，SLI）** 是实际观测量。**Service Level Objective（服务水平目标，SLO）** 是在一定观察范围内希望达到的水平。计划阶段就该说清分母、时间窗和失败口径。例如，授权请求成功率要看有效请求实际办成了多少，不能把正确拒绝无权请求视为必须消除的失败。高成功率也不能抵消一次错误提供。业务分析人员另要说明何时、怎样观察预期收益，参见[服务目标与发布条件](../lookup/sources.md#discipline-sources)。
 
-策划还要把一次改变分成可交付的工作。将“完成页面、打通接口”分给两组，可能直到最后才发现双方都没处理权限变化。先选一条能在隔离环境走通的最小送审路径，约定由谁保留预期、谁观察实际、什么条件下不得触达真实材料，再安排其余依赖。[通用实践](./engineering.md#practice)在此处才落实到本次工作。
+## 从计划到可开始的工作
 
-## 投入不足时的选择
+Build 接收的是优先次序明确、承担者可取得输入、完成条件可判的工作项，以及能够实际运行的环境和交付途径。遇到未知假设、依赖迟到、风险超出原范围时，团队要知道哪部分继续、哪部分暂缓、何时带给有权者。可按[通用实践](./engineering.md#practice)辨明哪些证据能替换，哪些依赖不能绕过。
 
-当资金只够内部原型、距离真实服务仍有差额时，策划要把这个差额交回有权方。Delegate 维护承诺并带回投入差异，不能代 Chief 判断方案能否建设、工作是否具备条件。这里落实已有投入决定，也可能暴露原估算失真。
+团队负责人 Chief 安排[胜任且能履职的人](../organization/team.md#performance)。受任代表 Delegate 核对承诺与可用资源之间的差额，协助处理保留给人的投入取舍。不能为了维持日期，让代表代替工程人员宣布工作就绪。
 
-测试人员落实能区分甲乙两稿的材料。缺少环境可先补条件，根本无法查回旧稿则应退回 Design。见[团队承办](../organization/team.md#accepting-work)。
+## 应用边界　同一预算下的两种开工条件 {#example-plan}
+
+送审服务已有预算，外方下月才提供附件环境。团队能先用甲乙两稿验证多窗口和版本区分，不能据此证明外方会按约保留附件。若只是环境迟到，调整顺序或补齐访问条件即可。若供方根本无法返回旧稿，应重开 Design，必要时回到 Define。经费已承诺、[团队已受托](../organization/team.md#accepting-work)、某项工作今天能开始，各有自己的依据。
+
+## 来源与应用范围 {#basis-plan}
+
+[Plan 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/README.md) · [固定流程原表第 318–351 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318-L351) · [全书对照与取舍](../lookup/sources.md#sources-phases)
+
+<details>
+<summary>查阅 AWS 样例中本阶段的原件（28 项工作产物，6 项结果）</summary>
+
+以下以中文释义定位原卡，分类和各组内部的次序沿用固定来源。具体采用条件及权限取决于产品和组织。
+
+**Artifact · 可查的工作产物**
+
+[能力需要](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/skills-requirement-input.md) · [技术里程碑](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/technical-milestone-plan.md) · [工作优先级](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/prioritized-backlog.md) · [可以着手的任务](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md) · [前置技术工作](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/enabler-backlog.md) · [运行观测设计](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/telemetry-plan.md) · [功能开关](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-flag-plan.md) · [环境可用](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md) · [集成与交付通路](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/working-ci-cd-pipeline.md) · [服务目标](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/service-level-objectives.md) · [团队到位](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/onboarded-team.md) · [迭代安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/iteration-plan.md) · [任务分配与状态](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/assigned-workitems-daily-status.md) · [功能进展](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-epic-status-report.md) · [人力安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/resource-schedule.md) · [风险记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/risk-register.md) · [测试计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/test-plan.md) · [防御性验证](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/security-test-plan.md) · [交付通路保护](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/pipeline-security-controls.md) · [证据取得计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/evidence-collection-plan.md) · [事件响应](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/ir-plan-runbook.md) · [部署与恢复](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/deployment-runbook.md) · [收益实现计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/benefits-plan.md) · [相关方沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/stakeholder-comms-plan.md) · [实际沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/executed-comms-per-cadence.md) · [风险假设问题依赖](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/raid-log.md) · [治理节奏](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/governance-calendar.md) · [变更记录评阅](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/changelog-review-process.md)
+
+**Outcome · 决定与状态等结果**
+
+[资源已落实](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md) · [组合优先级](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/portfolio-priority-decision.md) · [工期与预算基线](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/baselined-schedule-budget-commitment.md) · [升级处理约定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/escalation-policy.md) · [启动通知](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/internal-kickoff-announcement.md) · [收益计划获准](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-benefits-plan.md)
+
+</details>
 
 前一阶段　[Design　形成能够建设的方案](./design.md#phase-design)　·　接着读　[Build　交出能共同工作的增量](./build.md#phase-build)
 

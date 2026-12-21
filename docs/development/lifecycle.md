@@ -10,7 +10,7 @@
 
 本书以 AWS AI-PDLC 样例的九个阶段组织研发工作。**沿阶段读，关心下一项专业判断凭什么成立。沿治理决定读，关心哪些人有权投入什么、作出什么承诺。** 机构常把一组有关投入与授权的决定称为立项。它可以横跨几个阶段，不能在九阶段前面再排成一道研发工序。
 
-沿着[固定送审内容的承诺](./fields.md#review-promise)，可以看出每个阶段交给下一项工作什么。以下保留样例的工作目的，送审设计和取舍是本书的应用。阶段内各专业可以同时工作，反证可以让已经作出的选择重新接受讨论。
+阶段之间传递的是有适用条件的成果。需求获准，可以支持设计，却不能证明它已经实现。实际使用与预期相反时，既可能要修复服务，也可能要重查最初对需要的解释。下列各章从工作目的和证据入手。若想沿一种专业工作跨阶段对照，可另读[送审服务的八种专业判断](./fields.md#review-promise)。
 
 [Discover](./discover.md#phase-discover) → [Define](./define.md#phase-define) → [Design](./design.md#phase-design) → [Plan](./plan.md#phase-plan) → [Build](./build.md#phase-build) → [Verify](./verify.md#phase-verify) → [Launch](./launch.md#phase-launch) → [Operate](./operate.md#phase-operate) → [Iterate](./iterate.md#phase-iterate)
 
