@@ -7,21 +7,21 @@
 </defs>
 <rect width="740" height="926" rx="20" fill="#f7f9fc"/>
 <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
-<text x="370" y="51" fill="#172e46" font-size="34" font-weight="700" text-anchor="middle">受托组织研发时，谁把什么交给谁</text>
+<text x="370" y="51" fill="#172e46" font-size="34" font-weight="700" text-anchor="middle">产品选择与专业判断怎样相互纠正</text>
 <rect x="18" y="87" width="333" height="524" rx="15" fill="#eaf2ff" stroke="#aac9ea" stroke-width="2"/>
 <rect x="389" y="87" width="333" height="524" rx="15" fill="#e3f5ee" stroke="#99cebf" stroke-width="2"/>
-<text x="184" y="133" fill="#164c93" font-size="29" font-weight="700" text-anchor="middle">产品责任</text>
-<text x="556" y="133" fill="#086650" font-size="29" font-weight="700" text-anchor="middle">专业研发</text>
+<text x="184" y="133" fill="#164c93" font-size="29" font-weight="700" text-anchor="middle">Product Owner</text>
+<text x="556" y="133" fill="#086650" font-size="29" font-weight="700" text-anchor="middle">Product Agent Team</text>
 <rect x="37" y="164" width="295" height="108" rx="15" fill="#fff" stroke="#164c93" stroke-width="2"/>
 <rect x="408" y="164" width="295" height="108" rx="15" fill="#fff" stroke="#086650" stroke-width="2"/>
 <text x="184" y="206" fill="#164c93" font-size="28" font-weight="700" text-anchor="middle">Human Owner</text>
 <text x="184" y="247" fill="#172e46" font-size="24" font-weight="500" text-anchor="middle">说明处境，保留取舍</text>
-<text x="556" y="206" fill="#086650" font-size="28" font-weight="700" text-anchor="middle">Workers</text>
+<text x="556" y="206" fill="#086650" font-size="28" font-weight="700" text-anchor="middle">Worker</text>
 <text x="556" y="247" fill="#172e46" font-size="24" font-weight="500" text-anchor="middle">独立求证，交出成果</text>
 <path d="M77 273V371" stroke="#172e46" stroke-width="3.5" fill="none" marker-end="url(#give)"/>
 <path d="M292 373V275" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
-<text x="184" y="313" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">背景与决定</text>
-<text x="184" y="354" fill="#93430e" font-size="23" font-weight="500" text-anchor="middle">选项与影响</text>
+<text x="184" y="313" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">背景与保留决定</text>
+<text x="184" y="354" fill="#93430e" font-size="23" font-weight="500" text-anchor="middle">选项及其代价</text>
 <path d="M448 373V275" stroke="#172e46" stroke-width="3.5" fill="none" marker-end="url(#give)"/>
 <path d="M663 273V371" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
 <text x="556" y="313" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">分工与条件</text>
@@ -35,9 +35,9 @@
 <path d="M184 477V517H556V477" stroke="#172e46" stroke-width="3.5" fill="none" marker-end="url(#give)"/>
 <path d="M556 529V579H184V529" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
 <rect x="263" y="494" width="214" height="43" rx="12" fill="#fff"/>
-<text x="370" y="524" fill="#172e46" font-size="23" font-weight="600" text-anchor="middle">用途与委托范围</text>
+<text x="370" y="524" fill="#172e46" font-size="23" font-weight="600" text-anchor="middle">用途与约束</text>
 <rect x="263" y="557" width="214" height="43" rx="12" fill="#fff"/>
-<text x="370" y="587" fill="#93430e" font-size="23" font-weight="600" text-anchor="middle">可行条件与异议</text>
+<text x="370" y="587" fill="#93430e" font-size="23" font-weight="600" text-anchor="middle">专业异议与依据</text>
 <path d="M83 710V614" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
 <path d="M657 710V614" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
 <text x="218" y="669" fill="#93430e" font-size="26" font-weight="600" text-anchor="middle">谁真正受益</text>
@@ -46,7 +46,7 @@
 <text x="370" y="752" fill="#172e46" font-size="28" font-weight="700" text-anchor="middle">现场结果</text>
 <text x="370" y="788" fill="#172e46" font-size="24" font-weight="500" text-anchor="middle">实际取得、仍受阻的人、未完责任</text>
 <path d="M42 849H103" stroke="#172e46" stroke-width="3.5" fill="none" marker-end="url(#give)"/>
-<text x="185" y="857" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">交付工作</text>
+<text x="185" y="857" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">交付工作与依据</text>
 <path d="M388 849H449" stroke="#93430e" stroke-width="3.5" fill="none" stroke-dasharray="8 6" marker-end="url(#back)"/>
 <text x="546" y="857" fill="#93430e" font-size="23" font-weight="500" text-anchor="middle">反馈与质疑</text>
 <text x="370" y="899" fill="#172e46" font-size="23" font-weight="500" text-anchor="middle">箭头表示工作联系，决定权须另查授权。</text>

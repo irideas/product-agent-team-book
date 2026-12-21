@@ -6,15 +6,15 @@
 
 > **本章要点**　用户抱怨同一个步骤，可能有不同成因。先找能区分这些解释的事实，再决定是否值得投入，或只资助下一次调查。
 
-Discover 要把一个可能的机会变成值得投入、值得再查或应当停下的选择。起点可以是未成形的愿望、工作中的反复困难、技术条件的改变，也可以是上轮运营发现的收益差距。此时可以还没有确定的产品目标。先明确本轮要弄清的疑点、能使用的资料、投入上限和不可越过的限制。
+用户提出一种办法时，团队还不知道它解决的是谁的困难。Discover 从现有做法和实际阻碍出发，比较维持现状、改进既有产品和另行开发的得失。即使目标还没定，也可以先限定调查范围、资料权限和投入上限。调查结束时，Product Owner（产品负责人）要能解释为什么值得投入、为什么还要补查，或为什么应该停下。
 
 本章采用 Amazon Web Services（AWS）公开的产品研发样例。读后面各章时，先看谁要用这一阶段的结果作决定。章末的 **Artifact（工作产物）** 与 **Outcome（结果）** 沿用样例分类。前者通常能拿到一件可检查的东西，后者通常要确认某种状态或决定已经成立。两类有交集。拿到决定所需的全部材料，仍须查决定本身。详见[四种成果关系](./lifecycle.md#result-relations)。
 
 [宣讲 07 · 先确认困难，再判断机会](../talks/web.md#slide-07)
 
-## 从需要推到机会
+## 需要、替代办法与可达范围
 
-需要与解决办法之间存在选择空间。产品负责人把希望改变的处境放回组织方向，说明为什么现在值得考虑。业务分析和用户研究人员核对实际工作、未满足的需要、已经奏效的办法及其代价。提出要求的人、实际使用的人、承担成本的人和最终受益者可能各不相同。若只调查已经进入产品的人，就会漏掉原有条件排除的人。见[使用与受益](./product.md#beneficiaries)。
+需要与解决办法之间存在选择空间。Product Owner 把希望改变的处境放回组织方向，说明为什么现在值得考虑。业务分析和用户研究人员核对实际工作、未满足的需要、已经奏效的办法及其代价。提出要求的人、实际使用的人、承担成本的人和最终受益者可能各不相同。若只调查已经进入产品的人，就会漏掉原有条件排除的人。见[使用与受益](./product.md#beneficiaries)。
 
 在市场中，销售和市场人员比较替代产品、定价、渠道及进入壁垒。估计机会要依次缩小范围。先估有这类需要的人，再看地域、资格、技术和渠道允许服务到谁，最后估计有多少人愿意改变做法。市场很大、现有产品很多、用户切换代价很高，可以同时成立。竞争者少也可能意味着需求弱。
 
@@ -22,21 +22,21 @@ Discover 要把一个可能的机会变成值得投入、值得再查或应当�
 
 ## 从推荐到投入决定
 
-产品负责一侧的[投入建议](../organization/owner.md#recommendation)应当让接收者看到有证据的问题、可选方向、预期改善、成本范围和仍可能推翻建议的事实。愿景说明值得去哪里，投入理由说明为何优先于别的机会。两者还须经受可行性与资源约束。
+Product Owner 的[投入建议](../organization/owner.md#recommendation)应当让接收者看到有证据的问题、可选方向、预期改善、成本范围和仍可能推翻建议的事实。愿景说明值得去哪里，投入理由说明为何优先于别的机会。两者还须经受可行性与资源约束。
 
 AWS 样例由产品赞助人决定是否进入详细定义。它允许已有初步资金承诺或附条件投入。继续时，相关方要对方向形成共识，明确仍需解决的条件及承担者，Define 才知道哪些收益假设和风险必须进一步说明。若暂缓，应留下值得重开的新证据。若决定不做，应当能说明已查明的需要由现有办法满足，或为何不值得承担相应代价。
 
 ## 受托探索中的专业异议
 
-人可以直接组织调查。在本书探讨的另一种安排里，人和个人智能体 Personal Agent 共同承担产品负责工作。个人智能体受任为 Delegate（受托代表）后可以还原以往选择、识别彼此冲突的意图并[询问只有人能补足的背景](../organization/owner.md#inquiry)。团队负责人 Chief 组织各专业承担者 Workers 独立求证。即使提出愿望的人偏爱某种实现，团队仍有责任带回对它不利的材料。代表可以推动研究，决定投入仍须取得相应权力。
+人可以直接组织调查，也可以和 Personal Agent（个人智能体）共同履行产品责任。后者受任为 Delegate（受托代表）后，可以还原以往选择、识别彼此冲突的意图并[询问只有人能补足的背景](../organization/owner.md#inquiry)。Chief（团队负责人）组织各专业的 Worker（专业工作承担者）独立求证。即使提出愿望的人偏爱某种实现，团队仍有责任带回对它不利的材料。Delegate 可以推动研究，只有获授权的一方才能承诺投入。
 
 若希望改变的结果还不清楚，先分开[只由本人知道的背景、可调查的事实与保留取舍](../organization/responsibility.md#discover-responsibility)。三者分别决定该问谁、查什么和把选择交给谁。
 
 同一项查询请求可能源于三种需要。先[分辨实际使用目的](./requirements.md#needs-work)，再估计其中哪些人会因为这项改变受益。
 
-## 从愿景到可以放弃的假设 {#basis-work-discover}
+## 产品愿景与可被推翻的假设 {#basis-work-discover}
 
-愿景说明想改变什么。要据此投入，还得指出，哪群人目前采取什么办法，改变其中哪一步以后，什么结果应当不同。即使用户频繁求助，若求助都由一次临时中断造成，修复以后困难便消失，长期建设一套新产品的理由就削弱了。业务分析师要把支持与反驳这项解释的材料一并交给产品负责人。
+愿景说明想改变什么。要据此投入，还得指出，哪群人目前采取什么办法，改变其中哪一步以后，什么结果应当不同。即使用户频繁求助，若求助都由一次临时中断造成，修复以后困难便消失，长期建设一套新产品的理由就削弱了。业务分析师要把支持与反驳这项解释的材料一并交给 Product Owner。
 
 AWS 样例允许在愿景与结果假设已经说清机会时省去单独的机会概述。保留“什么发现足以放弃投入”尤其有用。若仍要继续，赞助人应把附带条件交给能解决它们的人。到了 [Define](./define.md#basis-work-define)，尚未解决的人群争议不能悄悄变成已批准的范围。
 
@@ -50,45 +50,45 @@ AWS 样例允许在愿景与结果假设已经说清机会时省去单独的机�
 
 质量人员可以在调查时找出仍依赖旧邀请的人，提前保留合法可用的观察依据。Agent 能从现有记录归纳求助，若记录只来自新入口，就无法独立回答旧路径上有谁受阻。这一缺口会直接限制[后续回归判断](../evolution/professional-autonomy.md#regression-duty)。
 
-## 来源与应用范围 {#basis-discover}
+## Discover 的来源与应用范围 {#basis-discover}
 
 [Discover 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/README.md) · [固定流程原表第 119–139 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119-L139) · [全书对照与取舍](../lookup/sources.md#sources-phases)
 
 <details>
 <summary>展开 AWS 样例的活动与成果索引（18 项工作产物，3 项结果）</summary>
 
-表内是活动和成果的中文简述及样例主责。点角色名查书内职责及跨阶段分工。成果名链接到外部原卡，行号链接到原流程表。具体完成条件、参与人和裁剪说明请查原卡。主责不授予决定权。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
+表内是活动和成果的中文简述及样例主责。英文 Role 名链接到书内的中文释义和跨阶段分工。成果名链接到外部原卡，行号链接到原流程表。具体完成条件、参与人和裁剪说明请查原卡。主责不授予决定权。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
 
 **Artifact · 可查的工作产物**
 
 | 专业活动 | 样例主责 | 成果卡 | 原表行号 |
 |---|---|---|---|
-| 界定机会 | [产品负责人](../organization/team.md#role-product-owner) | [机会概述](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/opportunity-brief.md) | [119](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119) |
-| 说明产品方向 | [产品负责人](../organization/team.md#role-product-owner) | [愿景](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/vision-statement.md) | [120](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L120) |
-| 提出可检验的改善假设 | [产品负责人](../organization/team.md#role-product-owner) | [预期改变](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/outcome-hypothesis.md) | [121](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L121) |
-| 论证投入 | [产品负责人](../organization/team.md#role-product-owner) | [投入理由](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/business-case.md) | [122](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L122) |
-| 识别并协调利益相关方 | [产品负责人](../organization/team.md#role-product-owner) | [利益相关方](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/stakeholder-map.md) | [123](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L123) |
-| 初判可行性与风险 | [产品负责人](../organization/team.md#role-product-owner) | [可行性初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/feasibility-memo.md) | [124](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L124) |
-| 调查市场与客户 | [业务分析师](../organization/team.md#role-business-analyst) | [市场需求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/market-analysis-report.md) | [125](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L125) |
-| 向使用者核实问题 | [业务分析师](../organization/team.md#role-business-analyst) | [问题是否成立](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/validated-problem-statement.md) | [126](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L126) |
-| 估计机会范围 | [业务分析师](../organization/team.md#role-business-analyst) | [机会规模](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/opportunity-sizing.md) | [127](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L127) |
-| 比较成本与收益 | [业务分析师](../organization/team.md#role-business-analyst) | [投入回报模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-model.md) | [128](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L128) |
-| 辨认目标使用者 | [界面与体验设计师](../organization/team.md#role-ui-ux-designer) | [典型使用人群](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/user-personas.md) | [129](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L129) |
-| 分析竞争者 | [销售与市场](../organization/team.md#role-sales-marketing) | [竞争格局](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/competitive-landscape-report.md) | [130](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L130) |
-| 调查定价 | [销售与市场](../organization/team.md#role-sales-marketing) | [可比价格](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/pricing-benchmark-report.md) | [131](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L131) |
-| 估算技术代价 | [架构师](../organization/team.md#role-architect) | [技术成本假设](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-technical-inputs.md) | [132](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L132) |
-| 初筛监管约束 | [安全与合规](../organization/team.md#role-security-compliance) | [监管风险初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/regulatory-risk-flag.md) | [133](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L133) |
-| 初判数据敏感程度 | [安全与合规](../organization/team.md#role-security-compliance) | [数据敏感性初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/data-sensitivity-flag.md) | [134](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L134) |
-| 协调发起准备 | [项目经理](../organization/team.md#role-project-manager) | [初始项目概述](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/initial-project-brief.md) | [135](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L135) |
-| 核对组合战略 | [产品赞助人](../organization/team.md#role-product-sponsor) | [方向与战略的关系](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/strategic-alignment-statement.md) | [137](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L137) |
+| 界定机会 | [Product Owner](../organization/team.md#role-product-owner) | [机会概述](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/opportunity-brief.md) | [119](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119) |
+| 说明产品方向 | [Product Owner](../organization/team.md#role-product-owner) | [愿景](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/vision-statement.md) | [120](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L120) |
+| 提出可检验的改善假设 | [Product Owner](../organization/team.md#role-product-owner) | [预期改变](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/outcome-hypothesis.md) | [121](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L121) |
+| 论证投入 | [Product Owner](../organization/team.md#role-product-owner) | [投入理由](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/business-case.md) | [122](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L122) |
+| 识别并协调利益相关方 | [Product Owner](../organization/team.md#role-product-owner) | [利益相关方](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/stakeholder-map.md) | [123](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L123) |
+| 初判可行性与风险 | [Product Owner](../organization/team.md#role-product-owner) | [可行性初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/feasibility-memo.md) | [124](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L124) |
+| 调查市场与客户 | [Business Analyst](../organization/team.md#role-business-analyst) | [市场需求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/market-analysis-report.md) | [125](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L125) |
+| 向使用者核实问题 | [Business Analyst](../organization/team.md#role-business-analyst) | [问题是否成立](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/validated-problem-statement.md) | [126](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L126) |
+| 估计机会范围 | [Business Analyst](../organization/team.md#role-business-analyst) | [机会规模](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/opportunity-sizing.md) | [127](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L127) |
+| 比较成本与收益 | [Business Analyst](../organization/team.md#role-business-analyst) | [投入回报模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-model.md) | [128](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L128) |
+| 辨认目标使用者 | [UI/UX Designer](../organization/team.md#role-ui-ux-designer) | [典型使用人群](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/user-personas.md) | [129](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L129) |
+| 分析竞争者 | [Sales & Marketing](../organization/team.md#role-sales-marketing) | [竞争格局](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/competitive-landscape-report.md) | [130](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L130) |
+| 调查定价 | [Sales & Marketing](../organization/team.md#role-sales-marketing) | [可比价格](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/pricing-benchmark-report.md) | [131](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L131) |
+| 估算技术代价 | [Architect](../organization/team.md#role-architect) | [技术成本假设](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-technical-inputs.md) | [132](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L132) |
+| 初筛监管约束 | [Security & Compliance](../organization/team.md#role-security-compliance) | [监管风险初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/regulatory-risk-flag.md) | [133](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L133) |
+| 初判数据敏感程度 | [Security & Compliance](../organization/team.md#role-security-compliance) | [数据敏感性初判](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/data-sensitivity-flag.md) | [134](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L134) |
+| 协调发起准备 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [初始项目概述](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/initial-project-brief.md) | [135](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L135) |
+| 核对组合战略 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [方向与战略的关系](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/strategic-alignment-statement.md) | [137](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L137) |
 
 **Outcome · 决定与状态等结果**
 
 | 专业活动 | 样例主责 | 成果卡 | 原表行号 |
 |---|---|---|---|
-| 促成赞助人与产品负责人共识 | [项目经理](../organization/team.md#role-project-manager) | [管理方形成共识](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/aligned-leadership-team.md) | [136](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L136) |
-| 争取初始资金 | [产品赞助人](../organization/team.md#role-product-sponsor) | [预算与投入承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/approved-budget-investment-commitment.md) | [138](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L138) |
-| 评议是否继续 | [产品赞助人](../organization/team.md#role-product-sponsor) | [继续、停止或暂缓](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/discover-exit-decision.md) | [139](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L139) |
+| 促成赞助人与 Product Owner 共识 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [管理方形成共识](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/aligned-leadership-team.md) | [136](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L136) |
+| 争取初始资金 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [预算与投入承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/approved-budget-investment-commitment.md) | [138](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L138) |
+| 评议是否继续 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [继续、停止或暂缓](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/discover-exit-decision.md) | [139](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L139) |
 
 </details>
 

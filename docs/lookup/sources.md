@@ -28,11 +28,11 @@
 
 [Post 及其关系](https://www.w3.org/TR/vocab-org/#class-post)允许多位行动者担任同一岗位。holds 和 heldBy 分别从行动者和岗位指向对方。岗位通过 postIn 联系所在组织，通过 role 说明任职者所起的作用。成员关系的期间与某项特许的期间各有依据。本书将这一表达用于[专业分工](../organization/team.md#posts)，在[具体岗位的活动](../organization/responsibility.md#post-work)中另查任职依据、工作环境、独立性、权限和胜任证据，解释[为什么换任后有些责任接续，有些行动还不能做](../organization/responsibility.md#continuing-responsibility)。
 
-[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation)描述在特定活动中代表另一方行事，并保留委托方在结果上的部分责任。它有助于追问谁代表谁做了什么。哪项选择由人保留、哪些由受托代表承担，须查实际安排。个人智能体在产品负责一侧担任 Delegate，团队内部由 Chief 与 Workers 组织专业工作的分工，属于本书的设计。
+[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation)描述在特定活动中代表另一方行事，并保留委托方在结果上的部分责任。它有助于追问谁代表谁做了什么。哪项选择由人保留、哪些由 Delegate 承担，须查实际安排。本书提出一种分工。Personal Agent 在 Product Owner 一侧担任 Delegate，Chief 组织专业工作，Worker 承担具体判断和交件。
 
 **同名角色的适用范围。** [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner)要求一位 Product Owner 答责。AWS 样例的 [Product Owner](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)负责待办顺序和下一步建设选择，[Product Sponsor](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)掌握战略及资金方面的职责。把人的判断与智能体的工作结合起来，可以改善形成建议的过程，却不能自行合并这些权力。见[谁应当澄清，谁能决定](../organization/responsibility.md#discover-responsibility)。
 
-对照 [AWS 示例角色的成果与签认](#sample-roles)，可见同名产品负责人、专业主责和有权批准的人员为何不能直接互换。
+对照 [AWS 示例角色的成果与签认](#sample-roles)，可以查到 AWS 样例把哪些成果交给 Product Owner。原卡的主责标记只能说明分工，谁有权批准还须查适用规则。
 
 ### 送审内容与交付证据 {#sources-review}
 
@@ -54,7 +54,7 @@
 
 **产品价值与项目授权。** [Scrum Guide 2020 的 Product Owner](https://scrumguides.org/scrum-guide.html#product-owner) 对产品价值与有效管理产品待办事项答责，包括制定和明确传达产品目标。相关工作可以委派，答责仍归一人。这里借鉴价值和目标责任，本书的人与智能体共同履责设计并非 Scrum 的岗位定义。[PMI Lexicon of Project Management Terms 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95#page=24) 第 21 页 Project Charter 条目（核到该条公开检索原文）用于区分谁签发、谁获权调动项目资源。不能由此反推任何名为章程的材料都有相同效力。
 
-[Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 把最大化产品价值的责任交给 Product Owner。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与个人智能体协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
+[Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 把最大化产品价值的责任交给 Product Owner。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与 Personal Agent 协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
 
 本书把初步调查与正式投入分开。[GOV.UK Service Manual 的发现阶段说明](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)强调先理解用户处境、现有办法和现实限制，再决定是否继续。这里借鉴调查方法，未把英国政府服务的阶段安排当成产品开发通则。
 
@@ -64,7 +64,7 @@
 
 [AWS 的投入条件](#aws-choice)说明精简可省去哪些材料，[两个现场案例](#practice-examples)说明何时应重议方向。
 
-### 个人智能体的协作设计依据 {#sources-cooperation}
+### Personal Agent 的协作设计依据 {#sources-cooperation}
 
 **主动介入。** Eric Horvitz 的 [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf)（CHI 1999，原则 2–8）把目标不确定性、打扰成本、行动后果和停止服务的能力放在一起讨论。[介入时机](../organization/collaboration.md#initiative)据此区别先少做一步和及时询问。论文中的界面研究不能证明长期代表岗位已经有效。
 
@@ -157,7 +157,7 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 **查原卡时。** **Definition of Done** 给出单项完成条件，**Entry criteria** 是开始所需前提，**Exit signal** 说明怎样辨认结果。原卡中的 Accelerated MVP 表示精简开发最小可用产品时的处理建议。选用它之前要查简化依赖的条件是否也在这里成立。分类只说明样例怎样组织材料。它把发布决定所用的资料包也归为 Outcome，读者仍须另查有权者是否已经作出决定、决定是否已经实施。
 
-**采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的个人智能体与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
+**采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的 Personal Agent 与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
 
 ### 隐私评估的两种依据 {#privacy-basis}
 
@@ -193,11 +193,11 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 
 [Site Reliability Engineer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md) · [Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md) · [Customer Support / Success](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/customer-support.md)
 
-**从角色卡反查会有遗漏。** 固定总表第 402 行列出最小可用产品（MVP）的交付。[MVP 成果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)明确由开发人员主责、产品负责人参与，但同版开发人员的角色卡没有单列这项成果。因此查阶段责任要对照[构建章的索引](../development/build.md#basis-build)，不能用角色卡里没写这一条来免除交付责任。另有跨专业共同确认的成果，保留共同分工，不人为指定单一角色。
+**从角色卡反查会有遗漏。** 固定总表第 402 行列出最小可用产品（MVP）的交付。[MVP 成果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)明确由开发人员主责、Product Owner 参与，但同版开发人员的角色卡没有单列这项成果。因此查阶段责任要对照[构建章的索引](../development/build.md#basis-build)，不能用角色卡里没写这一条来免除交付责任。另有跨专业共同确认的成果，保留共同分工，不人为指定单一角色。
 
 ### 专业主责与签认的来源 {#sample-roles}
 
-**成果主责与批准权。** AWS 将[已批准的要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/approved-requirements.md)列在业务分析人员名下。形成这份成果需要推动评议并取得相应认可。[业务分析角色卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)中的智能体协作示例也明确排除代为批准。原卡给轻量路径另列了由产品负责人接受待办的做法。书中保留“谁使要求可以交用”与“谁使要求生效”的区别，具体以采用条件为准。
+**成果主责与批准权。** AWS 将[已批准的要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/approved-requirements.md)列在业务分析人员名下。形成这份成果需要推动评议并取得相应认可。[业务分析角色卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)中的智能体协作示例也明确排除代为批准。原卡给轻量路径另列了由 Product Owner 接受待办的做法。书中保留“谁使要求可以交用”与“谁使要求生效”的区别，具体以采用条件为准。
 
 **专业贡献与智能体可独立承担的部分。** [QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md) 的智能体示例允许在范围内持续提供回归结果，对用户验收只汇集证据，签认由人承担。[生产就绪签认原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)的完整做法要求可靠性工程师、发布负责人及架构师签认，轻量路径另有简化。[Release Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md) 的智能体示例则不签这一项，也不能自行决定影响客户的回退。岗位需要的专业贡献和允许智能体代行的部分可以不同。参见[从意见到行动](../organization/responsibility.md#release-responsibility)。
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="635" viewBox="0 0 880 635" role="img" aria-labelledby="title desc">
+<title id="title">订阅调价时，谁把什么交给谁</title><desc id="desc">从左到右看三方交接。正常工作把合同条件送到计费端。发现误传时逐方更正、重算、查明退款。</desc>
+<defs>
+<marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#135bb7"/></marker>
+<marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#00665d"/></marker>
+</defs>
+<rect width="880" height="635" rx="18" fill="#f4f8fe"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#142f49">
+<text x="440" y="52" font-size="30" font-weight="700">订阅调价时，谁把什么交给谁</text>
+<rect x="48" y="82" width="238" height="418" rx="12" fill="#deebff"/>
+<text x="167" y="125" font-size="23" font-weight="700" fill="#164c93">Chief 与 Worker</text>
+<rect x="60" y="151" width="214" height="134" rx="12" fill="#fff"/>
+<rect x="60" y="318" width="214" height="164" rx="12" fill="#fff3da"/>
+<text x="167" y="188" font-size="21" font-weight="700" fill="#142f49">查明计费条件</text>
+<text x="167" y="223" font-size="20" font-weight="500" fill="#142f49">新签约用新价</text>
+<text x="167" y="258" font-size="20" font-weight="500" fill="#142f49">保价期用原价</text>
+<text x="167" y="363" font-size="21" font-weight="700" fill="#914409">更正错误摘要</text>
+<text x="167" y="402" font-size="20" font-weight="500" fill="#142f49">保留原有例外</text>
+<text x="167" y="441" font-size="20" font-weight="500" fill="#142f49">核对在途批次</text>
+<path d="M276 218h51" fill="none" stroke="#135bb7" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M276 401h51" fill="none" stroke="#135bb7" stroke-width="4" marker-end="url(#blue)"/>
+<rect x="320" y="82" width="238" height="418" rx="12" fill="#deebff"/>
+<text x="439" y="125" font-size="23" font-weight="700" fill="#164c93">Product Owner</text>
+<rect x="332" y="151" width="214" height="134" rx="12" fill="#fff"/>
+<rect x="332" y="318" width="214" height="164" rx="12" fill="#fff3da"/>
+<text x="439" y="188" font-size="21" font-weight="700" fill="#142f49">Delegate 明确范围</text>
+<text x="439" y="223" font-size="20" font-weight="500" fill="#142f49">查实际接收人</text>
+<text x="439" y="258" font-size="20" font-weight="500" fill="#142f49">说明承诺和限制</text>
+<text x="439" y="363" font-size="21" font-weight="700" fill="#914409">追查转发与误用</text>
+<text x="439" y="402" font-size="20" font-weight="500" fill="#142f49">找出受损客户</text>
+<text x="439" y="441" font-size="20" font-weight="500" fill="#142f49">向有权者提请处置</text>
+<path d="M548 218h51" fill="none" stroke="#135bb7" stroke-width="4" marker-end="url(#blue)"/>
+<path d="M548 401h51" fill="none" stroke="#135bb7" stroke-width="4" marker-end="url(#blue)"/>
+<rect x="592" y="82" width="238" height="418" rx="12" fill="#deebff"/>
+<text x="711" y="125" font-size="23" font-weight="700" fill="#164c93">计费、客服与渠道</text>
+<rect x="604" y="151" width="214" height="134" rx="12" fill="#fff"/>
+<rect x="604" y="318" width="214" height="164" rx="12" fill="#fff3da"/>
+<text x="711" y="188" font-size="21" font-weight="700" fill="#142f49">分别使用依据</text>
+<text x="711" y="223" font-size="20" font-weight="500" fill="#142f49">按合同计费</text>
+<text x="711" y="258" font-size="20" font-weight="500" fill="#142f49">按适用条款答复</text>
+<text x="711" y="363" font-size="21" font-weight="700" fill="#914409">停用错误结论</text>
+<text x="711" y="402" font-size="20" font-weight="500" fill="#142f49">重算并纠正答复</text>
+<text x="711" y="441" font-size="20" font-weight="500" fill="#142f49">核实差额到账</text>
+<text x="440" y="541" font-size="22" font-weight="500" fill="#142f49">上排是正常交接，下排是误传后的处置。每列对应一方。</text>
+<text x="440" y="578" font-size="22" font-weight="500" fill="#142f49">实线表示依据交给下一方使用，不表示授予权限。</text>
+<text x="440" y="611" font-size="21" font-weight="700" fill="#914409">即将发生错扣时，在权限内立即止损，不等转达完成。</text>
+</g></svg>

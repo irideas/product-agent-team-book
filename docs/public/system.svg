@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="790" height="1030" viewBox="0 0 790 1030" role="img" aria-labelledby="t d">
 <title id="t">产品责任与专业研发如何相互检验</title>
-<desc id="d">人和个人智能体与产品团队共同澄清方向。通用工程体系可由独立建设者维护，团队按条件采用并反馈失效。现场证据分别检验产品选择和团队专业判断。</desc>
+<desc id="d">Human Owner、Personal Agent 与 Product Agent Team 共同澄清方向。通用工程体系可由独立建设者维护，团队按条件采用并反馈失效。现场证据分别检验产品选择和团队专业判断。</desc>
 <defs><marker id="fwd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1265BC"/></marker>
 <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#A73A31"/></marker></defs>
 <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif">
 <rect x="0" y="0" width="790" height="1030" rx="15" fill="#F7FAFF"/>
 <text x="370" y="46" fill="#183B67" font-weight="700" font-size="32">从待查问题到用户所得</text>
 <rect x="32" y="76" width="674" height="156" rx="15" fill="#DDECFD"/>
-<text x="369" y="113" fill="#183B67" font-weight="700" font-size="26">Product Owner · 产品负责</text>
+<text x="369" y="113" fill="#183B67" font-weight="700" font-size="26">Product Owner</text>
 <text x="369" y="151" fill="#183B67" font-weight="500" font-size="24">Human Owner  ＋  Personal Agent</text>
 <text x="369" y="189" fill="#183B67" font-weight="500" font-size="22">共同辨明目标、取舍与承诺，按实际授权决定</text>
 <path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M156 232 V330"/>

@@ -9,7 +9,7 @@
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
 
 - [个人与委托](#terms-owner)　Human Owner、Personal Agent、Delegate
-- [组织与任职](#terms-team)　Role、Post、Member
+- [组织与任职](#terms-team)　Role、Post、Member、Membership
 - [产品与投入](#terms-product)　Need、Business Case、Product Goal、PDLC
 - [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
 - [版本与回退](#terms-revision)　Revision、Rollback
@@ -18,13 +18,17 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-**Human Owner** 指在产品负责一侧提供关键背景、保留相应决定并对其选择负责的人。**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[个人智能体的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[代表所依据的信息](../organization/owner.md#stewardship)。
+**Product Owner（产品负责人）** 决定产品应该为谁实现怎样的价值，并对实际结果持续负责。本书研究 **Human Owner（人类负责人）** 与 **Personal Agent（个人智能体）** 共同履行这项责任的方式。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。它可以只提供分析，也可以担任 **Delegate（受托代表）**，在授权范围内组织团队并跟进结果。
 
-**意图与授权**　意图说明想保护什么。授权说明谁可以在什么条件下代表人行动。助手能够从长期合作中推断偏好，这份推断仍然可能出错。人的一次纠正可以只适用于当前工作，详见[长期协作中的纠正与控制](../organization/collaboration.md#control)。
+**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
+
+**意图与授权**　意图说明想保护什么。授权说明谁可以在什么条件下代表人行动。Personal Agent 能够从长期合作中推断偏好，这份推断仍然可能出错。人的一次纠正可以只适用于当前工作，详见[长期协作中的纠正与控制](../organization/collaboration.md#control)。
 
 ## 专业组织与任职 {#terms-team}
 
-**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+**Role（角色）** 描述专业职责，**Post（岗位）** 在组织中承载职责。**Member（成员）** 是参与者，**Membership（成员关系）** 说明参与者以何种身份加入组织。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。
+
+**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 对专业整体负责，**Worker（专业工作承担者）** 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 ## 产品、工程与交付 {#terms-product}
 
@@ -34,7 +38,7 @@
 
 **Product Goal** 指将要达到的产品状态或使用结果。**Product Capability** 是产品在一定条件下能提供的能力。**Requirement** 表达必须满足的条件。**Baseline** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
-**PDLC** 从产品开发生命周期观察相互依赖的工作。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
 

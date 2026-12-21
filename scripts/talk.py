@@ -195,13 +195,42 @@ def plot():
             x=63+j*624
             box(x,188,370,163,ice,10)
             center(x+185,230,a,26,blue)
-            center(x+185,275,['Human Owner   +   Personal Agent','Chief   +   Workers'][j],20,ink,335)
+            center(x+185,275,['Human Owner   +   Personal Agent','Chief   +   Worker'][j],20,ink,335)
             center(x+185,318,b,18,slate,346,False)
-            line([(x+185,351),(x+185,393)],blue,2,False,True)
-        center(560,228,'目的与条件',17,slate);line([(444,244),(676,244)],blue,2,False,True)
-        center(560,324,'异议和结果',17,slate);line([(676,289),(444,289)],blue,2,False,True)
+            line([(x+185,399),(x+185,356)],slate,2,True,True)
+        center(560,228,'用途与约束',17,slate);line([(444,244),(676,244)],blue,2,False,True)
+        center(560,324,'专业异议',17,slate);line([(676,289),(444,289)],slate,2,True,True)
         box(63,401,994,57,ink,10)
         center(560,439,'共同结果    /    '+items[2][1],22,white)
+    elif kind=='correction':
+        for j, (lane, subtitle) in enumerate(items[:3]):
+            x=192+298*j
+            box(x,178,266,254,ice,8)
+            center(x+133,209,lane,23,blue)
+            center(x+133,266,subtitle,20,ink)
+            box(x+8,311,250,106,C('#FFF1DC'),8)
+            a,b=items[j+3]
+            center(x+133,352,a,21,ink)
+            center(x+133,391,b,19,ink,236,False)
+            if j<2:
+                for y in (258,364):
+                    line([(x+252,y),(x+294,y)],blue,2,False,True)
+        txt(64,266,'按约工作',20,ink)
+        txt(64,367,'发现错误',20,red)
+        center(560,467,'每列是一方的职责。沿箭头从左到右读交接，发现错扣时先止损。',18,slate)
+    elif kind=='mandate':
+        for j,(a,b) in enumerate(items):
+            x=62+j*267
+            box(x,235,204,110,[ice,blue,C('#FFF1DC'),ice][j],9)
+            center(x+102,278,a,22,white if j==1 else ink)
+            center(x+102,318,b,18,white if j==1 else slate,194,False)
+        for j,label in enumerate(['许可生效','保护失效','许可终止']):
+            x=266+j*267
+            center(x+31,210,label,18,slate)
+            line([(x+4,283),(x+58,283)],ink,2,False,True)
+        line([(698,346),(698,389),(431,389),(431,349)],blue,2,True,True)
+        center(564,417,'确认保护与恢复许可，才可返回',18,blue)
+        center(560,462,'实线表示一种可能的经过。许可也可直接终止。虚线表示有条件恢复。',18,slate)
     elif kind=='cycle':
         for j,(a,b) in enumerate(items):
             row,col=divmod(j,3)
