@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="840" viewBox="0 0 820 840" role="img" aria-labelledby="title desc">
+<title id="title">配置与质量如何共同支撑对同一承诺的判断</title>
+<desc id="desc">配置管理查明实际组合，测试从有效要求推出预期。合看时确认适用范围，现场发现差异时分别重查实际路由和原有预期。</desc>
+<defs><marker id="join" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#185FA3"/></marker><marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#98402C"/></marker></defs>
+<g font-family="system-ui, 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="820" height="840" rx="14" fill="#f3f7fc"/>
+<text x="410" y="53" font-size="32" fill="#15395c" font-weight="700">一项承诺，两种需要相互检验的判断</text>
+<text x="410" y="94" font-size="23" fill="#173c62" font-weight="500">两列可同时工作，合看时须对准同一事项与条件</text>
+<rect x="122" y="126" width="576" height="83" rx="14" fill="#ffedb6"/>
+<text x="410" y="160" font-size="25" fill="#634007" font-weight="700">产品承诺与接受条件</text>
+<text x="410" y="190" font-size="19" fill="#634007" font-weight="500">什么结果必须成立，在哪些条件下成立</text>
+<path d="M228 209 V255" fill="none" stroke="#185FA3" stroke-width="3" marker-end="url(#join)"/>
+<path d="M592 209 V255" fill="none" stroke="#185FA3" stroke-width="3" marker-end="url(#join)"/>
+<rect x="61" y="258" width="336" height="222" rx="14" fill="#dae9ff"/>
+<text x="229" y="305" font-size="26" fill="#104A90" font-weight="700">配置管理</text>
+<text x="229" y="349" font-size="22" fill="#104A90" font-weight="500">标明修订、依赖与开关</text>
+<text x="229" y="390" font-size="22" fill="#104A90" font-weight="500">查明构建与真实入口</text>
+<text x="229" y="445" font-size="22" fill="#104A90" font-weight="700">实际查的是哪一组</text>
+<path d="M229 480 V535" fill="none" stroke="#185FA3" stroke-width="3" marker-end="url(#join)"/>
+<rect x="423" y="258" width="336" height="222" rx="14" fill="#d4efe8"/>
+<text x="591" y="305" font-size="26" fill="#075D55" font-weight="700">质量判断</text>
+<text x="591" y="349" font-size="22" fill="#075D55" font-weight="500">从有效要求推导预期</text>
+<text x="591" y="390" font-size="22" fill="#075D55" font-weight="500">设计能推翻预期的检验</text>
+<text x="591" y="445" font-size="22" fill="#075D55" font-weight="700">所得证据能证明什么</text>
+<path d="M591 480 V535" fill="none" stroke="#185FA3" stroke-width="3" marker-end="url(#join)"/>
+<rect x="116" y="537" width="588" height="80" rx="14" fill="#183B67"/>
+<text x="410" y="570" font-size="24" fill="#fff" font-weight="700">核对受检组合、预期与实测结果</text>
+<text x="410" y="599" font-size="20" fill="#fff" font-weight="500">决定可依赖的范围，开放许可另查</text>
+<path d="M410 617 V660" fill="none" stroke="#185FA3" stroke-width="3" marker-end="url(#join)"/>
+<rect x="135" y="662" width="550" height="65" rx="14" fill="#ffdecf"/>
+<text x="410" y="703" font-size="23" fill="#88381E" font-weight="700">现场发现差异，按证据重查两列</text>
+<path d="M135 694 H25 V386 H60" fill="none" stroke="#98402C" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#return)"/>
+<path d="M685 694 H795 V386 H760" fill="none" stroke="#98402C" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#return)"/>
+<text x="222" y="761" font-size="21" fill="#923923" font-weight="700">回查路由与组合</text>
+<text x="595" y="761" font-size="21" fill="#923923" font-weight="700">回查要求与遗漏</text>
+<text x="410" y="810" font-size="21" fill="#173c62" font-weight="500">实线表示判断依赖，虚线表示运行反馈</text>
+</g></svg>

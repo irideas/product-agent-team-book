@@ -5,7 +5,7 @@
 <rect width="1120" height="1320" fill="#F3F7FC"/>
 <text x="52" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="21" fill="#205DA9" text-anchor="start">PRODUCT OWNER    /    PRODUCT AGENT TEAM</text>
 <text x="52" y="124" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="46" fill="#142F4E" text-anchor="start">谁在组织团队，谁在补充判断</text>
-<text x="52" y="173" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="26" fill="#142F4E" text-anchor="start">在同一项工作上比较三种分工。箭头表示信息往来，不授予决定权。</text>
+<text x="52" y="173" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="26" fill="#142F4E" text-anchor="start">图中方框表示职责分工，不能用来数人数。箭头不授予决定权。</text>
 <rect x="36" y="214" width="1048" height="316" fill="#FFFFFF" rx="20"/>
 <rect x="62" y="238" width="50" height="47" fill="#1C58A0" rx="10"/>
 <text x="87" y="271" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="26" fill="white" text-anchor="middle">甲</text>
@@ -14,7 +14,7 @@
 <text x="280.5" y="349" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Human Owner</text>
 <text x="280.5" y="384" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">直接组织</text>
 <path d="M423 358 H690" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
-<text x="556.5" y="341" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">目标与约束</text>
+<text x="556.5" y="341" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">调查与约束</text>
 <text x="556.5" y="391" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">专业反馈</text>
 <rect x="704" y="310" width="260" height="95" fill="#E0EDFF" rx="14"/>
 <text x="834" y="349" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Chief + Workers</text>
@@ -37,7 +37,7 @@
 <text x="538" y="687" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Human Owner</text>
 <text x="538" y="722" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">直接组织</text>
 <path d="M657 696 H788" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
-<text x="722.5" y="679" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">目标</text>
+<text x="722.5" y="679" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">问题</text>
 <text x="722.5" y="729" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">反馈</text>
 <rect x="803" y="648" width="251" height="95" fill="#E0EDFF" rx="14"/>
 <text x="928.5" y="687" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Chief + Workers</text>

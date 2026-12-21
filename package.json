@@ -5,7 +5,7 @@
   "engines": {
     "node": "24.x"
   },
-  "packageManager": "npm@11.19.1",
+  "packageManager": "npm@11.21.3",
   "scripts": {
     "build": "vitepress build docs && node scripts/reader.mjs",
     "preview": "vitepress preview docs"

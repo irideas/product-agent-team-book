@@ -1,39 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="790" height="1030" viewBox="0 0 790 1030" role="img" aria-labelledby="t d">
 <title id="t">产品责任与专业研发如何相互检验</title>
-<desc id="d">产品负责人提出目标与约束，专业团队以工程体系、成员能力和持续履职提出选项、反证和交付。用户真实所得反馈给双方，分别重查承诺与工程判断。</desc>
+<desc id="d">人和个人智能体与产品团队共同澄清方向。通用工程体系可由独立建设者维护，团队按条件采用并反馈失效。现场证据分别检验产品选择和团队专业判断。</desc>
 <defs><marker id="fwd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1265BC"/></marker>
 <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#A73A31"/></marker></defs>
 <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif">
 <rect x="0" y="0" width="790" height="1030" rx="15" fill="#F7FAFF"/>
-<text x="370" y="46" fill="#183B67" font-weight="700" font-size="32">从产品选择到用户所得</text>
+<text x="370" y="46" fill="#183B67" font-weight="700" font-size="32">从待查问题到用户所得</text>
 <rect x="32" y="76" width="674" height="156" rx="15" fill="#DDECFD"/>
 <text x="369" y="113" fill="#183B67" font-weight="700" font-size="26">Product Owner · 产品负责</text>
 <text x="369" y="151" fill="#183B67" font-weight="500" font-size="24">Human Owner  ＋  Personal Agent</text>
 <text x="369" y="189" fill="#183B67" font-weight="500" font-size="22">共同辨明目标、取舍与承诺，按实际授权决定</text>
-<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M210 232 V331"/>
-<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M530 332 V233"/>
-<text x="334" y="272" fill="#1265BC" font-weight="700" font-size="21">目标与约束</text>
-<text x="403" y="310" fill="#1265BC" font-weight="700" font-size="21">选项与反证</text>
-<rect x="32" y="334" width="674" height="370" rx="15" fill="#E0F4F1"/>
-<text x="369" y="374" fill="#085953" font-weight="700" font-size="26">Product Agent Team · 专业研发</text>
-<text x="369" y="410" fill="#085953" font-weight="500" font-size="22">Chief 整合判断，Workers 承担专业工作</text>
-<rect x="59" y="437" width="619" height="62" rx="15" fill="#FFFFFF"/>
-<text x="184" y="476" fill="#075B58" font-weight="700" font-size="22">通用工程体系</text>
-<text x="477" y="476" fill="#183B67" font-weight="500" font-size="20">方法在何种条件下适用</text>
-<rect x="59" y="513" width="619" height="62" rx="15" fill="#FFFFFF"/>
-<text x="184" y="552" fill="#075B58" font-weight="700" font-size="22">团队建设与胜任</text>
-<text x="477" y="552" fill="#183B67" font-weight="500" font-size="20">谁能正确判断并相互核验</text>
-<rect x="59" y="589" width="619" height="62" rx="15" fill="#FFFFFF"/>
-<text x="184" y="628" fill="#075B58" font-weight="700" font-size="22">持续研发与履职</text>
-<text x="477" y="628" fill="#183B67" font-weight="500" font-size="20">实际改变与存量责任如何接续</text>
-<text x="369" y="682" fill="#075B58" font-weight="500" font-size="21">工程条件支撑判断，履行结果反过来检验二者</text>
-<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M368 705 V794"/>
-<text x="230" y="753" fill="#1265BC" font-weight="700" font-size="21">交付与持续支持</text>
-<rect x="32" y="797" width="674" height="117" rx="15" fill="#FFEAB6"/>
-<text x="369" y="841" fill="#684007" font-weight="700" font-size="25">用户真实所得、受阻与未了责任</text>
-<text x="369" y="882" fill="#684007" font-weight="500" font-size="22">按同一承诺、对象与时点核实</text>
+<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M156 232 V330"/>
+<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M343 334 V233"/>
+<text x="76" y="285" font-size="20" fill="#173c62" font-weight="500">范围</text>
+<text x="250" y="285" font-size="20" fill="#173c62" font-weight="500">反馈</text>
+<rect x="32" y="334" width="395" height="376" rx="14" fill="#E0F4F1"/>
+<text x="229" y="375" font-size="27" fill="#075B58" font-weight="700">Product Agent Team</text>
+<text x="229" y="411" font-size="21" fill="#075B58" font-weight="500">Chief 与 Worker 按条件兼岗</text>
+<rect x="54" y="438" width="351" height="99" rx="14" fill="white"/>
+<text x="229" y="477" font-size="23" fill="#075B58" font-weight="700">团队建设与胜任</text>
+<text x="229" y="512" font-size="20" fill="#173c62" font-weight="500">谁能判断、谁须独立复核</text>
+<rect x="54" y="557" width="351" height="103" rx="14" fill="white"/>
+<text x="229" y="597" font-size="23" fill="#075B58" font-weight="700">持续研发与履职</text>
+<text x="229" y="632" font-size="20" fill="#173c62" font-weight="500">处理变化、接续原有义务</text>
+<text x="229" y="692" font-size="20" fill="#075B58" font-weight="500">按本产品的条件采用和复验</text>
+<rect x="533" y="334" width="185" height="376" rx="14" fill="#EDE7FE"/>
+<text x="626" y="381" font-size="23" fill="#51388B" font-weight="700">通用工程体系</text>
+<text x="626" y="434" font-size="21" fill="#51388B" font-weight="500">建设与维护者</text>
+<text x="626" y="468" font-size="21" fill="#51388B" font-weight="500">可以独立设置</text>
+<text x="626" y="546" font-size="20" fill="#173c62" font-weight="500">提供规则与方法</text>
+<text x="626" y="582" font-size="20" fill="#173c62" font-weight="500">核实适用条件</text>
+<text x="626" y="619" font-size="20" fill="#173c62" font-weight="500">据实修订</text>
+<text x="626" y="680" font-size="20" fill="#51388B" font-weight="500">可供多队采用</text>
+<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M532 447 H430"/>
+<text x="480" y="429" font-size="19" fill="#1265BC" font-weight="500">供选用</text>
+<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M428 618 H531"/>
+<text x="480" y="599" font-size="19" fill="#A73A31" font-weight="500">报差异</text>
+<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M232 710 V795"/>
+<text x="95" y="756" font-size="21" fill="#1265BC" font-weight="700">交付与支持</text>
+<rect x="32" y="797" width="674" height="117" rx="14" fill="#FFEAB6"/>
+<text x="369" y="841" font-size="25" fill="#684007" font-weight="700">用户真实所得、受阻与未了责任</text>
+<text x="369" y="882" font-size="22" fill="#684007" font-weight="500">按同一承诺、对象与时点核实</text>
 <path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M707 858 H752 V156 H708"/>
-<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M752 511 H708"/>
-<text x="392" y="962" fill="#1265BC" font-weight="700" font-size="21">实线　工作依赖与交接，不转授决定权</text>
-<text x="392" y="998" fill="#A73A31" font-weight="700" font-size="21">虚线　现场反证可以同时改变产品选择和工程判断</text>
+<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M592 796 V750 H399 V712"/>
+<text x="390" y="961" font-size="21" fill="#1265BC" font-weight="700">实线　工作依赖，不转授决定权</text>
+<text x="390" y="999" font-size="21" fill="#A73A31" font-weight="700">虚线　现场反馈，可能改变产品选择、团队判断或通用方法</text>
 </g></svg>

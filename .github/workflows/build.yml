@@ -21,11 +21,13 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
-          node-version: '24.22.1'
+          node-version: '24.24.0'
           package-manager-cache: false
       - name: Build and verify the reading copy
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node --version)" = v24.24.0
+          test "$(npm --version)" = 11.21.3
           npm ci --ignore-scripts --no-fund --no-audit
           python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('docs/public').glob('*.svg')]"
           npm run build
