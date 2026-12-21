@@ -35,7 +35,7 @@
 
 在获准的试验条件下重现这些情况，可以判断受测版本能否帮助这类用户作决定。换了房间数据来源或用户权限，原结论就有一部分需要重查。
 
-[上一例　Design](./design.md#booking-design)　·　[下一例　Launch](./launch.md#booking-launch)
+[上一例　Build](./build.md#booking-build)　·　[下一例　Launch](./launch.md#booking-launch)
 
 </details>
 

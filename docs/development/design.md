@@ -31,7 +31,7 @@ Design 要把承诺转化为可以建设的方案。两套方案平常用起来�
 
 **换一个条件。** 如果规则规定撤销通知送达才生效，13:05 的记录就不足以证明房间已经腾出。此时要请设施方核清两笔决定的效力，不能沿用上面的结论。
 
-[上一例　Discover](./discover.md#booking-discover)　·　[下一例　Verify](./verify.md#booking-verify)
+[上一例　Define](./define.md#booking-define)　·　[下一例　Plan](./plan.md#booking-plan)
 
 </details>
 
