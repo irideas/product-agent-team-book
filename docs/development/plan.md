@@ -40,7 +40,7 @@ Chief（团队负责人）安排[胜任且能履职的人](../organization/team.
 
 安排工作前要分开[临时活动和持续岗位](../organization/responsibility.md#post-work)。若本轮要求独立意见，负责人还要查明谁参与过实现，不能凭另一个岗位名称认定独立。
 
-决定本轮要投入哪些工程工作，可以从[采用与裁剪](./engineering.md#tailoring)入手。先说明去掉一种做法后哪项风险会失去保护。
+采用现成办法时，从[项目的风险与裁剪依据](./engineering.md#tailoring)判断哪些保护要保留。若是第一次建设这款产品，先把[一项用户承诺](./engineering.md#first-adoption)落实到工作依据和使用环境，再看 [Chief 如何安排专业分工](../organization/team.md#staffing)。由管理员演示过一次的操作，换成负责值守的成员，可能连所需记录都读不到。
 
 交给 [Build](./build.md#phase-build) 的工作，要有明确的优先次序和完成条件，承担者也要拿得到资料、用得上环境、能把结果交给下游。若关键假设尚未证实、依赖迟到或风险扩大，团队须区分哪些工作可继续，哪些应暂缓，谁有权改变原定范围。可按[通用实践](./engineering.md#practice)辨明哪些证据能替换，哪些依赖不能绕过。
 

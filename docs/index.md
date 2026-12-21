@@ -50,6 +50,8 @@
 
 ### 按专业问题横读 {#by-question}
 
+**准备开发一款新 Web 产品。** 先在 [Discover 比较投入与收益](./development/discover.md#investment-choice)，再在 [Define 说清怎样才算达到目标](./development/define.md#first-target)。选定方案后，从[一条承诺选用工程方法](./development/engineering.md#first-adoption)，看 [Chief 怎样分配专业判断](./organization/team.md#staffing)。产品开放后，沿[现场结果](./development/operate.md#service-evidence)回到[下一笔投入](./development/iterate.md#next-choice)。这样可以分别看清，工程方法能否用于新产品，团队能否用好它，用户最终得到了什么。
+
 **沿专业关系读。** 一项[产品约定](./development/product.md#agreement)可以同时约束多个阶段。可以从[专业判断](./development/fields.md#disciplines)追到[岗位和权限](./organization/team.md#professional-posts)，再从现场反查[工程方法和岗位能力](./evolution/service.md#learning)。立项是一组与投入和授权有关的治理决定，可沿[产品、团队和临时项目](./development/product.md#initiation)追查效力。
 
 **沿工程交接读。** 先按[专业问题选择实践](./development/engineering.md#practice-families)，再从[一项业务规则](./development/requirements.md#requirements-handoff)看架构和质量人员为何要改变工作，再看[同一项设计怎样交给建设与运行](./development/architecture.md#design-handoff)。如果用户仍然受阻，可从[运行后果](./development/delivery.md#engineering-feedback)反查应改要求、专业能力还是共用办法。
