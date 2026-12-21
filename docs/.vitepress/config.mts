@@ -20,7 +20,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: '产品开发 · 概念设计',
     nav: [{text:'总图', link:'/#map'}, {text:'产品责任',link:'/#owner'}, {text:'专业团队',link:'/#team'}],
-    outline: {level:[2,4],label:'本页结构'}, outlineTitle:'本页结构',
+    outline: {level:[2,3],label:'本页结构'}, outlineTitle:'本页结构',
     docFooter: {prev:'上篇', next:'下篇'}, outlineBadges: false,
     returnToTopLabel:'返回顶部', darkModeSwitchLabel:'切换主题'
   }

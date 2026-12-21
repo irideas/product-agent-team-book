@@ -27,6 +27,7 @@ jobs:
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           npm ci --ignore-scripts --no-fund --no-audit
+          python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('docs/public').glob('*.svg')]"
           npm run build
           (cd review-dist && sha256sum --check SHA256SUMS)
           git diff --exit-code HEAD

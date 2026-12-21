@@ -32,8 +32,8 @@
 <rect x="32" y="797" width="674" height="117" rx="15" fill="#FFEAB6"/>
 <text x="369" y="841" fill="#684007" font-weight="700" font-size="25">用户真实所得、受阻与未了责任</text>
 <text x="369" y="882" fill="#684007" font-weight="500" font-size="22">按同一承诺、对象与时点核实</text>
-<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5"marker-end="url(#back)" d="M707 858 H752 V156 H708"/>
-<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5"marker-end="url(#back)" d="M752 511 H708"/>
+<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M707 858 H752 V156 H708"/>
+<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M752 511 H708"/>
 <text x="392" y="962" fill="#1265BC" font-weight="700" font-size="21">实线　工作依赖与交接，不转授决定权</text>
 <text x="392" y="998" fill="#A73A31" font-weight="700" font-size="21">虚线　现场反证可以同时改变产品选择和工程判断</text>
 </g></svg>
