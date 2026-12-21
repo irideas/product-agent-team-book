@@ -1,0 +1,97 @@
+[
+  {
+    "text": "导读",
+    "items": [
+      {
+        "text": "总纲与全书地图",
+        "link": "/",
+        "id": "overview"
+      }
+    ]
+  },
+  {
+    "text": "第一篇　产品责任与专业组织",
+    "items": [
+      {
+        "text": "共同履责与主动提问",
+        "link": "/organization/owner",
+        "id": "owner"
+      },
+      {
+        "text": "团队组织与独立判断",
+        "link": "/organization/team",
+        "id": "team"
+      }
+    ]
+  },
+  {
+    "text": "第二篇　产品定义与开发体系",
+    "items": [
+      {
+        "text": "产品模型与有效约定",
+        "link": "/development/product",
+        "id": "product"
+      },
+      {
+        "text": "通用工程体系与项目采用",
+        "link": "/development/engineering",
+        "id": "system"
+      },
+      {
+        "text": "生命周期与联合成果",
+        "link": "/development/lifecycle",
+        "id": "outcomes"
+      },
+      {
+        "text": "跨阶段的专业判断",
+        "link": "/development/fields",
+        "id": "disciplines"
+      }
+    ]
+  },
+  {
+    "text": "第三篇　持续履行与自主性",
+    "items": [
+      {
+        "text": "现场判断、纠偏与恢复",
+        "link": "/evolution/service",
+        "id": "service"
+      },
+      {
+        "text": "自主范围与能力保持",
+        "link": "/evolution/autonomy",
+        "id": "autonomy"
+      }
+    ]
+  },
+  {
+    "text": "术语与出处",
+    "items": [
+      {
+        "text": "按领域查术语",
+        "link": "/lookup/terms",
+        "id": "terms"
+      },
+      {
+        "text": "来源与取舍",
+        "link": "/lookup/sources",
+        "id": "scope"
+      }
+    ]
+  },
+  {
+    "text": "宣讲附录",
+    "items": [
+      {
+        "text": "从一句愿望到可用的 Web 软件产品",
+        "link": "/talks/web",
+        "id": "talk-web"
+      },
+      {
+        "text": "会议室预约中的权利与履行",
+        "link": "/talks/booking",
+        "id": "talk-room"
+      }
+    ]
+  }
+]

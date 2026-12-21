@@ -1,0 +1,27 @@
+# 来源与取舍 {#scope}
+
+[全书总纲](../index.md#overview)　/　术语与出处　/　来源与取舍
+
+以下列出本阶段已经用于具体判断的原始资料和借鉴边界。阅读正文无需先读这些材料。可按[组织关系](../organization/team.md#posts)、[工程采用](../development/engineering.md#adoption)、[产品证据](../evolution/service.md#effects)与[可访问性](../development/fields.md#access)回查应用处。
+
+这里的共同履责和团队分工是本书提出的设计。它不预设所有组织采用相同的岗位，也不预设采用后效果一定更好。
+
+本书把初步调查与正式投入分开。[GOV.UK Service Manual 的发现阶段说明](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)强调先理解用户处境、现有办法和现实限制，再决定是否继续。这里借鉴调查方法，未把英国政府服务的阶段安排当成产品开发通则。
+
+[GOV.UK Service Standard 第 10 项](https://www.gov.uk/service-manual/service-standard/point-10-define-success-publish-performance-data)要求从线上和线下各渠道取得表现数据，用来判断服务是否解决问题。这里采用跨渠道核对的思路。该标准关于政府服务公开数据的要求不会据此成为所有产品的义务。
+
+[Scrum Guide 2020 的 Increment](https://scrumguides.org/scrum-guide.html#increment) 强调增量可用且与既有增量共同工作。一个 Sprint 可以产生多个增量，评审前也可以交付。这里借其区分可用改变与时间安排。[NASA Product Transition §5.5](https://www.nasa.gov/reference/5-5-product-transition/) 讨论接收环境、支持条件及人员准备。软件服务中技术接收与支持接续的区分是本书的应用。
+
+[AWS 样例中的 Regression Test Results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md) 明确要求在确切候选上运行完整回归集。上文用它说明指定方法会怎样约束核验。按影响范围选测是用来比较的另一种约定。
+
+在 [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 中，Product Owner 由一人承担，负责最大化产品价值。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与个人智能体协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
+
+[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation) 描述谁代表谁承担活动中的责任。这里借用它来追溯实际代表关系。要判断某次行动是否获准，还得核对该事项有效的决定、适用条件和保留权限。
+
+[AWS 产品团队样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) 提供九阶段和角色分工的参照。上文用本书的判断问题重新组织，未将样例当成实际任命或强制规范。[W3C ORG（特别是 holds 与 heldBy）](https://www.w3.org/TR/vocab-org/#property-holds) 中的组织、成员关系和岗位有助于区分任职与角色。把具体工作的时限、兼岗条件和接手证据纳入判断，属于本书的扩展。[WCAG 2.2 完整流程要求](https://www.w3.org/TR/WCAG22/#cc3) 说明声明符合时必须考虑完成流程所需的全部页面，实际人群能否顺利完成仍要另查。
+
+[GOV.UK 的用户需要研究说明](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)将未经使用者研究支持的意见视为待验证的假设。[从发现到定义](../development/product.md#definition)据此把人的意图与现场需要分开。本书的 Delegate 分工和小组复核办法是设计建议。
+
+[WCAG 2.2 的错误识别](https://www.w3.org/TR/WCAG22/#error-identification)和[状态消息](https://www.w3.org/TR/WCAG22/#status-messages)在[体验与质量](../development/fields.md#access)分别用于判断错误内容和技术可感知性。[WAI 表单提示教程](https://www.w3.org/WAI/tutorials/forms/notifications/)提供错误清单等实现思路，具体办法还要在目标环境验证。
+
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](./terms.md#terms)

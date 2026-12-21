@@ -1,5 +1,7 @@
 import { defineConfig } from 'vitepress'
 
+import chapters from './chapters.json'
+
 export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   description: '产品责任、专业团队与用户实际所得之间的关系',
@@ -11,17 +13,20 @@ export default defineConfig({
       md.renderer.rules.image = (tokens, index, options, env, self) => {
         const token = tokens[index]
         const src = token.attrGet('src')
-        if (src?.startsWith('./public/')) token.attrSet('src', '/' + src.slice(9))
+        if (src?.includes('/public/')) token.attrSet('src', '/' + src.split('/public/')[1])
         return image(tokens, index, options, env, self)
       }
     }
   },
   head: [['meta', {name: 'robots', content:'noindex,nofollow'}]],
   themeConfig: {
-    siteTitle: '产品开发 · 概念设计',
-    nav: [{text:'总图', link:'/#map'}, {text:'产品责任',link:'/#owner'}, {text:'专业团队',link:'/#team'}],
+    siteTitle: '自主产品开发',
+    sidebar: chapters.map(g=>({text:g.text, items:g.items.map(({link,text})=>({link,text}))})),
+    nav: [{text:'总纲与目录',link:'/'},{text:'术语',link:'/lookup/terms'},{text:'来源',link:'/lookup/sources'},
+      {text:'宣讲附录',items:[{text:'Web 软件产品',link:'/talks/web'},{text:'会议室预约',link:'/talks/booking'}]}],
+    search: {provider:'local'},
     outline: {level:[2,3],label:'本页结构'}, outlineTitle:'本页结构',
-    docFooter: {prev:'上篇', next:'下篇'}, outlineBadges: false,
+    docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,
     returnToTopLabel:'返回顶部', darkModeSwitchLabel:'切换主题'
   }
 })

@@ -1,0 +1,25 @@
+# 按领域查术语 {#terms}
+
+[全书总纲](../index.md#overview)　/　术语与出处　/　按领域查术语
+
+同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
+
+## 个人、产品责任与委托 {#terms-owner}
+
+**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只补充资料。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[三种分工](../organization/owner.md#owner)和[代表所依据的信息](../organization/owner.md#stewardship)。
+
+## 专业组织与任职 {#terms-team}
+
+**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)和[接续](../organization/team.md#handoff)。
+
+## 产品、工程与交付 {#terms-product}
+
+**Product Goal** 指将要达到的产品状态或使用结果。**Product Capability** 是产品在一定条件下能提供的能力。**Requirement** 表达必须满足的条件。**Baseline** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+
+**PDLC** 从产品开发生命周期观察相互依赖的工作。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+
+## 自主与监督 {#terms-control}
+
+**Autonomy** 说明在指定条件下哪些判断和行动可以独立完成。**Handoff** 关注责任如何从原承担者转移。只有收到告警，尚不能判断交接是否成立。见[自主范围](../evolution/autonomy.md#limits)与[恢复条件](../evolution/service.md#recovery)。
+
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](#terms)

@@ -1,9 +1,7 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-[阅读概念设计](docs/index.md) · [全书关系图](docs/public/system.svg) · [三种分工](docs/public/organization.svg) · [配置与质量](docs/public/crosswork.svg)
+从[总纲与目录](docs/index.md)进入，或先读[专业团队](docs/organization/team.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)与两篇宣讲选段。[主讲](docs/talks/web.md)及[预约案例](docs/talks/booking.md)均未包含完整逐页稿或 PDF。
 
-本层从使用者和受益人的区别，追到产品承诺、专业团队据以判断的条件、接收和运行证据。也可以从现场偏差倒查工程方法、团队胜任与实际履行各自的缺口。详细专业分支和宣讲附录继续深化。
+各章 Markdown 是内容源，篇章顺序见 docs/.vitepress/chapters.json。VitePress 1.6.4 使用 Node 24.24.0 和 npm 11.21.3。执行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`，从输出的本地 HTTP 入口进入。
 
-使用 Node 24.24.0、npm 11.21.3 和锁文件中的 VitePress 1.6.4。执行 `npm ci --ignore-scripts` 和 `npm run build`，以 `npm run preview` 预览网站。构建制品中的 `book.html` 是可直接打开的独立阅读页，包含三幅图。网站文件位于 `site/`，从网站根目录提供 HTTP 服务。可在制品目录用 `sha256sum -c SHA256SUMS` 校验。
-
-此分支只生成审阅制品，不部署网站。
+审阅制品的 site/ 是多页书站，从站点根目录提供 HTTP 服务。另附 chapters.html 供离线按目录分章阅读，book.html 用于全文检索和连续通读。两者随书站一起从相同 Markdown 构建。使用 `sha256sum -c SHA256SUMS` 核对清单。审阅分支不部署网站。
