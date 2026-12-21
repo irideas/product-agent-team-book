@@ -1,6 +1,5 @@
 {
   "name": "product-agent-team-book",
-  "version": "0.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,14 +7,10 @@
   },
   "packageManager": "npm@11.19.1",
   "scripts": {
-    "build": "vitepress build docs",
-    "preview": "node tests/local-preview.mjs",
-    "check": "node tests/preview.mjs",
-    "talks": "node scripts/talks.mjs"
+    "build": "vitepress build docs && node scripts/reader.mjs",
+    "preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "minisearch": "7.2.0",
-    "pdfkit": "0.17.2",
     "vitepress": "1.6.4"
   }
 }

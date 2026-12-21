@@ -1,66 +1,38 @@
-name: Build book for review
+name: Build concept for reading
 on:
+  push:
+    branches: [review/concept]
   workflow_dispatch:
     inputs:
       reviewed_sha:
-        description: Full commit reviewed for publication
-        type: string
+        description: Exact revision to build
         required: true
-
+        type: string
 permissions:
   contents: read
-
-concurrency:
-  group: book-build
-  cancel-in-progress: false
-
 jobs:
-  build:
-    if: github.ref == 'refs/heads/main' && github.sha == inputs.reviewed_sha
+  read:
+    if: github.ref == 'refs/heads/review/concept' && (github.event_name == 'push' || github.sha == inputs.reviewed_sha)
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24.22.1'
           package-manager-cache: false
-      - name: Build the pinned revision
+      - name: Build and verify the reading copy
         run: |
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(npm --version)" = 11.19.1
           npm ci --ignore-scripts --no-fund --no-audit
           npm run build
-          set -o pipefail
-          node scripts/check-release.mjs | tee "$RUNNER_TEMP/dist.sha256"
-      - name: Check served files and search
-        run: |
-          node tests/local-preview.mjs &
-          server=$!
-          trap 'kill "$server"' EXIT
-          curl --fail --silent --show-error --retry 6 --retry-connrefused http://127.0.0.1:4724/ -o /dev/null
-          npm run check
+          (cd review-dist && sha256sum --check SHA256SUMS)
           git diff --exit-code HEAD
-      - name: Check the Pages archive against the file manifest
-        run: |
-          tar --format=ustar --owner=0 --group=0 --numeric-owner -cf "$RUNNER_TEMP/artifact.tar" -C docs/.vitepress/dist .
-          python3 scripts/pages.py check "$RUNNER_TEMP/artifact.tar" "$RUNNER_TEMP/dist.sha256"
-      - name: Store the reviewed files without deploying
-        id: upload
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/artifact.tar
-          archive: true
-          compression-level: 0
-          retention-days: 7
+          name: book-review-${{ github.sha }}
+          path: review-dist/
+          retention-days: 30
           if-no-files-found: error
-      - name: Identify this exact build
-        env:
-          ARTIFACT_ID: ${{ steps.upload.outputs.artifact-id }}
-          DIGEST: ${{ steps.upload.outputs.artifact-digest }}
-        run: |
-          test -n "$ARTIFACT_ID" && test -n "$DIGEST" || exit 1
-          echo "Commit $GITHUB_SHA | Run $GITHUB_RUN_ID | Artifact $ARTIFACT_ID | Archive $DIGEST | Manifest $(sha256sum "$RUNNER_TEMP/dist.sha256" | cut -d' ' -f1)" >> "$GITHUB_STEP_SUMMARY"

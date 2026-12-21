@@ -1,5 +1,5 @@
 node_modules/
-docs/.vitepress/dist/
 docs/.vitepress/cache/
-*.log
-.env*
+docs/.vitepress/dist/
+review-dist/
+review-dist.previous-*/

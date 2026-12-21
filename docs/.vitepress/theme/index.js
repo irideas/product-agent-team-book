@@ -1,3 +1,1 @@
-import DefaultTheme from 'vitepress/theme-without-fonts'
-import './book.css'
-export default DefaultTheme
+export { default } from 'vitepress/theme-without-fonts'
