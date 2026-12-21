@@ -171,6 +171,12 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 - Define 的 [Approved business case](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/approved-business-case.md) 确定衡量投入的依据，[Signed product charter](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/signed-product-charter.md) 明确参与者、范围和决策权。该样例允许在特定加速条件下省略签署产品章程的产物。本地是否能省，仍由实际采用的规则决定。
 - Plan 分别给出[人员与资源承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md)、[已经配置的环境](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md)和[具备交付条件的工作项](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md)。本书进一步追问当前岗位能否实际取得所需条件。三个阶段的样例与 PMI 的项目授权定义服务于不同判断，不能相加成为固定的审批顺序。
 
+### AWS 的工作流选择与组织评估 {#aws-maturity}
+
+[工作流成熟度模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-model.md)用两个方向选择下一步。纵向看人完成、智能体起草、人审成品或例外介入，横向看涉及单一角色、一个阶段、跨阶段或全生命周期。这套 L0–L3 的用途是选择要尝试的协作范围。本书的五种分工进一步追问监测与失效后果，和仅按起草、批准、代执行、部分或全程委派来区分的分法也不能按数字换算。
+
+[采用评估](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md)则描述现状。Automation lens 按阶段看有多少活动得到辅助或自主执行，可以按一个角色或整体观察。Readiness lens 考察组织在五个方面的准备，不能从某个角色的参与率推出。两者用了相同的标签，分母和证据却不同。[原表第 83–93 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md#L83-L93)将比例与典型表现并列。书中用[八项起草的反例](../evolution/autonomy.md#coverage-depth)说明为何要把两项一起报告，实际效果仍需查质量、耗时和补救成本。
+
 ### 十四种角色的原始依据 {#role-cards}
 
 [按专业责任查阅书内解释](../organization/team.md#aws-roles)。下列链接指向同一次修订的角色卡，书内保留各卡所列的阶段贡献，重组交接关系，另以本书的岗位与授权模型分析。卡中的智能体协作安排仅适用于该示例。核具体成果时还应看阶段章末的活动索引和对应成果卡。
