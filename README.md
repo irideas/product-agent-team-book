@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-从[总纲与目录](docs/index.md)进入，或先读[专业团队](docs/organization/team.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)与两篇宣讲选段。[主讲](docs/talks/web.md)及[预约案例](docs/talks/booking.md)均未包含完整逐页稿或 PDF。
+从[总纲与目录](docs/index.md)进入，或先读[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)与两篇宣讲选段。[主讲](docs/talks/web.md)及[预约案例](docs/talks/booking.md)均未包含完整逐页稿或 PDF。
 
 阅读[从全书关系图进入工程判断](docs/index.md#routes)，可顺着一项改变追到放行，也可从服务恢复反查接续条件与方法修订。
 

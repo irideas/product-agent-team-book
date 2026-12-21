@@ -24,6 +24,18 @@
 
 [WCAG 2.2 的错误识别](https://www.w3.org/TR/WCAG22/#error-identification)和[状态消息](https://www.w3.org/TR/WCAG22/#status-messages)在[体验与质量](../development/fields.md#access)分别用于判断错误内容和技术可感知性。[WAI 表单提示教程](https://www.w3.org/WAI/tutorials/forms/notifications/)提供错误清单等实现思路，具体办法还要在目标环境验证。
 
+## 个人智能体的协作设计依据 {#sources-cooperation}
+
+**主动介入。** Eric Horvitz 的 [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf)（CHI 1999，原则 2–8）把目标不确定性、打扰成本、行动后果和停止服务的能力放在一起讨论。[介入时机](../organization/collaboration.md#initiative)据此区别先少做一步和及时询问。论文中的界面研究不能证明长期代表岗位已经有效。
+
+**长期纠正。** Saleema Amershi 等的 [Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/)（CHI 2019，G1、G2、G9、G10、G17、G18）涉及说明能力和局限、纠错、疑义时收窄服务、整体控制与变化告知。[单次纠正和长期约定](../organization/collaboration.md#control)把这些交互原则用于产品协作。更改默认设置与取得代表权需要不同的依据。
+
+**职责与监督。** [NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) 的 GOVERN 2.1、3.2 分别讨论 AI 风险工作的责任和沟通路径，以及人机分工和监督职责的区别。本书据此要求能说明谁可以介入、什么工作仍有人负责。[Delegate 与 Chief 的边界](../organization/owner.md#fit)是本书的岗位设计。
+
+**简单办法的价值。** Anthropic [Building effective agents](https://www.anthropic.com/research/building-effective-agents) 中关于何时采用智能体的讨论，比较了明确任务下工作流的可预测性与灵活安排的成本。本书借用这种比较来考察[限定辅助是否已经足够](../organization/collaboration.md#arrangements)。技术实现分类不能直接决定由谁代表人。
+
+**效果比较。** Michelle Vaccaro、Abdullah Almaatouq 和 Thomas W. Malone 的 [When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1)（2024，依据[作者摘要](https://pubmed.ncbi.nlm.nih.gov/39468277/)）综合比较人单独、AI 单独和组合的表现。在所纳入实验中，组合的平均表现低于两者中表现较好的一方，任务类型之间也有差异。[协作带来的实际改变](../organization/collaboration.md#benefit)据此保留可行替代方案作比较。研究没有直接评估本书的长期组织模式。
+
 ## 工程交接与效果归因 {#sources-practice}
 
 **团队判断。** Anthropic 的 [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) 区分执行评测的设施和让智能体实际工作的环境。评测观察到的是模型与工作环境共同产生的表现。本书进一步区分[首次交件、他人帮助和最后结果](../organization/team.md#performance)，用来判断哪些工作还需支持。这种判断不自行产生岗位授权。

@@ -13,6 +13,11 @@
     "text": "第一篇　产品责任与专业组织",
     "items": [
       {
+        "text": "Personal Agent 的协作设计",
+        "link": "/organization/collaboration",
+        "id": "collaboration"
+      },
+      {
         "text": "共同履责与主动提问",
         "link": "/organization/owner",
         "id": "owner"

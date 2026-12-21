@@ -10,7 +10,7 @@
 
 本书探讨的自主产品开发，指团队能够在获准的工作范围内自行组织专业判断，检验问题是否成立，形成和修正方案，实施已获准的改变，发现偏差时及时处置或请求有权者介入。**自主是否有价值，取决于产品选择是否更合适、交付是否可靠，以及人能否减少日常协调而仍然掌握应由自己决定的事。**
 
-**全书的组织。** 先从[产品责任](./organization/owner.md#owner)和[专业团队](./organization/team.md#team)看谁对哪些结果负责。沿[产品与约定](./development/product.md#product)和[工程条件](./development/engineering.md#system)查明承诺如何进入设计。再从[阶段](./development/lifecycle.md#phases)与[专业领域](./development/fields.md#disciplines)两个方向，追到同一项成果需要的证据。最后从[长期运行](./evolution/service.md#service)倒查前面的选择，用[自主与演进](./evolution/autonomy.md#autonomy)检验团队能否持续改进。
+**全书的组织。** 先看[个人智能体在哪些地方能帮上忙](./organization/collaboration.md#collaboration)，再从[产品责任](./organization/owner.md#owner)和[专业团队](./organization/team.md#team)看谁对哪些结果负责。沿[产品与约定](./development/product.md#product)和[工程条件](./development/engineering.md#system)查明承诺如何进入设计。再从[阶段](./development/lifecycle.md#phases)与[专业领域](./development/fields.md#disciplines)两个方向，追到同一项成果需要的证据。最后从[长期运行](./evolution/service.md#service)倒查前面的选择，用[自主与演进](./evolution/autonomy.md#autonomy)检验团队能否持续改进。
 
 **从一项选择开始读**　先分清[谁使用、谁受益](./development/product.md#beneficiaries)，再看[产品能负责到哪里](./development/product.md#boundary)、[当前约定](./development/product.md#agreement)怎样约束团队，最后查[实际取得的结果](./evolution/service.md#effects)。若已发现偏差，可从[现场纠正](./evolution/service.md#correction)往回查[三种证据](./organization/team.md#evidence)，分清应当改产品、改工程条件，还是重新安排承担者。
 
@@ -26,13 +26,15 @@
 
 ## 从关系图进入工程判断 {#routes}
 
+**手上只有一个愿望。** 先把[经历、可能的原因和目标](./organization/collaboration.md#intent)分开，辨认哪些事实需要调查，哪些处境[只有本人能补足](./organization/owner.md#inquiry)。到[产品发现](./development/product.md#discovery)看团队怎样反过来质疑最初的解释。
+
 **准备交付一项改变。** 从[仍要保护的旧行为](./development/product.md#change)出发，查[方法需要哪些条件](./development/engineering.md#practice)、[谁能在这些条件下独立判断](./organization/team.md#performance)。接着核对[当前候选和原始观察](./development/lifecycle.md#decision)，辨明哪些工作可以继续，哪些还不能据此放行。
 
 **现场问题看起来已经解决。** 先分清[服务恢复与旧事项结清](./evolution/service.md#outstanding)，查[换任后的有效处置人](./organization/team.md#succession)，再辨认[共用方法是否需要改变](./development/engineering.md#transfer)。一次成功补救，可能同时留下未完的产品责任、团队能力缺口和一条值得别的团队采用的经验。
 
 ## 目录与选读 {#contents}
 
-**第一篇　产品责任与专业组织**　人要对产品作出选择，也要使专业异议能够改变选择。[共同履责与主动提问](./organization/owner.md#owner)解释哪些工作值得交给个人智能体，以及在什么条件下应当[缩小代表范围](./evolution/autonomy.md#reduce)。[团队组织与独立判断](./organization/team.md#team)说明团队怎样承担整体责任，为什么要分别研究工程体系、团队建设和持续研发。
+**第一篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)从人的实际困难比较直接组织、限定辅助与受托代表。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。
 
 **第二篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[工程体系](./development/engineering.md#system)中选择可用的方法。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 

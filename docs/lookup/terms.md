@@ -6,7 +6,9 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[三种分工](../organization/owner.md#fit)和[代表所依据的信息](../organization/owner.md#stewardship)。
+**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[个人智能体的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[代表所依据的信息](../organization/owner.md#stewardship)。
+
+**意图与授权**　意图说明想保护什么。授权说明谁可以在什么条件下代表人行动。助手能够从长期合作中推断偏好，这份推断仍然可能出错。人的一次纠正可以只适用于当前工作，详见[长期协作中的纠正与控制](../organization/collaboration.md#control)。
 
 ## 专业组织与任职 {#terms-team}
 
