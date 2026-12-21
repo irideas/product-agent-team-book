@@ -4,7 +4,9 @@
 
 [全书目录](#contents)　·　[按阶段选章](#routes)　·　[按专业问题选读](#by-question)　·　[查专业术语](./lookup/terms.md#terms)　·　[辨明来源与用法](./lookup/sources.md#scope)　·　[逐页讲解](./talks/web.md#talk-web)　·　[打开完整 PDF](/team-development.pdf)
 
-**初读从[Discover　发现值得投入的机会](./development/discover.md#phase-discover)开始。** 还没有明确的产品目标时，先看怎样从愿望走到值得调查的问题。已有产品的读者也可以直接从[Operate　排查服务偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[Iterate　重议产品方向](./development/iterate.md#basis-work-iterate)。
+**初读请从[引言](./introduction.md#introduction)开始。** 回应很快，为什么人还得一遍遍追问和补救？带着这个困惑，先试着判断一项看似合理的建议值不值得做，再进入 [Discover](./development/discover.md#phase-discover)。
+
+已有产品的读者也可以直接从[Operate　排查服务偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[Iterate　重议产品方向](./development/iterate.md#basis-work-iterate)。
 
 **按分工查阅。** 先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。本书把能在给定范围内判断和行动的智能体称为 Agent。Agent Team（智能体团队）围绕共同结果分工，由成员实际承担相互依赖的职责。一个成员可以兼岗，多个会话也未必构成团队。
 
@@ -75,6 +77,8 @@
 **从组织和工程关系回到主线。** 从[个人协作](./organization/collaboration.md#collaboration)辨认[最初的愿望](./organization/collaboration.md#intent)，看[产品责任](./organization/owner.md#owner)与[团队职责](./organization/team.md#team)怎样分开。再以[谁受益](./development/product.md#beneficiaries)和[旧承诺](./development/product.md#change)选择[适用方法](./development/engineering.md#practice)。到现场后可倒查[用户所得](./evolution/service.md#effects)与[三类证据](./organization/team.md#evidence)，判断是[换任](./organization/team.md#succession)、[跨产品复用](./development/engineering.md#transfer)还是[自主范围](./evolution/autonomy.md#autonomy)出现了问题。
 
 ## 目录与选读 {#contents}
+
+- **导读**　[总纲与全书地图](#overview) · [引言　从一个想法到一次可靠的合作](./introduction.md#introduction)
 
 - **第一篇　产品开发九阶段**　[Discover　发现值得投入的机会](./development/discover.md#phase-discover) · [Define　确定要兑现的产品承诺](./development/define.md#phase-define) · [Design　形成能够建设的方案](./development/design.md#phase-design) · [Plan　落实执行与服务条件](./development/plan.md#phase-plan) · [Build　交出能共同工作的增量](./development/build.md#phase-build) · [Verify　判断准备开放的范围](./development/verify.md#phase-verify) · [Launch　使用户取得服务并稳定初期运行](./development/launch.md#phase-launch) · [Operate　维持服务与持续价值](./development/operate.md#phase-operate) · [Iterate　用真实结果重议方向](./development/iterate.md#phase-iterate)
 - **第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration) · [共同履责与主动提问](./organization/owner.md#owner) · [团队组织、十四种角色与独立判断](./organization/team.md#team) · [跨阶段的职责与交接](./organization/responsibility.md#responsibility)

@@ -6,6 +6,11 @@
         "text": "总纲与全书地图",
         "link": "/",
         "id": "overview"
+      },
+      {
+        "text": "引言　从一个想法到一次可靠的合作",
+        "link": "/introduction",
+        "id": "introduction"
       }
     ]
   },

@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-从[总纲与目录](docs/index.md)进入，沿 [Discover](docs/development/discover.md) 至 [Iterate](docs/development/iterate.md) 九阶段顺读。专业专题可查[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[跨阶段的职责与交接](docs/organization/responsibility.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)。[随书宣讲](docs/talks/web.md)沿九阶段串读全书。[完整宣讲 PDF](docs/public/team-development.pdf) 含可检索文字和分节书签。
+从[总纲与目录](docs/index.md)进入，先读[引言](docs/introduction.md)，再沿 [Discover](docs/development/discover.md) 至 [Iterate](docs/development/iterate.md) 九阶段顺读。专业专题可查[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[跨阶段的职责与交接](docs/organization/responsibility.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)。[随书宣讲](docs/talks/web.md)沿九阶段串读全书。[完整宣讲 PDF](docs/public/team-development.pdf) 含可检索文字和分节书签。
 
 阅读[研发九阶段](docs/index.md#routes)，各章先讲通用工作和交付，再以局部应用说明边界。章末可展开查看固定样例中本阶段的工作产物与结果。横读[通用工程体系与项目采用](docs/development/engineering.md)，可接着读[需求与规格](docs/development/requirements.md)、[架构与设计](docs/development/architecture.md)及[交付与运行](docs/development/delivery.md)，从服务恢复反查接续条件与方法修订。
 
