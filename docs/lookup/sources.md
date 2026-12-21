@@ -76,7 +76,13 @@
 
 **协作效果的证据限度。** Michelle Vaccaro、Abdullah Almaatouq 和 Thomas W. Malone 的 [When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1)（2024，依据[作者摘要](https://pubmed.ncbi.nlm.nih.gov/39468277/)）综合比较人单独、AI 单独和组合的表现。在所纳入实验中，组合的平均表现低于两者中表现较好的一方，任务类型之间也有差异。这项结果提醒我们，增加智能体不会自然带来[协作收益](../organization/collaboration.md#benefit)。研究没有直接评估本书的长期组织模式，不能据此给三种职责安排排序。
 
+### 原型与设计选择 {#prototype-source}
+
+英国政府服务手册的 [Making prototypes](https://www.gov.uk/service-manual/design/making-prototypes) 说明草图和交互式代码都能用于探索设计，原型代码也有不同于生产服务的使用条件。[Design](../development/design.md#prototype-purpose) 借此说明怎样按要解决的疑问选择表现方式。改期情境为本书假设，手册针对政府服务的阶段要求不作为所有团队的统一规定。
+
 ### 工程体系与专业判断的依据 {#engineering-basis}
+
+[引言](../introduction.md#intro-cooperation)借 [Google 的事故复盘实践](https://sre.google/workbook/postmortem-culture/)区分影响、触发动作和促成条件，用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论人工智能与组织条件的关系。运行事故与新产品开发的困难各有成因，组织层面的研究也无法确定某一项决定为何出错。
 
 **从共用做法到项目采用。** NASA《系统工程手册》的 [§6.1 技术策划](https://www.nasa.gov/reference/6-1-technical-planning/)讨论结合项目条件裁剪工程工作，[§6.2 需求管理](https://www.nasa.gov/reference/6-2-requirements-management/)强调双向追溯与基线变更，[§6.3 接口管理](https://www.nasa.gov/reference/6-3-interface-management/)讨论分工后仍须保持的接口兼容，[§6.5 配置管理](https://www.nasa.gov/reference/6-5-configuration-management/)区分标识、变化控制、状态记录与核实。本书借这些关系说明[为什么工程能力需要持续维护](../development/engineering.md#engineering-layers)。共用体系、项目采用与一次实践的分层是本书的组织办法，不引入该机构的项目审批程序。
 

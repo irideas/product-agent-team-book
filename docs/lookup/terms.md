@@ -32,6 +32,8 @@
 
 ## 产品、工程与交付 {#terms-product}
 
+**Prototype（原型）** 帮助团队理解、比较或试验方案。能在模拟条件下排除一种设计，不代表能对用户提供真实服务。见 [Design 中原型与产品增量的区别](../development/design.md#prototype-purpose)。
+
 **Need（需要）** 是要处理的问题或可以把握的机会。**Solution（解决办法）** 是在一定情境下满足需要的具体方式。**Initiative（改变举措）** 说明为推动改变而采取的行动。**Project（项目）** 临时组织一段有明确结果和结束条件的工作。**Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
 **Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。

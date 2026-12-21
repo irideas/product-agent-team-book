@@ -4,11 +4,11 @@
 
 [全书目录](#contents)　·　[按阶段选章](#routes)　·　[按专业问题选读](#by-question)　·　[查专业术语](./lookup/terms.md#terms)　·　[辨明来源与用法](./lookup/sources.md#scope)　·　[逐页讲解](./talks/web.md#talk-web)　·　[打开完整 PDF](/team-development.pdf)
 
-**初读请从[引言](./introduction.md#introduction)开始。** 回应很快，为什么人还得一遍遍追问和补救？带着这个困惑，先试着判断一项看似合理的建议值不值得做，再进入 [Discover](./development/discover.md#phase-discover)。
+**初读请从[引言](./introduction.md#introduction)开始。** 回应很快，工作也分了出去，为什么还要反复协调、返工？先看共同的工作依据和专业分工怎样让合作持续下去，再试着判断一项建议值不值得做。第一篇从 [Discover](./development/discover.md#phase-discover) 开始。
 
 已有产品的读者也可以直接从[Operate　排查服务偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[Iterate　重议产品方向](./development/iterate.md#basis-work-iterate)。
 
-**按分工查阅。** 先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。本书把能在给定范围内判断和行动的智能体称为 Agent。Agent Team（智能体团队）围绕共同结果分工，由成员实际承担相互依赖的职责。一个成员可以兼岗，多个会话也未必构成团队。
+**按分工查阅。** 先看[全书关系图](#map)，再沿[专业之间的依赖](./development/fields.md#discipline-routes)看一项用户需要怎样影响设计、实现和运行。本书把能在给定范围内判断和行动的智能体称为 Agent。Agent Team（智能体团队）围绕共同结果分工，由成员实际承担相互依赖的职责。一个成员可以兼岗，多个会话也未必构成团队。
 
 ## 价值选择与实现条件 {#purpose}
 
