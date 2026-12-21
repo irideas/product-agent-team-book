@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 566" role="img" aria-labelledby="t d">
+<title id="t">同一作品，两条变化路径</title><desc id="d">作者继续修改到乙稿。送审记录固定甲稿与原附件，只有获准的取用才能继续。</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#376490"/></marker></defs>
+<rect width="700" height="566" rx="18" fill="#f5f9ff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#153651">
+<text x="350" y="43" font-weight="700" font-size="28">同一作品，两条变化路径</text>
+<text x="179" y="92" font-size="24" font-weight="600" fill="#123c63">作者的作品</text>
+<text x="521" y="92" font-size="24" font-weight="600" fill="#006557">本次送审</text>
+<path d="M350 66V475" stroke-dasharray="6 6" stroke="#b3c8d9" stroke-width="2"/>
+<path d="M328 156H370" stroke="#376490" fill="none" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M179 202V242" stroke="#376490" fill="none" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M521 202V242" stroke="#376490" fill="none" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M179 336V376" stroke="#376490" fill="none" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M521 336V376" stroke="#376490" fill="none" stroke-width="3" marker-end="url(#tip)"/>
+<g transform="translate(30 110)" fill="#123c63"><rect width="298" height="92" rx="11" fill="#deedff"/><text x="149" y="36" font-size="24" font-weight="600">甲稿</text><text x="149" y="71" font-size="22">正文与附件</text></g>
+<g transform="translate(372 110)" fill="#006557"><rect width="298" height="92" rx="11" fill="#dbf3ec"/><text x="149" y="36" font-size="24" font-weight="600">指定甲稿</text><text x="149" y="71" font-size="22">固定本次内容</text></g>
+<g transform="translate(30 244)" fill="#123c63"><rect width="298" height="92" rx="11" fill="#deedff"/><text x="149" y="36" font-size="24" font-weight="600">作者另存乙稿</text><text x="149" y="71" font-size="22">当前作品已更新</text></g>
+<g transform="translate(372 244)" fill="#006557"><rect width="298" height="92" rx="11" fill="#dbf3ec"/><text x="149" y="36" font-size="24" font-weight="600">获准取用甲稿</text><text x="149" y="71" font-size="22">分别核对正文与附件</text></g>
+<g transform="translate(30 378)" fill="#9c4023"><rect width="298" height="92" rx="11" fill="#ffeadc"/><text x="149" y="36" font-size="24" font-weight="600">错配风险</text><text x="149" y="71" font-size="22">按作品取最新会给乙稿</text></g>
+<g transform="translate(372 378)" fill="#006557"><rect width="298" height="92" rx="11" fill="#dbf3ec"/><text x="149" y="36" font-size="24" font-weight="600">意见归到本次送审</text><text x="149" y="71" font-size="22">另查实际判断的依据</text></g>
+<text x="350" y="518" font-size="23" font-weight="600">箭头表示编辑、指定或后续使用的关系。</text><text x="350" y="550" font-size="22">撤权生效后，不能仅凭旧邀请再次提供受限内容。</text>
+</g></svg>

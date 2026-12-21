@@ -6,6 +6,7 @@ export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   description: '产品责任、专业团队与用户实际所得之间的关系',
   base: '/', lastUpdated: false, appearance: false,
+  srcExclude: ['talks/booking.md'],
   markdown: {
     config(md) {
       // Relative paths in the repository, site-root paths in the published HTML.
@@ -23,7 +24,7 @@ export default defineConfig({
     siteTitle: '自主产品开发',
     sidebar: chapters.map(g=>({text:g.text, items:g.items.map(({link,text})=>({link,text}))})),
     nav: [{text:'总纲与目录',link:'/'},{text:'术语',link:'/lookup/terms'},{text:'来源',link:'/lookup/sources'},
-      {text:'宣讲附录',items:[{text:'Web 软件产品',link:'/talks/web'},{text:'会议室预约',link:'/talks/booking'}]}],
+      {text:'九阶段',link:'/development/discover'},{text:'宣讲导读',link:'/talks/web'}],
     search: {provider:'local'},
     outline: {level:[2,3],label:'本页结构'}, outlineTitle:'本页结构',
     docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,

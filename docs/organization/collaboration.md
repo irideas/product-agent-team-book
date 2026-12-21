@@ -1,6 +1,6 @@
 # Personal Agent 的协作设计 {#collaboration}
 
-[全书总纲](../index.md#overview)　/　第一篇　产品责任与专业组织　/　Personal Agent 的协作设计
+[全书总纲](../index.md#overview)　/　第二篇　产品责任与专业组织　/　Personal Agent 的协作设计
 
 一个人可以很清楚自己为什么不满意，却说不清值得开发什么产品。有时他已经想好一个功能，真正想改善的处境反而没有说出来。要求他先写好需求、排定优先级、挑出所需专业，再交给智能体，等于把最需要帮助的工作留给了他。
 
@@ -69,5 +69,7 @@
 如果只能取得一地资料，就把结论限定到一地，请能合法查证另一地事实的人补足。若只有建议权，就明确哪项行动仍待决定。若长期看不到结果，应让能观察结果的人接手追踪。人省下哪些协调和补救、团队据此纠正哪些判断、受益人最终得到什么，都要把本应处理却被遗漏的事项算进去。
 
 继续读[共同履责与主动提问](./owner.md#owner)，看产品选择如何形成。若要查团队何时应当反对当前方案，转到[专业判断的独立性](./team.md#professional-review)。
+
+**回到研发工作**　[Discover　发现值得投入的机会](../development/discover.md#phase-discover) · [Define　确定要兑现的产品承诺](../development/define.md#phase-define)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

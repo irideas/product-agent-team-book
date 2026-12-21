@@ -22,11 +22,13 @@
 
 **Product Goal** 指将要达到的产品状态或使用结果。**Product Capability** 是产品在一定条件下能提供的能力。**Requirement** 表达必须满足的条件。**Baseline** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
-**PDLC** 从产品开发生命周期观察相互依赖的工作。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+**PDLC** 从产品开发生命周期观察相互依赖的工作。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
 
 **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
+
+**Revision（修订）** 是相对原对象产生的新版本。**送审件** 在本书示例中指一次提交所确定的受审内容和评议关系。同一修订可多次送审，权限和意见各有归属。见[审核对象和使用依据](../development/fields.md#review-data)。
 
 **Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
 

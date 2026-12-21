@@ -1,6 +1,6 @@
 # 自主范围与能力保持 {#autonomy}
 
-[全书总纲](../index.md#overview)　/　第三篇　持续履行与自主性　/　自主范围与能力保持
+[全书总纲](../index.md#overview)　/　第四篇　持续履行与自主性　/　自主范围与能力保持
 
 自主开发把一部分持续判断交给团队。对一项明确的工作，可以同时问谁能作专业判断、谁能让决定生效、故障时谁来控制影响。要读懂区别，先分清[岗位与权力](../organization/team.md#posts)，再看[现场恢复](./service.md#recovery)需要哪些条件。
 
@@ -39,5 +39,7 @@
 [停止一项帮助、撤回代表权与交还责任](../organization/collaboration.md#return)的影响也不同。人可以停止收到摘要，仍让代表追踪异常。代表权已终止时，团队还要查哪些指令在终止前已有效发出，哪些只排在待办中，哪些处置仍有独立授权。若把全部运行工作一起停掉，原本要保护的人反而可能无人照看。
 
 两项工作可以分开调整。助手仍能可靠整理历史，但无人值守时不能发现新情况，就保留前一项帮助，把即时处置交给具备条件的人。重新取得访问权限后，还要看到它在实际可用的时间内识别变化、联系正确的承担者并核实处置结果。一次消息发送成功支持不了这整项承诺。
+
+**回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

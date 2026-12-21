@@ -10,7 +10,57 @@
     ]
   },
   {
-    "text": "第一篇　产品责任与专业组织",
+    "text": "第一篇　产品开发九阶段",
+    "items": [
+      {
+        "text": "Discover　发现值得投入的机会",
+        "link": "/development/discover",
+        "id": "phase-discover"
+      },
+      {
+        "text": "Define　确定要兑现的产品承诺",
+        "link": "/development/define",
+        "id": "phase-define"
+      },
+      {
+        "text": "Design　形成能够建设的方案",
+        "link": "/development/design",
+        "id": "phase-design"
+      },
+      {
+        "text": "Plan　落实执行与服务条件",
+        "link": "/development/plan",
+        "id": "phase-plan"
+      },
+      {
+        "text": "Build　交出能共同工作的增量",
+        "link": "/development/build",
+        "id": "phase-build"
+      },
+      {
+        "text": "Verify　判断准备开放的范围",
+        "link": "/development/verify",
+        "id": "phase-verify"
+      },
+      {
+        "text": "Launch　使用户取得服务并稳定初期运行",
+        "link": "/development/launch",
+        "id": "phase-launch"
+      },
+      {
+        "text": "Operate　维持服务与持续价值",
+        "link": "/development/operate",
+        "id": "phase-operate"
+      },
+      {
+        "text": "Iterate　用真实结果重议方向",
+        "link": "/development/iterate",
+        "id": "phase-iterate"
+      }
+    ]
+  },
+  {
+    "text": "第二篇　产品责任与专业组织",
     "items": [
       {
         "text": "Personal Agent 的协作设计",
@@ -30,7 +80,7 @@
     ]
   },
   {
-    "text": "第二篇　产品定义与开发体系",
+    "text": "第三篇　产品定义与开发体系",
     "items": [
       {
         "text": "产品模型与有效约定",
@@ -55,7 +105,7 @@
     ]
   },
   {
-    "text": "第三篇　持续履行与自主性",
+    "text": "第四篇　持续履行与自主性",
     "items": [
       {
         "text": "现场判断、纠偏与恢复",
@@ -88,14 +138,9 @@
     "text": "宣讲附录",
     "items": [
       {
-        "text": "从一句愿望到可用的 Web 软件产品",
+        "text": "随书宣讲 · 九阶段串读稿",
         "link": "/talks/web",
         "id": "talk-web"
-      },
-      {
-        "text": "会议室预约中的权利与履行",
-        "link": "/talks/booking",
-        "id": "talk-room"
       }
     ]
   }

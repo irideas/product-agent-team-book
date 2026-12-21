@@ -1,6 +1,6 @@
 # 现场判断、纠偏与恢复 {#service}
 
-[全书总纲](../index.md#overview)　/　第三篇　持续履行与自主性　/　现场判断、纠偏与恢复
+[全书总纲](../index.md#overview)　/　第四篇　持续履行与自主性　/　现场判断、纠偏与恢复
 
 交付以后，团队需要解释用户得到的服务是否符合[有效约定](../development/product.md#agreement)，产品负责一侧还要判断原先保护的利益是否实现。这两项判断都要从受影响的人和真实服务开始。
 
@@ -56,5 +56,7 @@ Google SRE 在[一份运行复盘](../lookup/sources.md#sources-initiation)中�
 若旧版修复和新版开发并行，可以共享故障发生的条件、原始观察和受影响的用户范围。两轮仍需分别确认哪些行为受约束、实际采用了哪项修订、哪些证据能继续使用。旧版修复已经交付，不能据此关闭新版同类风险。反过来，新版消除了原因，也不能据此终止旧版的支持责任。
 
 工程维护者需要知道什么前提曾被漏掉、哪种观察能提前发现它。Chief 要据此重查岗位所需的判断和可用的工具。产品负责一侧重查用户真正得到的结果与代价。将教训记入资料库，使以后的人有机会找到它。要检验[经验能否迁移](../development/engineering.md#transfer)，还须看下一位采用者是否识别了相同条件，并据此改变了工作。
+
+**回到研发工作**　[Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
