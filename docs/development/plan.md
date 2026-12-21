@@ -30,6 +30,8 @@ Build 接收的是优先次序明确、承担者可取得输入、完成条件�
 
 送审服务已有预算，外方下月才提供附件环境。团队能先用甲乙两稿验证多窗口和版本区分，不能据此证明外方会按约保留附件。若只是环境迟到，调整顺序或补齐访问条件即可。若供方根本无法返回旧稿，应重开 Design，必要时回到 Define。经费已承诺、[团队已受托](../organization/team.md#accepting-work)、某项工作今天能开始，各有自己的依据。
 
+将“有人值班”换算为实际工作条件。留给人的时间要扣除发现、传递和指令真正生效的耗时。若替补即刻到岗也赶不上，[可干预时间](../evolution/professional-autonomy.md#takeover-window)已经否定原分工，应限制受影响的运行范围或重做保护。
+
 ## 来源与应用范围 {#basis-plan}
 
 [Plan 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/README.md) · [固定流程原表第 318–351 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318-L351) · [全书对照与取舍](../lookup/sources.md#sources-phases)

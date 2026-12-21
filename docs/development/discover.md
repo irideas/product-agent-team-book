@@ -32,6 +32,8 @@ AWS 样例由产品赞助人决定是否进入详细定义。它允许已有初�
 
 这三种情形都可能促使人要求“固定链接”。若把它们一起计入新建审核服务的需求，机会规模就会被高估。回到[发生困难的工作](./product.md#discovery)，把不同人群、对照办法和剩余疑点分别交给定义工作。
 
+质量人员可以在调查时找出仍依赖旧邀请的人，提前保留合法可用的观察依据。Agent 能从现有记录归纳求助，若记录只来自新入口，就无法独立回答旧路径上有谁受阻。这一缺口会直接限制[后续回归判断](../evolution/professional-autonomy.md#regression-duty)。
+
 ## 来源与应用范围 {#basis-discover}
 
 [Discover 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/README.md) · [固定流程原表第 119–139 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119-L139) · [全书对照与取舍](../lookup/sources.md#sources-phases)

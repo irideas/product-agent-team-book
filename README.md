@@ -4,6 +4,8 @@
 
 阅读[研发九阶段](docs/index.md#routes)，各章先讲通用工作和交付，再以局部应用说明边界。章末可展开查看固定样例中本阶段的工作产物与结果。横读[通用工程体系与项目采用](docs/development/engineering.md)，可接着读[需求与规格](docs/development/requirements.md)、[架构与设计](docs/development/architecture.md)及[交付与运行](docs/development/delivery.md)，从服务恢复反查接续条件与方法修订。
 
+[自主范围与能力保持](docs/evolution/autonomy.md)把一项专业活动中的工作分配、监测、接管与权限区分开。对照[回归判断、发布建议与运行接管](docs/evolution/professional-autonomy.md)，可沿九阶段反查何时应交还工作。
+
 各章 Markdown 是内容源，篇章顺序见 docs/.vitepress/chapters.json。VitePress 1.6.4 使用 Node 24.24.0 和 npm 11.21.3。执行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`，从输出的本地 HTTP 入口进入。
 
 审阅制品的 site/ 是多页书站，从站点根目录提供 HTTP 服务。另附 chapters.html 供离线按目录分章阅读，book.html 用于全文检索和连续通读。两者随书站一起从相同 Markdown 构建。使用 `sha256sum -c SHA256SUMS` 核对清单。审阅分支不部署网站。

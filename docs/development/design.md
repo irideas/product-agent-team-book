@@ -30,6 +30,8 @@ AWS 样例把工程评议与架构、预算、风险和供方合作等决定分�
 
 审核人还需要离线工作，某类附件却禁止保存在个人设备。技术团队可建议仅在线取用受限材料。若限制使原定用户无法履职，须回到 Define 重议范围。将[用户的选择](./fields.md#review-experience)、[服务边界](./fields.md#review-architecture)与[当前所知](./fields.md#state)合读，能看清需要退回哪个决定。
 
+若下游可以长期缓存通过意见，源端发现失配后撤回意见，副本仍会继续生效。设计要规定取用时怎样确认适用性、失联后哪些处理能够暂停。它直接决定[能否免除对人即时介入的依赖](../evolution/autonomy.md#beyond-supervision)。
+
 ## 来源与应用范围 {#basis-design}
 
 [Design 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/README.md) · [固定流程原表第 242–276 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L242-L276) · [全书对照与取舍](../lookup/sources.md#sources-phases)

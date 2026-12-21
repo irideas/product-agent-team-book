@@ -54,6 +54,8 @@
 
 [AWS 的角色与成果原件](../lookup/sources.md#responsibility-sources)展示了一个容易误判的分工。发布负责人参与生产就绪签认，其智能体助手可以汇集材料、监看信号，却没有因此获得签认和决定客户回退的权力。换一家机构，须从实际采用的规则确认谁有权处置，不能把样例改写成普遍的人工作业要求。
 
+把限制落回一笔发布。两组都经有权人批准后由 Agent 操作，一组靠人权衡是否值得切换，另一组由 Agent 独立发现配置差异并提出暂缓。追到[建议由谁形成](../evolution/professional-autonomy.md#release-advice)，才能知道交出了哪部分职责。
+
 ## 换任、恢复和下一轮选择 {#continuing-responsibility}
 
 [Operate](../development/operate.md#phase-operate) 中，一次换班碰上外方回执中断。上一班已在权限内暂停自动报结，新任可以看见告警，尚不能重开处理。分开看四件事，就知道眼下谁应做什么。

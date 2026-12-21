@@ -30,6 +30,8 @@ Build 以已具备条件的工作项、设计约定和完成标准为起点，�
 
 同时打开两个同名送审件，若意见总写到最后一个窗口对应的对象，单窗口的全部测试通过也不能保护并发使用。若提交成功只丢了回执，重复写入还会把一次判断变成两份意见。团队要让[写入和重试](./fields.md#review-implementation)都回到原操作。旧客户端若无法识别新格式下的修订，需补兼容行为或经有效决定调整支持范围。
 
+交给 Agent 跑测试时，注意谁判断了需要覆盖哪些旧路径。若工程师每次还须指出共享依赖，自动产出报告只说明执行方便了。[能独立选出受影响路径并解释结果](../evolution/autonomy.md#complete-work)，才改变了专业分工。
+
 ## 来源与应用范围 {#basis-build}
 
 [Build 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/README.md) · [固定流程原表第 392–428 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L392-L428) · [全书对照与取舍](../lookup/sources.md#sources-phases)

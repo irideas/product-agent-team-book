@@ -38,6 +38,12 @@
 
 ## 自主与监督 {#terms-control}
 
-**Autonomy** 说明在指定条件下哪些判断和行动可以独立完成。**Handoff** 关注责任如何从原承担者转移。只有收到告警，尚不能判断交接是否成立。见[自主范围](../evolution/autonomy.md#limits)与[恢复条件](../evolution/service.md#recovery)。
+**Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
+
+**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。**Handoff（交接）** 看原承担者交出了什么、接替者接住了什么。**Takeover（接管）** 要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
+
+**Fallback（失效时的后备处置）** 指原安排已无法可靠继续时，采取替代行动将影响限制在允许范围内。它可能保留旧服务、暂停使用新结果或改由人处理。须在[影响发生处](../evolution/professional-autonomy.md#takeover-window)核实。恢复正常工作另查[恢复条件](../evolution/service.md#recovery)。
+
+**Shadow operation（影子运行）** 在不改变正式处理结果的条件下，同步形成可对照的独立判断。可发现[人在替 Agent 补什么](../evolution/autonomy.md#complete-work)，不能证明现场处置已经奏效。[各术语采用的参照及边界](./sources.md#autonomy-sources)说明哪些是本书的设计。
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](#terms)

@@ -28,6 +28,8 @@ AWS 样例将项目负责人汇集的决定材料归在 Outcome，另列一项�
 
 一款送审服务获准在某部门试用。新入口返回固定修订，旧邀请却仍取最新版。先查旧邀请是否在本次切换范围、是否仍受旧承诺保护，再沿[实际配置](./fields.md#review-build)查路由和开关。试点之外的旧服务仍可能负有义务。此时可以暂停扩大，继续支持旧用户，并把受影响的意见交给获准处置的人。新入口稳定并没有解决旧邀请上的争议。
 
+同样一次批准后的自动切换，专业建议可以由人形成，也可以由 Agent 形成。若切换前才发现目标配置已换，先暂停受影响动作。[原来的批准和现在的操作权限](../evolution/professional-autonomy.md#release-advice)都不能说明新配置符合原条件。
+
 ## 来源与应用范围 {#basis-launch}
 
 [Launch 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/README.md) · [固定流程原表第 536–566 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L536-L566) · [全书对照与取舍](../lookup/sources.md#sources-phases)

@@ -30,6 +30,8 @@ Operate 要在环境、人员、负载和业务不断变化的情况下，持续
 
 即使错误提供已停止，下游还可能准备依据错误意见作决定。值班人要在权限内阻止继续误用，由有权者决定重审及补救。若只允许恢复链接，不能自行改写历史意见。对照[恢复许可](../evolution/service.md#recovery)，可区分服务重开、旧事项结清与下一轮改进。
 
+若外方缩短了处理期限，按时收到告警也可能已经来不及阻断。值班人员要看[实际接管与后备处置](../evolution/professional-autonomy.md#takeover-window)各能保护到哪里，特别是已经送出、尚未得到最终处置的事项。
+
 ## 来源与应用范围 {#basis-operate}
 
 [Operate 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/README.md) · [固定流程原表第 604–640 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L604-L640) · [全书对照与取舍](../lookup/sources.md#sources-phases)

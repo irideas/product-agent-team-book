@@ -8,7 +8,7 @@
 
 起点可以只是一个想法。究竟谁遇到了困难，困难值不值得解决，是否需要开发产品，都可以是调查的结果。此时需要说清的是**本轮要弄清哪个疑点、获准查什么、能接触哪些人和资料、能花多少资源、风险到哪里必须停止，以及哪些决定仍由谁保留**。调查权限不清的部分先不行动。最终产品目标可以在研究中逐渐形成。
 
-本书探讨的自主产品开发，指团队能够在获准的工作范围内自行组织专业判断，检验问题是否成立，形成和修正方案，实施已获准的改变，发现偏差时及时处置或请求有权者介入。**自主是否有价值，取决于产品选择是否更合适、交付是否可靠，以及人能否减少日常协调而仍然掌握应由自己决定的事。**
+本书探讨的自主产品开发，指团队能够在获准的工作范围内自行组织专业判断，检验问题是否成立，形成和修正方案，实施已获准的改变，发现偏差时及时处置或请求有权者介入。团队能独立安排工作，其中一项活动仍可以[完全不用 Agent](./evolution/autonomy.md#activity-levels)。**自主是否有价值，取决于产品选择是否更合适、交付是否可靠，以及人能否减少日常协调而仍然掌握应由自己决定的事。**
 
 ## 研发主线　从 Discover 到 Iterate {#routes}
 
@@ -62,6 +62,6 @@
 
 **第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[通用工程体系](./development/engineering.md#system)中区分共同能力、当地采用和实际履行。沿[需求与规格](./development/requirements.md#requirements)查应保护的对象，从[架构与设计](./development/architecture.md#architecture)辨认谁能提供保证，再到[交付与运行](./development/delivery.md#delivery)判断用户手里的组合和遗留责任。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 
-**第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。
+**第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。沿[回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)回看同一岗位，分清哪些专业选择能交出，哪些现场后果还须人及时控制。
 
 **查阅与讲解**　[领域术语](./lookup/terms.md#terms)连接不同章节对同一对象的解释。[来源与取舍](./lookup/sources.md#scope)区分规范、行业样例和本书设计。当前安排一份[随书宣讲](./talks/web.md#talk-web)，先提供文字串读稿。演示题名、逐页设计与整份 PDF 待正文稳定后完成。

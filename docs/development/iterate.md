@@ -30,6 +30,8 @@ AWS 样例由赞助人作产品组合中的投入决定。改变收益预测时�
 
 送审服务的求助量下降。可能是审核对象终于清楚，也可能是遇到困难的人转回人工，或根本放弃。若旧入口又给错附件，先修正仍在发生的偏差。若原稿都取对了，人却辨认不出对象，重议呈现和纠错。若另一群人需要的是共同编辑，下一轮问题应是他们怎样使用修改意见、现有工具缺什么。把它写成“继续优化送审”会预先选定还没获得依据的答案。
 
+同一种错判若只有人主动观察才能及时发现，就收回相应的监测责任。若问题仅在新客户端出现，可先缩小适用环境。两种修正对其他工作的影响不同，参见[下调、退出与恢复](../evolution/professional-autonomy.md#incident-duty)。
+
 ## 来源与应用范围 {#basis-iterate}
 
 [Iterate 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/README.md) · [固定流程原表第 684–711 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L684-L711) · [全书对照与取舍](../lookup/sources.md#sources-phases)

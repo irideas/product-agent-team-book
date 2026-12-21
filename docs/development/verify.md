@@ -28,6 +28,8 @@ Verify 的任务是说明一个确定的候选，在准备开放的条件下，�
 
 再让使用者靠键盘完成错选后的恢复。若系统完全按旧要求运行，人却不能发现第二个错误，就要查验收要求本身。前一项失败回到实现，后一项可能回到定义。参见[质量工程的近例](./fields.md#review-quality)与[可访问性](./fields.md#access)。
 
+核对测试结果时，问预期来自哪里。若测试和实现共用出错的版本解析器，交给另一个 Agent 执行相同脚本也会重复错误。[回归意见](../evolution/professional-autonomy.md#regression-duty)要说明哪些预期独立成立、哪些承诺仍然未证。
+
 ## 来源与应用范围 {#basis-verify}
 
 [Verify 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/README.md) · [固定流程原表第 472–500 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L472-L500) · [全书对照与取舍](../lookup/sources.md#sources-phases)

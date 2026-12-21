@@ -32,6 +32,8 @@ Define 从有证据支持的机会和有效投入条件出发，确定产品要�
 
 若适用规则只准保留编号，产品又承诺长期重现全文，两项要求无法靠界面设计调和。应当改变获准的保管安排、缩小可纳入的材料或重议承诺。若实际需要只是共同编辑，还应回到 Discover。沿[送审要求](./fields.md#review-requirements)查证原依据，再按[生效范围](./product.md#agreement)判断旧承诺是否仍在。
 
+谁能选择核查手段，谁能改变受保护的人群，须在界定结果时就分清。产品负责一侧若只委托核对旧约定，发现两份约定冲突时，Agent 应交还冲突及各自影响。[核对的终点](../evolution/autonomy.md#activity-scope)不包括代替有权者选择适用规则。
+
 ## 来源与应用范围 {#basis-define}
 
 [Define 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/README.md) · [固定流程原表第 167–200 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L167-L200) · [全书对照与取舍](../lookup/sources.md#sources-phases)

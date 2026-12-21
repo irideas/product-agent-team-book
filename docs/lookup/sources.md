@@ -122,4 +122,14 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 **发布与复用。** Google 的 [Canarying Releases](https://sre.google/workbook/canarying-releases/) 指出基础设施差异和共同故障都可能干扰观察。[受控开放](../development/fields.md#canary)把它用于说明何时不能从两组数据推断因果。AWS 的 [Lessons learned repository](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/lessons-learned-repository.md) 强调保留情境、建议和可检索的经验。本书再以[另一产品的实际采用](../development/engineering.md#transfer)检验方法的迁移价值。
 
+## 自主承担与人的职责 {#autonomy-sources}
+
+**任务由谁完成。** [SAE J3016_202609](https://doi.org/10.4271/J3016_202609) 的[出版方登记摘要](https://api.crossref.org/works/10.4271/J3016_202609)针对道路车辆，按实际启用的功能和各方对动态驾驶任务及后备处置的预期分工讨论自动化。摘要区分持续监督、在限定条件下接到提醒后需人干预、无需人即时介入即可减轻风险等情形，并说明简述不能替代正文定义。这里只读公开摘要，借用对功能、运行条件和后备处置的追问。软件的错误结果会被复制到别处，停掉原程序也可能来不及。因此本书要在[下游取用处核实影响](../evolution/professional-autonomy.md#takeover-window)。[五种分工](../evolution/autonomy.md#activity-levels)由本书提出，L 编号与驾驶等级无换算关系。
+
+**判断与操作分开。** Parasuraman、Sheridan 与 Wickens（2000）在 [A Model for Types and Levels of Human Interaction with Automation](https://pubmed.ncbi.nlm.nih.gov/11760769/) 的摘要里区分信息获取、信息分析、决定与行动选择、行动实施，指出同一系统对各项功能可采取不同程度的自动化，人的协调负担也可能改变。[相同操作权限下的两种发布建议](../evolution/professional-autonomy.md#release-advice)据此拆开判断与执行。监督、事故责任和具体档位是本书另行处理的问题。
+
+**采用与工作表现。** [AWS 样例的成熟度模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-model.md)将单项工作的人机分配与生命周期覆盖分开。其 L0 至 L3 依次关注不用 AI、起草与人定稿、成品由人复核、常规流程自主和例外升级。本书另问人是否仍须主动发现偏差、出了问题能否及时限制后果。同名数字不能互换。Anthropic 的 [Measuring AI Agent Autonomy in Practice](https://www.anthropic.com/research/measuring-agent-autonomy) 观察到有经验的 Claude Code 用户更常使用自动批准，也更常中断。该观察提醒我们分辨批准与监督，不能据它推定本产品的分工或因果效果。
+
+**责任与退出。** [SFIA 9 职责层级](https://sfia-online.org/en/sfia-9/responsibilities)用于描述专业工作的责任要求。这里仅借它辨认岗位要求与具体能力，未把职业等级移植给 Agent。[NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) 的 GOVERN 2.1 涉及风险职责和沟通路径，MANAGE 2.4 涉及替代、脱离或停用不符合预期的系统，MANAGE 4.1 涉及部署后监测、干预、事件响应与恢复。本书把这些问题落实到[退出和恢复](../evolution/professional-autonomy.md#incident-duty)，具体人员、时间和允许的后果仍要在产品环境中确定。
+
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](./terms.md#terms)
