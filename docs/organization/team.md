@@ -2,6 +2,10 @@
 
 [全书总纲](../index.md#overview)　/　第二篇　产品责任与专业组织　/　团队组织与独立判断
 
+[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+
+> **本章要点**　职务名称只能指出要承担的工作。还要查当前由谁履行、能否胜任、获准决定什么，以及复核依据是否真正独立。
+
 承担研发工作的团队需要同时处理三种依赖。它从[产品负责一侧](./owner.md#owner)获得委托，要能选择和检验[共同工程方法](../development/engineering.md#system)，还必须在人员与环境发生变化后继续承担[已经生效的服务责任](../evolution/service.md#service)。
 
 **Agent Team（智能体团队）** 是围绕共同结果分配职责、组织协作和承担后果的一种工作组织。判断团队是否成立，要看哪些职责已经由谁实际承接。开出多个会话未必有人对整体负责，一个合格成员也可以兼任多个岗位。
@@ -93,6 +97,11 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 [宣讲 26 · 岗位可以空缺，专业责任仍然存在](../talks/web.md#slide-26)
 
 ## AWS 十四种专业角色与阶段分工 {#aws-roles}
+
+- **价值、规则与对外承诺**　[产品赞助人](#role-product-sponsor) · [产品负责人](#role-product-owner) · [业务分析师](#role-business-analyst) · [销售与市场](#role-sales-marketing)
+- **设计决策与实现约束**　[界面与体验设计师](#role-ui-ux-designer) · [架构师](#role-architect) · [安全与合规](#role-security-compliance) · [开发人员](#role-developer)
+- **交付条件与专业核验**　[项目经理](#role-project-manager) · [质量与测试](#role-qa-tester) · [发布负责人](#role-release-manager)
+- **实际服务与用户反馈**　[站点可靠性工程师](#role-site-reliability-engineer) · [技术写作者](#role-technical-writer) · [客户支持与客户成功](#role-customer-support)
 
 按阶段读，能看到一项工作需要哪些人。反过来沿专业责任读，才能发现一份早期意见在什么地方会被用错。设想订阅服务要改价。决定值不值得做、保证旧合同按原价结算、出现争议后找回事实，分别需要哪些贡献？
 

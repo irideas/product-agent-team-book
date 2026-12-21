@@ -2,7 +2,7 @@
 
 ## 总纲　产品责任与专业研发 {#overview}
 
-[按阶段选章](#routes)　·　[查专业术语](./lookup/terms.md#terms)　·　[辨明来源与用法](./lookup/sources.md#scope)　·　[逐页讲解与 PDF](./talks/web.md#talk-web)
+[全书目录](#contents)　·　[按阶段选章](#routes)　·　[查专业术语](./lookup/terms.md#terms)　·　[辨明来源与用法](./lookup/sources.md#scope)　·　[逐页讲解](./talks/web.md#talk-web)　·　[打开完整 PDF](/team-development.pdf)
 
 **初读从[发现机会](./development/discover.md#phase-discover)开始。** 还没有明确的产品目标时，先看怎样从愿望走到值得调查的问题。已有产品的读者也可以直接从[交付后出了偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[重议产品方向](./development/iterate.md#basis-work-iterate)。
 
@@ -52,17 +52,26 @@
 
 ## 全书关系图 {#map}
 
-![产品负责一侧给出探索方向与边界，专业团队提出选项和反证。独立维护的工程体系可供团队选用，团队反馈差异，用户所得反馈给两侧。](./public/system.svg)
-
-图中实线沿着工作依赖来读。在探索中，产品负责一侧提出想要了解的处境与可以调查的范围，专业团队带回不同解释及其依据。形成承诺后，双方还要查明哪些利益必须保护，哪些实现办法可以改变。团队能交付什么，同时受工程条件、专业能力和实际分工约束。权力来自具体任职和授权，箭头只标明彼此需要什么。
+**图解**　图中实线沿着工作依赖来读。在探索中，产品负责一侧提出想要了解的处境与可以调查的范围，专业团队带回不同解释及其依据。形成承诺后，双方还要查明哪些利益必须保护，哪些实现办法可以改变。团队能交付什么，同时受工程条件、专业能力和实际分工约束。权力来自具体任职和授权，箭头只标明彼此需要什么。
 
 通用工程体系画在团队之外，表示建设与维护可以独立设置，服务多支团队。即使本团队也参与维护，提供一种办法、决定在本产品采用、在当前环境用出效果，仍然是三项判断。团队有责任把适用差异反馈给维护者。
 
 沿右侧虚线逆向看，用户仍受阻时，既要问原来的产品选择是否有价值，也要查工程上是否兑现了承诺。前者可能改变目标和投入，后者可能改变方法、分工或正在运行的服务。两种纠正可以同时发生。
 
+![产品负责一侧给出探索方向与边界，专业团队提出选项和反证。独立维护的工程体系可供团队选用，团队反馈差异，用户所得反馈给两侧。](./public/system.svg)
+
 **从组织和工程关系回到主线。** 从[个人协作](./organization/collaboration.md#collaboration)辨认[最初的愿望](./organization/collaboration.md#intent)，看[产品责任](./organization/owner.md#owner)与[团队职责](./organization/team.md#team)怎样分开。再以[谁受益](./development/product.md#beneficiaries)和[旧承诺](./development/product.md#change)选择[适用方法](./development/engineering.md#practice)。到现场后可倒查[用户所得](./evolution/service.md#effects)与[三类证据](./organization/team.md#evidence)，判断是[换任](./organization/team.md#succession)、[跨产品复用](./development/engineering.md#transfer)还是[自主范围](./evolution/autonomy.md#autonomy)出现了问题。
 
 ## 目录与选读 {#contents}
+
+- **第一篇　产品开发九阶段**　[发现值得投入的机会](./development/discover.md#phase-discover) · [确定要兑现的产品承诺](./development/define.md#phase-define) · [形成能够建设的方案](./development/design.md#phase-design) · [落实执行与服务条件](./development/plan.md#phase-plan) · [交出能共同工作的增量](./development/build.md#phase-build) · [判断准备开放的范围](./development/verify.md#phase-verify) · [使用户取得服务并稳定初期运行](./development/launch.md#phase-launch) · [维持服务与持续价值](./development/operate.md#phase-operate) · [用真实结果重议方向](./development/iterate.md#phase-iterate)
+- **第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration) · [共同履责与主动提问](./organization/owner.md#owner) · [团队组织、十四种角色与独立判断](./organization/team.md#team) · [跨阶段的职责与交接](./organization/responsibility.md#responsibility)
+- **第三篇　产品定义与开发体系**　[产品模型与有效约定](./development/product.md#product) · [通用工程体系与项目采用](./development/engineering.md#system) · [需求与规格](./development/requirements.md#requirements) · [架构与设计](./development/architecture.md#architecture) · [交付与运行](./development/delivery.md#delivery) · [生命周期与联合成果](./development/lifecycle.md#outcomes) · [跨阶段的专业判断](./development/fields.md#disciplines)
+- **第四篇　持续履行与自主性**　[现场判断、纠偏与恢复](./evolution/service.md#service) · [自主范围与能力保持](./evolution/autonomy.md#autonomy) · [回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)
+- **术语与出处**　[按领域查术语](./lookup/terms.md#terms) · [来源与取舍](./lookup/sources.md#scope)
+- **宣讲附录**　[随书宣讲 · 从愿望到可用的 Web 产品](./talks/web.md#talk-web)
+
+### 各篇之间的联系 {#connections}
 
 **第一篇　产品开发九阶段**　从 [Discover](./development/discover.md#phase-discover) 开始顺读，或在[九阶段主线](./index.md#routes)中选择任一章。后面三篇分别沿组织、工程与持续履行的关系展开，解释同一项专业工作赖以成立的条件。
 

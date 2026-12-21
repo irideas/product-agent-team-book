@@ -1,3 +1,4 @@
+import { labelTables } from './table-labels.mjs'
 import { defineConfig } from 'vitepress'
 
 import chapters from './chapters.json'
@@ -12,6 +13,7 @@ export default defineConfig({
   },
   markdown: {
     config(md) {
+      labelTables(md)
       // Relative paths in the repository, site-root paths in the published HTML.
       const image = md.renderer.rules.image!
       md.renderer.rules.image = (tokens, index, options, env, self) => {

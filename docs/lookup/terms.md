@@ -2,7 +2,19 @@
 
 [全书总纲](../index.md#overview)　/　术语与出处　/　按领域查术语
 
+[全书目录](../index.md#contents) · [专业出处](./sources.md#scope) · [随书宣讲](../talks/web.md#talk-web)
+
+> **本章要点**　先按用途找到相邻概念，再沿段内链接回到做决定的地方。查岗位时要区分职责、任职与权限，查结果时要区分受理、完成和取得。
+
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
+
+- [个人与委托](#terms-owner)　Human Owner、Personal Agent、Delegate
+- [组织与任职](#terms-team)　Role、Post、Member
+- [产品与投入](#terms-product)　Need、Business Case、Product Goal、PDLC
+- [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
+- [版本与回退](#terms-revision)　Revision、Rollback
+- [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT
+- [自主与监督](#terms-control)　Autonomy、Supervision、Fallback
 
 ## 个人、产品责任与委托 {#terms-owner}
 
@@ -36,9 +48,13 @@
 
 **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
 
+### 版本与回退 {#terms-revision}
+
 **Revision（修订）** 是相对原对象产生的新版本。**送审件** 在本书示例中指一次提交所确定的受审内容和评议关系。同一修订可多次送审，权限和意见各有归属。见[审核对象和使用依据](../development/fields.md#review-data)。
 
 **Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
+
+### 浏览器支持与交付判断 {#terms-checks}
 
 **WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。**IME（输入法）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
 

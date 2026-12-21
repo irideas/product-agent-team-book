@@ -2,6 +2,10 @@
 
 [全书总纲](../index.md#overview)　/　术语与出处　/　来源与取舍
 
+[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+
+> **本章要点**　标准说明适用要求，方法帮助组织判断，工具提供手段，样例展示一种安排。用到具体产品时，还要查哪些条件成立、谁有权采纳。
+
 [标准与规范](#source-standards)解释哪些条件可以据以判断。[方法与实践](#source-practices)说明怎样形成意见。[技能包与工具](#source-tools)给出可检验的做法。[示例与行业应用](#source-examples)保留来源自己的分工和背景。需要反查术语可从[术语表](./terms.md#terms)进入。
 
 例如，要查输入错误提示是否合格，先到[正文](../development/fields.md#access)分清用户遇到的障碍，再对照[无障碍条款](#source-standards)和[具体实现预期](#web-guidance)。要查一份就绪意见能不能用来放行，则从[使用和生产两种签认](../development/verify.md#basis-work-verify)读到[决定的实际作用](../development/launch.md#basis-work-launch)，需要时再找[原活动和原卡](#discipline-sources)。
