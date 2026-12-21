@@ -196,6 +196,6 @@ Role 描述专业作用。Post 是持续承担职责的岗位，空缺时责任�
 
 回到那条要求删除第三节的意见。现在我们可以问得更准确了。作者送出哪一稿，审核人当时能取得什么，他据什么发表意见，今天谁有权依赖它？当一个人不必反复追问这些事，团队又能发现他的初衷与实际所得之间的差异，才有依据讨论这项产品和这套协作是否真的有用。
 
-**书内延伸**　[产品责任](../organization/owner.md#owner) · [团队与工程方法](../organization/team.md#evidence) · [业务状态](../development/fields.md#state) · [可访问性](../development/fields.md#access) · [实际受益](../evolution/service.md#effects)
+**书内延伸**　[从发现到换任的职责与交接](../organization/responsibility.md#responsibility) · [产品责任](../organization/owner.md#owner) · [团队与工程方法](../organization/team.md#evidence) · [业务状态](../development/fields.md#state) · [可访问性](../development/fields.md#access) · [实际受益](../evolution/service.md#effects)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

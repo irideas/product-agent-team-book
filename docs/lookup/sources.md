@@ -14,11 +14,9 @@
 
 [AWS 样例中的 Regression Test Results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md) 明确要求在确切候选上运行完整回归集。上文用它说明指定方法会怎样约束核验。按影响范围选测是用来比较的另一种约定。
 
-在 [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 中，Product Owner 由一人承担，负责最大化产品价值。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与个人智能体协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
+[Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 把最大化产品价值的责任交给 Product Owner。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与个人智能体协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
 
-[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation) 描述谁代表谁承担活动中的责任。这里借用它来追溯实际代表关系。要判断某次行动是否获准，还得核对该事项有效的决定、适用条件和保留权限。
-
-[AWS 产品团队样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) 提供九阶段和角色分工的参照。上文用本书的判断问题重新组织，未将样例当成实际任命或强制规范。[W3C ORG（特别是 holds 与 heldBy）](https://www.w3.org/TR/vocab-org/#property-holds) 中的组织、成员关系和岗位有助于区分任职与角色。把具体工作的时限、兼岗条件和接手证据纳入判断，属于本书的扩展。[WCAG 2.2 完整流程要求](https://www.w3.org/TR/WCAG22/#cc3) 说明声明符合时必须考虑完成流程所需的全部页面，实际人群能否顺利完成仍要另查。
+[AWS 产品团队样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) 提供九阶段和角色分工的参照。上文用本书的判断问题重新组织，未将样例当成实际任命或强制规范。[W3C ORG（特别是 holds 与 heldBy）](https://www.w3.org/TR/vocab-org/#class-post) 中的组织、成员关系和岗位有助于区分任职与角色。把具体工作的时限、兼岗条件和接手证据纳入判断，属于本书的扩展。[WCAG 2.2 完整流程要求](https://www.w3.org/TR/WCAG22/#cc3) 说明声明符合时必须考虑完成流程所需的全部页面，实际人群能否顺利完成仍要另查。
 
 [GOV.UK 的用户需要研究说明](https://www.gov.uk/service-manual/user-research/start-by-learning-user-needs)将未经使用者研究支持的意见视为待验证的假设。[从发现到定义](../development/product.md#definition)据此把人的意图与现场需要分开。本书的 Delegate 分工和小组复核办法是设计建议。
 
@@ -51,6 +49,20 @@
 **简单办法的价值。** Anthropic [Building effective agents](https://www.anthropic.com/research/building-effective-agents) 中关于何时采用智能体的讨论，比较了明确任务下工作流的可预测性与灵活安排的成本。本书借用这种比较来考察[限定辅助是否已经足够](../organization/collaboration.md#arrangements)。技术实现分类不能直接决定由谁代表人。
 
 **协作效果的证据限度。** Michelle Vaccaro、Abdullah Almaatouq 和 Thomas W. Malone 的 [When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1)（2024，依据[作者摘要](https://pubmed.ncbi.nlm.nih.gov/39468277/)）综合比较人单独、AI 单独和组合的表现。在所纳入实验中，组合的平均表现低于两者中表现较好的一方，任务类型之间也有差异。这项结果提醒我们，增加智能体不会自然带来[协作收益](../organization/collaboration.md#benefit)。研究没有直接评估本书的长期组织模式，不能据此给三种职责安排排序。
+
+## 成员、岗位与可作的决定 {#responsibility-sources}
+
+[W3C ORG，2014 年推荐标准 §2.2](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)解释了为什么人离开后，岗位可以继续存在。按 [§5.3 的成员关系](https://www.w3.org/TR/vocab-org/#class-membership)，仅说明属于某组织可用 memberOf。若还要说明以何种角色、在什么期间参与，可以用 Membership 联系成员、组织和 [Role](https://www.w3.org/TR/vocab-org/#class-role)，其中 memberDuring 可选。成员在这里指参与者，原词表的 member 是从成员关系指向行动者的属性。读到 Agent 时也不能据此推定它指今天的软件智能体。
+
+[Post 及其关系](https://www.w3.org/TR/vocab-org/#class-post)允许多位行动者担任同一岗位。holds 和 heldBy 分别从行动者和岗位指向对方。岗位通过 postIn 联系所在组织，通过 role 说明任职者所起的作用。成员关系的期间与某项特许的期间各有依据。本书将这一表达用于[专业分工](../organization/team.md#posts)，在[具体岗位的活动](../organization/responsibility.md#post-work)中另查任职依据、工作环境、独立性、权限和胜任证据，解释[为什么换任后有些责任接续，有些行动还不能做](../organization/responsibility.md#continuing-responsibility)。
+
+[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation)描述在特定活动中代表另一方行事，并保留委托方在结果上的部分责任。它有助于追问谁代表谁做了什么。哪项选择由人保留、哪些由受托代表承担，须查实际安排。个人智能体在产品负责一侧担任 Delegate，团队内部由 Chief 与 Workers 组织专业工作的分工，属于本书的设计。
+
+**同名角色的适用范围。** [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner)要求一位 Product Owner 答责。AWS 样例的 [Product Owner](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)负责待办顺序和下一步建设选择，[Product Sponsor](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)掌握战略及资金方面的职责。把人的判断与智能体的工作结合起来，可以改善形成建议的过程，却不能自行合并这些权力。见[谁应当澄清，谁能决定](../organization/responsibility.md#discover-responsibility)。
+
+**成果主责与批准权。** AWS 将[已批准的要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/approved-requirements.md)列在业务分析人员名下。形成这份成果需要推动评议并取得相应认可。[业务分析角色卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)中的智能体协作示例也明确排除代为批准。原卡给轻量路径另列了由产品负责人接受待办的做法。书中保留“谁使要求可以交用”与“谁使要求生效”的区别，具体以采用条件为准。
+
+**专业贡献与智能体可独立承担的部分。** [QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md) 的智能体示例允许在范围内持续提供回归结果，对用户验收只汇集证据，签认由人承担。[生产就绪签认原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)的完整做法要求可靠性工程师、发布负责人及架构师签认，轻量路径另有简化。[Release Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md) 的智能体示例则不签这一项，也不能自行决定影响客户的回退。岗位需要的专业贡献和允许智能体代行的部分可以不同。参见[从意见到行动](../organization/responsibility.md#release-responsibility)。
 
 ## 研发主线与专业分工 {#sources-phases}
 

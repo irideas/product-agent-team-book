@@ -6,13 +6,13 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[个人智能体的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[代表所依据的信息](../organization/owner.md#stewardship)。
+**Human Owner** 指在产品负责一侧提供关键背景、保留相应决定并对其选择负责的人。**Personal Agent** 持续协助个人理解与推进工作。**Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。**Delegate** 是经授权代表人承担部分产品负责工作的岗位安排，个人智能体也可以只在查证、分析等限定职能内提供帮助。**Product Owner** 在本书中讨论产品责任由人和个人智能体怎样共同完成。见[个人智能体的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[代表所依据的信息](../organization/owner.md#stewardship)。
 
 **意图与授权**　意图说明想保护什么。授权说明谁可以在什么条件下代表人行动。助手能够从长期合作中推断偏好，这份推断仍然可能出错。人的一次纠正可以只适用于当前工作，详见[长期协作中的纠正与控制](../organization/collaboration.md#control)。
 
 ## 专业组织与任职 {#terms-team}
 
-**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)和[接续](../organization/team.md#handoff)。
+**Role** 描述专业职责，**Post** 是组织里承载职责的岗位。**Member** 是参与者，**Membership** 描述参与者与组织的成员关系。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。**Chief** 对专业整体负责，**Worker** 承担获分配的专业责任。见[组织与任职](../organization/team.md#posts)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 ## 产品、工程与交付 {#terms-product}
 

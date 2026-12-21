@@ -12,7 +12,9 @@
 
 ## 研发主线　从 Discover 到 Iterate {#routes}
 
-先看一款产品需要完成的工作。人可以直接承担产品责任，组织团队。本书探索的另一种安排，是由人和 Personal Agent（个人智能体）共同承担 Product Owner（产品负责人）的工作。个人智能体可以受任为 Delegate，代表人组织和推动产品工作。Product Agent Team（产品智能体团队）内部由 Chief 组织 Workers 作独立专业判断。受任范围与实际权力要逐事辨认。两种安排都离不开这里的九项研发目的。
+人可以直接组织团队，也可以和持续协助个人工作的 **Personal Agent（个人智能体）** 一起履行 **Product Owner（产品负责人）** 的职责。人作为 **Human Owner（人类负责人）** 提供关键背景并作出保留的选择。个人智能体可以只补充资料，也可以在约定范围内担任 **Delegate（受托代表）**，查明意图、比较产品选择、组织团队并跟进使用结果。
+
+**Product Agent Team（产品智能体团队）** 持续承担专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
 
 **产品开发生命周期（Product Development Life Cycle，PDLC）** 在本书中沿用 [AWS 样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
 
@@ -54,7 +56,7 @@
 
 **第一篇　产品开发九阶段**　从 [Discover](./development/discover.md#phase-discover) 开始顺读，或在[九阶段主线](./index.md#routes)中选择任一章。后面三篇分别沿组织、工程与持续履行的关系展开，解释同一项专业工作赖以成立的条件。
 
-**第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)按产品负责工作的实际需要说明直接组织、限定辅助与受托代表各自的条件。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。
+**第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)按产品负责工作的实际需要说明直接组织、限定辅助与受托代表各自的条件。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)沿一项判断追到有权决定的人、实际执行的岗位和换任后的未完责任。
 
 **第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[工程体系](./development/engineering.md#system)中选择可用的方法。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 

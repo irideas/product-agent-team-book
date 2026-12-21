@@ -76,6 +76,11 @@
         "text": "团队组织与独立判断",
         "link": "/organization/team",
         "id": "team"
+      },
+      {
+        "text": "跨阶段的职责与交接",
+        "link": "/organization/responsibility",
+        "id": "responsibility"
       }
     ]
   },
