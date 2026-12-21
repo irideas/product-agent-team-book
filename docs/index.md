@@ -28,13 +28,15 @@
 
 **手上只有一个愿望。** 先把[经历、可能的原因和目标](./organization/collaboration.md#intent)分开，辨认哪些事实需要调查，哪些处境[只有本人能补足](./organization/owner.md#inquiry)。到[产品发现](./development/product.md#discovery)看团队怎样反过来质疑最初的解释。
 
+**准备立项。** 从[几种投入选择](./organization/owner.md#recommendation)进入，分辨[产品、团队与临时项目](./development/product.md#initiation)，再查[实际承办范围](./organization/team.md#accepting-work)和[今天能开始的工作](./development/lifecycle.md#commitments)。[会议室预约](./talks/booking.md#room-start)对照有限研究和正式迁移的差别。
+
 **准备交付一项改变。** 从[仍要保护的旧行为](./development/product.md#change)出发，查[方法需要哪些条件](./development/engineering.md#practice)、[谁能在这些条件下独立判断](./organization/team.md#performance)。接着核对[当前候选和原始观察](./development/lifecycle.md#decision)，辨明哪些工作可以继续，哪些还不能据此放行。
 
 **现场问题看起来已经解决。** 先分清[服务恢复与旧事项结清](./evolution/service.md#outstanding)，查[换任后的有效处置人](./organization/team.md#succession)，再辨认[共用方法是否需要改变](./development/engineering.md#transfer)。一次成功补救，可能同时留下未完的产品责任、团队能力缺口和一条值得别的团队采用的经验。
 
 ## 目录与选读 {#contents}
 
-**第一篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)从人的实际困难比较直接组织、限定辅助与受托代表。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。
+**第一篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)按产品负责工作的实际需要说明直接组织、限定辅助与受托代表各自的条件。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。
 
 **第二篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[工程体系](./development/engineering.md#system)中选择可用的方法。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 

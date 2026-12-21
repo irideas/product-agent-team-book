@@ -16,6 +16,10 @@
 
 ## 产品、工程与交付 {#terms-product}
 
+**Need（需要）** 是要处理的问题或可以把握的机会。**Solution（解决办法）** 是在一定情境下满足需要的具体方式。**Initiative（改变举措）** 说明为推动改变而采取的行动。**Project（项目）** 临时组织一段有明确结果和结束条件的工作。**Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
+
+**Business Case（投入论证）** 解释为什么值得付出代价。**Product Charter（产品章程）** 与 **Project Charter（项目章程）** 在不同来源中关注举措的范围与决定权、项目成立与资源调动权。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
+
 **Product Goal** 指将要达到的产品状态或使用结果。**Product Capability** 是产品在一定条件下能提供的能力。**Requirement** 表达必须满足的条件。**Baseline** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
 **PDLC** 从产品开发生命周期观察相互依赖的工作。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。

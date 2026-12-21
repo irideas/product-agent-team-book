@@ -24,6 +24,22 @@
 
 [WCAG 2.2 的错误识别](https://www.w3.org/TR/WCAG22/#error-identification)和[状态消息](https://www.w3.org/TR/WCAG22/#status-messages)在[体验与质量](../development/fields.md#access)分别用于判断错误内容和技术可感知性。[WAI 表单提示教程](https://www.w3.org/WAI/tutorials/forms/notifications/)提供错误清单等实现思路，具体办法还要在目标环境验证。
 
+## 立项、责任和投入的不同依据 {#sources-initiation}
+
+**需要和举措。** IIBA [The Business Analysis Standard §2.2](https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-2-a-model-for-effective-analysis-baccm/) 的 BACCM 把需要与在具体情境中满足它的办法区分开来。[BABOK 术语表的 Initiative](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/) 可以指项目、项目群或一项行动。[立项判断](../development/product.md#initiative-project)据此保留日常改进的可能。是否临时组织独立工作，是本书结合责任、投入和结束条件所作的设计判断。
+
+**专业活动。** SFIA 9 的 [Product management](https://sfia-online.org/en/sfia-9/skills/product-management)、[Business situation analysis](https://sfia-online.org/en/sfia-9/skills/business-situation-analysis) 和 [Requirements definition and management](https://sfia-online.org/en/sfia-9/skills/requirements-definition-and-management) 分别涉及产品持续发展、调查业务处境形成改进建议、管理贯穿交付与运行的要求。它们帮助拆解[立项前的专业能力](../organization/owner.md#professional-activity)。技能等级不会授予预算决定权。[ISO 9241-210:2019](https://www.iso.org/standard/77520.html) 的公开摘要说明以人为中心的设计贯穿交互系统生命周期。这里据此保留使用者的实际工作情境，未据全文作符合性判断。
+
+**产品价值与项目授权。** [Scrum Guide 2020 的 Product Owner](https://scrumguides.org/scrum-guide.html#product-owner) 对产品价值与有效管理产品待办事项答责，包括制定和明确传达产品目标。相关工作可以委派，答责仍归一人。这里借鉴价值和目标责任，本书的人与智能体共同履责设计并非 Scrum 的岗位定义。[PMI Lexicon of Project Management Terms 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95#page=24) 第 21 页 Project Charter 条目（核到该条公开检索原文）用于区分谁签发、谁获权调动项目资源。不能由此反推任何名为章程的材料都有相同效力。
+
+**AWS AI-PDLC 固定样例。** 以下对应同一修订，合读才能解释[不同承诺为何分开](../development/lifecycle.md#commitments)。
+
+- Discover 的 [Vision statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/vision-statement.md) 形成方向，[Approved budget & investment commitment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/approved-budget-investment-commitment.md) 记录初始投入范围和重议条件。前者不能充作后者。
+- Define 的 [Approved business case](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/approved-business-case.md) 确定衡量投入的依据，[Signed product charter](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/signed-product-charter.md) 明确参与者、范围和决策权。该样例允许在特定加速条件下省略签署产品章程的产物。本地是否能省，仍由实际采用的规则决定。
+- Plan 分别给出[人员与资源承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md)、[已经配置的环境](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md)和[具备交付条件的工作项](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md)。本书进一步追问当前岗位能否实际取得所需条件。三个阶段的样例与 PMI 的项目授权定义服务于不同判断，不能相加成为固定的审批顺序。
+
+**两项现场对照。** 英国政府数字服务团队[出版指南改版记录](https://insidegovuk.blog.gov.uk/2026/06/08/launching-gov-uks-new-content-and-publishing-guidance/)说明为何要联合检索、重新组织信息，支持[从使用动作推导交付形态](../organization/owner.md#delivery-form)，不替代产品研发的阶段模型。Google [The Site Reliability Workbook 的事故复盘](https://sre.google/workbook/postmortem-culture/) 记述退役操作和后续事件，支持区分[恢复、修正机制与限制影响](../evolution/service.md#learning)。两项经验都不能预先证明另一产品已受益。
+
 ## 个人智能体的协作设计依据 {#sources-cooperation}
 
 **主动介入。** Eric Horvitz 的 [Principles of Mixed-Initiative User Interfaces](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf)（CHI 1999，原则 2–8）把目标不确定性、打扰成本、行动后果和停止服务的能力放在一起讨论。[介入时机](../organization/collaboration.md#initiative)据此区别先少做一步和及时询问。论文中的界面研究不能证明长期代表岗位已经有效。
@@ -34,7 +50,7 @@
 
 **简单办法的价值。** Anthropic [Building effective agents](https://www.anthropic.com/research/building-effective-agents) 中关于何时采用智能体的讨论，比较了明确任务下工作流的可预测性与灵活安排的成本。本书借用这种比较来考察[限定辅助是否已经足够](../organization/collaboration.md#arrangements)。技术实现分类不能直接决定由谁代表人。
 
-**效果比较。** Michelle Vaccaro、Abdullah Almaatouq 和 Thomas W. Malone 的 [When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1)（2024，依据[作者摘要](https://pubmed.ncbi.nlm.nih.gov/39468277/)）综合比较人单独、AI 单独和组合的表现。在所纳入实验中，组合的平均表现低于两者中表现较好的一方，任务类型之间也有差异。[协作带来的实际改变](../organization/collaboration.md#benefit)据此保留可行替代方案作比较。研究没有直接评估本书的长期组织模式。
+**协作效果的证据限度。** Michelle Vaccaro、Abdullah Almaatouq 和 Thomas W. Malone 的 [When combinations of humans and AI are useful](https://www.nature.com/articles/s41562-024-02024-1)（2024，依据[作者摘要](https://pubmed.ncbi.nlm.nih.gov/39468277/)）综合比较人单独、AI 单独和组合的表现。在所纳入实验中，组合的平均表现低于两者中表现较好的一方，任务类型之间也有差异。这项结果提醒我们，增加智能体不会自然带来[协作收益](../organization/collaboration.md#benefit)。研究没有直接评估本书的长期组织模式，不能据此给三种职责安排排序。
 
 ## 工程交接与效果归因 {#sources-practice}
 
