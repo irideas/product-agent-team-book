@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1320" viewBox="0 0 1120 1320" role="img" aria-labelledby="title desc">
 <title id="title">Personal Agent 可以补充资料，也可以受托组织团队</title>
 <desc id="desc">甲，人直接组织团队。乙，Personal Agent 只向人补充证据。丙，Personal Agent 担任 Delegate，双方明确保留决定，由 Delegate 与团队沟通。三种方式的团队都可提出专业异议。</desc>
-<defs><marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#2366BC"/></marker></defs>
+<defs><marker id="end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2366BC"/></marker><marker id="start" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="0"><path d="M10 0L0 5L10 10Z" fill="#2366BC"/></marker></defs>
 <rect width="1120" height="1320" fill="#F3F7FC"/>
-<text x="52" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="21" fill="#205DA9" text-anchor="start">PRODUCT OWNER    /    PRODUCT AGENT TEAM</text>
+<text x="52" y="58" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="21" fill="#205DA9" text-anchor="start">Product Owner    /    Product Agent Team</text>
 <text x="52" y="124" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="46" fill="#142F4E" text-anchor="start">谁在组织团队，谁在补充判断</text>
-<text x="52" y="173" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="26" fill="#142F4E" text-anchor="start">图中方框表示职责分工，不能用来数人数。箭头不授予决定权。</text>
+<text x="52" y="173" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="26" fill="#142F4E" text-anchor="start">方框表示分工。双向箭头上方是交办，下方是反馈。箭头不授予决定权。</text>
 <rect x="36" y="214" width="1048" height="316" fill="#FFFFFF" rx="20"/>
 <rect x="62" y="238" width="50" height="47" fill="#1C58A0" rx="10"/>
 <text x="87" y="271" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="26" fill="white" text-anchor="middle">甲</text>
@@ -13,7 +13,7 @@
 <rect x="154" y="310" width="253" height="95" fill="#FFF1C6" rx="14"/>
 <text x="280.5" y="349" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Human Owner</text>
 <text x="280.5" y="384" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">直接组织</text>
-<path d="M423 358 H690" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
+<path d="M423 358 H690" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#start)"/>
 <text x="556.5" y="341" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">调查与约束</text>
 <text x="556.5" y="391" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">专业反馈</text>
 <rect x="704" y="310" width="260" height="95" fill="#E0EDFF" rx="14"/>
@@ -36,7 +36,7 @@
 <rect x="435" y="648" width="206" height="95" fill="#FFF1C6" rx="14"/>
 <text x="538" y="687" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Human Owner</text>
 <text x="538" y="722" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">直接组织</text>
-<path d="M657 696 H788" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
+<path d="M657 696 H788" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#start)"/>
 <text x="722.5" y="679" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">问题</text>
 <text x="722.5" y="729" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">反馈</text>
 <rect x="803" y="648" width="251" height="95" fill="#E0EDFF" rx="14"/>
@@ -53,13 +53,13 @@
 <rect x="62" y="986" width="222" height="95" fill="#FFF1C6" rx="14"/>
 <text x="173" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Human Owner</text>
 <text x="173" y="1060" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">保留取舍</text>
-<path d="M299 1034 H418" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
+<path d="M299 1034 H418" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#start)"/>
 <text x="358.5" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">意图</text>
 <text x="358.5" y="1067" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">待决事项</text>
 <rect x="435" y="986" width="206" height="95" fill="#E6F5EE" rx="14"/>
 <text x="538" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="700" font-size="25" fill="#123E6F" text-anchor="middle">Delegate</text>
 <text x="538" y="1060" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#284965" text-anchor="middle">受托组织</text>
-<path d="M657 1034 H788" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#end)"/>
+<path d="M657 1034 H788" stroke="#2366BC" stroke-width="3" marker-end="url(#end)" marker-start="url(#start)"/>
 <text x="722.5" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">委托</text>
 <text x="722.5" y="1067" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="500" font-size="21" fill="#174C94" text-anchor="middle">反证</text>
 <rect x="803" y="986" width="251" height="95" fill="#E0EDFF" rx="14"/>

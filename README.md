@@ -6,11 +6,11 @@
 
 [自主范围与能力保持](docs/evolution/autonomy.md)把一项专业活动中的工作分配、监测、接管与权限区分开。对照[回归判断、发布建议与运行接管](docs/evolution/professional-autonomy.md)，可沿九阶段反查何时应交还工作。
 
-各阶段的原件表按专业活动、样例主责、成果与原表行号查找。可从[四种成果关系](docs/development/lifecycle.md#result-relations)、[Web 使用条件](docs/development/fields.md#web-work)进入，再查[依据的类型与取舍](docs/lookup/sources.md#scope)。
+各阶段的原件表按专业活动、原表列出的 Role、成果与原表行号查找。可从[四种成果关系](docs/development/lifecycle.md#result-relations)、[Web 使用条件](docs/development/fields.md#web-work)进入，再查[依据的类型与取舍](docs/lookup/sources.md#scope)。
 
 各章 Markdown 是内容源，篇章顺序见 docs/.vitepress/chapters.json。VitePress 1.6.4 使用 Node 24.24.0 和 npm 11.21.3。执行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`，从输出的本地 HTTP 入口进入。
 
-审阅制品的 site/ 是多页书站，从站点根目录提供 HTTP 服务。另附 chapters.html 供离线按目录分章阅读，book.html 用于全文检索和连续通读。两者随书站一起从相同 Markdown 构建。使用 `sha256sum -c SHA256SUMS` 核对清单。审阅分支不部署网站。
+审阅制品的 site/ 是多页书站，从站点根目录提供 HTTP 服务。另附 chapters.html 供离线按目录分章阅读，book.html 用于全文检索和连续通读。两者随书站一起从相同 Markdown 构建。使用 `sha256sum -c SHA256SUMS` 核对清单。在 main 上手动指定提交构建，核对制品及清单后，另行手动部署同一制品。
 
 
 ### 宣讲源与阅读

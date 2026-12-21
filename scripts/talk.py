@@ -264,7 +264,9 @@ def plot():
         for j,(a,b) in enumerate(items):
             n=int(b.split()[0])
             box(x,261,n*w,74,[ink,blue,C('#347CD8'),ink][j])
-            center(x+n*w/2,306,a,21,white,n*w-8)
+            deadline = 98 + 8*w
+            label_start = deadline if x < deadline < x+n*w else x
+            center((label_start+x+n*w)/2,306,a,21,white,x+n*w-label_start-8)
             center(x+n*w/2,376,b,21,slate)
             x+=n*w
         box(x,261,152,74,ice)

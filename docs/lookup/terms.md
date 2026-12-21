@@ -13,7 +13,7 @@
 - [产品与投入](#terms-product)　Need、Business Case、Product Goal、PDLC
 - [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
 - [版本与回退](#terms-revision)　Revision、Rollback
-- [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT
+- [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT、PRR
 - [自主与监督](#terms-control)　Autonomy、Supervision、Fallback
 
 ## 个人、产品责任与委托 {#terms-owner}
@@ -36,7 +36,7 @@
 
 **Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
-**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Requirement（要求）** 表达必须满足的条件。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。**Requirement（要求）** 表达必须满足的条件。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
 **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact（工作产物）** 指可以检查的交件，**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
