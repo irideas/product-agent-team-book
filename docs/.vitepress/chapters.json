@@ -98,6 +98,21 @@
         "id": "system"
       },
       {
+        "text": "需求与规格",
+        "link": "/development/requirements",
+        "id": "requirements"
+      },
+      {
+        "text": "架构与设计",
+        "link": "/development/architecture",
+        "id": "architecture"
+      },
+      {
+        "text": "交付与运行",
+        "link": "/development/delivery",
+        "id": "delivery"
+      },
+      {
         "text": "生命周期与联合成果",
         "link": "/development/lifecycle",
         "id": "outcomes"

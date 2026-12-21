@@ -74,7 +74,7 @@
 
 三个问题同时存在。只有一项通用方法，解释不了这次到底给错了什么。只修这次链接，下一项产品仍可能照旧犯错。
 
-**对照正文**　若下一章说不清附件是否必须固定，就要退回[产品承诺](../development/define.md#phase-define)。这时可对照[有效约定](../development/product.md#agreement)，分清建议和决定。
+**对照正文**　若下一章说不清附件是否必须固定，就要退回[产品承诺](../development/define.md#phase-define)。这时可对照[有效约定](../development/product.md#agreement)，分清建议和决定。若两次送审内容相同却一项已失效，再看[怎样让相反结果显露出来](../development/requirements.md#requirements-handoff)。
 
 ## Design　几项保证怎样共同成立 {#web-evidence}
 
@@ -98,7 +98,7 @@
 
 WebDX Baseline 可以帮助判断浏览器特性的支持情况。Google Modern Web Guidance 可提供实现思路。要证明这项产品可用，仍须让目标用户在约定环境完成选择、辨认、纠错、提交和回查。专业设计最后交给 Plan 的，是一套能共同成立的对象关系、交互、接口、限制和剩余依赖。
 
-**对照正文**　沿[设计的失败路径](../development/design.md#phase-design)找出每项保证的提供者。再看[专业冲突](../development/fields.md#review-conflict)中哪些取舍会改变使用范围。
+**对照正文**　沿[设计的失败路径](../development/design.md#phase-design)找出每项保证的提供者。再看[专业冲突](../development/fields.md#review-conflict)中哪些取舍会改变使用范围。拿着选定的设计，沿[第二次交接](../development/architecture.md#design-handoff)判断哪些可以开始做、哪些还得向外方取证。
 
 ## Plan　实际开工所需的条件
 
@@ -158,7 +158,7 @@ Role 描述专业作用。Post 是持续承担职责的岗位，空缺时责任�
 
 发布人员核对真实路由和开关，支持人员向受影响者说明实际限制，团队记录初期失败的分布。若临时限制旧入口，必须说明已经发出的邀请由谁接续。无人在处理旧事项，就不能用新入口稳定来证明过渡已经完成。
 
-**对照正文**　把[开放后的实际路径](../development/launch.md#phase-launch)与候选对照。用户尚未取得内容时，运行人员需要知道他们从哪一处被挡住。
+**对照正文**　把[开放后的实际路径](../development/launch.md#phase-launch)与候选对照。用户尚未取得内容时，运行人员需要知道他们从哪一处被挡住。若决定退回旧版，已经交出的意见怎么办？对照[回退与业务后果](../development/delivery.md#migration)。
 
 ## Operate　维持服务，辨认真实所得
 

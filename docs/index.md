@@ -38,6 +38,8 @@
 
 **沿专业关系读。** 一项[产品约定](./development/product.md#agreement)可以同时约束多个阶段。可以从[专业判断](./development/fields.md#disciplines)追到[岗位和权限](./organization/team.md#professional-posts)，再从现场反查[工程方法和岗位能力](./evolution/service.md#learning)。立项是一组与投入和授权有关的治理决定，可沿[产品、团队和临时项目](./development/product.md#initiation)追查效力。
 
+**沿工程交接读。** 从[一项业务规则](./development/requirements.md#requirements-handoff)看架构和质量人员为何要改变工作，再看[同一项设计怎样交给建设与运行](./development/architecture.md#design-handoff)。如果用户仍然受阻，可从[运行后果](./development/delivery.md#engineering-feedback)反查应改要求、专业能力还是共用办法。
+
 **随书宣讲。** 通过[九阶段串读稿](./talks/web.md#talk-web)追问同一份依据在前后两项工作中能支持什么决定，发现解释不通的地方可以直接回到对应章节。
 
 ## 全书关系图 {#map}
@@ -58,7 +60,7 @@
 
 **第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)按产品负责工作的实际需要说明直接组织、限定辅助与受托代表各自的条件。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)沿一项判断追到有权决定的人、实际执行的岗位和换任后的未完责任。
 
-**第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[工程体系](./development/engineering.md#system)中选择可用的方法。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
+**第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[通用工程体系](./development/engineering.md#system)中区分共同能力、当地采用和实际履行。沿[需求与规格](./development/requirements.md#requirements)查应保护的对象，从[架构与设计](./development/architecture.md#architecture)辨认谁能提供保证，再到[交付与运行](./development/delivery.md#delivery)判断用户手里的组合和遗留责任。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 
 **第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。
 

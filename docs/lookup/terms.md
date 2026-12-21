@@ -26,6 +26,10 @@
 
 ## 工程实践与运行证据 {#terms-practice}
 
+**Specification（规格）** 围绕一个确定对象组织要求与适用条件。**Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
+
+**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。**配置项**是需要辨认和控制变化的对象。**SLI（服务水平指标）**描述实际服务表现，**SLO（服务水平目标）**说明希望达到的水平。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+
 **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
 
 **Revision（修订）** 是相对原对象产生的新版本。**送审件** 在本书示例中指一次提交所确定的受审内容和评议关系。同一修订可多次送审，权限和意见各有归属。见[审核对象和使用依据](../development/fields.md#review-data)。

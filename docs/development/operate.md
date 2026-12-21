@@ -22,6 +22,8 @@ Operate 要在环境、人员、负载和业务不断变化的情况下，持续
 
 交班时先看[原暂停决定、现任职责和恢复许可](../organization/responsibility.md#continuing-responsibility)。新任能够辨认故障，还可能需要另一个有权的人执行恢复。
 
+[原来事项办完、积压清空和逐件守时](./delivery.md#recovery-capacity)需要不同的容量依据。恢复入口的时刻只能回答其中一个前提。
+
 ## 应用边界　恢复入口与纠正旧决定 {#example-operate}
 
 送审系统的成功率统计只看网络响应。有人投诉意见对不上正文。获准查证的人要分别取得送审身份、实际提供内容和已有意见，核实[下游谁已经依赖这条意见](./fields.md#review-operation)。若只剩标识，不能据此还原当时的文字，更不能断定审核人看错。
