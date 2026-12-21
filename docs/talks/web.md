@@ -1,10 +1,13 @@
 # 随书宣讲 · 从愿望到可用的 Web 产品 {#talk-web}
 
-[返回全书目录](../index.md#contents)　·　[打开完整宣讲 PDF](/team-development.pdf)
+[返回全书目录](../index.md#contents)
+
+- [网页逐页讲稿（含图示说明和正文链接）](#slide-01)　从第一页读起，或用下方目录选读。
+- [PDF 投影版](/team-development.pdf)　适合投屏展示，可用书签切换章节。
 
 [引言](../introduction.md#intro-foundation)里，团队很快作了答复，接手的人却未必能往下做。沿着九个阶段，看看每一步留下什么依据，谁会用它作决定。最后回到[结语](../conclusion.md#conclusion)，再判断当初可以从哪里改变做法。
 
-开场和回看提到的几次协作困难来自本书的实践反思。证件办理、旅客改期、文稿审核、计费和福利查询等用于说明不同的判断，情境与数字均为教学假设。每页列出图示、讲解和正文依据。PDF 可用书签分节浏览，支持页码定位的阅读器也可从下方链接直达对应页。
+开场和回看提到的几次协作困难来自本书的实践反思。证件办理、旅客改期、文稿审核、计费和福利查询等用于说明不同的判断，情境与数字均为教学假设。若阅读器支持页码定位，可从每页讲稿直接打开对应的投影片。
 
 [开场](#web-intent) · [Discover](#talk-discover) · [Define](#talk-define) · [Design](#web-evidence) · [Plan](#talk-plan) · [Build](#talk-build) · [Verify](#web-proof) · [Launch](#talk-launch) · [Operate](#talk-operate) · [自主性](#web-autonomy) · [Iterate](#talk-iterate) · [回看](#talk-return)
 

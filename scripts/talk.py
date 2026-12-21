@@ -35,7 +35,7 @@ for group in re.split(r'^## ', md, flags=re.M)[1:]:
         pages.append((head.split(' {#')[0], title, layout.split()[2], sub, pairs,
                       take.strip('*'), links.split('[正文 · ')[1].split(']')[0]))
 W,H = 1120,630
-pdf = Canvas('docs/public/team-development.pdf', pagesize=(W,H), invariant=1, pageCompression=1)
+pdf = Canvas('docs/public/team-development.pdf', pagesize=(W,H), invariant=1, pageCompression=1, lang="zh-CN")
 pdf.setAuthor(''); pdf.setCreator('Book • Editorial'); pdf.setTitle(pages[0][1])
 pdf.setSubject(book)
 pdf.setKeywords('source-'+hashlib.sha256(md.encode()).hexdigest()+'-pages-'+str(len(pages)))

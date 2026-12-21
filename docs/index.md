@@ -2,7 +2,7 @@
 
 ## 总纲　产品责任与专业研发 {#overview}
 
-[从引言开始](./introduction.md#introduction)　·　[全书目录](#contents)　·　[九阶段](#routes)　·　[全书关系图](#map)　·　[按问题选读](#by-question)　·　[术语](./lookup/terms.md#terms)　·　[来源与取舍](./lookup/sources.md#scope)　·　[随书宣讲](./talks/web.md#talk-web)
+[从引言开始](./introduction.md#introduction)　·　[全书目录](#contents)　·　[九阶段](#routes)　·　[全书关系图](#map)　·　[按问题选读](#by-question)　·　[术语](./lookup/terms.md#terms)　·　[来源与取舍](./lookup/sources.md#scope)　·　[网页逐页讲稿](./talks/web.md#talk-web)　·　[PDF 投影版](/team-development.pdf)
 
 一个人有了新想法，可以请 [Agent（智能体）](./lookup/terms.md#terms-team)一起查明问题。等到工作分给了团队，他还得每天追问进度、解释同一个要求吗？从[几次真实的交接困难](./introduction.md#intro-foundation)往回看，先弄清团队要为谁交出什么结果，再沿产品开发的九个阶段看每项判断怎样交给下一位使用。
 
@@ -122,4 +122,8 @@
 
 - [结语　把工作托付出去以后](./conclusion.md#conclusion)　回到引言，找出每一次困难可以从哪里改变。
 - [按领域查术语](./lookup/terms.md#terms)　·　[来源与取舍](./lookup/sources.md#scope)
-- [随书宣讲　从愿望到可用的 Web 产品](./talks/web.md#talk-web)　·　[打开完整宣讲 PDF](/team-development.pdf)
+
+### 随书宣讲　从愿望到可用的 Web 产品 {#lecture}
+
+- [网页逐页讲稿（含图示说明和正文链接）](./talks/web.md#talk-web)　逐页阅读讲解，随时回到相关章节。
+- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。
