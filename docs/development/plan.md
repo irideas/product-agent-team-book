@@ -8,29 +8,25 @@
 
 Design 说明了方案为什么可行。Plan 要让承担者知道现在能做什么、什么条件还没到位。团队把所需技能、投入、外部依赖、环境和验证安排落实到具体工作，说明先后关系、时间限制，以及出现偏差时谁有能力和权限处理。
 
-[宣讲 25 · 计划要先交出一个有用的改变](../talks/web.md#slide-25)
+[宣讲 25 · Plan 先确定哪项改变能独立交付](../talks/web.md#slide-25)
 
 ## 最小可交付范围与资源承诺
 
-Product Owner 按价值和依赖排出先后顺序。项目负责人组织迭代，落实人员、里程碑、经费、外部日程和沟通安排。架构人员辨认必须先完成的技术准备，指出需要哪些专业能力。把任务分给几个人并不能证明他们有条件同时工作。若两组都依赖同一个稀缺环境，排在同一天只会把等待藏起来。
+Product Owner（产品负责人）根据预期价值和工作依赖安排先后次序。项目负责人组织迭代，落实人员、里程碑、经费、外部日程和沟通安排。架构人员辨认必须先完成的技术准备，指出需要哪些专业能力。把任务分给几个人并不能证明他们有条件同时工作。若两组都依赖同一个稀缺环境，排在同一天只会把等待藏起来。
 
-先选一项可以独立使用的改变，沿使用路径分解到实现、验证、投放和支持。若某项工作依赖未到的材料，要知道它能否先在隔离条件下推进，哪些判断必须等原件。AWS 的产品赞助人确认资源、优先级、工期与投入基线。实际组织也可在持续授权内安排一项改变。工作依赖改变时，要看它影响本次任务还是整个履约日期。
+先选一项可以独立使用的改变，沿使用路径分解到实现、验证、投放和支持。若某项工作依赖未到的材料，要知道它能否先在隔离条件下推进，哪些判断必须等原件。在 Amazon Web Services（AWS）的样例中，Product Sponsor（产品赞助人）确认资源安排、优先级、工期与投入基线。经费获准后，仍要查清各项资源何时可用。实际组织也可在持续授权内安排一项改变。工作依赖改变时，要看它影响本次任务还是整个履约日期。
+
+### 哪些工作需要专业人员提前参与 {#plan-skills}
+
+AWS 原表把两项容易混淆的工作分开。Architect（架构师）识别所需技能，Project Manager (Delivery)（项目经理）帮助成员开始工作。两项分别见章末第 319、333 行。前者要说清需要多深的经验、在哪项工作开始前需要。后者可以用环境已通、第一次提交已通过自动检查来判断能否着手工作。
+
+假如团队要迁移旧数据，第一份提交成功，仍不能说明成员会认出“格式转对了，原有权益却变了”。安排任务时应让具备业务和数据经验的人在设计转换规则时就参与，留下能暴露这类错配的旧记录与预期结果。只有到上线前才找他们，可能连对照所需的旧事实都已丢失。关于如何认定这种[专业胜任](../organization/team.md#performance)，要看实际判断及其后果。
 
 ## 实施条件与发现失败的能力
 
-可靠性工程人员落实环境和持续集成、交付通路。架构人员设计观测与功能开关，质量人员安排测试数据、预期依据、独立性和代表性环境，发布人员准备分批开放与回退。安全与合规工作要说明交付通路怎样受保护，必要的证据由谁形成，发生异常时谁能及时接手。它们彼此制约。能关闭新入口，却无法限制已在途的动作，就不能把这个开关当成完整的保护。
+可靠性工程人员准备运行环境，打通持续集成与交付流程。架构人员设计观测与功能开关，质量人员安排测试数据、预期依据、独立性和代表性环境，发布人员准备分批开放与回退。安全与合规工作要说明交付通路怎样受保护，必要的证据由谁形成，发生异常时谁能及时接手。它们彼此制约。能关闭新入口，却无法限制已在途的动作，就不能把这个开关当成完整的保护。
 
-**Service Level Indicator（服务水平指标，SLI）** 是实际观测量。**Service Level Objective（服务水平目标，SLO）** 是在一定观察范围内希望达到的水平。计划阶段就该说清分母、时间窗和失败口径。例如，授权请求成功率要看有效请求实际办成了多少，不能把正确拒绝无权请求视为必须消除的失败。高成功率也不能抵消一次错误提供。业务分析人员另要说明何时、怎样观察预期收益，参见[服务目标与发布条件](../lookup/sources.md#discipline-sources)。
-
-## 从计划到可开始的工作
-
-Build 接收的是优先次序明确、承担者可取得输入、完成条件可判的工作项，以及能够实际运行的环境和交付途径。遇到未知假设、依赖迟到、风险超出原范围时，团队要知道哪部分继续、哪部分暂缓、何时带给有权者。可按[通用实践](./engineering.md#practice)辨明哪些证据能替换，哪些依赖不能绕过。
-
-Chief（团队负责人）安排[胜任且能履职的人](../organization/team.md#performance)。Delegate（受托代表）核对承诺与可用资源之间的差额，协助处理保留给人的投入取舍。不能为了维持日期，让 Delegate 代替工程人员宣布工作就绪。
-
-安排工作前要分开[临时活动和持续岗位](../organization/responsibility.md#post-work)。若本轮要求独立意见，负责人还要查明谁参与过实现，不能凭另一个岗位名称认定独立。
-
-决定本轮要投入哪些工程工作，可以从[采用与裁剪](./engineering.md#tailoring)入手。先说明去掉一种做法后哪项风险会失去保护。
+**Service Level Indicator（服务水平指标，SLI）** 是实际观测量。**Service Level Objective（服务水平目标，SLO）** 是在一定观察范围内希望达到的水平。在 Plan 就应说清分母、时间窗和失败口径。例如，授权请求成功率要看有效请求实际办成了多少，不能把正确拒绝无权请求视为必须消除的失败。高成功率也不能抵消一次错误提供。业务分析人员另要说明何时、怎样观察预期收益，参见[服务目标与发布条件](../lookup/sources.md#discipline-sources)。
 
 ## 及早安排能改变决定的观察 {#basis-work-plan}
 
@@ -38,17 +34,21 @@ Chief（团队负责人）安排[胜任且能履职的人](../organization/team.
 
 AWS 样例另列合规证据计划，按控制项目说明来源、产生者和频率。若业务统计用匿名汇总就足够，不能借未来可能有争议之名保存全部正文。反过来，只有总数也无法证明一笔争议操作。[Build](./build.md#basis-work-build) 要能说明两种用途各自实现到了哪里。
 
-### 专业能力到场的时间 {#plan-skills}
+## 从计划到可开始的工作
 
-看本章末尾的两行。原表第 319 行由架构师识别需要的技能，第 333 行由项目经理帮助成员到位。前者要说清需要多深的经验、在哪项工作开始前需要。后者可以用环境已通、第一次提交已通过自动检查来判断能否着手工作。
+Chief（团队负责人）安排[胜任且能履职的人](../organization/team.md#performance)。Delegate（受托代表）核对承诺与可用资源之间的差额，协助处理保留给人的投入取舍。不能为了维持日期，让 Delegate 代替工程人员宣布工作就绪。
 
-假如团队要迁移旧数据，第一份提交成功，仍不能说明成员会认出“格式转对了，原有权益却变了”。安排任务时应让具备业务和数据经验的人在设计转换规则时就参与，留下能暴露这类错配的旧记录与预期结果。只有到上线前才找他们，可能连对照所需的旧事实都已丢失。关于如何认定这种[专业胜任](../organization/team.md#performance)，要看实际判断及其后果。
+安排工作前要分开[临时活动和持续岗位](../organization/responsibility.md#post-work)。若本轮要求独立意见，负责人还要查明谁参与过实现，不能凭另一个岗位名称认定独立。
+
+决定本轮要投入哪些工程工作，可以从[采用与裁剪](./engineering.md#tailoring)入手。先说明去掉一种做法后哪项风险会失去保护。
+
+交给 [Build](./build.md#phase-build) 的工作，要有明确的优先次序和完成条件，承担者也要拿得到资料、用得上环境、能把结果交给下游。若关键假设尚未证实、依赖迟到或风险扩大，团队须区分哪些工作可继续，哪些应暂缓，谁有权改变原定范围。可按[通用实践](./engineering.md#practice)辨明哪些证据能替换，哪些依赖不能绕过。
 
 ## 应用边界　同一预算下的两种开工条件 {#example-plan}
 
 送审服务已有预算，外方下月才提供附件环境。团队能先用甲乙两稿验证多窗口和版本区分，不能据此证明外方会按约保留附件。若只是环境迟到，调整顺序或补齐访问条件即可。若供方根本无法返回旧稿，应重开 Design，必要时回到 Define。经费已承诺、[团队已受托](../organization/team.md#accepting-work)、某项工作今天能开始，各有自己的依据。
 
-将“有人值班”换算为实际工作条件。留给人的时间要扣除发现、传递和指令真正生效的耗时。若替补即刻到岗也赶不上，[可干预时间](../evolution/professional-autonomy.md#takeover-window)已经否定原分工，应限制受影响的运行范围或重做保护。
+值班安排也要能落到具体时限。留给人的时间要扣除发现、传递和指令真正生效的耗时。若替补即刻到岗也赶不上，[可干预时间](../evolution/professional-autonomy.md#takeover-window)已经否定原分工，应限制受影响的运行范围或重做保护。
 
 ## Plan 的来源与应用范围 {#basis-plan}
 
@@ -57,48 +57,48 @@ AWS 样例另列合规证据计划，按控制项目说明来源、产生者和�
 <details>
 <summary>展开 AWS 样例的活动与成果索引（28 项工作产物，6 项结果）</summary>
 
-表内是活动和成果的中文简述及样例主责。英文 Role 名链接到书内的中文释义和跨阶段分工。成果名链接到外部原卡，行号链接到原流程表。具体完成条件、参与人和裁剪说明请查原卡。主责不授予决定权。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
+按活动查成果时，先看原表列出了哪些 Role（角色）。点角色名可在书内查职责与交接，点成果名可读原卡，点行号可查原表。排列顺序不表示谁有批准权。具体分工、完成条件和可省略的部分见原卡。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
 
 **Artifact · 可查的工作产物**
 
-| 专业活动 | 样例主责 | 成果卡 | 原表行号 |
+| 专业活动 | 原表所列 Role | 成果卡 | 原表行号 |
 |---|---|---|---|
-| 识别缺少的技能 | [Architect](../organization/team.md#role-architect) | [能力需要](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/skills-requirement-input.md) | [319](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L319) |
+| 识别缺少的技能 | [Architect](../organization/team.md#role-architect) | [所需技能](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/skills-requirement-input.md) | [319](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L319) |
 | 排列技术里程碑 | [Architect](../organization/team.md#role-architect) | [技术里程碑](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/technical-milestone-plan.md) | [322](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L322) |
 | 维护候选工作顺序 | [Product Owner](../organization/team.md#role-product-owner) | [工作优先级](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/prioritized-backlog.md) | [325](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L325) |
-| 拆分可实施事项 | [Product Owner](../organization/team.md#role-product-owner) | [可以着手的任务](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md) | [326](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L326) |
-| 安排技术前提 | [Architect](../organization/team.md#role-architect) | [前置技术工作](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/enabler-backlog.md) | [327](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L327) |
+| 拆分可实施事项 | [Product Owner](../organization/team.md#role-product-owner)、[Business Analyst](../organization/team.md#role-business-analyst) | [可以着手的任务](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md) | [326](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L326) |
+| 安排技术前提 | [Architect](../organization/team.md#role-architect)、[Developer](../organization/team.md#role-developer) | [前置技术工作](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/enabler-backlog.md) | [327](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L327) |
 | 设计观测信号 | [Architect](../organization/team.md#role-architect) | [运行观测设计](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/telemetry-plan.md) | [328](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L328) |
-| 规划开关用途 | [Architect](../organization/team.md#role-architect) | [功能开关](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-flag-plan.md) | [329](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L329) |
+| 规划开关用途 | [Architect](../organization/team.md#role-architect)、[Developer](../organization/team.md#role-developer) | [功能开关](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-flag-plan.md) | [329](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L329) |
 | 准备运行环境 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer) | [环境可用](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md) | [330](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L330) |
-| 建立持续集成与交付通路 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer) | [集成与交付通路](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/working-ci-cd-pipeline.md) | [331](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L331) |
-| 约定服务水平 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer) | [服务目标](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/service-level-objectives.md) | [332](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L332) |
+| 建立持续集成与交付通路 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer)、[Developer](../organization/team.md#role-developer) | [集成与交付通路](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/working-ci-cd-pipeline.md) | [331](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L331) |
+| 约定服务水平 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer)、[Product Owner](../organization/team.md#role-product-owner) | [服务目标](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/service-level-objectives.md) | [332](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L332) |
 | 帮助成员接手 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [团队到位](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/onboarded-team.md) | [333](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L333) |
 | 安排迭代里程碑 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [迭代安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/iteration-plan.md) | [334](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L334) |
 | 分配具体工作 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [任务分配与状态](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/assigned-workitems-daily-status.md) | [335](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L335) |
 | 追踪功能组合 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [功能进展](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-epic-status-report.md) | [336](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L336) |
 | 协调资源日程 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [人力安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/resource-schedule.md) | [337](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L337) |
-| 识别并上报风险 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [风险记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/risk-register.md) | [338](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L338) |
+| 识别风险并按需上报 | [Project Manager (Delivery)](../organization/team.md#role-project-manager)、[Product Sponsor](../organization/team.md#role-product-sponsor) | [风险记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/risk-register.md) | [338](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L338) |
 | 选择测试策略 | [QA / Tester](../organization/team.md#role-qa-tester) | [测试计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/test-plan.md) | [339](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L339) |
-| 补足防护核验 | [Security & Compliance](../organization/team.md#role-security-compliance) | [防御性验证](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/security-test-plan.md) | [340](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L340) |
+| 补足防护核验 | [Security & Compliance](../organization/team.md#role-security-compliance)、[QA / Tester](../organization/team.md#role-qa-tester) | [防御性验证](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/security-test-plan.md) | [340](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L340) |
 | 将控制纳入交付流程 | [Security & Compliance](../organization/team.md#role-security-compliance) | [交付通路保护](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/pipeline-security-controls.md) | [341](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L341) |
 | 策划合规证据 | [Security & Compliance](../organization/team.md#role-security-compliance) | [证据取得计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/evidence-collection-plan.md) | [342](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L342) |
 | 安排事件响应 | [Security & Compliance](../organization/team.md#role-security-compliance) | [事件响应](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/ir-plan-runbook.md) | [343](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L343) |
-| 计划部署与回退 | [Release Manager](../organization/team.md#role-release-manager) | [部署与恢复](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/deployment-runbook.md) | [344](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L344) |
+| 计划部署与回退 | [Release Manager](../organization/team.md#role-release-manager)、[Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer) | [部署与恢复](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/deployment-runbook.md) | [344](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L344) |
 | 安排收益跟踪 | [Business Analyst](../organization/team.md#role-business-analyst) | [收益实现计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/benefits-plan.md) | [345](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L345) |
 | 规划信息传达 | [Business Analyst](../organization/team.md#role-business-analyst) | [相关方沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/stakeholder-comms-plan.md) | [347](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L347) |
 | 落实约定沟通 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [实际沟通](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/executed-comms-per-cadence.md) | [348](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L348) |
-| 管理依赖与未决项 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [风险假设问题依赖](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/raid-log.md) | [349](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L349) |
+| 管理依赖与未决项 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [风险、假设、问题和依赖记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/raid-log.md) | [349](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L349) |
 | 明确治理节奏 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [治理节奏](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/governance-calendar.md) | [350](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L350) |
 | 约定如何评议改动 | [Site Reliability Engineer](../organization/team.md#role-site-reliability-engineer) | [变更记录评阅](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/changelog-review-process.md) | [351](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L351) |
 
 **Outcome · 决定与状态等结果**
 
-| 专业活动 | 样例主责 | 成果卡 | 原表行号 |
+| 专业活动 | 原表所列 Role | 成果卡 | 原表行号 |
 |---|---|---|---|
-| 批准人员与资源安排 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [资源已落实](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md) | [318](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318) |
-| 解决组合优先级冲突 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [组合优先级](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/portfolio-priority-decision.md) | [320](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L320) |
-| 确定交付基线 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [工期与预算基线](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/baselined-schedule-budget-commitment.md) | [321](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L321) |
+| 批准人员与资源安排 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [资源投入承诺获批](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md) | [318](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318) |
+| 解决组合优先级冲突 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Architect](../organization/team.md#role-architect) | [组合优先级](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/portfolio-priority-decision.md) | [320](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L320) |
+| 确定交付基线 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Project Manager (Delivery)](../organization/team.md#role-project-manager) | [工期与预算基线](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/baselined-schedule-budget-commitment.md) | [321](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L321) |
 | 约定风险升级条件 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [升级处理约定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/escalation-policy.md) | [323](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L323) |
 | 组织启动沟通 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [启动通知](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/internal-kickoff-announcement.md) | [324](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L324) |
 | 确认收益计划 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [收益计划获准](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-benefits-plan.md) | [346](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L346) |

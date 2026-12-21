@@ -18,7 +18,7 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-**Product Owner（产品负责人）** 决定产品应该为谁实现怎样的价值，并对实际结果持续负责。本书研究 **Human Owner（人类负责人）** 与 **Personal Agent（个人智能体）** 共同履行这项责任的方式。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。它可以只提供分析，也可以担任 **Delegate（受托代表）**，在授权范围内组织团队并跟进结果。
+本书用 **Product Owner（产品负责人）** 说明持续判断产品价值、推动实现并对结果负责的职责。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。它可以只提供分析，也可以担任 **Delegate（受托代表）**，在授权范围内组织团队并跟进结果。
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
@@ -26,29 +26,29 @@
 
 ## 专业组织与任职 {#terms-team}
 
-**Role（角色）** 描述专业职责，**Post（岗位）** 在组织中承载职责。**Member（成员）** 是参与者，**Membership（成员关系）** 说明参与者以何种身份加入组织。**holds** 与 **heldBy** 分别从成员和岗位看任职。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority** 则限定具体决定或行动的权限。
+**Role（角色）** 描述专业职责，**Post（岗位）** 在组织中承载职责。**Member（成员）** 是参与者，**Membership（成员关系）** 说明参与者以何种身份加入组织。在 W3C 的组织本体中，**holds** 从任职者指向 Post，**heldBy** 从 Post 指回任职者。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority（权限）** 则限定可以作哪些决定、采取哪些行动。
 
-**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 对专业整体负责，**Worker（专业工作承担者）** 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责，**Worker（专业工作承担者）** 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 ## 产品、工程与交付 {#terms-product}
 
 **Need（需要）** 是要处理的问题或可以把握的机会。**Solution（解决办法）** 是在一定情境下满足需要的具体方式。**Initiative（改变举措）** 说明为推动改变而采取的行动。**Project（项目）** 临时组织一段有明确结果和结束条件的工作。**Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
-**Business Case（投入论证）** 解释为什么值得付出代价。**Product Charter（产品章程）** 与 **Project Charter（项目章程）** 在不同来源中关注举措的范围与决定权、项目成立与资源调动权。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
+**Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
-**Product Goal** 指将要达到的产品状态或使用结果。**Product Capability** 是产品在一定条件下能提供的能力。**Requirement** 表达必须满足的条件。**Baseline** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Requirement（要求）** 表达必须满足的条件。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
-**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact** 指可以检查的工作产物，**Outcome** 关注工作实际达成的结果。**Increment** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact（工作产物）** 指可以检查的交件，**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
 
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
-**DPIA（数据保护影响评估）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。**WCAG（Web 内容无障碍指南）** 提供可检验的无障碍要求。两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
+**Data Protection Impact Assessment（数据保护影响评估，DPIA）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。**Web Content Accessibility Guidelines（Web 内容无障碍指南，WCAG）** 提供可检验的无障碍要求。两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
 
 **Specification（规格）** 围绕一个确定对象组织要求与适用条件。**Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
 
-**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。**配置项**是需要辨认和控制变化的对象。**SLI（服务水平指标）**描述实际服务表现，**SLO（服务水平目标）**说明希望达到的水平。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。**配置项**是需要辨认和控制变化的对象。**Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现，**Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
 
 **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
 
@@ -60,17 +60,17 @@
 
 ### 浏览器支持与交付判断 {#terms-checks}
 
-**WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。**IME（输入法）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
+**WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。**Input Method Editor（输入法，IME）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
 
-**Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。**Entry criteria（进入条件）** 说明开始工作的前提。**Exit signal（达成信号）** 指原样例用来辨认结果已经成立的观察。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
+**Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。**Entry criteria（进入条件）** 说明开始工作的前提。**Exit signal（出口信号）** 指从什么可观察的情形辨认一项工作如何结束。例如发布可能执行、延后或取消，要查明实际发生了哪一种。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
 
-**UAT（用户验收测试）** 看业务使用者能否按接受条件完成工作。**PRR（生产就绪评议）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
+**User Acceptance Testing（用户验收测试，UAT）** 看业务使用者能否按接受条件完成工作。**Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
 
 ## 自主与监督 {#terms-control}
 
 **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
 
-**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。**Handoff（交接）** 看原承担者交出了什么、接替者接住了什么。**Takeover（接管）** 要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
+**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。**Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。**Takeover（接管）** 要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
 
 **Fallback（失效时的后备处置）** 指原安排已无法可靠继续时，采取替代行动将影响限制在允许范围内。它可能保留旧服务、暂停使用新结果或改由人处理。须在[影响发生处](../evolution/professional-autonomy.md#takeover-window)核实。恢复正常工作另查[恢复条件](../evolution/service.md#recovery)。
 

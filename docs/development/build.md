@@ -6,39 +6,37 @@
 
 > **本章要点**　各部件单独可用，组合后仍可能出错。要让下一位验证者知道交出了哪一组实现、配置与依赖，怎样重现它的行为。
 
-方案里能够配合的部件，接到一起才会暴露真正的差异。Build 从 Plan 已落实条件的工作着手。团队一边实现一边集成和测试，把能与原有产品共同工作的改变交给后续使用者。这样一份可以实际使用的改变称为 Increment（产品增量）。交付时还要说明怎样观察它的行为。
+设计时约定的接口能否配合，要把部件接起来才知道。进入 Build，团队先挑选已在 Plan 落实条件的工作，一边实现一边集成和测试，把能与原有产品共同工作的改变交给后续使用者。这样一份可以实际使用的改变称为 Increment（产品增量）。交付时还要说明怎样观察它的行为。
 
-[宣讲 32 · 可部署部件要组成能办完的工作](../talks/web.md#slide-32)
+[宣讲 32 · 部件部署后，用户能否办完一件事](../talks/web.md#slide-32)
 
 ## 从设计假设到实际行为
 
-开发人员实现业务规则和接口，维护代码、依赖与生成说明，通过同行评议、自动化检查和集成试验辨认偏差。质量人员把典型任务、边界和过去失效条件变成能重复观察的测试。可靠性岗位核对日后能否查明故障范围，安全人员持续评估组件和变更带来的风险，按影响处理发现。按 [NIST SSDF 的思路](../lookup/sources.md#discipline-sources)，防护要融入每次改变，而非只在最后增加一次检查。
+开发人员实现业务规则和接口，维护代码、依赖与生成说明，通过同行评议、自动化检查和集成试验辨认偏差。质量人员把典型任务、边界和过去失效条件变成能重复观察的测试。可靠性岗位核对日后能否查明故障范围，安全人员持续评估组件和变更带来的风险，根据影响范围处理问题。美国国家标准与技术研究院（NIST）的 [Secure Software Development Framework（安全软件开发框架，SSDF）](../lookup/sources.md#discipline-sources)强调把防护融入开发过程。本章据此把问题的发现和修复安排在每次变更中。
 
 当两个部件都符合各自接口、合起来却做不成一件事，先查接口有没有写清同一对象、状态和时点。业务分析人员解决规则歧义，架构人员评估设计偏差，必要时更新设计决定。若新解释会改变用户权益，须重开 Define 的取舍。实现者无权靠默认值替人作出这种选择。
 
-## 部件交付与增量接受
-
-**完成定义（Definition of Done）** 为一项增量应满足的质量条件提供共同依据。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。Product Owner 按约接受增量。交件不自动允许正式使用。
-
-出现跨团队依赖、供方交付或成本偏差时，项目负责人组织解决并更新投入估计。若为了达到最小范围已经需要大幅增加投入，赞助人须重议投入理由。产品可以缩小外围功能，但不能在仍称原承诺成立的同时删去必要保证。迭代中形成的改进动作和实际接受结果也要反馈到后续安排。
-
-## 增量的专业评价与产品取舍
-
-Chief（团队负责人）组织各专业检查增量能否[共同使用](./lifecycle.md#joint)，向 Verify 提交明确的受检组合、已经过的检查及已知局限。若 Personal Agent 受托追查遗漏的旧入口，可以指出哪些原承诺尚未覆盖，不能把隔离环境里的成功转述成外部服务已履行。工作结果与采用后的收益仍需分别观察。
-
-[测试的预期从哪里来](../organization/responsibility.md#post-work)会改变这一结论。实现与自动检查若沿用同一份错误示例，集成成功也可能掩盖对外方规则的误解。
-
-[从设计接手一个增量](./architecture.md#design-handoff)时，要分清本地可以证明的行为和依赖外方才能证实的条件。
+[接手设计方案](./architecture.md#design-handoff)时，要分清本地可以证明的行为和依赖外方才能证实的条件。
 
 ## 从合入记录到接受增量 {#basis-work-build}
 
 一个接口可以通过自身检查，却让调用方把“排队成功”解释为“业务完成”。开发人员要能从合入记录找回实际组合，质量人员从集成结果辨认哪些调用走到终点，架构人员解释接口行为是否仍符合当初的选择。前端也要区分[交互有反馈和业务已完成](./fields.md#web-response)。若只是说明遗漏，补清响应语义即可。若调用方已经据此触发不可撤回的动作，就要修复组合并追查影响。
 
-AWS 样例把增量接受单列为结果。Product Owner 可以接纳已经可用的部分，把退回项连同原因放回后续工作。若缺少的恰是防止误报的必要行为，就不能把两部分拆开声称可用。进入 [Verify](./verify.md#basis-work-verify) 的组合、已知缺口和本次可讨论的用途应当相符。
+[测试预期的来源](../organization/responsibility.md#post-work)也会改变结论。实现和自动检查若沿用同一份错误示例，集成成功也可能掩盖对外方规则的误解。
+
+**Definition of Done（完成定义）** 规定一项增量必须满足的质量条件。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。交出增量和允许正式使用，需要分别判断。
+
+Amazon Web Services（AWS）的样例把增量接受单列为结果。Product Owner（产品负责人） 可以接纳已经可用的部分，把退回项连同原因放回后续工作。若缺少的恰是防止误报的必要行为，就不能把两部分拆开声称可用。进入 [Verify](./verify.md#basis-work-verify) 的组合、已知缺口和本次可讨论的用途应当相符。
+
+## 投入改变与交给 Verify 的依据
+
+出现跨团队依赖、供方交付或成本偏差时，项目负责人组织解决并更新投入估计。若为了达到最小范围已经需要大幅增加投入，Product Sponsor（产品赞助人）须重议投入理由。产品可以缩小外围功能，但不能在仍称原承诺成立的同时删去必要保证。迭代中形成的改进动作和实际接受结果也要反馈到后续安排。
+
+Chief（团队负责人）组织各专业检查增量能否[共同使用](./lifecycle.md#joint)，向 Verify 提交明确的受检组合、已执行的检查和结果及已知局限。若 Personal Agent（个人智能体）受托追查遗漏的旧入口，可以指出哪些原承诺尚未覆盖，不能把隔离环境里的成功转述成外部服务已履行。工作结果与采用后的收益仍需分别观察。
 
 ## 应用边界　一个可部署的部件为何仍然不够 {#example-build}
 
-送审人交出甲稿及附件，保存乙稿。审核人从旧邀请仍取得甲稿，提交意见，作者沿意见能查回原送审依据。批量筛选可以稍后再做，若附件只按当前作品返回，这项最小能力就没有成立。
+作者送出甲稿及附件后，又保存了乙稿。审核人应能从原邀请取到甲稿并提交意见，作者也应能从意见查回它所依据的送审记录。批量筛选可以稍后再做，若附件只按当前作品返回，这项最小能力就没有成立。
 
 同时打开两个同名送审件，若意见总写到最后一个窗口对应的对象，单窗口的全部测试通过也不能保护并发使用。若提交成功只丢了回执，重复写入还会把一次判断变成两份意见。团队要让[写入和重试](./fields.md#review-implementation)都回到原操作。旧客户端若无法识别新格式下的修订，需补兼容行为或经有效决定调整支持范围。
 
@@ -51,31 +49,31 @@ AWS 样例把增量接受单列为结果。Product Owner 可以接纳已经可�
 <details>
 <summary>展开 AWS 样例的活动与成果索引（31 项工作产物，6 项结果）</summary>
 
-表内是活动和成果的中文简述及样例主责。英文 Role 名链接到书内的中文释义和跨阶段分工。成果名链接到外部原卡，行号链接到原流程表。具体完成条件、参与人和裁剪说明请查原卡。主责不授予决定权。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
+按活动查成果时，先看原表列出了哪些 Role（角色）。点角色名可在书内查职责与交接，点成果名可读原卡，点行号可查原表。排列顺序不表示谁有批准权。具体分工、完成条件和可省略的部分见原卡。[本书怎样使用这套样例](../lookup/sources.md#discipline-sources)
 
 **Artifact · 可查的工作产物**
 
-| 专业活动 | 样例主责 | 成果卡 | 原表行号 |
+| 专业活动 | 原表所列 Role | 成果卡 | 原表行号 |
 |---|---|---|---|
 | 评议进展 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [进度摘要](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/executive-status-update.md) | [392](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L392) |
 | 汇报治理进展 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [治理说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/governance-briefing.md) | [397](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L397) |
 | 评估工作方法 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [工作方式改进](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/process-improvement-actions.md) | [399](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L399) |
-| 执行防御性检查 | [Security & Compliance](../organization/team.md#role-security-compliance) | [防御性检查报告](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/vulnerability-scan-report.md) | [400](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L400) |
+| 执行防御性检查 | [Security & Compliance](../organization/team.md#role-security-compliance)、[Developer](../organization/team.md#role-developer) | [防御性检查报告](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/vulnerability-scan-report.md) | [400](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L400) |
 | 分流风险并跟踪处置 | [Security & Compliance](../organization/team.md#role-security-compliance) | [风险分流](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/triaged-vulnerabilities.md) | [401](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L401) |
-| 交付最小产品 | [Developer](../organization/team.md#role-developer) | [最小可用产品](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) | [402](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L402) |
+| 交付最小产品 | [Developer](../organization/team.md#role-developer)、[Product Owner](../organization/team.md#role-product-owner) | [最小可用产品](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) | [402](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L402) |
 | 落实已分配事项 | [Developer](../organization/team.md#role-developer) | [已实现任务](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/implemented-workitems.md) | [403](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L403) |
-| 开发能力 | [Developer](../organization/team.md#role-developer) | [功能实现](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/feature-code.md) | [404](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L404) |
-| 评议代码 | [Developer](../organization/team.md#role-developer) | [代码评议](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/reviewed-code.md) | [405](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L405) |
+| 实现产品功能 | [Developer](../organization/team.md#role-developer) | [功能实现](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/feature-code.md) | [404](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L404) |
+| 评议代码 | [Developer](../organization/team.md#role-developer)、[Security & Compliance](../organization/team.md#role-security-compliance) | [代码评议](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/reviewed-code.md) | [405](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L405) |
 | 合并实现 | [Developer](../organization/team.md#role-developer) | [合入记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/merged-code-in-main-branch.md) | [406](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L406) |
-| 查静态质量 | [Developer](../organization/team.md#role-developer) | [静态检查](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/lint-static-analysis-report.md) | [407](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L407) |
-| 实现观测 | [Developer](../organization/team.md#role-developer) | [运行观测](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/instrumented-code.md) | [408](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L408) |
+| 静态分析代码质量 | [Developer](../organization/team.md#role-developer) | [静态检查](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/lint-static-analysis-report.md) | [407](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L407) |
+| 实现运行监测 | [Developer](../organization/team.md#role-developer) | [运行观测](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/instrumented-code.md) | [408](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L408) |
 | 随实现更新接口说明 | [Developer](../organization/team.md#role-developer) | [接口说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/generated-api-docs.md) | [409](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L409) |
-| 建设自动测试 | [QA / Tester](../organization/team.md#role-qa-tester) | [自动化测试](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/automated-test-suite.md) | [410](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L410) |
-| 核验集成行为 | [QA / Tester](../organization/team.md#role-qa-tester) | [集成结果](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md) | [411](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L411) |
+| 编写自动化测试 | [QA / Tester](../organization/team.md#role-qa-tester) | [自动化测试](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/automated-test-suite.md) | [410](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L410) |
+| 核验集成行为 | [QA / Tester](../organization/team.md#role-qa-tester)、[Developer](../organization/team.md#role-developer) | [集成结果](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md) | [411](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L411) |
 | 澄清要求 | [Business Analyst](../organization/team.md#role-business-analyst) | [澄清后的要求](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/clarified-requirements.md) | [412](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L412) |
 | 判断范围变化的后果 | [Business Analyst](../organization/team.md#role-business-analyst) | [范围变更影响](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/change-impact-report.md) | [413](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L413) |
 | 跟踪假设与收益 | [Business Analyst](../organization/team.md#role-business-analyst) | [假设与预期收益](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/assumptions-benefits-tracking-log.md) | [414](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L414) |
-| 提出要求疑点 | [Developer](../organization/team.md#role-developer) | [待澄清问题](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/requirements-questions-log.md) | [415](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L415) |
+| 提出要求疑点 | [Developer](../organization/team.md#role-developer)、[QA / Tester](../organization/team.md#role-qa-tester) | [待澄清问题](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/requirements-questions-log.md) | [415](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L415) |
 | 汇集架构状态 | [Architect](../organization/team.md#role-architect) | [架构现状](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/architecture-status-report.md) | [416](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L416) |
 | 判断技术影响 | [Architect](../organization/team.md#role-architect) | [技术影响](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/technical-impact-analysis.md) | [418](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L418) |
 | 协同解决设计问题 | [Architect](../organization/team.md#role-architect) | [设计指导](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/design-guidance-sessions.md) | [419](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L419) |
@@ -91,13 +89,13 @@ AWS 样例把增量接受单列为结果。Product Owner 可以接纳已经可�
 
 **Outcome · 决定与状态等结果**
 
-| 专业活动 | 样例主责 | 成果卡 | 原表行号 |
+| 专业活动 | 原表所列 Role | 成果卡 | 原表行号 |
 |---|---|---|---|
-| 解除跨组织阻碍 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [解除外部依赖](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/unblocked-dependencies.md) | [393](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L393) |
-| 控制范围改变 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [范围决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/scope-change-decisions.md) | [394](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L394) |
-| 用新事实复核投入 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [重议投入依据](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/business-case-reconfirmation-or-reset.md) | [395](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L395) |
-| 争取早期用户参与 | [Product Sponsor](../organization/team.md#role-product-sponsor) | [设计伙伴承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/committed-design-partners.md) | [396](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L396) |
-| 评议并接纳增量 | [Product Owner](../organization/team.md#role-product-owner) | [增量被接受](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md) | [398](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L398) |
+| 解除跨组织阻碍 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Project Manager (Delivery)](../organization/team.md#role-project-manager) | [解除外部依赖](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/unblocked-dependencies.md) | [393](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L393) |
+| 控制范围改变 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Product Owner](../organization/team.md#role-product-owner) | [范围决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/scope-change-decisions.md) | [394](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L394) |
+| 用新事实复核投入 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Business Analyst](../organization/team.md#role-business-analyst) | [重议投入依据](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/business-case-reconfirmation-or-reset.md) | [395](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L395) |
+| 争取早期用户参与 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Sales & Marketing](../organization/team.md#role-sales-marketing) | [设计伙伴承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/committed-design-partners.md) | [396](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L396) |
+| 评议并接纳增量 | [Product Owner](../organization/team.md#role-product-owner)、[Project Manager (Delivery)](../organization/team.md#role-project-manager) | [增量被接受](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md) | [398](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L398) |
 | 排除技术阻碍 | [Architect](../organization/team.md#role-architect) | [技术阻塞解决](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/resolved-technical-blockers.md) | [417](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L417) |
 
 </details>

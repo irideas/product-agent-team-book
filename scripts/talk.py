@@ -195,7 +195,7 @@ def plot():
             x=63+j*624
             box(x,188,370,163,ice,10)
             center(x+185,230,a,26,blue)
-            center(x+185,275,['Human Owner   +   Personal Agent','Chief   +   Worker'][j],20,ink,335)
+            center(x+185,275,['Human Owner 与受任的 Delegate','Chief 与 Worker'][j],20,ink,335)
             center(x+185,318,b,18,slate,346,False)
             line([(x+185,399),(x+185,356)],slate,2,True,True)
         center(560,228,'用途与约束',17,slate);line([(444,244),(676,244)],blue,2,False,True)

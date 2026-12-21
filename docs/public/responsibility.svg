@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="740" height="926" viewBox="0 0 740 926" role="img" aria-labelledby="title desc">
 <title id="title">产品判断与专业判断如何相互纠正</title>
-<desc id="desc">人在产品一侧与受托代表形成目标与约束，代表把工作交给团队负责人，后者组织专业成员求证。专业反证经团队负责人返回产品一侧。使用结果分别检验是否受益、是否履约。实线交付，虚线反馈，均不授予权力。</desc>
+<desc id="desc">图示限于 Personal Agent 受任为 Delegate 的情形。Human Owner 保留关键取舍，Delegate 与 Chief 约定用途和范围。Chief 组织 Worker 求证，向产品一侧反馈专业异议。实线交付，虚线反馈，均不授予权力。</desc>
 <defs>
 <marker id="give" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#172e46"/></marker>
 <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93430e"/></marker>
 </defs>
 <rect width="740" height="926" rx="20" fill="#f7f9fc"/>
 <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
-<text x="370" y="51" fill="#172e46" font-size="34" font-weight="700" text-anchor="middle">产品选择与专业判断怎样相互纠正</text>
+<text x="370" y="51" fill="#172e46" font-size="34" font-weight="700" text-anchor="middle">委任 Delegate 后的职责与交接</text>
 <rect x="18" y="87" width="333" height="524" rx="15" fill="#eaf2ff" stroke="#aac9ea" stroke-width="2"/>
 <rect x="389" y="87" width="333" height="524" rx="15" fill="#e3f5ee" stroke="#99cebf" stroke-width="2"/>
 <text x="184" y="133" fill="#164c93" font-size="29" font-weight="700" text-anchor="middle">Product Owner</text>

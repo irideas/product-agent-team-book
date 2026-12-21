@@ -16,7 +16,7 @@
 
 查标准时先分清它规范的是词义、技术行为、符合性还是组织实践。标准有明确的适用范围，项目还要说明采用了什么。下列条目同时列出帮助理解原义的对照例。
 
-[WCAG 2.2 完整流程要求](https://www.w3.org/TR/WCAG22/#cc3) 说明声明符合时必须考虑完成流程所需的全部页面，实际人群能否顺利完成仍要另查。
+[Web Content Accessibility Guidelines（WCAG）2.2 完整流程要求](https://www.w3.org/TR/WCAG22/#cc3) 规定，若页面属于完成一项任务所必经的流程，流程中的所有页面都须达到所声明的符合等级。实际使用者能否顺利办成此事，仍要另查。
 
 [WCAG 2.2 的错误识别](https://www.w3.org/TR/WCAG22/#error-identification)和[状态消息](https://www.w3.org/TR/WCAG22/#status-messages)在[体验与质量](../development/fields.md#access)分别用于判断错误内容和技术可感知性。[WAI 表单提示教程](https://www.w3.org/WAI/tutorials/forms/notifications/)提供错误清单等实现思路，具体办法还要在目标环境验证。
 
@@ -24,11 +24,11 @@
 
 ### 成员、岗位与可作的决定 {#responsibility-sources}
 
-[W3C ORG，2014 年推荐标准 §2.2](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)解释了为什么人离开后，岗位可以继续存在。按 [§5.3 的成员关系](https://www.w3.org/TR/vocab-org/#class-membership)，仅说明属于某组织可用 memberOf。若还要说明以何种角色、在什么期间参与，可以用 Membership 联系成员、组织和 [Role](https://www.w3.org/TR/vocab-org/#class-role)，其中 memberDuring 可选。成员在这里指参与者，原词表的 member 是从成员关系指向行动者的属性。读到 Agent 时也不能据此推定它指今天的软件智能体。
+[W3C《The Organization Ontology》（组织本体，ORG）§2.2，2014 年推荐标准](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)解释了为什么人离开后，岗位可以继续存在。按 [§5.3 的成员关系](https://www.w3.org/TR/vocab-org/#class-membership)，仅说明属于某组织可用 memberOf。若还要说明以何种角色、在什么期间参与，可以用 Membership 联系成员、组织和 [Role](https://www.w3.org/TR/vocab-org/#class-role)，其中 memberDuring 可选。成员在这里指参与者，原词表的 member 是从成员关系指向行动者的属性。读到 Agent 时也不能据此推定它指今天的软件智能体。
 
 [Post 及其关系](https://www.w3.org/TR/vocab-org/#class-post)允许多位行动者担任同一岗位。holds 和 heldBy 分别从行动者和岗位指向对方。岗位通过 postIn 联系所在组织，通过 role 说明任职者所起的作用。成员关系的期间与某项特许的期间各有依据。本书将这一表达用于[专业分工](../organization/team.md#posts)，在[具体岗位的活动](../organization/responsibility.md#post-work)中另查任职依据、工作环境、独立性、权限和胜任证据，解释[为什么换任后有些责任接续，有些行动还不能做](../organization/responsibility.md#continuing-responsibility)。
 
-[W3C PROV-DM §5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation)描述在特定活动中代表另一方行事，并保留委托方在结果上的部分责任。它有助于追问谁代表谁做了什么。哪项选择由人保留、哪些由 Delegate 承担，须查实际安排。本书提出一种分工。Personal Agent 在 Product Owner 一侧担任 Delegate，Chief 组织专业工作，Worker 承担具体判断和交件。
+[W3C《PROV-DM: The PROV Data Model》（来源数据模型）§5.3.4](https://www.w3.org/TR/prov-dm/#term-delegation)描述在特定活动中代表另一方行事，并保留委托方在结果上的部分责任。它有助于追问谁代表谁做了什么。哪项选择由人保留、哪些由 Delegate 承担，须查实际安排。本书提出一种分工。Personal Agent 受任为 Delegate 时，在 Product Owner 一侧组织协作。Chief 组织专业工作，Worker 承担具体判断和交件。
 
 **同名角色的适用范围。** [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner)要求一位 Product Owner 答责。AWS 样例的 [Product Owner](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)负责待办顺序和下一步建设选择，[Product Sponsor](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)掌握战略及资金方面的职责。把人的判断与智能体的工作结合起来，可以改善形成建议的过程，却不能自行合并这些权力。见[谁应当澄清，谁能决定](../organization/responsibility.md#discover-responsibility)。
 
@@ -48,13 +48,13 @@
 
 ### 立项、责任和投入的不同依据 {#sources-initiation}
 
-**需要和举措。** IIBA [The Business Analysis Standard §2.2](https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-2-a-model-for-effective-analysis-baccm/) 的 BACCM 把需要与在具体情境中满足它的办法区分开来。[BABOK 术语表的 Initiative](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/) 可以指项目、项目群或一项行动。[立项判断](../development/product.md#initiative-project)据此保留日常改进的可能。是否临时组织独立工作，是本书结合责任、投入和结束条件所作的设计判断。
+**需要和举措。** IIBA [The Business Analysis Standard §2.2](https://www.iiba.org/knowledgehub/the-business-analysis-standard/2-understanding-business-analysis/2-2-a-model-for-effective-analysis-baccm/) 中的 Business Analysis Core Concept Model（业务分析核心概念模型，BACCM）区分 Need（需要）与 Solution（解决办法）。同一项需要在不同情境下可以有不同解法。[BABOK 术语表的 Initiative](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/glossary/) 可以指项目、项目群或一项行动。[立项判断](../development/product.md#initiative-project)据此保留日常改进的可能。是否临时组织独立工作，是本书结合责任、投入和结束条件所作的设计判断。
 
 **专业活动。** SFIA 9 的 [Product management](https://sfia-online.org/en/sfia-9/skills/product-management)、[Business situation analysis](https://sfia-online.org/en/sfia-9/skills/business-situation-analysis) 和 [Requirements definition and management](https://sfia-online.org/en/sfia-9/skills/requirements-definition-and-management) 分别涉及产品持续发展、调查业务处境形成改进建议、管理贯穿交付与运行的要求。它们帮助拆解[立项前的专业能力](../organization/owner.md#professional-activity)。技能等级不会授予预算决定权。[ISO 9241-210:2019](https://www.iso.org/standard/77520.html) 的公开摘要说明以人为中心的设计贯穿交互系统生命周期。这里据此保留使用者的实际工作情境，未据全文作符合性判断。
 
-**产品价值与项目授权。** [Scrum Guide 2020 的 Product Owner](https://scrumguides.org/scrum-guide.html#product-owner) 对产品价值与有效管理产品待办事项答责，包括制定和明确传达产品目标。相关工作可以委派，答责仍归一人。这里借鉴价值和目标责任，本书的人与智能体共同履责设计并非 Scrum 的岗位定义。[PMI Lexicon of Project Management Terms 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95#page=24) 第 21 页 Project Charter 条目（核到该条公开检索原文）用于区分谁签发、谁获权调动项目资源。不能由此反推任何名为章程的材料都有相同效力。
+**产品价值与项目授权。** [Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 规定，Product Owner 对产品价值最大化和有效管理 Product Backlog（产品待办列表）答责，包括制定并明确传达产品目标。工作可以委派，答责仍归一人。本书讨论人与 Personal Agent 如何共同完成这些工作。采用 Scrum 时，仍须能指出具体的答责者。
 
-[Scrum Guide 2020](https://scrumguides.org/scrum-guide.html#product-owner) 把最大化产品价值的责任交给 Product Owner。产品待办列表的管理工作可以委派，答责仍由这位负责人承担。本书讨论人可以怎样与 Personal Agent 协力完成产品负责工作。若采用 Scrum，仍须能指出具体的答责者。
+[PMI Lexicon of Project Management Terms 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95#page=24) 第 21 页 Project Charter 条目（核到该条公开检索原文）用于区分谁签发、谁获权调动项目资源。不能由此反推任何名为章程的材料都有相同效力。
 
 本书把初步调查与正式投入分开。[GOV.UK Service Manual 的发现阶段说明](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)强调先理解用户处境、现有办法和现实限制，再决定是否继续。这里借鉴调查方法，未把英国政府服务的阶段安排当成产品开发通则。
 
@@ -82,7 +82,7 @@
 
 **需求工程。** [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) 与 [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) 分别作为需求过程与信息、产品质量模型的范围参照。这里只作公开摘要层面的说明。[四类规格](../development/requirements.md#specification-views)用业务、相关方、系统与软件四个对象说明分工。临时责任、业务例外与验收条件均为本书举例，不把表格当成标准规定的交件清单。AWS 样例的[可测试接受条件](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/testable-acceptance-criteria.md)和[追溯矩阵](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/traceability-matrix.md)给出了 Define 的实际工作内容，[设计阶段更新的对应关系](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-traceability-matrix.md)说明这些联系为何要随方案维护。追溯可以发现遗漏，不能自行证明某个判断正确。
 
-**架构表达。** arc42 [§3 上下文](https://docs.arc42.org/section-3/)区分业务交换与技术通道，[§6 运行视图](https://docs.arc42.org/section-6/)通过具体过程解释协作和失败，[§9 决策](https://docs.arc42.org/section-9/)保留可回查的选择，[§10 质量场景](https://docs.arc42.org/section-10/)使质量要求可判断。本书把这些方法用于[设计到建设的交接](../development/architecture.md#design-handoff)，结合 AWS 的[架构说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md)与[结合具体设计的测试设计](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)。一个提供表达方法，一个展示专业活动与产出。外部决定何时生效要依靠业务依据，架构图不能规定外方权力。
+**架构表达。** arc42 [§3 上下文](https://docs.arc42.org/section-3/)区分业务交换与技术通道，[§6 运行视图](https://docs.arc42.org/section-6/)通过具体过程解释协作和失败，[§9 决策](https://docs.arc42.org/section-9/)保留可回查的选择，[§10 质量场景](https://docs.arc42.org/section-10/)使质量要求可判断。本书把这些方法用于[设计到建设的交接](../development/architecture.md#design-handoff)。AWS 样例另列了[架构说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md)与[根据设计调整的测试方案](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)。arc42 提供表达方法，AWS 样例展示专业活动与产出。外部决定何时生效要依靠业务依据，架构图不能规定外方权力。
 
 ### 工程交接与效果归因 {#sources-practice}
 
@@ -111,7 +111,7 @@
 下列材料各支持一种较窄的判断。共用工程体系要说明采用哪种保障、容许怎样替代、哪些结果另需证明。取用一种方法，并不要求团队采用它原来的宿主或工具。
 
 - [OpenSpec 的规格同步说明](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)说明差异可以合入主规格，归档与同步可以分开。本书据此分辨[提案、规格修订和实际效力](../development/requirements.md#spec-delta)。工具完成同步不会改变一笔已受理事项的适用规则。
-- [Cursor 原版 PSTACK 中的验证原则](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)要求回到真正的制品核验证明。书中把这个要求延伸到[受检组合和实际入口](../development/engineering.md#practice-proof)，具体采用什么证据由本地要求决定。
+- [Cursor 原版 PSTACK 中的验证原则](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)要求检查实际交付的制品，用观察到的结果说明它是否符合预期。书中把这个要求延伸到[受检组合和实际入口](../development/engineering.md#practice-proof)，具体采用什么证据由本地要求决定。
 - [Superpowers 的完成前验证](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)强调以当下取得的实际结果支撑完成声明。执行者能证明自己做过什么，与[独立判断及独立来源](../organization/team.md#evidence)是不同要求。
 - [DeepSeek Harness（DSH）的一次 Agent Notes 修订](https://github.com/deepseek-ai/deepseek-harness/commit/ba452cf919061c5869deb6ab7e8816928e9dace5)把提案、接受条件和风险的叙述改为实际决定、验证和影响。这里引用一次具体变动，说明[怎样保留工程选择的来由](../development/engineering.md#records)。原件不能证明其他项目采用了这套写法，记录本身也不能让一项决定生效。
 - [Superpowers 的分工示例](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md)适用于可分解的实现计划，区分符合规格、代码质量与整体复核。本书从[复核者用了哪一版要求](../development/engineering.md#practice-proof)判断这些意见能否合用。没有据此指定团队规模。
@@ -151,11 +151,11 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 ### 九阶段索引与正文的采用范围 {#discipline-sources}
 
-[固定流程总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)是查对本书索引的依据。**书内收录的是九阶段全部 286 项活动与成果的对应关系**，分别归在 233 项工作产物（Artifact）和 53 项结果（Outcome）下。每章末可展开中文简述、样例主责与原行号。**原卡全文留在来源站点**，可按成果名称查看。索引范围不含仓库的全部文件，也不表示正文逐条采用了原卡的要求。
+[固定流程总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)是查对本书索引的依据。**书内收录的是九阶段全部 286 项活动与成果的对应关系**，分别归在 233 项工作产物（Artifact）和 53 项结果（Outcome）下。每章末可展开中文简述、原表所列 Role 和原行号。总表列出一项活动涉及的角色，先后次序不能用来推断谁负主责。第 199 行写的是各专业共同参与。索引把原表简写的 Customer Support、Project Manager 和 QA/Tester 对应到书内各自的完整角色名。**原卡全文留在来源站点**，可按成果名称查看。索引范围不含仓库的全部文件，也不表示正文逐条采用了原卡的要求。
 
 **在书内追一项决定。** [Verify](../development/verify.md#basis-work-verify) 原表第 499 行是项目经理定期汇集准备状态。[Launch](../development/launch.md#basis-work-launch) 第 546 行组织作决定所需的材料，第 547 行才由有权者决定是否开放。试用反馈良好，值守人员却无法辨别一笔中断的操作有没有生效，报告完全可以如实编完。此时缺的是接管条件，改报告的措辞无助于开放。书中据此拆开了专业意见、放行决定和现场执行。即使当地把材料和决定记在同一页，这几个判断仍然成立。
 
-**查原卡时。** **Definition of Done** 给出单项完成条件，**Entry criteria** 是开始所需前提，**Exit signal** 说明怎样辨认结果。原卡中的 Accelerated MVP 表示精简开发最小可用产品时的处理建议。选用它之前要查简化依赖的条件是否也在这里成立。分类只说明样例怎样组织材料。它把发布决定所用的资料包也归为 Outcome，读者仍须另查有权者是否已经作出决定、决定是否已经实施。
+**查原卡时。** **Definition of Done** 给出单项完成条件，**Entry criteria** 是开始所需前提，**Exit signal** 说明从哪些事实辨认工作如何结束，可能包括延后或取消。原卡中的 Accelerated MVP 表示精简开发最小可用产品时的处理建议。选用它之前要查简化依赖的条件是否也在这里成立。分类只说明样例怎样组织材料。它把发布决定所用的资料包也归为 Outcome，读者仍须另查有权者是否已经作出决定、决定是否已经实施。
 
 **采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的 Personal Agent 与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
 
@@ -165,7 +165,7 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 
 ### 风险意见与执行决定 {#release-basis}
 
-同一 AWS 修订的[生产就绪签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)、[合规判断](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/compliance-go-no-go.md)、[已知问题与风险接受](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-known-issues-risk-acceptance.md)各有判断对象。[开放决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)可以同意、不同意或附条件。[分批放行](../development/verify.md#release-boundary)借此区分专业意见和实际执行，具体的时限、替代路径和退回条件来自所设产品情境。样例给出的签认安排不能授予本地项目人员权限。
+同一 AWS 修订的[生产就绪签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)、[合规判断](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/compliance-go-no-go.md)、[已知问题与风险接受](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-known-issues-risk-acceptance.md)各有判断对象。[开放决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)可以是同意、不同意或附条件同意。再查实际是执行、延后还是取消。附条件同意本身不能证明条件已经满足或用户已经取得服务。[分批放行](../development/verify.md#release-boundary)借此区分专业意见和实际执行，具体的时限、替代路径和退回条件来自所设产品情境。样例给出的签认安排不能授予本地项目人员权限。
 
 ### 精简工作与投入的区别 {#aws-choice}
 
@@ -177,7 +177,7 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 
 ### AWS 的工作流选择与组织评估 {#aws-maturity}
 
-[工作流成熟度模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-model.md)用两个方向选择下一步。纵向看人完成、智能体起草、人审成品或例外介入，横向看涉及单一角色、一个阶段、跨阶段或全生命周期。这套 L0–L3 的用途是选择要尝试的协作范围。本书的五种分工进一步追问监测与失效后果，和仅按起草、批准、代执行、部分或全程委派来区分的分法也不能按数字换算。
+[工作流成熟度模型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-model.md)用两个方向选择下一步。纵向看人完成、智能体起草、人审成品或例外介入，横向看涉及单一角色、一个阶段、跨阶段或全生命周期。这套 L0–L3 的用途是选择要尝试的协作范围。本书的五种分工还要查谁监测偏差、谁能及时限制后果，因此不能与 AWS 的 L0–L3 按数字换算。
 
 [采用评估](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md)则描述现状。Automation lens 按阶段看有多少活动得到辅助或自主执行，可以按一个角色或整体观察。Readiness lens 考察组织在五个方面的准备，不能从某个角色的参与率推出。两者用了相同的标签，分母和证据却不同。[原表第 83–93 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md#L83-L93)将比例与典型表现并列。书中用[八项起草的反例](../evolution/autonomy.md#coverage-depth)说明为何要把两项一起报告，实际效果仍需查质量、耗时和补救成本。
 

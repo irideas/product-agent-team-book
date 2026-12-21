@@ -6,7 +6,7 @@
 
 **初读从[Discover　发现值得投入的机会](./development/discover.md#phase-discover)开始。** 还没有明确的产品目标时，先看怎样从愿望走到值得调查的问题。已有产品的读者也可以直接从[Operate　排查服务偏差](./development/operate.md#phase-operate)读起，查清该修服务、补工作条件，还是[Iterate　重议产品方向](./development/iterate.md#basis-work-iterate)。
 
-**按分工查阅。** 先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。下文的 Agent 指能在给定范围内判断和行动的智能体。多个岗位怎样组成团队、谁能改变承诺、谁接手例外，是不同的问题。
+**按分工查阅。** 先看[全书关系图](#map)，再沿[同一产品承诺](./development/fields.md#review-promise)看各专业为什么会提出不同的意见。本书把能在给定范围内判断和行动的智能体称为 Agent。Agent Team（智能体团队）围绕共同结果分工，由成员实际承担相互依赖的职责。一个成员可以兼岗，多个会话也未必构成团队。
 
 ## 价值选择与实现条件 {#purpose}
 
@@ -20,13 +20,15 @@
 
 ### 产品责任与专业研发的分工 {#participants}
 
-人可以直接组织团队。本书重点讨论另一种安排。**Human Owner（人类负责人）** 与长期协助个人工作的 **Personal Agent（个人智能体）** 共同履行 **Product Owner（产品负责人）** 的职责。Human Owner 提供关键背景，作出保留给本人的选择。Personal Agent 可以只补充资料，也可以在约定范围内担任 **Delegate（受托代表）**，查明意图、比较产品选择、组织团队并跟进使用结果。
+**Product Owner（产品负责人）** 承担一项持续的责任。要判断产品应当为谁改善什么，为此值得付出什么代价，还要看使用者最终有没有受益。**Human Owner（人类负责人）** 可以直接履行这项责任、组织团队，也可以请 **Personal Agent（个人智能体）** 只协助查证和分析。
 
-**Product Agent Team（产品智能体团队）** 持续承担专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[十四种专业角色](./organization/team.md#aws-roles)可按贡献反查阶段工作。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
+本书重点探索双方怎样共同履责。Personal Agent 受任为 **Delegate（受托代表）** 时，可以在授权内澄清意图、比较选择、组织团队并跟进使用结果。Human Owner 提供关键背景，作出保留给本人的决定。具体事项由谁决定、谁答责，要看有效授权和实际分工。
+
+**Product Agent Team（产品智能体团队）** 持续承担一款产品的专业研发。**Chief（团队负责人）** 决定如何组织求证和执行，对各项成果能否共同使用负责。**Worker（专业工作承担者）** 对具体交件及其专业依据负责。团队可以依据事实推翻投入建议，是否改变产品承诺则要看谁有权作决定。沿[十四种专业角色](./organization/team.md#aws-roles)可按贡献反查阶段工作。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)可以查明同一项发现如何改变两侧的工作。
 
 ## 研发主线　从 Discover 到 Iterate {#routes}
 
-**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 在本书中沿用 [Amazon Web Services（AWS）产品团队样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
+**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 描述从发现机会到持续改进的研发工作。本书借用 [Amazon Web Services（AWS）产品团队样例的九阶段](./lookup/sources.md#sources-phases)。阶段把有共同目的的工作放在一起。顺读可以看出一个决定怎样为下一个决定提供依据。工作在日历上可以重叠，已有成果仍适用时可以沿用，任何一处反证都可能使团队回到上游。读者从中间进入，可先辨明手里已有的成果能支持什么。
 
 **[Discover　机会与投入](./development/discover.md#phase-discover)**　结合用户处境、市场环境、已有选择和战略目标，判断问题是否值得解决。带着机会大小、风险、替代办法和[投入建议](./organization/owner.md#recommendation)，决定继续定义、暂缓或停止。
 
@@ -60,13 +62,13 @@
 
 ## 全书关系图 {#map}
 
-**图解**　图中实线沿着工作依赖来读。在探索中，Product Owner 提出想要了解的处境与可以调查的范围，专业团队带回不同解释及其依据。形成承诺后，双方还要查明哪些利益必须保护，哪些实现办法可以改变。团队能交付什么，同时受工程条件、专业能力和实际分工约束。权力来自具体任职和授权，箭头只标明彼此需要什么。
+**图解**　上方蓝框列出三种分工。Human Owner 直接组织或仅请 Personal Agent 辅助时，由本人把工作交给团队。采用委任安排时，Delegate 可以承担约定的组织工作。三种安排都保留团队独立提出异议的责任。图中实线表示工作依赖，虚线表示现场反馈。在探索中，Product Owner 提出想要了解的处境与可以调查的范围，专业团队带回不同解释及其依据。形成承诺后，双方还要查明哪些利益必须保护，哪些实现办法可以改变。团队能交付什么，同时受工程条件、专业能力和实际分工约束。权力来自具体任职和授权，箭头只标明彼此需要什么。
 
 通用工程体系画在团队之外，表示建设与维护可以独立设置，服务多支团队。即使本团队也参与维护，提供一种办法、决定在本产品采用、在当前环境用出效果，仍然是三项判断。团队有责任把适用差异反馈给维护者。
 
 沿右侧虚线逆向看，用户仍受阻时，既要问原来的产品选择是否有价值，也要查工程上是否兑现了承诺。前者可能改变目标和投入，后者可能改变方法、分工或正在运行的服务。两种纠正可以同时发生。
 
-![Product Owner 给出探索方向与边界，专业团队提出选项和反证。独立维护的工程体系可供团队选用，团队反馈差异，用户所得反馈给两侧。](./public/system.svg)
+![Human Owner 可直接履责、接受有限辅助或委任 Delegate 共同履责。Product Owner 给出探索方向与边界，专业团队提出选项和反证。独立维护的工程体系可供团队选用，团队反馈差异，用户所得反馈给两侧。](./public/system.svg)
 
 **从组织和工程关系回到主线。** 从[个人协作](./organization/collaboration.md#collaboration)辨认[最初的愿望](./organization/collaboration.md#intent)，看[产品责任](./organization/owner.md#owner)与[团队职责](./organization/team.md#team)怎样分开。再以[谁受益](./development/product.md#beneficiaries)和[旧承诺](./development/product.md#change)选择[适用方法](./development/engineering.md#practice)。到现场后可倒查[用户所得](./evolution/service.md#effects)与[三类证据](./organization/team.md#evidence)，判断是[换任](./organization/team.md#succession)、[跨产品复用](./development/engineering.md#transfer)还是[自主范围](./evolution/autonomy.md#autonomy)出现了问题。
 
@@ -85,7 +87,7 @@
 
 **第二篇　产品责任与专业组织**　[Personal Agent 的协作设计](./organization/collaboration.md#collaboration)按产品负责工作的实际需要说明直接组织、限定辅助与委任 Delegate 各自的条件。[共同履责与主动提问](./organization/owner.md#owner)解释怎样形成产品选择、保留异议并从使用需要确定交付形态。[团队组织与独立判断](./organization/team.md#team)说明专业责任怎样落实，为什么要分别研究工程体系、团队建设和持续研发。[跨阶段的职责与交接](./organization/responsibility.md#responsibility)沿一项判断追到有权决定的人、实际执行的岗位和换任后的未完责任。
 
-**第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[通用工程体系](./development/engineering.md#system)中区分共同能力、当地采用和实际履行。沿[需求与规格](./development/requirements.md#requirements)查应保护的对象，从[架构与设计](./development/architecture.md#architecture)辨认谁能提供保证，再到[交付与运行](./development/delivery.md#delivery)判断用户手里的组合和遗留责任。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
+**第三篇　产品定义与开发体系**　同一项承诺要经受多种专业检验。从[产品模型](./development/product.md#product)辨认受益人和有效要求，在[通用工程体系](./development/engineering.md#system)中区分哪些方法可以跨产品复用、本项目采用了什么、团队实际怎样履行。沿[需求与规格](./development/requirements.md#requirements)查应保护的对象，从[架构与设计](./development/architecture.md#architecture)辨认谁能提供保证，再到[交付与运行](./development/delivery.md#delivery)判断用户手里的组合和遗留责任。按[生命周期](./development/lifecycle.md#outcomes)看何时可以推进，按[专业领域](./development/fields.md#disciplines)看哪些早期假设会在实现和使用中被推翻。
 
 **第四篇　持续履行与自主性**　实际开通以后，团队仍须确认哪些人得到了什么。[现场判断与恢复](./evolution/service.md#service)追到未完成的义务，[自主范围与能力保持](./evolution/autonomy.md#autonomy)据此判断何时可以放手、何时必须收回一部分工作。沿[回归判断、发布建议与运行接管](./evolution/professional-autonomy.md#professional-autonomy)回看同一岗位，分清哪些专业选择能交出，哪些现场后果还须人及时控制。
 
