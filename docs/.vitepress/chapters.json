@@ -272,5 +272,78 @@
         "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。"
       }
     ]
+  },
+  {
+    "text": "专题集",
+    "id": "specials",
+    "intro": "专题可独立选读。以下列出拟讨论的问题，正文尚未开放。",
+    "items": [
+      {
+        "text": "工程基础",
+        "id": "special-engineering",
+        "items": [
+          {
+            "text": "通用工程体系与项目采用",
+            "link": "/topics/engineering",
+            "id": "topic-engineering",
+            "note": "团队如何定义、选用和改进可跨产品复用的工程方法。"
+          },
+          {
+            "text": "持久工作空间与证据治理",
+            "link": "/topics/workspace",
+            "id": "topic-workspace",
+            "note": "工作跨越人员和环境时，怎样找回现行依据，辨清版本与效力。"
+          }
+        ]
+      },
+      {
+        "text": "团队建设",
+        "id": "special-team",
+        "items": [
+          {
+            "text": "Product Owner 与 Delegate",
+            "link": "/topics/owner",
+            "id": "topic-owner",
+            "note": "人和 Personal Agent 怎样共同履责，哪些决定仍由人保留。"
+          },
+          {
+            "text": "Product Agent Team 的组织与能力建设",
+            "link": "/topics/team",
+            "id": "topic-team",
+            "note": "Chief 与 Worker 如何组织专业分工、形成能力并安排接替。"
+          },
+          {
+            "text": "PDLC 流程覆盖的 14 个专业角色",
+            "link": "/topics/roles",
+            "id": "topic-roles",
+            "note": "十四种专业角色在产品开发九阶段怎样衔接，为什么无需设置十四个岗位。"
+          }
+        ]
+      },
+      {
+        "text": "产品实践",
+        "id": "special-practice",
+        "items": [
+          {
+            "text": "从产品约定、原型到实现",
+            "link": "/topics/prototype",
+            "id": "topic-prototype",
+            "note": "原型要帮助团队做出什么选择，开发怎样保留选定的行为。"
+          },
+          {
+            "text": "Web 软件产品的专业实践",
+            "link": "/topics/web",
+            "id": "topic-web",
+            "note": "体验、架构、数据、测试和运行怎样共同保障用户办成事。"
+          },
+          {
+            "text": "持续研发、运行接管与渐进自主",
+            "link": "/topics/operations",
+            "id": "topic-operations",
+            "note": "遇到运行偏差时由谁接管，怎样据实际表现扩大或收窄委托。"
+          }
+        ]
+      }
+    ]
   }
 ]

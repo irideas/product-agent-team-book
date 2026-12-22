@@ -11,6 +11,7 @@ const reader = await createMarkdownRenderer(process.cwd()+'/docs')
 labelTables(reader)
 const source = ch => 'docs/'+(ch.link.slice(1)||'index')+'.md'
 const location = ch => ch.link==='/' ? '/index.html' : ch.link+'.html'
+const inSequence = ch => ch && !ch.link.startsWith('/topics/')
 const pages = new Map(chapters.map(ch=>[location(ch),file(root+location(ch).slice(1))]))
 const url = 'https://book.invalid'
 const pdf = '/team-development.pdf'
@@ -44,7 +45,7 @@ for(const [path, html] of pages){
   }
 }
 if(slides.size !== sheetCount) throw Error('PDF page references')
-const step=(ch,dir)=>ch?'<a href="#'+ch.id+'">'+dir+' · '+ch.text+'</a>':''
+const step=(ch,dir)=>inSequence(ch)?'<a href="#'+ch.id+'">'+dir+' · '+ch.text+'</a>':''
 const content = chapters.map((ch,i)=>{
   const md = file(source(ch))
   const html = pages.get(location(ch))
@@ -60,6 +61,7 @@ const content = chapters.map((ch,i)=>{
     if(/<script|<foreignObject|\son\w+=|\shref=/i.test(svg))throw Error('unsafe graphic')
     body = body.replace('src="'+path+'"','src="data:image/svg+xml;base64,'+svg.toString('base64')+'"')
   }
+  if (!inSequence(ch)) return '<section>'+body+'</section>'
   return '<section>'+body+'<nav>'+step(chapters[i-1],'上一章')+step(chapters[i+1],'下一章')+'</nav></section>'
 }).join('\n')
 for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){

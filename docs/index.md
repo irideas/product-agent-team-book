@@ -81,7 +81,7 @@
 
 ## 全书目录 {#contents}
 
-[引言里的协作基线](./introduction.md#intro-foundation)解释了团队动手前要共同明确什么。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。
+[引言里的协作基线](./introduction.md#intro-foundation)解释了团队动手前要共同明确什么。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。另见[专题集](#specials)，可查阅后续专题的范围。
 
 <!-- chapters:start -->
 
@@ -178,5 +178,26 @@
 
 - [从愿望到可用的 Web 产品](./talks/web.md#talk-web)　网页逐页讲稿，含图示说明和正文链接。
 - [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。
+
+### 专题集 {#specials}
+
+专题可独立选读。以下列出拟讨论的问题，正文尚未开放。
+
+#### 工程基础 {#special-engineering}
+
+- [通用工程体系与项目采用](./topics/engineering.md#topic-engineering)　团队如何定义、选用和改进可跨产品复用的工程方法。
+- [持久工作空间与证据治理](./topics/workspace.md#topic-workspace)　工作跨越人员和环境时，怎样找回现行依据，辨清版本与效力。
+
+#### 团队建设 {#special-team}
+
+- [Product Owner 与 Delegate](./topics/owner.md#topic-owner)　人和 Personal Agent 怎样共同履责，哪些决定仍由人保留。
+- [Product Agent Team 的组织与能力建设](./topics/team.md#topic-team)　Chief 与 Worker 如何组织专业分工、形成能力并安排接替。
+- [PDLC 流程覆盖的 14 个专业角色](./topics/roles.md#topic-roles)　十四种专业角色在产品开发九阶段怎样衔接，为什么无需设置十四个岗位。
+
+#### 产品实践 {#special-practice}
+
+- [从产品约定、原型到实现](./topics/prototype.md#topic-prototype)　原型要帮助团队做出什么选择，开发怎样保留选定的行为。
+- [Web 软件产品的专业实践](./topics/web.md#topic-web)　体验、架构、数据、测试和运行怎样共同保障用户办成事。
+- [持续研发、运行接管与渐进自主](./topics/operations.md#topic-operations)　遇到运行偏差时由谁接管，怎样据实际表现扩大或收窄委托。
 
 <!-- chapters:end -->
