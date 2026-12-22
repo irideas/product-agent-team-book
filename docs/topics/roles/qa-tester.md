@@ -64,7 +64,7 @@
 
 与发布经理在部署后核对生产环境中的关键任务，结合早期工单和运行指标，与开发人员确认异常及修复效果。向现场决定者说明检查范围，少量路径通过只支持对这些路径的判断。
 
-[本阶段的主责成果](./launch.md#p7-r10)
+**主责成果**　[生产环境验证](./launch.md#aws-l552)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/qa-tester.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -78,6 +78,6 @@
 
 把实际影响、严重程度、触发条件和复现步骤写入缺陷报告，让产品负责人排定优先级、开发人员定位原因。把生产暴露的遗漏补进回归测试，跟踪原问题及相关路径的表现。
 
-[本阶段的主责成果](./iterate.md#p9-r10)
+**主责成果**　[缺陷报告](./iterate.md#aws-l705)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/qa-tester.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

@@ -349,7 +349,7 @@
 
 原卡列举的输入　[竞争格局报告](./discover.md#aws-l130)、[用户画像](./discover.md#aws-l129)、[有证据的问题陈述](./discover.md#aws-l126)。
 
-原卡列举的后续成果　[投资回报模型](./discover.md#aws-l128)。
+原卡列举的后续成果　[投资回报模型](./discover.md#aws-l128)、[定价与套餐方案](./launch.md#aws-l558)。
 
 主责　[销售与市场专业](./sales-marketing.md#aws-1-discover)　·　[流程表第 131 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L131)
 

@@ -62,7 +62,9 @@
 
 为销售和支持人员准备用于演示的数据和步骤。与可靠性工程师接通实际指标，配合测试人员诊断正式环境的异常，向架构师和发布经理说明可行的修复办法。演示结果不能代替生产验证。
 
-[本阶段的主责成果](./launch.md#p7-r9)
+**主责成果**　[演示环境与样例](./launch.md#aws-l561)。
+
+**共同承担**　[关键指标数据管道](./launch.md#aws-l563)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/developer.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -70,12 +72,16 @@
 
 与可靠性工程师追查生产错误的触发条件，和安全专业处理依赖补丁。把修复纳入受维护的代码，向测试人员交代受影响路径及回归风险，向架构师指出仅靠局部修补难以解决的结构问题。
 
+**共同承担**　[根因分析报告](./operate.md#aws-l610)、[依赖项补丁落实情况](./operate.md#aws-l616)。
+
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/developer.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
 ## Iterate · 迭代改进 {#aws-9-iterate}
 
 按产品优先级交付修复版本，请测试人员核对原缺陷和相关路径。与产品负责人检验改进假设，与架构师、可靠性工程师安排技术欠账处理，把实际改动成本带回下一轮可行性判断。
 
-[本阶段的主责成果](./iterate.md#p9-r9)
+**主责成果**　[应用补丁发布](./iterate.md#aws-l704)。
+
+**共同承担**　[实验结果](./iterate.md#aws-l697)、[技术债优先清单](./iterate.md#aws-l702)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/developer.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

@@ -7,6 +7,7 @@
 
 ### 2026-12-23
 
+- 01:32:21 · [`f480e1b`](https://github.com/irideas/product-agent-team-book/commit/f480e1b234321e62c15b3a009929d49dd2c8b5ac)　十四种专业角色可按阶段查分工与交接，补全从机会研究到检验的成果条件和裁剪范围。
 - 01:27:35 · [`8ad54d0`](https://github.com/irideas/product-agent-team-book/commit/8ad54d0d5c0cb4dde490719cdb4e33c43c06f08d)　首页概述四项目的与三方面研究，业务分析师跨阶段导读可直达 Define 的 34 项成果详情。
 - 01:19:20 · [`90ae65b`](https://github.com/irideas/product-agent-team-book/commit/90ae65b07d589d32fe97a360ba051da2a3b47d2e)　补充需求架构、业务能力与规格边界，说明完成定义、工程保障、技能深度及工作编排的实际用途。
 - 01:10:59 · [`930fdde`](https://github.com/irideas/product-agent-team-book/commit/930fdde580ebc90b59cb611e17e59e6478a54041)　首页增补全书简介与可放大的协作总图，区分需求批准和各专业的承接条件。

@@ -58,7 +58,9 @@
 
 同开发人员把真实事件接到指标看板，与发布经理密切观察开放窗口内的稳定性。向架构师和安全专业传达异常，根据预定条件建议限制或回退。执行动作以已获授权的范围为限。
 
-[本阶段的主责成果](./launch.md#p7-r7)
+**主责成果**　[关键指标数据管道](./launch.md#aws-l563)。
+
+**共同承担**　[发布窗口趋于稳定](./launch.md#aws-l553)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/site-reliability-engineer.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -66,7 +68,9 @@
 
 依据服务指标、目标与错误预算组织值守，和开发人员调查故障、恢复服务，与安全专业跟进补丁和事件。通过灾难恢复演练、容量与成本分析，向架构师和产品方提出需优先消除的运行风险。在样例中，助手若要超出事先获准的处置步骤，须另获人工授权。
 
-[本阶段的主责成果](./operate.md#p8-r7)
+**主责成果**　[监控看板与告警](./operate.md#aws-l608)、[事件调查报告](./operate.md#aws-l609)、[根因分析报告](./operate.md#aws-l610)、[事件复盘](./operate.md#aws-l611)、[灾难恢复测试结果](./operate.md#aws-l612)、[成本与容量报告](./operate.md#aws-l613)、[生产问题优先清单](./operate.md#aws-l614)。
+
+**共同承担**　[依赖项补丁落实情况](./operate.md#aws-l616)、[安全监控告警](./operate.md#aws-l617)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/site-reliability-engineer.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 

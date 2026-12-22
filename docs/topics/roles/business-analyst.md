@@ -70,7 +70,7 @@
 
 与产品负责人固定开放前的指标口径和起点，同开发及可靠性工程师确认实际事件进入看板。帮助受影响的业务团队采用新流程。运行人员由此可以比较前后表现，仍须观察流程是否真正被采用。
 
-[本阶段的主责成果](./launch.md#p7-r3)
+**主责成果**　[发布前指标基线](./launch.md#aws-l549)、[发布关键指标实时看板](./launch.md#aws-l562)、[业务流程切换](./launch.md#aws-l564)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/business-analyst.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -78,7 +78,9 @@
 
 与客户支持人员统一反馈分类，结合实际使用数据追踪预期收益，与架构师解释单位成本变化。向产品负责人和赞助人报告业务表现、反复出现的困难及其影响，为下一轮区分采用不足和成本偏高提供证据。
 
-[本阶段的主责成果](./operate.md#p8-r3)
+**主责成果**　[业务表现报告](./operate.md#aws-l631)、[持续收益跟踪](./operate.md#aws-l633)、[客户支持与反馈趋势](./operate.md#aws-l634)。
+
+**共同承担**　[毛利、获客成本与客户终身价值](./operate.md#aws-l607)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/business-analyst.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
@@ -86,6 +88,8 @@
 
 与产品负责人按用户群分析采用情况，和设计师持续调查反馈。收益低于预期时，与架构师追查成本和实现因素，更新商业论证。把值得再查的问题交下一轮机会研究，供赞助人重新权衡投入。
 
-[本阶段的主责成果](./iterate.md#p9-r3)
+**主责成果**　[功能采用指标](./iterate.md#aws-l696)、[反馈分析报告](./iterate.md#aws-l698)、[持续用户研究记录](./iterate.md#aws-l699)、[收益缺口分析](./iterate.md#aws-l709)、[修订后的商业论证](./iterate.md#aws-l710)。
+
+**共同承担**　[与商业论证对照的盈利评估](./iterate.md#aws-l685)、[收益兑现报告](./iterate.md#aws-l686)、[关键指标表现报告](./iterate.md#aws-l695)、[下周期机会清单](./iterate.md#aws-l700)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/business-analyst.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

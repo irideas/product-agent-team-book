@@ -64,7 +64,9 @@
 
 参与开放决定，向管理层和市场说明实际开放范围。发布期间根据发布经理与项目经理的现场信息，在授权内决定继续或回退，由执行团队落实。把实际结果和原有商业预期一起交给运行团队跟踪。
 
-[本阶段的主责成果](./launch.md#p7-r1)
+**主责成果**　[董事会与投资人发布说明](./launch.md#aws-l536)、[内部发布通告](./launch.md#aws-l537)、[发布当天的实时状态](./launch.md#aws-l538)、[继续或回退决定](./launch.md#aws-l539)、[分析师意见与媒体报道](./launch.md#aws-l540)、[团队贡献与有效做法](./launch.md#aws-l541)。
+
+**共同承担**　[是否开放的决定](./launch.md#aws-l547)、[定价与套餐方案](./launch.md#aws-l558)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/product-sponsor.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -72,7 +74,7 @@
 
 与可靠性工程师评议服务表现，重大事故按权责审定对外沟通。结合市场、业务分析和架构人员提供的收入、留存与服务成本，和产品负责人决定哪些运行问题需要调整资源或路线。
 
-[本阶段的主责成果](./operate.md#p8-r1)
+**主责成果**　[运行表现评审](./operate.md#aws-l604)、[事件通报的批准与送达](./operate.md#aws-l605)、[收入报告](./operate.md#aws-l606)、[毛利、获客成本与客户终身价值](./operate.md#aws-l607)、[业务评审决定](./operate.md#aws-l632)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/product-sponsor.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
@@ -80,6 +82,8 @@
 
 比较实际收益与原投资假设，和业务分析师、架构师分析盈利变化及改造代价。决定继续投入、转向、加大投入或退出，交产品负责人调整路线与退役安排，并明确下一轮可用的投入基准。
 
-[本阶段的主责成果](./iterate.md#p9-r1)
+**主责成果**　[产品组合投资决定](./iterate.md#aws-l684)、[与商业论证对照的盈利评估](./iterate.md#aws-l685)、[收益兑现报告](./iterate.md#aws-l686)、[重估预测的决定](./iterate.md#aws-l711)。
+
+**共同承担**　[修订后的产品路线图](./iterate.md#aws-l687)、[弃用与退出计划](./iterate.md#aws-l703)、[迭代复盘报告](./iterate.md#aws-l708)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/product-sponsor.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

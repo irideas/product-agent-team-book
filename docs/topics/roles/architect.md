@@ -68,7 +68,7 @@
 
 与发布经理检查数据结构变化能否撤回、功能开关处于何种状态、新旧依赖能否兼容。发布时与可靠性工程师和开发人员追查异常，将回退的实际可行性及代价交给有权决定者。
 
-[本阶段的主责成果](./launch.md#p7-r5)
+**主责成果**　[回退安全性确认](./launch.md#aws-l542)、[发布期间的架构信号](./launch.md#aws-l543)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/architect.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -76,7 +76,9 @@
 
 结合生产事件和容量走势，识别耦合、架构偏离和扩展限制。与可靠性工程师追查故障，与业务分析师核算单位服务成本，向开发人员说明需要调整的设计，向赞助人说明增长的成本。
 
-[本阶段的主责成果](./operate.md#p8-r5)
+**主责成果**　[架构健康报告](./operate.md#aws-l636)、[扩展准备评估](./operate.md#aws-l637)、[架构调整记录](./operate.md#aws-l638)。
+
+**共同承担**　[毛利、获客成本与客户终身价值](./operate.md#aws-l607)、[根因分析报告](./operate.md#aws-l610)、[成本与容量报告](./operate.md#aws-l613)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/architect.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
@@ -84,6 +86,8 @@
 
 从实际故障、容量和收益差距判断技术欠账的影响，与开发人员安排改造顺序。把替换成本、延后风险和可支持的新能力写入架构路线，供产品负责人和赞助人权衡下一轮投入。
 
-[本阶段的主责成果](./iterate.md#p9-r5)
+**主责成果**　[修订后的架构路线图](./iterate.md#aws-l688)、[技术更新与迁移计划](./iterate.md#aws-l689)、[技术债优先清单](./iterate.md#aws-l702)。
+
+**共同承担**　[与商业论证对照的盈利评估](./iterate.md#aws-l685)、[收益缺口分析](./iterate.md#aws-l709)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/architect.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

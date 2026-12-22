@@ -64,7 +64,9 @@
 
 主持开放评议，汇合发布经理的部署准备、赞助人的投入意见和适用的法律与安全结论，形成有权各方的决定。与业务分析师固定开放前基线，与市场人员核实定价及说明，供运行期比较。
 
-[本阶段的主责成果](./launch.md#p7-r2)
+**主责成果**　[是否开放的决定](./launch.md#aws-l547)。
+
+**共同承担**　[法律许可](./launch.md#aws-l548)、[发布前指标基线](./launch.md#aws-l549)、[定价与套餐方案](./launch.md#aws-l558)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/product-owner.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -72,12 +74,16 @@
 
 把客户支持收到的困难、可靠性工程师报告的中断和业务分析师测得的效果放在一起，和赞助人讨论原承诺的履行情况。与架构师商量技术欠账对用户的影响，据此调整待办顺序。
 
+**共同承担**　[业务评审决定](./operate.md#aws-l632)。
+
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/product-owner.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
 ## Iterate · 迭代改进 {#aws-9-iterate}
 
 与业务分析师检视指标、采用情况和反馈，与开发人员用实验区分不同解释。若结果推翻原先的价值假设，先重估方向。将缺陷优先级、路线变化和退役安排同赞助人的投入决定衔接，把尚待查明的机会交下一轮研究。
 
-[本阶段的主责成果](./iterate.md#p9-r2)
+**主责成果**　[修订后的产品路线图](./iterate.md#aws-l687)、[关键指标表现报告](./iterate.md#aws-l695)、[实验结果](./iterate.md#aws-l697)、[下周期机会清单](./iterate.md#aws-l700)、[缺陷优先清单](./iterate.md#aws-l701)、[弃用与退出计划](./iterate.md#aws-l703)。
+
+**共同承担**　[功能采用指标](./iterate.md#aws-l696)、[反馈分析报告](./iterate.md#aws-l698)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/product-owner.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

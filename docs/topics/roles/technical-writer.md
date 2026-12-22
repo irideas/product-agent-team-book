@@ -48,7 +48,7 @@
 
 按实际开放功能发布说明和用户指南，与开发、设计人员核对接口细节、页面和操作路径，与市场人员统一对外说法。跟踪首批工单，未开放功能的资料须与实际发布安排协调。发现定价或条款与实际资料冲突时，先交有权者澄清。
 
-[本阶段的主责成果](./launch.md#p7-r12)
+**主责成果**　[功能说明](./launch.md#aws-l554)、[用户指南](./launch.md#aws-l555)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/technical-writer.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -56,7 +56,7 @@
 
 维护面向客户的知识库，标明有效版本，撤下过时指引。从搜索记录和工单分类发现资料缺口，会同开发人员修正变化的行为说明，向设计师指出多次查阅后仍难完成的任务。
 
-[本阶段的主责成果](./operate.md#p8-r12)
+**主责成果**　[客户自助知识库](./operate.md#aws-l630)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/technical-writer.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 

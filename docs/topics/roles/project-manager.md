@@ -66,7 +66,7 @@
 
 编排发布当天的执行顺序和沟通安排，汇集开放决定所需材料，向产品负责人和赞助人报告变化。与发布经理衔接执行和现场处置，协调市场人员同步对外信息，记录实际结果及待办。
 
-[本阶段的主责成果](./launch.md#p7-r8)
+**主责成果**　[发布现场执行安排](./launch.md#aws-l544)、[发布沟通执行记录](./launch.md#aws-l545)、[开放决策材料](./launch.md#aws-l546)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/project-manager.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -74,7 +74,7 @@
 
 与发布经理和可靠性工程师确认集中值守结束后由谁继续处理问题，交代未结事项与上报路径。安排运行评议，使产品负责人和赞助人能够依据实际表现调整资源和优先级。
 
-[本阶段的主责成果](./operate.md#p8-r8)
+**主责成果**　[常态运行交接](./operate.md#aws-l639)、[运行评审例会](./operate.md#aws-l640)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/project-manager.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
@@ -82,6 +82,6 @@
 
 召集各专业回顾计划与实际差异，保存决定依据和可复用经验。和产品负责人、赞助人约定后续收益复查，办妥项目结束与归档，向下一轮交代仍须履行的责任。
 
-[本阶段的主责成果](./iterate.md#p9-r8)
+**主责成果**　[经验教训库](./iterate.md#aws-l692)、[项目结束与归档](./iterate.md#aws-l693)、[收益评审安排](./iterate.md#aws-l694)、[迭代复盘报告](./iterate.md#aws-l708)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/project-manager.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

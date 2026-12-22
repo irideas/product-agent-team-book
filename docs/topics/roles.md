@@ -8,6 +8,12 @@ AWS 的产品开发生命周期（PDLC）样例用成果卡描述工作产物（
 
 [按专业角色理解全生命周期职责](./roles/overview.md#role-overviews)　从产品投入到运行支持，了解每种专业角色在什么阶段提供什么成果、谁会用到这些成果。需要查具体分工时，可回到下方矩阵。
 
+从阶段查阅时，可以跟随一项决定看后续工作。例如，[获准采用的需求](./roles/define.md#aws-l174)固定产品方采用的版本，[跨专业需求确认](./roles/define.md#aws-l199)说明各方能承接的部分与例外。进入设计时，团队要把影响具体方案的未决条件带过去，不能把其中一次确认当成全部专业已经就绪。
+
+各阶段的中文详情依据 AWS 样例 [55797ac5](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060)（[MIT-0 许可](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/LICENSE)）译述，按工作依据、完成条件、后续使用与裁剪范围编排。每项保留英文原卡和流程表出处。项目可合并载体，也可采用等效做法，仍须满足适用的业务、法律和专业要求。
+
+如果从专业问题入手，可按[三十项专业实践](../development/practices.md#practices)查找同一项判断在不同阶段依赖的成果。
+
 ## 九阶段主责分布 {#role-matrix}
 
 点击左侧角色名可读该角色的职责与贡献。点击阶段名称可读该阶段的全部成果。非零数字直达对应专业的明细。颜色越深，卡数越多，8 项及以上使用同一深色。0 表示没有主责卡，该专业仍可能参与工作。窄屏可横向滚动，或直接使用下方的阶段链接。

@@ -64,7 +64,7 @@
 
 与产品负责人核对实际发布内容、对象及已知问题是否在原审定范围内，向发布经理交付适用的法律和合规结论。临时变更触及原条件时，应请有权者重新判断，保留运行期所需记录。
 
-[本阶段的主责成果](./launch.md#p7-r6)
+**主责成果**　[法律许可](./launch.md#aws-l548)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/security-compliance.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -72,7 +72,7 @@
 
 与开发和可靠性工程师跟踪补丁、异常告警和访问权限，保存控制实际执行的证据。发生安全事件后追查原因、跟进整改，重大事件的外部通知交有权者审定，向审计方说明仍存的缺口。
 
-[本阶段的主责成果](./operate.md#p8-r6)
+**主责成果**　[审计证据](./operate.md#aws-l615)、[依赖项补丁落实情况](./operate.md#aws-l616)、[安全监控告警](./operate.md#aws-l617)、[安全事件复盘](./operate.md#aws-l618)、[审计报告或鉴证意见](./operate.md#aws-l619)、[访问权限复核结果](./operate.md#aws-l620)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/security-compliance.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
@@ -80,6 +80,6 @@
 
 按漏洞类型、事件趋势和控制效果识别反复失效之处，分析监管变化影响。将需要改造的防护交架构师和开发人员，将影响投入的义务变化交赞助人，使下轮机会判断采用现行条件。
 
-[本阶段的主责成果](./iterate.md#p9-r6)
+**主责成果**　[安全状况报告](./iterate.md#aws-l690)、[法规变化影响分析](./iterate.md#aws-l691)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/security-compliance.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

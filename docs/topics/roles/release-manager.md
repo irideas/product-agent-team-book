@@ -52,7 +52,9 @@
 
 按实际版本编写发布说明，向产品负责人及赞助人报告执行条件。获准后部署，与测试和可靠性人员核对生产结果、集中值守。回退步骤失效或实际损害超过阈值时，立即报告。涉及客户的回退按样例须由人授权，执行后确认结果，再把遗留问题交给运行团队。
 
-[本阶段的主责成果](./launch.md#p7-r11)
+**主责成果**　[版本说明](./launch.md#aws-l550)、[生产环境中的实际版本](./launch.md#aws-l551)、[发布窗口趋于稳定](./launch.md#aws-l553)。
+
+**共同承担**　[继续或回退决定](./launch.md#aws-l539)、[是否开放的决定](./launch.md#aws-l547)、[生产环境验证](./launch.md#aws-l552)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/release-manager.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 

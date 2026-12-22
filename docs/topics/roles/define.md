@@ -539,6 +539,8 @@
 
 原卡列举的输入　[定价基准报告](./discover.md#aws-l131)、[竞争格局报告](./discover.md#aws-l130)、[用户画像](./discover.md#aws-l129)、[市场分析报告](./discover.md#aws-l125)、[最小可行产品范围](./define.md#aws-l172)、[产品路线图](./define.md#aws-l170)。
 
+原卡列举的后续成果　[市场推广材料](./launch.md#aws-l556)、[定价与套餐方案](./launch.md#aws-l558)。
+
 主责　[销售与市场专业](./sales-marketing.md#aws-2-define)　·　[流程表第 198 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L198)
 
 </details>
@@ -556,6 +558,8 @@
 - **加速路径**　首版没有对外支持工作时可省。
 
 原卡列举的输入　[用户画像](./discover.md#aws-l129)、[业务流程模型](./define.md#aws-l179)、[关键绩效指标定义](./define.md#aws-l171)。
+
+原卡列举的后续成果　[正式运行的客户支持流程](./launch.md#aws-l565)。
 
 主责　[客户支持与客户成功专业](./customer-support.md#aws-2-define)　·　[流程表第 193 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L193)
 

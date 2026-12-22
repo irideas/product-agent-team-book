@@ -68,4 +68,6 @@
 
 和业务分析师综合行为数据与用户反馈，与开发人员设计能区分不同解释的体验实验。将可重复观察的困难和受影响人群交产品负责人，作为下一轮研究、改版或退役的依据。
 
+**共同承担**　[持续用户研究记录](./iterate.md#aws-l699)。
+
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/ui-ux-designer.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)

@@ -54,7 +54,9 @@
 
 与产品负责人和赞助人落实定价、组合与开放次序，发布适用的公告和客户通知，培训销售及支持人员并启用销售流程。按样例，正式定价和对外发布仍由有权人员确认，助手可比较方案、起草材料。
 
-[本阶段的主责成果](./launch.md#p7-r13)
+**主责成果**　[市场推广材料](./launch.md#aws-l556)、[对外发布公告](./launch.md#aws-l557)、[定价与套餐方案](./launch.md#aws-l558)、[销售及支持人员的培训结果](./launch.md#aws-l559)、[发布邮件与通知](./launch.md#aws-l560)、[正式运行的销售流程](./launch.md#aws-l566)。
+
+**共同承担**　[分析师意见与媒体报道](./launch.md#aws-l540)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/sales-marketing.md)　·　[本阶段各专业成果](./launch.md#roles-launch)
 
@@ -62,12 +64,16 @@
 
 与赞助人跟踪收入和销售进展，与客户支持对照续约、增购和实际使用情况。调查客户为何选择、延后或放弃，向产品负责人说明对路线的影响，向业务分析师提供获客成本及留存依据。
 
-[本阶段的主责成果](./operate.md#p8-r13)
+**主责成果**　[成交与失单分析](./operate.md#aws-l625)。
+
+**共同承担**　[收入报告](./operate.md#aws-l606)、[续约与增购签约结果](./operate.md#aws-l624)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/sales-marketing.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 
 ## Iterate · 迭代改进 {#aws-9-iterate}
 
 和客户支持汇集反馈、客户健康状况及推荐意愿，向业务分析师解释不同客户群的变化。将反复影响成交与留存的原因交产品负责人和赞助人，作为下一轮市场研究及投入判断的线索。
+
+**共同承担**　[用户反馈记录](./iterate.md#aws-l706)、[净推荐值与客户健康评分](./iterate.md#aws-l707)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/sales-marketing.md)　·　[本阶段各专业成果](./iterate.md#roles-iterate)
