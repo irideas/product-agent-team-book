@@ -7,6 +7,7 @@
 
 ### 2026-12-22
 
+- 23:37:01 · [`3c23f8a`](https://github.com/irideas/product-agent-team-book/commit/3c23f8a9255d3c8457dfec4444a948f67c981c4d)　厘清产品与团队分工、资源前提和主责卡计数，更新宣讲三页，修复后段深链接错位。
 - 23:17:05 · [`1f1c04f`](https://github.com/irideas/product-agent-team-book/commit/1f1c04fcf3242932cd336eabe6d96b153143df29)　统一岗位类别与任职、委托与授权、活动与工作项的定义，区分成果卡和实际结果，明确错误预算与恢复目标。
 - 23:10:39 · [`0985e38`](https://github.com/irideas/product-agent-team-book/commit/0985e382a64a6bd1e65b688e9c7cb2f786f75d18)　并列术语逐行列出，概念关系和例外保留在正文。更新产品、需求、组织、工程、运行和术语等页面及编辑规范。
 - 23:06:33 · [`1e3051b`](https://github.com/irideas/product-agent-team-book/commit/1e3051b3a2f23d2ea3a1838626b1d3adb0a72e96)　随书宣讲增至 135 页，补充持续委托、专业分工、产品实践与运行责任。网页和 PDF 同版，保留原有链接并校正正文页码。
