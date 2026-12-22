@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="446" viewBox="0 0 902 446" role="img" aria-labelledby="title description"><title id="title">关闭原因在不同入口中的表达</title><desc id="description">示例保留完成、放弃与原因未知的差异。三种情况在旧接口都显示关闭，旧值无法反推详细原因。</desc>
+<rect width="902" height="446" rx="16" fill="#fafcfe"/><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#193347">
+<text x="26" y="40" font-size="26" fill="#193347" font-weight="700">关闭原因在不同入口中的表达</text>
+<text x="33" y="83" font-size="22" fill="#164d76" font-weight="700">用户看到的业务结果</text>
+<text x="330" y="83" font-size="22" fill="#0b685e" font-weight="700">新记录保留的含义</text>
+<text x="627" y="83" font-size="22" fill="#92410c" font-weight="700">旧接口的表达</text>
+<rect x="21" y="98" width="267" height="85" rx="8" fill="#eff6fc"/><text x="33" y="131" font-size="20" fill="#164d76" font-weight="700">工作已完成</text>
+<text x="33" y="162" font-size="19" fill="#193347" font-weight="400">交付了约定的结果</text>
+<path d="M293 141h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="318" y="98" width="267" height="85" rx="8" fill="#eaf8f3"/><text x="330" y="131" font-size="20" fill="#0b685e" font-weight="700">完成</text>
+<text x="330" y="162" font-size="19" fill="#193347" font-weight="400">统计为已完成</text>
+<path d="M590 141h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="615" y="98" width="267" height="85" rx="8" fill="#fff5e6"/><text x="627" y="131" font-size="20" fill="#92410c" font-weight="700">已关闭</text>
+<text x="627" y="162" font-size="19" fill="#193347" font-weight="400">旧端能识别工作结束</text>
+<rect x="21" y="198" width="267" height="85" rx="8" fill="#eff6fc"/><text x="33" y="231" font-size="20" fill="#164d76" font-weight="700">决定不再处理</text>
+<text x="33" y="262" font-size="19" fill="#193347" font-weight="400">工作结束，未完成交付</text>
+<path d="M293 241h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="318" y="198" width="267" height="85" rx="8" fill="#eaf8f3"/><text x="330" y="231" font-size="20" fill="#0b685e" font-weight="700">放弃</text>
+<text x="330" y="262" font-size="19" fill="#193347" font-weight="400">单列终止原因</text>
+<path d="M590 241h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="615" y="198" width="267" height="85" rx="8" fill="#fff5e6"/><text x="627" y="231" font-size="20" fill="#92410c" font-weight="700">已关闭</text>
+<text x="627" y="262" font-size="19" fill="#193347" font-weight="400">与完成使用同一旧值</text>
+<rect x="21" y="298" width="267" height="85" rx="8" fill="#eff6fc"/><text x="33" y="331" font-size="20" fill="#164d76" font-weight="700">旧记录缺少说明</text>
+<text x="33" y="362" font-size="19" fill="#193347" font-weight="400">只能确认工作结束</text>
+<path d="M293 341h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="318" y="298" width="267" height="85" rx="8" fill="#eaf8f3"/><text x="330" y="331" font-size="20" fill="#0b685e" font-weight="700">原因未知</text>
+<text x="330" y="362" font-size="19" fill="#193347" font-weight="400">保留缺失，单列统计</text>
+<path d="M590 341h18m-7 -7l7 7 -7 7" fill="none" stroke="#466579" stroke-width="2.4"/><rect x="615" y="298" width="267" height="85" rx="8" fill="#fff5e6"/><text x="627" y="331" font-size="20" fill="#92410c" font-weight="700">已关闭</text>
+<text x="627" y="362" font-size="19" fill="#193347" font-weight="400">不能反推已经完成</text>
+<text x="26" y="428" font-size="18" fill="#40596c" font-weight="400">教学示意。箭头表示含义怎样映射到记录和旧接口，不表示实际产品的字段或运行顺序。</text>
+</g></svg>

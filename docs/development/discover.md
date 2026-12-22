@@ -28,6 +28,8 @@ AWS 的 Discover 阶段提供了专业活动及成果的参照。本书区分 Ac
 
 同一项查询请求可能源于三种需要。先[分辨实际使用目的](./requirements.md#needs-work)，再估计其中哪些人会因为这项改变受益。
 
+[IIBA 的战略分析](https://www.iiba.org/knowledgehub/the-business-analysis-standard/5-applying-business-analysis-tasks/5-3-business-analysis-knowledge-areas/)把现状、目标状态、风险和改变策略联系起来。仍以预约为例，若目标是让组织者在出发前决定去向，团队可以比较提前分配场地、及时通知分配结果、提供替代场地三种办法。先辨明哪一种等待造成了实际损失，才知道值得把研究资源投向哪里。
+
 ## 产品愿景与可被推翻的假设 {#basis-work-discover}
 
 机会概述（Opportunity Brief）记录候选问题、相关人和预期变化；愿景（Vision Statement）明确产品希望提供什么价值以及暂不承担的方向；结果假设（Outcome Hypothesis）说明在一定人群、情境与预计的改变下，预期能观察到怎样的效果。三者由 Product Owner 维护，Business Analyst 与 UI/UX Designer 提供研究依据，并可对前提提出异议。它们的作用在于支持选择，而非承诺已实现的结果。
