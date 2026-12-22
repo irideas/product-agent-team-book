@@ -89,6 +89,15 @@ export default defineConfig({
         state.src = state.src.replaceAll('](../index.md#','](../read/index.md#')
       })
       // Relative paths in the repository, site-root paths in the published HTML.
+      const linkOpen = md.renderer.rules.link_open
+      md.renderer.rules.link_open = (tokens, index, options, env, self) => {
+        const link = tokens[index]
+        if (link.attrGet('class') === 'header-anchor') {
+          const heading = link.attrGet('aria-label')?.replace(/^Permalink to "(.+)"$/, '$1').replace(/\s*\{#[^}]+\}$/, '')
+          if (heading) link.attrSet('aria-label', '定位到“' + heading + '”')
+        }
+        return linkOpen ? linkOpen(tokens,index,options,env,self) : self.renderToken(tokens,index,options)
+      }
       const image = md.renderer.rules.image!
       md.renderer.rules.image = (tokens, index, options, env, self) => {
         const token = tokens[index]
@@ -111,7 +120,9 @@ export default defineConfig({
           token.attrSet('height','1080')
         }
         const tag = image(tokens, index, options, env, self)
-        return src?.includes('/public/') ? '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">' + tag + '</span>' : tag
+        if (localSvg) return '<span class="book-figure book-diagram">' + tag +
+          '<button hidden type="button" class="figure-open" aria-haspopup="dialog">放大查看</button></span>'
+        return src?.includes('/public/') ? '<span class="book-figure" tabindex="0" role="group" aria-label="投影片，超出宽度时可横向滚动">' + tag + '</span>' : tag
       }
     }
   },

@@ -19,9 +19,36 @@ onMounted(() => {
 })
 onUnmounted(() => window.removeEventListener('hashchange',oldBookmark))
 watch(() => page.value.relativePath, () => {
+  preview.value?.close()
   collapsed.value = false
   nextTick(oldBookmark)
 })
+
+const preview = ref(null)
+const canvas = ref(null)
+const diagram = ref(null)
+const width = ref(0)
+let opener
+async function enlarge(event) {
+  const trigger = event.target.closest?.('.book-diagram .figure-open, .book-diagram img')
+  if (!trigger || !preview.value?.showModal) return
+  const group = trigger.closest('.book-diagram')
+  const img = group.querySelector('img')
+  opener = group.querySelector('button')
+  diagram.value = { src: img.currentSrc || img.src, alt: img.alt }
+  width.value = Math.max(1080, Math.ceil(img.clientWidth * 1.5))
+  await nextTick()
+  preview.value.showModal()
+  canvas.value.scrollTo(0, 0)
+}
+function scale(factor) {
+  width.value = Math.max(240, Math.min(3600, Math.round((width.value || canvas.value.clientWidth) * factor)))
+}
+function restore() {
+  opener?.focus({ preventScroll: true })
+  opener = null
+  diagram.value = null
+}
 
 function closeOutline(event) {
   const panel = event.currentTarget
@@ -33,7 +60,7 @@ function closeOutline(event) {
 </script>
 
 <template>
-  <div class="book-shell" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
+  <div class="book-shell" @click="enlarge" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
     <Layout>
       <template #nav-bar-content-before>
         <button v-if="!page.isNotFound && frontmatter.sidebar !== false" type="button" class="book-toggle"
@@ -71,5 +98,16 @@ function closeOutline(event) {
         </details>
       </template>
     </Layout>
+    <dialog ref="preview" class="figure-dialog" aria-label="放大图示" @close="restore">
+      <div class="figure-tools">
+        <button type="button" @click="scale(.8)" :disabled="width === 240">缩小</button>
+        <button type="button" @click="scale(1.25)" :disabled="width === 3600">放大</button>
+        <button type="button" @click="width = 0">适应宽度</button>
+        <button type="button" autofocus @click="preview.close()">关闭</button>
+      </div>
+      <div ref="canvas" class="figure-canvas" tabindex="0" role="region" aria-label="图示，可用方向键滚动">
+        <img v-if="diagram" :src="diagram.src" :alt="diagram.alt" :style="{width: width ? width + 'px' : '100%'}" />
+      </div>
+    </dialog>
   </div>
 </template>
