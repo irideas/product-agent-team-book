@@ -17,7 +17,7 @@ const short: Record<string,string> = {
   'topic-owner':'产品责任与委任', 'topic-team':'团队与能力建设',
   'topic-roles':'PDLC 14 种专业角色', 'topic-prototype':'约定、原型与实现',
   'topic-web':'Web 产品实践', 'topic-operations':'持续研发与接管',
-  collaboration:'协作方式', owner:'共同履责与提问', team:'团队与专业角色',
+  collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'共同履责与提问', team:'团队与专业角色',
   responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
   outcomes:'生命周期与成果', disciplines:'跨阶段专业判断',
   service:'纠偏与恢复', autonomy:'自主范围与能力',
@@ -29,10 +29,10 @@ const body = chapters.filter(t => !auxiliary.has(t.id))
 const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
 function sidebar(tree: typeof chapters) {
   return tree.map(topic => ({
-    text: topic.text, collapsed: !['part-opening','part-organization'].includes(topic.id) && tree.length>1,
+    text: topic.text, link: topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-organization'].includes(topic.id) && tree.length>1,
     items: topic.items.map(group => ({
       text: short[group.id] ?? group.text, collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
-      items: group.items.map(({id, link, text}) => ({
+      items: group.items.filter(ch => !('lead' in ch && ch.lead)).map(({id, link, text}) => ({
         link, text: short[id] ?? text
       }))
     }))

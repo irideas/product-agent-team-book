@@ -1,6 +1,6 @@
 # 团队组织与专业角色 {#team}
 
-[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[团队分工与职责交接](../index.md#team-roles)　/　团队组织与专业角色
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](./index.md#organization)　/　[团队分工与职责交接](../index.md#team-roles)　/　团队组织与专业角色
 
 > **本章要点**　职务名称只能指出要承担的工作。还要查当前由谁履行、能否胜任、获准决定什么，以及复核依据是否真正独立。
 
@@ -24,7 +24,7 @@
 
 **本书选用十四种专业角色，贯穿产品开发九阶段。** 本书沿用 Amazon Web Services（AWS）样例的[十四种专业角色](#aws-roles)，说明产品开发生命周期（Product Development Life Cycle，PDLC）中有哪些专业工作。团队按实际需要设置岗位，每个阶段只调动需要的专业力量。这些角色覆盖九阶段的主要专业工作，无需设置十四个岗位，也无需每个阶段都有十四种角色同时参与。具体产品若有额外的监管或行业义务，团队还得为这些职责找到合适的承担者。
 
-**岗位分属两侧。** Chief（团队负责人）和 Worker（专业工作承担者）是 Product Agent Team（产品智能体团队）内部的岗位安排。Delegate（受托代表）是本书在 Product Owner（产品负责人）一侧单独定义的岗位，不属于上述专业角色，也不计作第十五种。
+**岗位分属两侧。** Chief（团队负责人）和 Worker（专业工作承担者）是 Product Agent Team（产品智能体团队）内部的岗位安排。Delegate（代理人岗位）是本书在 Product Owner（产品负责人）一侧单独定义的岗位，不属于上述专业角色，也不计作第十五种。
 
 多名成员可以组成 Delegate 小组共同履责。仍以调价为例，一人查合同，另一人跟踪扣费结果。小组要明确谁对外代表、谁能决定什么、谁跟进异议。个人取得的特别授权不会自动扩展给全组。
 
@@ -38,7 +38,7 @@
 
 本书把持续承担一款产品研发责任的组织称为 **Product Agent Team**。临时受托查明一个问题的成员可以在调查结束后交还结论。只有明确产品边界、长期责任、决定权和实际承接者，才有理由认定已经建立了持续工作的产品团队。它的专业独立性首先表现在能够依据事实质疑目标背后的假设，也能说明什么条件下不应继续。指出目标不成立与有权改变承诺，是两件不同的事。
 
-**Chief** 决定如何组织专业工作，对整体判断及成果能否共同使用负责。**Worker** 按实际任职开展研究、设计、实现、验证和运行等工作，说明原始依据、适用范围和反面证据。Chief 要处理相互矛盾的结论，识别无人承担的依赖，并在交接失效时落实补位。产品团队需要同时承担这两类责任，实际人数取决于能力、工作量和独立性要求。Delegate（受托代表）组织 Product Owner 与团队的协作，Chief 组织团队内部的专业判断。两者都需要看见真实结果，能作的决定各有依据。
+**Chief** 决定如何组织专业工作，对整体判断及成果能否共同使用负责。**Worker** 按实际任职开展研究、设计、实现、验证和运行等工作，说明原始依据、适用范围和反面证据。Chief 要处理相互矛盾的结论，识别无人承担的依赖，并在交接失效时落实补位。产品团队需要同时承担这两类责任，实际人数取决于能力、工作量和独立性要求。Delegate（代理人岗位）组织 Product Owner 与团队的协作，Chief 组织团队内部的专业判断。两者都需要看见真实结果，能作的决定各有依据。
 
 按问题读　[方法能否跨产品使用](#engineering) · [成员能否承担](#competence) · [产品责任能否延续](#continuity) · [十四种角色的分工](#aws-roles) · [前任失联时的接续](#interrupted-handoff)
 
@@ -76,7 +76,19 @@ Delegate 有理由追问为何选这个人群、遗漏是否改变承诺、反�
 
 团队建设关心谁能把工程条件用对。产品需要哪些专业判断，哪些可以兼任，哪些必须独立完成，成员有何能力承担，换人后哪些能力和权限要重新确认，都属于团队设计。检验胜任，要看成员能否在条件改变时识别原结论的边界，并让依赖它的人及时改正行动。
 
-Chief 从必须作出的判断反推分工。以受检组合为例，配置维护者说明实际装了什么，测试人员解释什么行为可能受影响，运行人员指出现场有哪些差异。交给下游的是有适用条件的专业意见，连同谁能质疑、谁能补位、哪些行动须另获许可。若工具已标出所有差异，成员能解释影响，支持的是在这种帮助下的胜任判断。换用不会提示遗漏的工具，须另看他能否自行发现关键差异。
+Chief 从必须作出的判断反推分工。以准备发布的软件为例，配置维护者说明测试时实际安装的程序版本和配置，测试人员解释什么行为可能受影响，运行人员指出现场有哪些差异。交给下游的是有适用条件的专业意见，连同谁能质疑、谁能补位、哪些行动须另获许可。若工具已标出所有差异，成员能解释影响，支持的是在这种帮助下的胜任判断。换用不会提示遗漏的工具，须另看他能否自行发现关键差异。
+
+本书用 **Role Profile（角色说明）** 描述专业工作的目的、职责、成果与依赖。以发布前的质量判断为例，质量人员要说明旧版客户端能否继续使用。为此，他们要取得接口约定、实际运行的版本和配置，指出哪些用户会受影响、哪些行为还没有测过。
+
+团队还可以把相近的角色归为一个 **Role Family（角色族）**，方便共用知识和培养方法。例如，功能测试和性能测试都要设计试验、解释观察结果，但后者还要判断负载分布能否代表实际使用。即使两种工作归在同一类，也要分别说明任职者应当具备的技能。
+
+**Skills Profile（技能要求）** 说明完成这些工作需要哪些技能，各自应达到什么水平。能按现成用例执行回归测试，与能根据接口变化独立选取用例，所需的技能深度不同。若一位成员发现旧版客户端仍在使用已改变的接口，进而指出哪些结果可以沿用、哪些组合需要重测，这次工作就为判断他能否胜任提供了具体依据。获任质量岗位后，他承担给出专业意见的责任。能否接受剩余风险或批准开放，还要查明具体授权。
+
+### 个人的技能与团队的能力 {#capability-evidence}
+
+知道访问资格可能在申请之后撤销，属于这项业务所需的知识（Knowledge）。能构造“申请时有权、取件时已撤权”的情形，用独立的权限记录核对下载结果，是一项技能（Skill）。若成员换到另一个导出入口，也能独立识别这个风险，找出绕过核对的入口、解释后果并促成处置，Chief 才有相应的履职证据判断他在这类条件下能否胜任（Competence）。
+
+团队能力（Capability）还取决于成员之间怎样协作。测试人员查出了问题，值班人员却无法让旧链接失效，团队就还缺少及时保护用户的能力。Chief 需要安排能取得必要记录、有权处置且能按时介入的人。若当前无法满足这些条件，先限制受影响的服务。Delegate 在[组织专业团队](./delegate.md#delegate-16)时要把这些限制带入范围选择。
 
 ### Chief 如何分配第一项联合工作 {#staffing}
 
@@ -130,6 +142,20 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 技术环境说明谁可以建立会话、访问资料和传递消息。任职说明谁应当持续承担工作。授权说明谁在什么条件下可以代表谁决定或行动。把三者混在一起，最容易在换人时出错。新任者可能已经接到资料，却没有取得前任的个人特许。前任有效作出的产品决定也不会因此自动失效。
 
+### 配置管理与发布的分工实例 {#configuration-posts}
+
+预约服务要更换场地接口的授权核对方式。界面和服务程序的版本号都没有变，旧报告还能用吗？配置管理人员先查明原报告所用的接口、授权规则、制品和环境。测试人员针对差异，判断原报告中哪些结论仍然成立。例如，场地名称的显示检查也许还能沿用，原持有人改期后能否继续使用旧凭据，却要按新接口重新验证。
+
+下面只画这支团队承担相关工作的部分成员，岗位与任职均为教学设定。本书将持续维护配置身份、变更状态及证据适用范围的工作单独归为软件配置管理。AWS 的十四类角色没有单列这一项，相关工作分布在[需求追溯](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/traceability-matrix.md)、构建和[生产发布记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md)等工作中。
+
+![开发岗由乙担任，测试岗由丙担任，丁兼任配置管理岗和发布与运行岗。发布与运行岗同时承担发布管理和可靠性工程。](../public/organization-posts.svg)
+
+**图　五项专业职责、四个岗位、三名成员。** 左侧连线表示岗位承载哪些职责，右侧连线表示谁在任。发布与运行岗合并了两项职责，丁又同时担任两个岗位。若规定配置核查者必须独立于发布执行者，丁不能通过切换身份满足这一要求。Chief 须另行安排合格的核查者，保留原有的独立性要求。
+
+若戊接任配置管理岗，丁仍可负责发布与运行。交接时，戊需要取得原报告、变更范围和待核结论。若只能看到相同的程序版本号，他应指出尚缺接口与授权规则的依据。即使可以查阅这些材料，能否签认配置记录仍取决于本次任职与授权，参见[责任与决定权](./working-agreements.md#working-agreements-12)。
+
+预约团队可以把配置管理的责任对象、专业判断、交付结果与胜任条件写成一份 [Role Profile（角色说明）](#competence)。文件导出团队也可以采用这份说明。两支团队都需要重建当时的有效组合。预约团队要追到场地接口和代办资格，导出团队则要追到模板修订、转换服务和文件保存条件。角色说明可以共用，岗位对哪种产品负责、成员熟悉什么业务、谁能批准变更，都要按实际组织安排。
+
 ## AWS 十四种专业角色与阶段分工 {#aws-roles}
 
 - **价值、规则与对外承诺**　[Product Sponsor](#role-product-sponsor) · [Product Owner](#role-product-owner) · [Business Analyst](#role-business-analyst) · [Sales & Marketing](#role-sales-marketing)
@@ -139,7 +165,7 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 按阶段读，能看到一项工作需要哪些人。反过来沿专业责任读，才能发现一份早期意见在什么地方会被用错。设想订阅服务要改价。决定值不值得做、保证旧合同按原价结算、出现争议后找回事实，分别需要哪些贡献？
 
-下面按协作关系重组 [AWS 固定版角色卡](../lookup/sources.md#role-cards)的十四种 Role。各阶段链接按角色卡里的成果分工归类。**主责**表示在该阶段至少有一项成果由这个 Role 对结果负责（A）。**协作**表示在该阶段有承担具体工作的记录（R），但未列 A。两者都不能单独证明业务批准权。阶段章末的索引另按流程总表列出参与方，不从排列次序推定 A 或 R。已列主责的阶段还可能参与其他成果。原卡不穷列咨询与知会，未列阶段仍可能需要专业意见。下文的应用和反例是本书的分析。
+下面按协作关系重组 [AWS 固定版角色卡](../lookup/sources.md#role-cards)的十四种 Role。各阶段链接按角色卡里的成果分工归类。**主责**表示在该阶段至少有一项成果由这个 Role 对结果负责（A）。**协作**表示在该阶段有承担具体工作的记录（R），但未列 A。两者都不能单独证明业务批准权。阶段章末的索引另按流程总表列出参与方，不从排列次序推定 A 或 R。已列主责的阶段还可能参与其他成果。原卡不穷列咨询与知会，未列阶段仍可能需要专业意见。各角色的应用、反例和交接方式是本书结合调价场景的分析。读者可以对照[各角色的原始说明](../lookup/sources.md#role-cards)。
 
 这些角色描述工作所需的专业贡献。Post 才说明在具体组织中由哪个岗位持续承接。Chief 要使各专业意见能够共同支撑交付，Worker 按分工实际作出专业判断。赞助人和 Product Owner 可以来自执行团队之外。不能把十四种贡献逐一换成十四个 Worker，也不能把决定权全收给 Chief。
 
@@ -149,11 +175,15 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 从战略与可投入资源判断机会是否值得支持。早期决定能花多少代价查明问题，计划阶段落实资源，运行后比较实际收益与放弃的其他机会。商业赞助人能调配经费，未必有权豁免一项法定义务。
 
+赞助人需要能比较不同投入的机会成本。若旧合同的补贴成本尚不明确，应把可承担的支出范围和重议条件交给 Product Owner，供其选择试行范围。
+
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
 #### Product Owner（产品负责人） {#role-product-owner}
 
 决定产品下一步做什么。把机会写成可以被推翻的收益预期，再将它落实在范围、优先次序、接受增量和开放选择里。这里的 Product Owner 是 AWS 样例中的一种 Role。本书另用同一名称讨论 Human Owner 与 Personal Agent 怎样共同履行产品责任。无论采用哪种安排，都要单独查证 Delegate 可以代行哪些决定。
+
+将旧合同续订、转套餐和新签约按价值与风险排序时，要能解释延后一项改变会影响谁。把选定范围和必须保护的权益交给业务分析与设计人员。
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Launch](../development/launch.md#phase-launch)、[Iterate](../development/iterate.md#phase-iterate)。协作　[Design](../development/design.md#phase-design)、[Verify](../development/verify.md#phase-verify)、[Operate](../development/operate.md#phase-operate)。
 
@@ -161,11 +191,15 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 找出实际业务规则与期望改变之间的差距。把收费、例外和存量权益写成能核对的条件，协助验证并追踪收益。要求获得批准是他要促成的结果，批准仍要出自有权者。上线后若申诉减少，先查申诉入口是否仍然可用。
 
+分析人员可用处在调价日前后的合同逐笔推算，把预期金额和适用条款一起交给开发与测试人员。遇到条款冲突，先请有权解释合同的一方明确适用规则。
+
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
 #### Sales & Marketing（销售与市场） {#role-sales-marketing}
 
 辨别目标人群为何选择或放弃服务。把竞争和价格依据交给 Product Owner，将获准的供应范围转成可说明的定价、培训和上市信息。若试点只覆盖一地，宣传承诺全国可用会改变履约风险，应在公告前纠正。
+
+对比公开报价和销售人员实际可选的方案，才能发现渠道差异。把地区限制和存量客户例外交给销售及支持人员，避免沿用旧话术作出新承诺。
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)。协作　[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Iterate](../development/iterate.md#phase-iterate)。
 
@@ -173,7 +207,9 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 #### UI/UX Designer（界面与体验设计师） {#role-ui-ux-designer}
 
-研究人的实际操作和信息需要。把入口、选择、错误恢复和辅助技术的需要交给实现与验证人员。若视力正常的人能分辨价格变动，屏幕阅读器却没有读出更新，视觉一致的结论仍在，无障碍结论必须重开。
+研究人的实际操作和信息需要。把入口、选择、错误恢复和辅助技术的需要交给实现与验证人员。若视力正常的人能分辨价格变动，屏幕阅读器却没有读出更新，视觉一致的结论仍在，团队还须重新判断使用屏幕阅读器的人能否完成操作。
+
+让用户在确认前指出本期和下期各付多少，能揭示页面上的信息是否足以作选择。把观察到的误解、修改后的交互及读屏要求交给开发与测试人员。
 
 主责　[Discover](../development/discover.md#phase-discover)、[Design](../development/design.md#phase-design)、[Verify](../development/verify.md#phase-verify)。协作　[Iterate](../development/iterate.md#phase-iterate)。
 
@@ -181,11 +217,15 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 说明方案的系统边界、依赖和质量代价，给计划提供技能与资源要求。若离线缓存无法及时执行价格撤销，先说明可保证的时限，再请产品一侧选择限制离线功能还是改变承诺。架构师不能自行延长价格有效期。
 
+架构师可以沿报价、缓存和结算追踪同一个价格版本，把失效传播的最迟时间、降级办法与资源需求交给开发、运行和计划人员。
+
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
 #### Security & Compliance（安全与合规） {#role-security-compliance}
 
 从处理目的、适用义务和风险提出控制要求，查设计与上线证据，运行后追踪控制是否仍然有效。例如为计费保留的联系方式能否再用于推广，须另查用途和依据。记录可读不等于获准再用。
+
+沿数据从采集到再利用的路径分析风险，指出谁能访问合同、应保留哪些依据、何时停止使用。将必要的控制交给设计与运行人员，未决的适用性问题交有权机构解释。
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
@@ -193,13 +233,17 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 把设计变成可组合的增量，交出可复查的构建、测试及迁移结果。重试可能造成二次扣款时，应说明如何辨认同一请求，把无法确定的交易留给对账与补救。仅重发一次成功，不能据此通知用户首笔已撤销。
 
+开发人员需要能复现扣费请求已生效但回复丢失的情况。把请求标识、对应账目和重试行为交给质量与运行人员，使他们可以分别复查重复扣费风险和实际到账情况。
+
 主责　[Define](../development/define.md#phase-define)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Iterate](../development/iterate.md#phase-iterate)。协作　[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Operate](../development/operate.md#phase-operate)。
 
 ### 交付条件与专业核验 {#role-group-project-manager}
 
 #### Project Manager (Delivery)（项目经理） {#role-project-manager}
 
-管理交付范围、进度、费用、风险和跨队依赖。把一项承诺落到有承担者、有资源的工作，汇集就绪状态，交付后跟踪遗留依赖。外方没有承诺提供核账接口时，排期不能使依赖成立，须调整交付范围或顺序。
+管理交付范围、进度、费用、风险和跨队依赖。把一项承诺落实到具体工作，明确由谁负责、可用哪些资源，汇集就绪状态，交付后跟踪遗留依赖。外方没有承诺提供核账接口时，排期不能使依赖成立，须调整交付范围或顺序。
+
+能够区分“接口将在某日提供”和“对方已承诺提供哪一版接口”，才能发现安排中的空缺。把受影响的任务、最迟可等待时间和替代顺序交给 Chief 统筹。
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
@@ -207,11 +251,15 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 按业务风险设计能揭露错误的验证。发现机会时虽无该角色主责的成果，团队仍可及早质疑成功指标是否排除了失败者。从定义阶段的要求覆盖，经过自动回归、用户验收，直到首批现场核实，始终要能说明预期从何而来。智能体能汇集用户验收意见，不因此取得签认权。
 
+测试人员应能从合同独立推导边界金额，选出能暴露舍入错误的输入，向 Chief 和发布负责人说明哪些组合已核实、哪些用户仍有风险。
+
 主责　[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Iterate](../development/iterate.md#phase-iterate)。
 
 #### Release Manager（发布负责人） {#role-release-manager}
 
 组织投放、验证环境、跨团队切换和回退。计划时明确暂停条件，验证时核预发布环境，开放时协调批次。能把程序退回旧版本，未必能撤销已记账的费用。影响用户的决定另查授权和补救条件。
+
+发布负责人要能推演新旧计费程序并存时怎样暂停切换。把每批适用对象、停止信号和可恢复的状态交给值班人员，明确哪些异常需要业务人员另行补救。
 
 主责　[Plan](../development/plan.md#phase-plan)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)。
 
@@ -221,11 +269,15 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 把可靠性目标落实到容量、监测、值守和恢复。验证时模拟外部依赖中断，开放时确认采集的确是新流量，运行时查明哪些交易还在途中。错误率恢复正常，不能证明前一批交易已经结清。
 
+值班人员需要能从原始请求追到未结账目，识别没有上报的失败。把影响范围和恢复时限交给处置人员，把尚未恢复的个案交给支持人员跟进。
+
 主责　[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)。协作　[Design](../development/design.md#phase-design)。
 
 #### Technical Writer（技术写作者） {#role-technical-writer}
 
-使实际使用者和支持人员能据当前规则行动。核对说明与受检界面，发布时写明适用版本和例外，运行后用误解修订知识库。入口分批开放时，必须让仍留在旧版的用户找到相应说明。
+使实际使用者和支持人员能据当前规则行动。核对说明与用户实际使用的界面，发布时写明适用版本和例外，运行后用误解修订知识库。入口分批开放时，必须让仍留在旧版的用户找到相应说明。
+
+用实际账户走完续订过程，逐处对照说明、页面与账单。将分版本的操作说明交给用户和支持人员，把界面无法表达的条件送回设计人员。
 
 主责　[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)。
 
@@ -233,11 +285,13 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 安排启用、处理个案、跟踪持续使用和流失风险，再把可查的反馈送回产品选择。用户已收到退款但没有回复，实际到账和满意程度应分开记录。维护续约记录不授予重新议价或签约的权力。
 
+从请求记录中区分看不懂账单、暂未到账和确实多扣，才能把个案交给适当的处理人。再把重复发生的条件和未覆盖的人群交给 Product Owner，供下一轮选择改进方向。
+
 主责　[Define](../development/define.md#phase-define)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
 **把改价后的争议交还给团队。** 账单多收了一笔。若通用核对办法从来不记录合同适用期，维护者须改方法，再找受影响的采用方。若办法齐备，新成员却把合同签订日当成调价日，Chief 要查岗位所需的判断能力和谁可补位。若核对已正确识别错扣，退款却始终没人执行，则要追未完成的工作、执行权限和到账结果。三种缺口可以同时存在。改好方法不会自动退回这笔钱，退款成功也不能说明下次有人能识别错扣。
 
-## 岗位怎样承载跨阶段的工作 {#professional-posts}
+## 跨阶段的岗位职责与协作 {#professional-posts}
 
 一家连锁店想让顾客到店就能取货。顾客出发前，需要知道货已经备好。门店要知道系统显示的库存里，哪些已经留给了别人。谁能说明顾客现在可以出发？从这个下游决定往回追，才能知道哪项责任要长期有人承担，哪些工作只在本轮需要。
 

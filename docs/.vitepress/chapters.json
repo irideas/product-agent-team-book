@@ -30,14 +30,31 @@
         "id": "product-decisions",
         "items": [
           {
+            "text": "产品责任与专业组织",
+            "link": "/organization/",
+            "id": "organization",
+            "label": "产品责任与专业组织 · 本组主文",
+            "lead": true
+          },
+          {
             "text": "Personal Agent 的协作设计",
             "link": "/organization/collaboration",
             "id": "collaboration"
           },
           {
+            "text": "Personal Agent 通用工作规范与要求",
+            "id": "working-agreements",
+            "link": "/organization/working-agreements"
+          },
+          {
             "text": "共同履责与主动提问",
             "link": "/organization/owner",
             "id": "owner"
+          },
+          {
+            "text": "Delegate 岗位职责与工作要求",
+            "id": "delegate",
+            "link": "/organization/delegate"
           }
         ]
       },
@@ -58,7 +75,7 @@
         ]
       }
     ],
-    "intro": "[概览：角色、岗位、任职与权限](../organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](../organization/team.md#posts)　·　[产品责任与委任条件](../organization/owner.md#fit)\n\n从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](../lookup/terms.md#terms-team)"
+    "intro": "产品一侧决定要为谁解决什么困难，专业团队说明能兑现到什么程度。两侧共同追踪使用者实际取得的结果。"
   },
   {
     "text": "产品定义与开发体系",

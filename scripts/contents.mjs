@@ -17,12 +17,16 @@ const parts = [start]
 for (const topic of selected) {
   if(main)
   parts.push('### '+topic.text+' {#'+topic.id+'}')
-  if (topic.intro) parts.push(topic.intro)
+  const lead = topic.items[0]?.items.find(ch => ch.lead)
+  if (lead) {
+    links.add(lead.link)
+    parts.push('['+(lead.label || lead.text)+'](..'+lead.link+'index.md#'+lead.id+')' + (topic.intro ? '　'+topic.intro : ''))
+  } else if (topic.intro) parts.push(topic.intro)
   for (const group of topic.items) {
     if (group.id.startsWith('browse-')) continue
     if (!group.items.length) throw Error('Empty section: '+group.text)
     parts.push((main?'#### ':'## ')+group.text+' {#'+group.id+'}')
-    const rows = group.items.map(ch => {
+    const rows = group.items.filter(ch => !ch.lead).map(ch => {
       if (links.has(ch.link)) throw Error('Duplicate chapter: '+ch.link)
       links.add(ch.link)
       const href = ch.id === 'overview' ? '#overview' : '..'+ch.link+'.md#'+ch.id

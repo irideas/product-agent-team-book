@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 474" width="820" height="474" role="img" aria-labelledby="title desc"><title id="title">五项专业职责、四个岗位、三名成员</title><desc id="desc">开发岗由乙承担，测试岗由丙承担。丁同时承担配置管理岗和发布与运行岗，后者包含两项专业职责。</desc><defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#235583" d="M0 0L12 6 0 12Z"/></marker></defs><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#172e46"><rect width="820" height="474" rx="14" fill="#f8fafc"/>
+<text text-anchor="middle" x="142" y="43" font-size="23" font-weight="700" fill="#182d43">Role · 专业职责</text>
+<text text-anchor="middle" x="433" y="43" font-size="23" font-weight="700" fill="#182d43">Post · 岗位</text>
+<text text-anchor="middle" x="700" y="43" font-size="23" font-weight="700" fill="#182d43">Member · 成员</text>
+<rect x="28" y="72" width="228" height="52" rx="10" fill="#fff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="142" y="106" font-size="21" font-weight="400" fill="#182d43">软件开发</text>
+<path d="M256 98L322 98" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="28" y="144" width="228" height="52" rx="10" fill="#fff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="142" y="178" font-size="21" font-weight="400" fill="#182d43">软件测试</text>
+<path d="M256 170L322 170" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="28" y="216" width="228" height="52" rx="10" fill="#fff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="142" y="250" font-size="21" font-weight="400" fill="#182d43">软件配置管理</text>
+<path d="M256 242L322 242" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="28" y="288" width="228" height="52" rx="10" fill="#fff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="142" y="322" font-size="21" font-weight="400" fill="#182d43">发布管理</text>
+<path d="M256 314L322 350" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="28" y="360" width="228" height="52" rx="10" fill="#fff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="142" y="394" font-size="21" font-weight="400" fill="#182d43">可靠性工程</text>
+<path d="M256 386L322 350" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="322" y="72" width="222" height="52" rx="10" fill="#e9f3ff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="433" y="106" font-size="21" font-weight="700" fill="#182d43">开发岗</text>
+<path d="M544 98L627 98" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="322" y="144" width="222" height="52" rx="10" fill="#e9f3ff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="433" y="178" font-size="21" font-weight="700" fill="#182d43">测试岗</text>
+<path d="M544 170L627 170" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="322" y="216" width="222" height="52" rx="10" fill="#e9f3ff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="433" y="250" font-size="21" font-weight="700" fill="#182d43">配置管理岗</text>
+<path d="M544 242L627 296" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="322" y="324" width="222" height="52" rx="10" fill="#e9f3ff" stroke="#b7cbdc" stroke-width="1.5"/>
+<text text-anchor="middle" x="433" y="358" font-size="21" font-weight="700" fill="#182d43">发布与运行岗</text>
+<path d="M544 350L627 296" stroke="#235583" fill="none" stroke-width="2.6"/>
+<rect x="627" y="72" width="146" height="52" rx="10" fill="#fff3df" stroke="#dfb578" stroke-width="1.5"/>
+<text text-anchor="middle" x="700" y="106" font-size="22" font-weight="700" fill="#182d43">乙</text>
+<rect x="627" y="144" width="146" height="52" rx="10" fill="#fff3df" stroke="#dfb578" stroke-width="1.5"/>
+<text text-anchor="middle" x="700" y="178" font-size="22" font-weight="700" fill="#182d43">丙</text>
+<rect x="627" y="270" width="146" height="52" rx="10" fill="#fff3df" stroke="#dfb578" stroke-width="1.5"/>
+<text text-anchor="middle" x="700" y="304" font-size="22" font-weight="700" fill="#182d43">丁</text>
+<text text-anchor="middle" x="410" y="451" font-size="20" font-weight="400" fill="#182d43">连线表示职责归属和任职关系，不代表审批顺序。</text>
+</g></svg>

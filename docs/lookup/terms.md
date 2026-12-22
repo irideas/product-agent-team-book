@@ -18,9 +18,11 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-本书用 **Product Owner（产品负责人）** 说明持续判断产品价值、推动实现并对结果负责的职责。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
+[通用工作规范](../organization/working-agreements.md#working-agreements)适用于不同领域的协作。[Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)适用于受任承担产品责任的具体工作。
 
-**Delegate（受托代表）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
+**Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指组织中承担这些职责的主体。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
+
+**Delegate（代理人岗位）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
@@ -30,7 +32,7 @@
 
 ## 专业组织与任职 {#terms-team}
 
-先看[概览：角色、岗位、任职与权限](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
+从[产品承诺与专业分工](../organization/index.md#organization-promise)理解组织关系。要区分岗位、任职和权限，先看[团队章概览](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
 
 **Role（角色）** 描述承担什么职责。同一种专业职责可以由多个岗位承担。
 

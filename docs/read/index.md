@@ -20,7 +20,7 @@
 
 对希望独立评判这些方法的读者，书中给出选择的理由和依据。即使使用别的工具，也可以据此指出局限，提出更好的办法。
 
-顺读从[个人与团队的分工](#part-organization)开始。了解[产品约定与工程方法](#part-engineering)后，沿[产品开发生命周期](#routes)看各专业怎样合作，最后讨论[运行责任和自主范围](#part-service)。也可[按专业问题查阅](#by-question)，或打开[正文目录](#contents)。
+顺读从[产品责任与专业组织](../organization/index.md#organization)开始。了解[产品约定与工程方法](#part-engineering)后，沿[产品开发生命周期](#routes)看各专业怎样合作，最后讨论[运行责任和自主范围](#part-service)。也可[按专业问题查阅](#by-question)，或打开[正文目录](#contents)。
 
 ## 产品责任与专业研发的分工 {#participants}
 
@@ -122,14 +122,14 @@
 
 ### 产品责任与专业组织 {#part-organization}
 
-[概览：角色、岗位、任职与权限](../organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](../organization/team.md#posts)　·　[产品责任与委任条件](../organization/owner.md#fit)
-
-从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](../lookup/terms.md#terms-team)
+[产品责任与专业组织 · 本组主文](../organization/index.md#organization)　产品一侧决定要为谁解决什么困难，专业团队说明能兑现到什么程度。两侧共同追踪使用者实际取得的结果。
 
 #### 个人协作与产品决策 {#product-decisions}
 
 - [Personal Agent 的协作设计](../organization/collaboration.md#collaboration)
+- [Personal Agent 通用工作规范与要求](../organization/working-agreements.md#working-agreements)
 - [共同履责与主动提问](../organization/owner.md#owner)
+- [Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)
 
 #### 团队分工与职责交接 {#team-roles}
 

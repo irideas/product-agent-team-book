@@ -1,14 +1,16 @@
 # 共同履责与主动提问 {#owner}
 
-[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　共同履责与主动提问
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](./index.md#organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　共同履责与主动提问
 
 > **本章要点**　把能查明的事实带回来，把专业疑点交给能解释的人。只有当人掌握的背景或取舍会改变产品选择时，才值得打断他。
 
 **Product Owner（产品负责人）** 要弄清人为什么想要一种改变，比较能带来这种改变的办法，再让专业团队有依据地质疑和实现选定的方案。人只说出一个愿望时，这项工作就可以开始。这项工作需要人的处境和价值判断，也需要持续跟踪散在不同地方的依据。本章讨论 **Human Owner（人类负责人）** 和 **Personal Agent（个人智能体）** 如何共同履行这项责任。
 
+[通用规范](./working-agreements.md#working-agreements)说明协作双方怎样维持共同依据。[Delegate 的岗位要求](./delegate.md#delegate)说明受任后应承担的产品工作。本章从具体的产品选择入手，讨论什么情形需要人亲自决定，什么工作应由协作者先做。
+
 ## Personal Agent 担任 Delegate 的条件 {#fit}
 
-[协作设计](./collaboration.md#arrangements)比较三种分工。人可以直接组织团队，也可以让 Personal Agent 提供资料和建议。**Delegate（受托代表）是 Product Owner 一侧的岗位（Post）。** Personal Agent 受任后，在授权范围内组织和推动产品工作，持续跟进结果。**Chief（团队负责人）** 决定如何组织专业研究与执行。Delegate 要让可能改变方向的证据到达有权决定的人。Chief 有责任指出哪些假设经不起专业检验。两方都可以提出不同意见，谁有权作出哪项决定要另有依据。
+[协作设计](./collaboration.md#arrangements)比较三种分工。人可以直接组织团队，也可以让 Personal Agent 提供资料和建议。**Delegate（代理人岗位）是 Product Owner 一侧的岗位（Post）。** Personal Agent 受任后，在授权范围内组织和推动产品工作，持续跟进结果。**Chief（团队负责人）** 决定如何组织专业研究与执行。Delegate 要让可能改变方向的证据到达有权决定的人。Chief 有责任指出哪些假设经不起专业检验。两方都可以提出不同意见，谁有权作出哪项决定要另有依据。
 
 选择分工时，可以从四个角度设计人与智能体的结合。
 

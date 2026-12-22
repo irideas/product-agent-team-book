@@ -1,6 +1,6 @@
 # Personal Agent 的协作设计 {#collaboration}
 
-[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　Personal Agent 的协作设计
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](./index.md#organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　Personal Agent 的协作设计
 
 > **本章要点**　从人缺少的判断或精力出发，选择直接组织、让 Personal Agent 提供资料，或交出一部分持续责任。若人还得重做关键工作，就要调整分工。
 
@@ -10,7 +10,7 @@
 
 **Personal Agent（个人智能体）** 是持续协助个人理解和推进工作的智能体。长期协作有一项特别的价值。人今天说出一个愿望，Personal Agent 可以把它同过去的选择、当时的限制和今天的新事实放在一起，让人发现自己原来没看见的可能。它也可能因为太熟悉过去，替人过早排除了更好的方向。
 
-**Delegate（受托代表）是本书设计的 Product Owner 一侧的岗位（Post）。** 它不是 Agent 的品类，也不是 Product Agent Team（产品智能体团队）内部的岗位。Personal Agent 是可以受任的协作者。Human Owner（人类负责人）可以自己组织团队，也可以委任 Personal Agent 承担部分产品责任。
+**Delegate（代理人岗位）是本书设计的 Product Owner 一侧的岗位（Post）。** 它不是 Agent 的品类，也不是 Product Agent Team（产品智能体团队）内部的岗位。Personal Agent 是可以受任的协作者。Human Owner（人类负责人）可以自己组织团队，也可以委任 Personal Agent 承担部分产品责任。
 
 区分[角色与岗位](./team.md#posts-overview)能看清这项安排。**Role（角色）** 描述承担什么职责，**Post（岗位）** 是组织为承担责任保留的位置。即使换了任职者，岗位仍可保留。这里借用万维网联盟的组织本体（W3C ORG）区分两个概念。Delegate 这个岗位由本书提出，具体权限取决于委任和授权。
 
@@ -55,6 +55,8 @@ Delegate 在授权范围内组织产品工作。Chief（团队负责人）负责
 **委任 Delegate。** 当产品选择需要持续传到多个专业、反对意见必须及时带回来、失联时仍有人保护已作出的承诺，Personal Agent 可以受任承担这部分组织责任。它需要取得有效决定、联络承担者、识别分歧并推动有权者处置。Human Owner 通过 Delegate 了解各个方案的代价，作出保留给本人的取舍，团队保留独立判断。Delegate 若只能转发消息，既不能指出哪项决定受影响，又不能把专业异议带回给 Human Owner，这项安排就缺少成立条件。
 
 三种方式可以分别用于同一个人的不同工作。例如，人亲自决定服务对象，Personal Agent 协助比较成本，又受托组织已确定范围内的跨团队接续。应让相关人知道此刻 Personal Agent 在提供意见还是代表人行事。某项工作已约定由 Delegate 统一对接时，改回直接组织还要[交还正在承担的责任](./collaboration.md#return)。否则团队可能同时收到两个仍自认为有效的指令。
+
+[通用工作规范](./working-agreements.md#working-agreements)适用于受托整理资料、提出建议等日常工作。代表产品负责人作安排，还需要明确的[岗位职责与授权](./delegate.md#delegate)。
 
 ## 长期协作中的纠正与控制 {#control}
 
