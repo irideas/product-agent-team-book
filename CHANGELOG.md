@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:37:53 · [`459886b`](https://github.com/irideas/product-agent-team-book/commit/459886b9a81697452b8ada04a91e51c8801698d1)　说明岗位授权、产品与项目的责任范围、研究方案与实施依据的区别。模型清单直接列出正文中的专业字段和适用条件。
+
 - 02:31:55 · [`92f1df4`](https://github.com/irideas/product-agent-team-book/commit/92f1df40904c8e1ab54aecd5fdc0d15140b6ef09)　新增需求批准与专业承接图，重绘专业分工、岗位任职、预约状态和组合评价四图，同步宣讲及 PDF。
 
 - 02:22:41 · [`fdb495c`](https://github.com/irideas/product-agent-team-book/commit/fdb495c6278112cbe38605b987ce29ae2d7c3df9)　顶栏提供四个频道、全书搜索和 GitHub 入口，简化标题装饰，修正窄窗横向滚动。

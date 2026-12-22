@@ -22,7 +22,7 @@
 <text x="896" y="431" font-size="18" font-weight="700">实际 Product Agent Team</text><text x="896" y="453" font-size="14">团队、岗位、角色及真实任职</text>
 <g stroke="#506a7b" stroke-width="2" marker-end="url(#a)"><path d="M204 469V500"/><path d="M550 469V500"/><path d="M896 469V500"/></g>
 <rect x="54" y="502" width="992" height="65" rx="9" fill="#ffefdc" stroke="#dfb483"/>
-<text x="550" y="528" font-size="19" font-weight="700">实际运转的研发体系</text><text x="550" y="552" font-size="15">围绕 Product / Project / Product Version 开展 PDLC 专业活动与协作</text>
+<text x="550" y="528" font-size="19" font-weight="700">实际运转的研发体系</text><text x="550" y="552" font-size="15">围绕产品开展 PDLC 专业工作，需要独立投入时按项目组织</text>
 <path d="M550 567V594" stroke="#506a7b" stroke-width="2" marker-end="url(#a)"/>
 <rect x="54" y="596" width="992" height="50" rx="9" fill="#fff" stroke="#bfcbcf"/>
 <text x="550" y="627" font-size="17" font-weight="650">活动与专业成果 → 产品制品及服务 → 用户实际结果与业务事实</text>

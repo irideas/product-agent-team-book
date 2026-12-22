@@ -10,8 +10,8 @@
 <text x="653" y="95" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">工作及变更</text>
 <text x="653" y="123" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">Issues、Projects、PR</text>
 <rect x="22" y="205" width="250" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
-<text x="147" y="235" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">正式规格与版本</text>
-<text x="147" y="263" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">Code 中生效的修订</text>
+<text x="147" y="235" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">正式规格的固定修订</text>
+<text x="147" y="263" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">有效决定界定适用范围</text>
 <rect x="528" y="205" width="250" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
 <text x="653" y="235" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">交付与运行</text>
 <text x="653" y="263" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">Actions、制品库、服务</text>
