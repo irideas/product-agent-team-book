@@ -66,18 +66,18 @@
 
 ### 从专业问题选择实践 {#practice-families}
 
-同一种实践可以服务几个阶段。选择的起点是下游缺少哪种判断。下表给出本书的分组。一项工作可能同时需要几组实践，交出其中一组的结果也可能暴露另一组的缺口。
+同一种实践可以服务几个阶段。选择的起点是下游缺少哪种判断。下表按工作领域列出八组做法。点击领域名称，可在[专业实践](./practices.md#practices)一章查阅各项实践的适用条件、具体做法和应用实例。一项工作可能同时需要几组实践，交出其中一组的结果也可能暴露另一组的缺口。
 
 | 工作领域 | 可组合的做法 | 下一位使用者凭什么行动 |
 |---|---|---|
-| 产品方向与价值 | 持续发现与问题验证、范围取舍、投入论证、效果度量 | Product Owner 依据[可推翻的假设](./discover.md#basis-work-discover)提出投入建议，由掌握相应预算权限的人决定是否继续投入 |
-| 业务、需求与体验 | 业务规则建模、维护要求基线、交互研究、可访问性评价 | 设计人员明确[使用者必须能够完成的动作](./fields.md#web-input)，包括纠正与退出 |
-| 技术选择与风险 | 架构取舍、接口与数据兼容、防护设计、隐私评估、外部依赖评价 | 实现方知道[哪项保证要依靠供方](./design.md#basis-work-design)，以及依赖失效后的限制 |
-| 实现与配置 | 增量集成、同行评议、配置与变更控制 | 验证者能复原[真正受检的组合](./delivery.md#release-combination)，知道哪些意见已不适用 |
-| 验证、接收与开放 | 按风险检验与回归、用户评价与成果接受、受控发布 | 决定者知道哪项[就绪意见](./verify.md#basis-work-verify)仍缺依据，哪些人尚不能开放 |
-| 运行与支持 | 运行观测、事件响应与预防复发、支持知识维护 | 值班人能分辨[实际恢复与遗留责任](../evolution/service.md#outstanding)，支持方能正确答复下一位用户 |
-| 使用与采用 | 技术写作、发布沟通与采用支持、定价和客户关系维护 | 面向客户的人员可以说明服务边界，经营者能辨认[采用意向与已经实现的收益](./operate.md#basis-work-operate) |
-| 委托与持续管理 | 决定权划分、岗位接续、依赖与偏差处置、[意见的转达与更正](../organization/responsibility.md#advice-transfer)、实践改进和责任收尾 | 新任知道[哪些决定仍有效](../organization/responsibility.md#continuing-responsibility)，未结责任和后续改进各归谁 |
+| [产品方向与价值](./practices.md#practices-a) | 持续发现与问题验证、范围取舍、投入论证、效果度量 | Product Owner 依据[可推翻的假设](./discover.md#basis-work-discover)提出投入建议，由掌握相应预算权限的人决定是否继续投入 |
+| [业务、需求与体验](./practices.md#practices-b) | 业务规则建模、维护要求基线、交互研究、可访问性评价 | 设计人员明确[使用者必须能够完成的动作](./fields.md#web-input)，包括纠正与退出 |
+| [技术方案与风险](./practices.md#practices-c) | 架构取舍、接口与数据兼容、防护设计、隐私评估、外部依赖评价 | 实现方知道[哪项保证要依靠供方](./design.md#basis-work-design)，以及依赖失效后的限制 |
+| [实现与产品配置](./practices.md#practices-d) | 增量集成、同行评议、配置与变更控制 | 验证者能复原[真正受检的组合](./delivery.md#release-combination)，知道哪些意见已不适用 |
+| [验证、接收与开放](./practices.md#practices-e) | 按风险检验与回归、用户评价与成果接受、受控发布 | 决定者知道哪项[就绪意见](./verify.md#basis-work-verify)仍缺依据，哪些人尚不能开放 |
+| [运行与服务支持](./practices.md#practices-f) | 运行观测、事件响应与预防复发、支持知识维护 | 值班人能分辨[实际恢复与遗留责任](../evolution/service.md#outstanding)，支持方能正确答复下一位用户 |
+| [使用说明与产品采用](./practices.md#practices-g) | 技术写作、发布沟通与采用支持、定价和客户关系维护 | 面向客户的人员可以说明服务边界，经营者能辨认[采用意向与已经实现的收益](./operate.md#basis-work-operate) |
+| [委托、团队与持续管理](./practices.md#practices-h) | 决定权划分、岗位接续、依赖与偏差处置、[意见的转达与更正](../organization/responsibility.md#advice-transfer)、实践改进和责任收尾 | 新任知道[哪些决定仍有效](../organization/responsibility.md#continuing-responsibility)，未结责任和后续改进各归谁 |
 
 例如，技术写作者发现使用说明承诺可以撤回，接口却只能取消本地显示。此时光改帮助文字可能抹掉一项已经有效的承诺。先查对外约定，再查执行与补救能力。若确实不能撤回，须让有权者处理受影响的旧承诺，不能靠发布下一版说明结束责任。
 
@@ -197,7 +197,7 @@ Superpowers 把主张完成前重新取得证据，与协作时核规格、查�
 
 运行反馈回来后，比较规定、可用条件和实际行动。规则要求保留原始时间，但本地导出时遗失，应修数据取得途径。材料可得却没人使用，要查分工或履行。各方照做仍无法识别迟到结果，才有理由重开方法设计。三者可以并存。维护者发布修订时须说明哪些旧判断受影响，让采用方能从[现场处置记录](../evolution/service.md#learning)反查自己是否需要重验。
 
-**继续横读**　[需求与规格](./requirements.md#requirements) → [架构与设计](./architecture.md#architecture) → [交付与运行](./delivery.md#delivery)
+**继续横读**　[专业实践](./practices.md#practices) → [需求与规格](./requirements.md#requirements) → [架构与设计](./architecture.md#architecture) → [交付与运行](./delivery.md#delivery)
 
 **回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Build　交付可用增量](../development/build.md#phase-build) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 

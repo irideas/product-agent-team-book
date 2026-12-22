@@ -144,6 +144,7 @@
 
 - [产品模型与有效约定](../development/product.md#product)
 - [通用工程体系与项目采用](../development/engineering.md#system)
+- [专业实践](../development/practices.md#practices)
 
 #### 从需求到运行 {#engineering-practice}
 

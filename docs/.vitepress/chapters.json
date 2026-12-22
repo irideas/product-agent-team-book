@@ -101,6 +101,11 @@
             "text": "通用工程体系与项目采用",
             "link": "/development/engineering",
             "id": "system"
+          },
+          {
+            "text": "专业实践",
+            "link": "/development/practices",
+            "id": "practices"
           }
         ]
       },
