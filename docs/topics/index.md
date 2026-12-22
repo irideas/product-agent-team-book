@@ -40,4 +40,6 @@
 
 [自定义状态从定义到实现](./prototype.md#status-sources)说明一项业务要求怎样贯穿研发。[工作依赖与中断接续](./work-management.md#work-dependencies)和[例外干预](./autonomy.md#autonomy-intervention)分别讨论工作何时能继续、人何时还来得及接管。
 
-《团队组织与任职》《Web 软件开发实践》《产品运行与服务接管》目前提供范围简介，其余九篇可阅读全文。
+预约取消时，先看[页面怎样解释受理回执](./web.md#web-practice-contract)。遇到中断，再看[服务恢复后怎样补救未结事项](./operations.md#operations-recovery)。
+
+《团队组织与任职》目前提供范围简介，其余十一篇可阅读全文。

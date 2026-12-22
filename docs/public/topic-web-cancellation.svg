@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">“已受理”怎样被旧页面误读为“已取消”</title><desc id="dsp">同一份受理回执被旧页面显示为已取消。能辨认处理中状态的页面继续查询，只有收到业务终态才报告成功或拒绝。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="396" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="39" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">“已受理”怎样被旧页面误读为“已取消”</text>
+<rect x="205" y="64" width="390" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="400" y="94" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">新服务受理取消请求</text>
+<text x="400" y="122" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">回执确认已进入处理，预约结果待定</text>
+<rect x="22" y="199" width="337" height="76" rx="10" fill="#FFF3E3" stroke="#924100" stroke-opacity=".26"/>
+<text x="190.5" y="229" text-anchor="middle" fill="#924100" font-size="20" font-weight="700">旧页面误报已取消</text>
+<text x="190.5" y="257" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">把受理回执当作最终成功</text>
+<rect x="441" y="199" width="337" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="609.5" y="229" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">兼容页面提示处理中</text>
+<text x="609.5" y="257" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">按原请求标识取得最终结果</text>
+<path d="M300 140V161H190V192" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<path d="M500 140V161H610V192" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="397" y="177" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">同一份回执</text>
+<text x="190" y="312" text-anchor="middle" fill="#924100" font-size="17" font-weight="600">用户可能放弃仍有效的预约</text>
+<text x="610" y="312" text-anchor="middle" fill="#17645C" font-size="17" font-weight="600">取消成功，或被拒绝且原预约有效</text>
+<text x="400" y="367" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">虚线表示旧页面的错误解释，实线表示按新约定处理。断线时仍须查明结果。</text></g></svg>
