@@ -28,7 +28,7 @@
 
 **Definition of Done（完成定义）** 规定一项增量必须满足的质量条件。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。交出增量和允许正式使用，需要分别判断。
 
-Amazon Web Services（AWS）的样例把增量接受单列为结果。Product Owner（产品负责人） 可以接纳已经可用的部分，把退回项连同原因放回后续工作。若缺少的恰是防止误报的必要行为，就不能把两部分拆开声称可用。进入 [Verify](./verify.md#basis-work-verify) 的组合、已知缺口和本次可讨论的用途应当相符。
+Amazon Web Services（AWS）的样例把增量接受单列为结果。Product Owner（产品负责人）可以接纳已经可用的部分，把退回项连同原因放回后续工作。若缺少的恰是防止误报的必要行为，就不能把两部分拆开声称可用。进入 [Verify](./verify.md#basis-work-verify) 的组合、已知缺口和本次可讨论的用途应当相符。
 
 <details id="booking-build">
 <summary>应用示例　会议室预订（选读） · 同一笔申请重试，设施方收到了几笔？</summary>
@@ -59,7 +59,13 @@ Chief（团队负责人）组织各专业检查增量能否[共同使用](./life
 
 交给 Agent 跑测试时，注意谁判断了需要覆盖哪些旧路径。若工程师每次还须指出共享依赖，自动产出报告只说明执行方便了。[能独立选出受影响路径并解释结果](../evolution/autonomy.md#complete-work)，才改变了专业分工。
 
-假设上述支付组合已在新订单上通过测试。旧订单换到新版之后，系统还认得原来的付款记录吗？把测过的程序、配置、订单类型和实际结果一起交给 [Verify](./verify.md#phase-verify)，下一位判断者才能分清哪些结论可以沿用，哪些用户还缺保障。
+## 集成测试覆盖了哪些版本组合 {#integration-coverage}
+
+新版客户端配新服务、旧版客户端配旧服务，付款测试都通过了。分批升级时，新版客户端还可能连到旧服务。旧订单在新客户端上再次打开时，还要能查到原来的付款记录。
+
+先查[过渡期承诺支持哪些组合](./delivery.md#compatibility-window)，再核对集成报告中每次测试对应的[构建、配置和环境](./fields.md#configuration)。要判断[这次增量是否可用](#basis-work-build)，得看新客户端连到旧服务时重试会不会重复扣款。**没测过的组合，结果未知，不能据此宣称不支持。** 若承诺覆盖它，交给 [Verify](./verify.md#phase-verify) 时就要指出这项[尚未排除的回归风险](../evolution/professional-autonomy.md#regression-duty)，说明还需在该组合上模拟回执丢失并重试。
+
+AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organization/team.md#role-qa-tester) 和 [Developer（开发人员）](../organization/team.md#role-developer)。[集成测试结果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md)进一步明确，QA / Tester 对这份结果负主责，Developer 参与测试和排查。
 
 ## Build 的来源与应用范围 {#basis-build}
 
