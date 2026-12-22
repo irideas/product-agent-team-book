@@ -12,7 +12,7 @@
 - [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Handoff
 - [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
 - [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
-- [版本与回退](#terms-revision)　Revision、Rollback
+- [版本与回退](#terms-revision)　Revision、Pull Request、commit、构建制品、部署范围、Rollback
 - [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT、PRR
 - [自主与监督](#terms-control)　Autonomy、Supervision、Fallback
 
@@ -78,7 +78,11 @@
 
 ### 版本与回退 {#terms-revision}
 
-**Revision（修订）** 是相对原对象产生的新版本。**送审件** 在本书示例中指一次提交所确定的受审内容和评议关系。同一修订可多次送审，权限和意见各有归属。见[审核对象和使用依据](../development/fields.md#review-data)。
+**Revision（修订）** 是相对原对象产生的新版本。在 Git 中，一次 **commit（提交）** 记录一份代码快照及其历史关系。**Pull Request（PR）** 是提出、讨论和请求合入一组变更的方式。同一 PR 可追加提交。要判断评议覆盖哪些改动，应回到当时比较的差异。
+
+**构建制品** 是由指定输入生成的文件或文件集合。团队选定其中一份准备验证或发布，它就成为本轮的**候选制品**。同一提交也可能因依赖或构建参数不同而生成不同制品。
+
+**部署范围** 说明把哪份制品和配置装到哪些环境或实例。**开放范围** 说明哪些用户能从哪些入口实际使用。部署到生产环境后，功能开关仍可能只向一组人开放。见[从代码评议到上线决定](../development/fields.md#change-evidence)。
 
 **Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
 

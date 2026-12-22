@@ -34,11 +34,13 @@
 
 对照 [AWS 示例角色的成果与签认](#sample-roles)，可以查到 AWS 样例把哪些成果交给 Product Owner。原卡的主责标记只能说明分工，谁有权批准还须查适用规则。
 
-### 送审内容与交付证据 {#sources-review}
+### 要求、代码评议与交付证据 {#sources-review}
 
-[ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) 讨论需求工程的过程与信息内容。[ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) 给出产品质量模型，帮助说明和度量产品哪些性质。本书仅据两份公开摘要区分要求的表达与产品质量的评价，未据全文判定符合性。哪些人需要固定送审仍要[调查](../development/fields.md#review-requirements)。
+[ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) 讨论需求工程的过程与信息内容。[ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) 给出产品质量模型，帮助说明和度量产品哪些性质。本书仅据两份公开摘要区分要求的表达与产品质量的评价，未据全文判定符合性。哪些旧行为仍须保护，要从[实际需要和产品承诺](../development/fields.md#review-requirements)判断。
 
-[W3C PROV-DM §5.2.2](https://www.w3.org/TR/prov-dm/#term-revision)把修订看作一种派生关系。[同一修订可以送审多次](../development/fields.md#review-data)是本例的业务设计。来源关系本身不能决定谁有权审阅。[WCAG 2.2 的焦点顺序](https://www.w3.org/TR/WCAG22/#focus-order)保护顺序导航中的意义与可操作性，不能替代端到端的纠错观察。
+GitHub 的 [Pull request reviews](https://docs.github.com/en/pull-requests/reference/pull-request-reviews) 说明如何在合入前评论、批准或要求修改代码。[受保护分支的评议设置](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-pull-request-reviews-before-merging)区分差异变化后取消过时批准、要求最近一次可评议的推送由其他有权者批准等选项。判断具体 PR 能否合入，还要查该分支实际启用的规则。[预约服务中的 A、B 和 F17](../development/fields.md#change-evidence)都是教学假设。GitHub 的评议状态不能证明测试用了哪份制品，也不赋予生产环境的开放权限。
+
+[W3C PROV-DM §5.2.2](https://www.w3.org/TR/prov-dm/#term-revision)把修订看作一种派生关系。来源关系不能确定谁有权读写。选读中[两次邀请各有期限](../development/fields.md#review-conflict)是该机构的业务约定。[WCAG 2.2 的焦点顺序](https://www.w3.org/TR/WCAG22/#focus-order)保护顺序导航中的意义与可操作性，不能替代端到端的纠错观察。
 
 [RFC 9110 §13.1.1](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.1) 的 If-Match 用强比较核对目标资源的实体标签。它能帮助避免覆盖变化，不能替代[跨资源业务判断](../development/fields.md#review-implementation)。[RFC 9111 §5.2.2.5](https://www.rfc-editor.org/rfc/rfc9111.html#section-5.2.2.5) 对 no-store 的要求针对 HTTP 缓存，不能用它保证隐私或撤回已经分发的材料。[SFIA 9 的功能测试技能](https://sfia-online.org/en/sfia-9/skills/functional-testing)用于辨认从设计测试到解释结果的专业工作，不产生实际岗位或放行权。
 
@@ -171,7 +173,7 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 **查原卡时。** **Definition of Done** 给出单项完成条件，**Entry criteria** 是开始所需前提，**Exit signal** 说明从哪些事实辨认工作如何结束，可能包括延后或取消。原卡中的 Accelerated MVP 表示精简开发最小可用产品时的处理建议。选用它之前要查简化依赖的条件是否也在这里成立。分类只说明样例怎样组织材料。它把发布决定所用的资料包也归为 Outcome，读者仍须另查有权者是否已经作出决定、决定是否已经实施。
 
-**采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的 Personal Agent 与团队分工、内部服务取舍、送审例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
+**采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的 Personal Agent 与团队分工、内部服务取舍、预约服务修复示例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
 
 ### 隐私评估的两种依据 {#privacy-basis}
 

@@ -127,8 +127,21 @@ def plot():
             box(422,410,276,35,white);center(560,436,'结果改变原有判断',19,blue)
         else:
             center(560,430,'箭头表示后一项工作需要前面的依据',18,slate)
-            if '乙稿' in items[-1][1]:
-                box(780,380,250,5,red)
+    elif kind=='revisions':
+        # Keep evaluation, build evidence and release authority separate.
+        for j,(a,b) in enumerate(items):
+            x=62+j*254
+            box(x,241,234,134,[ice,ice,C('#E1F5F2'),C('#FFF1D6')][j],10)
+            center(x+117,284,a,24,[blue,blue,C('#08766A'),C('#924300')][j],212)
+            wrap(x+117,324,b,19,209)
+        for x,w,label in [(62,488,'同一 PR 内的两次提交'),(570,234,'测试记录'),(824,234,'上线决定')]:
+            center(x+w/2,212,label,20,ink,w-8)
+            line([(x,229),(x,222),(x+w,222),(x+w,229)],slate,1.5)
+        line([(179,385),(179,402),(433,402),(433,385)],blue,2,False,True)
+        center(306,437,'追加提交',18,blue)
+        line([(465,385),(465,402),(687,402),(687,385)],slate,2,True,True)
+        center(583,437,'构建自 B',18,slate)
+        center(941,425,'需另有授权',19,C('#924300'))
     elif kind=='state':
         node(64,239,280,146,items[0],blue)
         line([(345,311),(398,311),(398,234),(444,234)],blue,2,False,True)
