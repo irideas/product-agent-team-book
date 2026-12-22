@@ -16,7 +16,11 @@
 
 [通用工作规范](../organization/working-agreements.md#working-agreements)适用于不同领域的协作。[Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)适用于受任承担产品责任的具体工作。
 
-**Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指组织中承担这些职责的主体。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
+- **Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指组织中承担这些职责的主体。
+- **Human Owner（人类负责人）** 可以直接履责，提供关键背景，作出保留给本人的决定。
+- **Personal Agent（个人智能体）** 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
+
+本书重点研究 Human Owner 与 Personal Agent 共同履责的安排。
 
 **Delegate（代理人岗位）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
 
@@ -30,23 +34,24 @@
 
 从[产品承诺与专业分工](../organization/index.md#organization-promise)理解组织关系。要区分岗位、任职和权限，先看[团队章概览](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
 
-**Role（角色）** 描述承担什么职责。同一种专业职责可以由多个岗位承担。
-
-**Post（岗位）** 是组织保留的承责位置。岗位可以暂时空缺。
-
-**Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
-
-**Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
-
-**Post Holding（任职关系）** 说明某个成员在什么时期、什么范围内担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查组织的任职决定和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
-
-**Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
+- **Role（角色）** 描述承担什么职责。同一种专业职责可以由多个岗位承担。
+- **Post（岗位）** 是组织保留的承责位置。岗位可以暂时空缺。
+- **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
+- **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
+- **Post Holding（任职关系）** 说明某个成员在什么时期、什么范围内担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查组织的任职决定和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
+- **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
 
 本书所说的 **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
 
-**Responsibility（责任）** 说明应当承担哪些工作及结果。**Accountability（答责）** 说明谁有义务解释结果、推动改进。AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组织另行确定决定权。
+- **Responsibility（责任）** 说明应当承担哪些工作及结果。
+- **Accountability（答责）** 说明谁有义务解释结果、推动改进。
 
-**Role Profile（角色说明）** 记录专业职责、目标、所需技能、成果与依赖。**Skills Profile（技能要求）** 列明一组技能及其适用要求。任职者需要用实际工作表现说明自己具备相应能力。
+AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组织另行确定决定权。
+
+- **Role Profile（角色说明）** 记录专业职责、目标、所需技能、成果与依赖。
+- **Skills Profile（技能要求）** 列明一组技能及其适用要求。
+
+任职者需要用实际工作表现说明自己具备相应能力。
 
 - **Knowledge（知识）** 包括专业原理、事实和领域规则。
 - **Skill（专业技能）** 是运用知识和方法完成一类专业活动的本领。
@@ -58,98 +63,191 @@
 
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 
-**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 和 **Worker（专业工作承担者）** 是团队内部的岗位安排。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。Chief 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责，Worker 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+- **Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。
+- **Chief（团队负责人）** 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
+- **Worker（专业工作承担者）** 对所承担的具体专业判断和交件负责。
+
+Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
+
+见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 **Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。见[从任职到可靠接续](../organization/team.md#handoff)。
 
 ## 产品、工程与交付 {#terms-product}
 
-**Product（产品）** 为特定使用者持续提供满足需要的能力或服务。**Business Goal（业务目标）** 指组织期望取得的变化。同一业务目标可以通过不同产品或服务改进来实现。
+- **Product（产品）** 为特定使用者持续提供满足需要的能力或服务。
+- **Business Goal（业务目标）** 指组织期望取得的变化。
 
-**Domain（业务领域）** 包含产品所服务的现实业务、对象及其规则。本书的[五种模型](../development/basis.md#basis-models)分别说明业务事实与规则（Business Domain Model）、产品价值与承诺（Product Model）、必须满足的条件（Requirements Model）、实现选择（Design Model）及数据的身份、关系与有效时间（Data Model）。
+同一业务目标可以通过不同产品或服务改进来实现。
 
-**Prototype（原型）** 帮助团队理解、比较或试验方案。能在模拟条件下排除一种设计，不代表能对用户提供真实服务。见 [Design 中原型与产品增量的区别](../development/design.md#prototype-purpose)。
+- **Domain（业务领域）** 包含产品所服务的现实业务、对象及其规则。本书的[五种模型](../development/basis.md#basis-models)分别说明业务事实与规则（Business Domain Model）、产品价值与承诺（Product Model）、必须满足的条件（Requirements Model）、实现选择（Design Model）及数据的身份、关系与有效时间（Data Model）。
+- **Prototype（原型）** 帮助团队理解、比较或试验方案。能在模拟条件下排除一种设计，不代表能对用户提供真实服务。见 [Design 中原型与产品增量的区别](../development/design.md#prototype-purpose)。
 
-**Need（需要）** 是要处理的问题或可以把握的机会。**Solution（解决办法）** 是在一定情境下满足需要的具体方式。**Initiative（改变举措）** 说明为推动改变而采取的行动。**Project（项目）** 临时组织一段有明确结果和结束条件的工作。**Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
+- **Need（需要）** 是要处理的问题或可以把握的机会。
+- **Solution（解决办法）** 是在一定情境下满足需要的具体方式。
+- **Initiative（改变举措）** 说明为推动改变而采取的行动。
+- **Project（项目）** 临时组织一段有明确结果和结束条件的工作。
+- **Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。
 
-**Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
+见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
-**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
+- **Business Case（投入论证）** 解释为什么值得付出代价。
+- **Product Charter（产品章程）** 在 Amazon Web Services（AWS）样例中 明确产品范围、决策权和经费使用权。
+- **Project Charter（项目章程）** 按项目管理协会（PMI）的定义， 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。
 
-**Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
-**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Activity（专业活动）** 指为专业目的开展的实际工作。**Artifact（工作产物）** 是其中可识别、保存和使用的交件。**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+- **Product Goal（产品目标）** 指将要达到的产品状态或使用结果。
+- ****Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。
+- ****Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
+- **Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。
+- ****Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+
+- **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
+- **Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。
+- **Activity（专业活动）** 指为专业目的开展的实际工作。
+- **Artifact（工作产物）** 是其中可识别、保存和使用的交件。
+- **Outcome（结果）** 通常说明哪些变化或决定已经发生。
+- **Increment（产品增量）** 是能与原有能力一起使用的改变。
+
+见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
 
-**Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。
+- **Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。
+- **Release（发布）** 使确定的版本或制品可供获取。软件发行记录标明这次发布包含的内容。需要跨多次发布追踪同一版产品时，用 **Product Version（产品版本）** 辨认它。
+- **Deployment（部署）** 将制品和配置安装到指定环境。
+- ****Launch（开放服务与初期稳定）** 包括向用户开放、支持使用和稳定初期运行。
 
-**Release（发布）** 使确定的版本或制品可供获取。软件发行记录标明这次发布包含的内容。需要跨多次发布追踪同一版产品时，用 **Product Version（产品版本）** 辨认它。
+[部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
 
-**Deployment（部署）** 将制品和配置安装到指定环境。**Launch（开放服务与初期稳定）** 包括向用户开放、支持使用和稳定初期运行。[部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
+- **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。
+- **Decision（决定）** 是有权一方作出的选择。
+- **Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
-**Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。**Decision（决定）** 是有权一方作出的选择。**Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
-
-**Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
-
-**Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
-
-**Work Issue（工作项）** 指团队需要跟进的具体工作，例如处理一项缺陷或落实一项变更。GitHub Issues 是记录和跟踪工作项的一种服务。见[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
+- **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
+- **Work Issue（工作项）** 指团队需要跟进的具体工作，例如处理一项缺陷或落实一项变更。GitHub Issues 是记录和跟踪工作项的一种服务。见[协作服务的用途与记录](../development/basis.md#information-services)。
 
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
-**Data Protection Impact Assessment（数据保护影响评估，DPIA）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。**Web Content Accessibility Guidelines（Web 内容无障碍指南，WCAG）** 提供可检验的无障碍要求。两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
+- **Data Protection Impact Assessment（数据保护影响评估，DPIA）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。
+- **Web Content Accessibility Guidelines（Web 内容无障碍指南，WCAG）** 提供可检验的无障碍要求。
 
-**Specification（规格）** 围绕一个确定对象组织要求与适用条件。**Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
+两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
 
-**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。
+- **Specification（规格）** 围绕一个确定对象组织要求与适用条件。
+- **Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。
 
-**Configuration Item（配置项）** 是需要辨认和控制变化的对象。**Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
+见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
 
-**Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。**Decision Log（决策记录）** 保存已经作出的选择、依据和适用范围。**Agent Notes（智能体工作笔记）** 供成员找回背景与进展。决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
+- **Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。
+- **质量场景** 用具体条件、响应及尺度判断某项性质能否成立。
 
-**Verification（验证）** 判断实现符合哪些规定要求。**Validation（确认）** 判断预期用户在实际情境中能否满足需要。**Confirmation Testing（确认测试）** 专指核实某个缺陷已修复。见[Verify 的专业任务](../development/verify.md#phase-verify)。
+见[方案比较](../development/architecture.md#quality-scenario)。
 
-**Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现，**Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。**Error Budget（错误预算）** 是按服务目标和统计周期计算的可容许偏差，用于权衡可靠性和变更投入，不能豁免安全或业务义务。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+- **Configuration Item（配置项）** 是需要辨认和控制变化的对象。
+- **Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
 
-**通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。**项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。**工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+- **Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。
+- **Decision Log（决策记录）** 保存已经作出的选择、依据和适用范围。
+- **Agent Notes（智能体工作笔记）** 供成员找回背景与进展。
 
-**Principle（原则）** 说明作取舍时应保护的价值。**Policy（政策）** 规定组织的治理边界。**Standard（标准）** 为同类对象提供共同遵循的规定。**Norm（规范）** 明确适用主体应遵守的行为要求。
+决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
 
-**Method（方法）** 组织多项实践以达到特定目标。**Technique（技术）** 提供解决具体问题的手段。**Procedure（规程）** 规定适用条件下的操作与例外处理。**Guideline（指南）** 说明可以选用的做法及条件。见[工程体系](../development/basis.md#basis-system)。
+- **Verification（验证）** 判断实现符合哪些规定要求。
+- **Validation（确认）** 判断预期用户在实际情境中能否满足需要。
+- **Confirmation Testing（确认测试）** 专指核实某个缺陷已修复。
 
-**Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
+见[Verify 的专业任务](../development/verify.md#phase-verify)。
+
+- **Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现。
+- **Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。
+- **Error Budget（错误预算）** 是按服务目标和统计周期计算的可容许偏差，用于权衡可靠性和变更投入，不能豁免安全或业务义务。
+
+见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+
+- **通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。
+- ****项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。
+- ****工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+
+- **Principle（原则）** 说明作取舍时应保护的价值。
+- **Policy（政策）** 规定组织的治理边界。
+- **Standard（标准）** 为同类对象提供共同遵循的规定。
+- **Norm（规范）** 明确适用主体应遵守的行为要求。
+
+- **Method（方法）** 组织多项实践以达到特定目标。
+- **Technique（技术）** 提供解决具体问题的手段。
+- **Procedure（规程）** 规定适用条件下的操作与例外处理。
+- **Guideline（指南）** 说明可以选用的做法及条件。
+
+见[工程体系](../development/basis.md#basis-system)。
+
+- **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。
+- **Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。
+- **Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。
+
+三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
 
 ### 版本与回退 {#terms-revision}
 
-**Revision（修订）** 是相对原对象产生的新版本。在 Git 中，一次 **commit（提交）** 记录一份代码快照及其历史关系。**Pull Request（PR）** 是提出、讨论和请求合入一组变更的方式。同一 PR 可追加提交。要判断评议覆盖哪些改动，应回到当时比较的差异。
+- **Revision（修订）** 是相对原对象产生的新版本。
+- **commit（提交）** 在 Git 中记录一份代码快照及其历史关系。
+- **Pull Request（PR）** 是提出、讨论和请求合入一组变更的方式。
 
-**构建制品** 是由指定输入生成的文件或文件集合。团队选定其中一份准备验证或发布，它就成为本轮的**候选制品**。同一提交也可能因依赖或构建参数不同而生成不同制品。
+同一 PR 可追加提交。要判断评议覆盖哪些改动，应回到当时比较的差异。
 
-**部署范围** 说明把哪份制品和配置装到哪些环境或实例。**开放范围** 说明哪些用户能从哪些入口实际使用。部署到生产环境后，功能开关仍可能只向一组人开放。见[从代码评议到上线决定](../development/fields.md#change-evidence)。
+- **构建制品** 是由指定输入生成的文件或文件集合。
+- **候选制品** 是团队选定用于本轮验证或发布的构建制品。
 
-**Rollback（回退）** 恢复先前选定的组合。**Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
+同一提交也可能因依赖或构建参数不同而生成不同制品。
+
+- **部署范围** 说明把哪份制品和配置装到哪些环境或实例。
+- **开放范围** 说明哪些用户能从哪些入口实际使用。
+
+部署到生产环境后，功能开关仍可能只向一组人开放。见[从代码评议到上线决定](../development/fields.md#change-evidence)。
+
+- **Rollback（回退）** 恢复先前选定的组合。
+- **Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。
+
+回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
 
 ### 浏览器支持与交付判断 {#terms-checks}
 
-**WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。**Input Method Editor（输入法，IME）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
+- **WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。
+- **Input Method Editor（输入法，IME）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
 
-**Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。**Entry criteria（进入条件）** 说明开始工作的前提。**Exit signal（出口信号）** 指从什么可观察的情形辨认一项工作如何结束。例如发布可能执行、延后或取消，要查明实际发生了哪一种。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
+- **Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。
+- **Entry criteria（进入条件）** 说明开始工作的前提。
+- **Exit signal（出口信号）** 指从什么可观察的情形辨认一项工作如何结束。
 
-**User Acceptance Testing（用户验收测试，UAT）** 由业务使用者按接受条件试办实际任务。智能体可以协助准备证据。需要正式签认时，由有权的业务方作出决定。**Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
+例如发布可能执行、延后或取消，要查明实际发生了哪一种。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
+
+- **User Acceptance Testing（用户验收测试，UAT）** 由业务使用者按接受条件试办实际任务。智能体可以协助准备证据。需要正式签认时，由有权的业务方作出决定。
+- ****Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。
+
+分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
 
 ## 自主与监督 {#terms-control}
 
-**Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
+- **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。
+- **Coverage（覆盖范围）** 说明涉及哪些工作。
+- **Authority（权限）** 决定哪些动作可由谁使其生效。
 
-**Participation（参与）** 说明成员实际在哪些活动中作了什么贡献。**Readiness（准备度）** 说明能力、资料、工具、规则和组织条件的具备程度。**Human-in-the-loop（人参与工作过程）** 可以指人作专业判断、批准、监督或处理例外。授权前要明确人的具体工作及干预条件。
+同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
+
+- **Participation（参与）** 说明成员实际在哪些活动中作了什么贡献。
+- **Readiness（准备度）** 说明能力、资料、工具、规则和组织条件的具备程度。
+- **Human-in-the-loop（人参与工作过程）** 可以指人作专业判断、批准、监督或处理例外。
+
+授权前要明确人的具体工作及干预条件。
 
 **自主程度** 按具体活动划分。L0 由人承担，L1 由 Agent 局部辅助，L2 由 Agent 完成正常工作、人主动监督，L3 还要求能发现例外并及时交给人接管，L4 则要求在界定的失效范围内，即使人不能立即介入也能控制后果。SAE 的驾驶自动化等级、AWS 的工作自动化分类、SFIA 的专业责任等级各有用途，不能按数字换算。见[自主范围与能力保持](../evolution/autonomy.md#activity-levels)。
 
-**Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。与一般的 [Handoff](#terms-team) 相比，**Takeover（接管）** 还要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
+- **Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。
+- **Takeover（接管）** 与一般的 [Handoff](#terms-team) 相比，还要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
 
-**Fallback（失效时的后备处置）** 指原安排已无法可靠继续时，采取替代行动将影响限制在允许范围内。它可能保留旧服务、暂停使用新结果或改由人处理。须在[影响发生处](../evolution/professional-autonomy.md#takeover-window)核实。恢复正常工作另查[恢复条件](../evolution/service.md#recovery)。
-
-**Shadow operation（影子运行）** 在不改变正式处理结果的条件下，同步形成可对照的独立判断。可发现[人在替 Agent 补什么](../evolution/autonomy.md#complete-work)，不能证明现场处置已经奏效。[各术语采用的参照及边界](./sources.md#autonomy-sources)说明哪些是本书的设计。
+- **Fallback（失效时的后备处置）** 指原安排已无法可靠继续时，采取替代行动将影响限制在允许范围内。它可能保留旧服务、暂停使用新结果或改由人处理。须在[影响发生处](../evolution/professional-autonomy.md#takeover-window)核实。恢复正常工作另查[恢复条件](../evolution/service.md#recovery)。
+- **Shadow operation（影子运行）** 在不改变正式处理结果的条件下，同步形成可对照的独立判断。可发现[人在替 Agent 补什么](../evolution/autonomy.md#complete-work)，不能证明现场处置已经奏效。[各术语采用的参照及边界](./sources.md#autonomy-sources)说明哪些是本书的设计。
 
 [返回全书目录](../read/index.md#contents)　·　[返回术语分组](#terms)
