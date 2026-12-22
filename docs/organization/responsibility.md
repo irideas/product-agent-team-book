@@ -90,7 +90,7 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 [Iterate](../development/iterate.md#phase-iterate) 时，两侧据同一事件作不同修正。若现行方法没有处理迟到回执，维护方要修订方法，并让采用者判断哪些旧意见受影响。若方法明确、资料可取，承担者却混淆受理与完成，团队应改进分工和训练。若两者都正确，人们依旧赶不上外部办理期限，Product Owner 就该重议原目标及合作条件。三种原因可以同时存在，不能用一份复盘证明它们都已解决。
 
-沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。第三篇从[产品模型与有效约定](../development/product.md#product)接着看，一项承诺怎样落实到规格、设计和运行。
+沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。下一章[产品定义与开发体系](../development/basis.md#development-basis)说明各专业怎样把同一项承诺落实到规格、设计和运行中。随后，[产品模型与有效约定](../development/product.md#product)进一步区分产品的持续责任与项目的投入范围。
 
 [宣讲 17 · 专业团队应当能提出异议](../talks/web.md#slide-11)　·　[宣讲 21 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
 

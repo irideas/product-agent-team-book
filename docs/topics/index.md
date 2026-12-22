@@ -1,6 +1,8 @@
 # 专题集 {#specials}
 
-专题集按专业问题组织。[PDLC 专业角色](./roles.md#topic-roles)已开放[十四角色中文导读](./roles/overview.md#role-overviews)和[九阶段主责分布表](./roles.md#role-matrix)。[Personal Agent 协作](./personal-agent.md#topic-personal-agent)讨论如何建立共同理解。[产品责任与委任](./owner.md#topic-owner)讨论研究、决策与授权。[通用工程体系](./engineering.md#topic-engineering)从共用方法的建设讲到实际采用。[产品定义、设计与实现](./prototype.md#status-sources)以 GitLab 的自定义状态说明一项业务要求怎样贯穿研发。[研发活动与工作管理](./work-management.md#work-dependencies)说明工作依赖和中断后的接续。[研发自主程度](./autonomy.md#autonomy-intervention)讨论何时能让人只接管例外。
+专题集按专业问题查阅。岗位分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](./roles.md#role-matrix)。
+
+换人后如何接续工作，取决于两件事。先在[研发信息治理](./workspace.md#governance-authority)中辨明哪些决定仍然有效，再看[工作环境与工程设施](./work-environment.md#facilities-recovery)中哪些资料和操作条件能够恢复。
 
 ![人机协作与产品责任是共同前提，十二个专题按读者关心的问题归类。各组可以交叉查阅。](../public/topics-knowledge-map.svg)
 
@@ -33,3 +35,9 @@
 - [产品运行与服务接管](../topics/operations.md#topic-operations)　怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。
 
 <!-- chapters:end -->
+
+**按案例深入阅读**
+
+[自定义状态从定义到实现](./prototype.md#status-sources)说明一项业务要求怎样贯穿研发。[工作依赖与中断接续](./work-management.md#work-dependencies)和[例外干预](./autonomy.md#autonomy-intervention)分别讨论工作何时能继续、人何时还来得及接管。
+
+《团队组织与任职》《Web 软件开发实践》《产品运行与服务接管》目前提供范围简介，其余九篇可阅读全文。

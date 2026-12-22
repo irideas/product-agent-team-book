@@ -161,7 +161,7 @@
 
 [产品开发生命周期 · 本组主文](../development/index.md#development-cycle)　先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
 
-[查看各阶段的目的与结果](#routes)。各章的“应用边界”用不同情形说明判断何时会改变。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。
+[查看各阶段的目的与结果](#routes)。各章的“专业案例”说明哪些条件会改变判断。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。
 
 #### 从机会到方案 {#opportunity}
 
