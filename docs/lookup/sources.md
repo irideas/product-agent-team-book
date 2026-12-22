@@ -127,7 +127,13 @@
 
 ### Web 的具体做法与适用边界 {#web-guidance}
 
-Google Chrome 的 [Modern Web Guidance 作者库](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)把技术建议与可观察的预期分开。本书按使用风险选取六类问题和一个组件修订对照。下表固定同一作者库修订，用自己的例子解释这些选择。某条预期可以检验对应做法，不能据此判定整个产品合格，也不能由一个指南的结果推定整套技能有效。
+Google Chrome 的 [Modern Web Guidance 作者库](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)把技术建议与可观察的预期分开。在[固定修订的指南目录](https://github.com/GoogleChrome/modern-web-guidance-src/tree/473cb7037e079edfb101076a6e30c33c9d4050cd/guides)里，作者用 `guide.md` 说明做法，用 `demo.html` 演示一种实现，再用 `expectations.md` 写明应当观察到的行为。上游评估人员在样例应用中对照修改前后的表现，[校准评估程序](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/docs/CONTEXT.md#L63-L111)，看它能否识别这些差异。
+
+**Agent 读到什么，团队还要决定什么？** 按[作者库的分发说明](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/AGENTS.md#L1-L5)，编程 Agent 在运行时检索某一条指导，只取得 `guide.md`。演示、预期清单和评估用的目标工程不会随同返回。即使上游评估通过，项目团队仍要根据目标用户的任务、支持的浏览器和产品承诺，决定采用哪些做法。
+
+例如，聊天框约定按回车发送，用户用输入法按回车选字时，消息却不能发出去。多行意见框也要防止误发，但选字结束后，用户可能还要按回车换行。团队可以保留选字保护，把提交交给按钮，再用[实际输入法和目标浏览器](../development/fields.md#web-input)核对选字、换行和提交各自的结果。
+
+下表从同一修订中选取六类使用风险，另以对话框比较修订前后的差异。每一项预期只能说明相应做法应当怎样表现，不能据此断定整个产品合格或整套技能有效。
 
 | 指南与对应预期 | 借鉴内容与限度 |
 |---|---|
