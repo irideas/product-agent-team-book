@@ -146,9 +146,14 @@ export default defineConfig({
       '/talks/':section('talk-channel'), '/':sidebar(body)
     },
     nav: [{text:'正文',link:'/introduction',activeMatch:'^/(introduction|read/|development/|organization/|evolution/|conclusion)'},
-      {text:'专题集',link:'/topics/',activeMatch:'^/topics/'},{text:'查阅',link:'/lookup/',activeMatch:'^/lookup/'},
-      {text:'随书宣讲',link:'/talks/web',activeMatch:'^/talks/'}],
-    search: {provider:'local'},
+      {text:'专题',link:'/topics/',activeMatch:'^/topics/'},{text:'查阅',link:'/lookup/',activeMatch:'^/lookup/'},
+      {text:'宣讲',link:'/talks/web',activeMatch:'^/talks/'},
+      {text:'GitHub',link:'https://github.com/irideas/product-agent-team-book'}],
+    search: {provider:'local', options:{translations:{
+      button:{buttonText:'搜索全书',buttonAriaLabel:'搜索全书'},
+      modal:{displayDetails:'显示正文摘录',resetButtonTitle:'清空搜索',backButtonTitle:'返回',
+        noResultsText:'未找到相关内容',footer:{selectText:'打开',navigateText:'选择',closeText:'关闭'}}
+    }}},
     outline: {level:[2,3],label:'本章导航'},
     docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,
     returnToTopLabel:'返回顶部', darkModeSwitchLabel:'切换主题'

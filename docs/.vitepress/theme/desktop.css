@@ -37,15 +37,7 @@
   line-height: 1.32;
   text-wrap: balance;
 }
-.book-shell .vp-doc h1::before {
-  content: "";
-  display: block;
-  width: 3.6rem;
-  height: 5px;
-  margin-bottom: .85rem;
-  border-radius: 4px;
-  background: var(--vp-c-brand-1);
-}
+.book-shell .vp-doc :is(h2, h3) { text-wrap: balance; }
 .book-shell .vp-doc h1 + p:has(> a[href^="#"]:first-child),
 .book-shell .vp-doc h1 + p:has(> a[href*="roles.html#role-matrix"]:first-child) {
   font-size: .875rem;
@@ -54,8 +46,8 @@
   margin-block: .65rem 1.25rem;
 }
 .book-shell .vp-doc h2 {
-  border-top: 1px solid var(--vp-c-divider);
-  padding-top: 1.3rem;
+  border: 0;
+  padding-top: .2rem;
   margin-top: 2.5rem;
   line-height: 1.45;
 }
@@ -74,10 +66,8 @@
   text-decoration-thickness: 2px;
 }
 .book-shell .vp-doc blockquote {
-  background: var(--book-caution-bg);
-  border-left: 4px solid var(--book-accent);
-  border-radius: 0 .65rem .65rem 0;
-  padding: .95rem 1.2rem;
+  border-left: 3px solid var(--book-accent);
+  padding: .35rem 1.1rem;
 }
 .book-shell .vp-doc blockquote p { color: var(--vp-c-text-1); font-size: 1rem; line-height: 1.8; }
 .book-shell .vp-doc blockquote strong { color: var(--book-caution); }
@@ -92,15 +82,6 @@
   color: var(--vp-c-text-2);
 }
 .book-shell .vp-doc #intro-foundation + p strong { color: var(--book-caution); }
-.book-shell .vp-doc h2:not(#overview)::before {
-  content: "";
-  display: inline-block;
-  width: 5px;
-  height: .8em;
-  border-radius: 3px;
-  background: #83c6f4;
-  margin-right: .55em;
-}
 .book-shell .vp-doc h2#overview {
   font-size: 1.18rem;
   padding-top: 0;
@@ -148,7 +129,7 @@
   .book-shell .VPSidebar {
     padding-right: 16px;
     padding-left: max(18px, calc((100vw - var(--vp-layout-max-width)) / 2 + 18px));
-    border-right: 1px solid var(--vp-c-divider);
+    border-right: 0;
     scrollbar-width: thin;
   }
   .book-shell .VPSidebar .curtain { margin-inline: -18px -16px; }
@@ -161,7 +142,7 @@
     border-radius: 6px;
     padding: 7px 9px;
     flex: none;
-    background: var(--vp-c-brand-soft);
+    background: transparent;
     color: var(--vp-c-brand-1);
     font-size: .875rem;
     font-weight: 600;
@@ -285,6 +266,7 @@
     .book-shell .book-diagram .figure-open { display: none; }
   }
 }
+.book-shell .book-diagram .figure-open { background: transparent; border: 0; text-decoration: underline; text-underline-offset: .22em; }
 .figure-open, .figure-tools button {
   border: 1px solid #bcd3e7;
   border-radius: .45rem;
@@ -407,3 +389,35 @@ html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 }
 .book-shell .vp-doc .result-card[open] summary { font-size: 1.08em; }
 .book-shell .vp-doc .result-card p:last-child { font-size: .92rem; }
+
+/* Group the channel links together and identify the active one without relying on hue. */
+.book-shell .VPNavBarMenuLink.active span,
+/* VitePress sets active only on the desktop copy of each channel. */
+.VPNav:has(.VPNavBarMenuLink.active[href="/introduction.html"]) .VPNavScreenMenuLink[href="/introduction.html"] span,
+.VPNav:has(.VPNavBarMenuLink.active[href="/topics/"]) .VPNavScreenMenuLink[href="/topics/"] span,
+.VPNav:has(.VPNavBarMenuLink.active[href="/lookup/"]) .VPNavScreenMenuLink[href="/lookup/"] span,
+.VPNav:has(.VPNavBarMenuLink.active[href="/talks/web.html"]) .VPNavScreenMenuLink[href="/talks/web.html"] span {
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .45em;
+}
+.book-shell .VPNavBarMenuLink[href^="https://github.com/"] {
+  color: var(--vp-c-text-2);
+  margin-left: .35rem;
+}
+.book-shell .VPNavBarTitle.has-sidebar .title { border: 0; }
+.book-shell .VPNavScreenMenuLink { border-bottom: 0; }
+.book-shell .VPNavBarTitle .title span { overflow-wrap: anywhere; }
+.book-shell .VPNavBar .content-body > .VPNavBarSearch { flex-grow: 0; }
+.book-shell .VPNavBar .content-body .DocSearch-Button { background: transparent; }
+@media (min-width: 960px) {
+  .book-shell .VPNavBar .content-body > .VPNavBarSearch { margin-right: .8rem; }
+  .book-shell .VPNavBar .content-body > .book-toggle { margin-right: auto; }
+}
+@media (max-width: 379px) {
+  /* A classic scrollbar also takes space inside a 320px viewport. */
+  body:has(.book-shell) { min-width: 0; }
+  .book-shell .VPNavBar .wrapper { padding-inline: 12px 6px; }
+  .book-shell .VPNavBar .content-body { column-gap: 0; }
+}
