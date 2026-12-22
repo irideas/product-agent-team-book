@@ -8,8 +8,17 @@ import chapters from './chapters.json'
 const short: Record<string,string> = {
   overview:'总纲与目录', introduction:'引言', opening:'全书起点',
   opportunity:'机会与方案', implementation:'计划与交付', improvement:'开放与改进',
+  'phase-discover':'Discover 判断机会', 'phase-define':'Define 明确承诺',
+  'phase-design':'Design 选择方案', 'phase-plan':'Plan 落实条件',
+  'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
+  'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
+  'phase-iterate':'Iterate 重议方向',
+  'topic-engineering':'工程采用（预留）', 'topic-workspace':'工作空间与证据',
+  'topic-owner':'产品责任与委任', 'topic-team':'团队与能力建设',
+  'topic-roles':'PDLC 14 种专业角色', 'topic-prototype':'约定、原型与实现',
+  'topic-web':'Web 产品实践', 'topic-operations':'持续研发与接管',
   collaboration:'协作方式', owner:'共同履责与提问', team:'团队与专业角色',
-  responsibility:'职责与交接', product:'产品与约定', system:'工程体系与采用',
+  responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
   outcomes:'生命周期与成果', disciplines:'跨阶段专业判断',
   service:'纠偏与恢复', autonomy:'自主范围与能力',
   'professional-autonomy':'回归、发布与接管', conclusion:'结语',
@@ -72,7 +81,7 @@ export default defineConfig({
         text: short[group.id] ?? group.text, collapsed: !['opening','opportunity'].includes(group.id),
         items: group.items.map(({id, link, text}) => ({
           link,
-          text: id.startsWith('phase-') ? text.split('　')[0] : short[id] ?? text
+          text: short[id] ?? text
         }))
       }))
     })),
