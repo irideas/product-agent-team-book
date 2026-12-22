@@ -40,6 +40,30 @@ Build 的最小可行产品 [MVP](https://github.com/aws-samples/sample-claude-c
 
 Build 原卡中将代码集成到主干的做法只适用于采用相应分支策略的团队。原卡中的 QA/Tester 和 Customer Support 分别对应样例总表中的 QA / Tester 和 Customer Support / Success。参与、消费成果和批准生效各有各的依据。参见[专业角色与团队岗位](../organization/team.md#aws-roles)和[各阶段的专业成果](../development/index.md#cycle-stages)。
 
+## 十四种专业角色如何共同支持一次导出 {#role-dependencies}
+
+下面用项目资料导出作教学推演。矩阵给出 AWS 样例中各张卡的主责，这里的分工则按一次具体工作所需的专业判断展开。实际团队可以合并工作，也可能需要其他专业参与。
+
+![业务规则决定如何处理导出期间的变动，运行条件限制开放范围，使用反馈使团队重新选择说明、设计或范围。](../public/export-dependencies.svg)
+
+图中每行沿箭头读，分别追踪一项专业成果怎样影响另一项决定。三行可以同时发生。
+
+### 导出内容的边界 {#role-export}
+
+[Product Owner](./roles/overview.md#role-overview-2)  查明接收者接下来要做什么。若只为阅读最新规范，导出当前有效文件即可。若要复现上次构建，还需要当时的版本和依赖。[Product Sponsor](./roles/overview.md#role-overview-1) 依据不同范围的收益、成本与风险，在职权范围内决定投入。
+
+假设本次只支持阅读。[Business Analyst](./roles/overview.md#role-overview-3) 必须把“当前”说清楚。若以任务开始时的有效版本为准，即使处理中途有人修订，文件和清单仍须对应同一时点。[UI/UX Designer](./roles/overview.md#role-overview-4) 让接收者看到资料范围、取数时间及未完整生成的状态。[Architect](./roles/overview.md#role-overview-5) 比较保存快照和按版本取件的成本与一致性条件。
+
+[Security & Compliance](./roles/overview.md#role-overview-6) 还要查明哪些内容允许外发，取件时如何处理已经撤销的资格。资料版本可以固定，访问资格仍可能变化。[Developer](./roles/overview.md#role-overview-9) 据此实现取数与取件两处规则。[QA / Tester](./roles/overview.md#role-overview-10) 在生成期间改动资料，再在取件前撤销资格，分别判断文件内容和访问控制。如果取数时点尚未约定，测试只能说明实现取了哪一版，团队还缺少判定对错的依据。
+
+### 等待时间与服务承受能力 {#role-release}
+
+[Site Reliability Engineer](./roles/overview.md#role-overview-7) 根据资料规模、并发量和失败恢复耗时估算可承受的负载。[Project Manager](./roles/overview.md#role-overview-8) 据此协调试验环境、容量和支持人员的到位时间。[Release Manager](./roles/overview.md#role-overview-11) 将候选版本、首批范围、限制条件和恢复办法交给有权者决定，按获准范围组织实施。若暂停新请求，还要给已经开始的导出安排去处。
+
+### 文件生成后的使用效果 {#role-adoption}
+
+[Technical Writer](./roles/overview.md#role-overview-12) 用相应版本的文件清单说明如何判断资料时点。[Sales & Marketing](./roles/overview.md#role-overview-13) 面向适用人群说明可以继续哪类工作，避免把阅读资料宣传为可复现构建的完整环境。[Customer Support / Success](./roles/overview.md#role-overview-14) 区分取件失败、看不懂清单和实际缺少内容的求助。Product Owner 由此判断下一步该改说明、改设计，还是重新评估产品范围。
+
 ## 版本范围 {#role-scope}
 
-1.0 包括十四种专业角色的全生命周期职责导读、九阶段主责分布及各项成果的具体用途。2.0 拟分别研究 14 个 Role 的专业能力、胜任条件、跨阶段训练及如何组配岗位和任职者；本专题不提前定义那些内容。
+1.0 包括十四种专业角色的全生命周期职责导读、九阶段主责分布、各项成果的具体用途和跨专业协作示例。2.0 拟分别研究 14 个 Role 的专业能力、胜任条件、跨阶段训练及如何组配岗位和任职者；本专题不提前定义那些内容。
