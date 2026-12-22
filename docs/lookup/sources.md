@@ -188,9 +188,9 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 
 ### 九阶段索引与正文的采用范围 {#discipline-sources}
 
-[固定流程总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)是查对本书索引的依据。**书内收录的是九阶段全部 286 项活动与成果的对应关系**，分别归在 233 项工作产物（Artifact）和 53 项结果（Outcome）下。每章末可展开中文简述、原表所列 Role 和原行号。总表列出一项活动涉及的角色，先后次序不能用来推断谁负主责。第 199 行写的是各专业共同参与。索引把原表简写的 Customer Support、Project Manager 和 QA/Tester 对应到书内各自的完整角色名。**原卡全文留在来源站点**，可按成果名称查看。索引范围不含仓库的全部文件，也不表示正文逐条采用了原卡的要求。
+[固定流程总表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)是查对本书索引的依据。**书内收录的是九阶段全部 286 项活动与成果的对应关系**，分别归在 233 项工作产物（Artifact）和 53 项结果（Outcome）下。各阶段章末按活动列出参与角色，点击成果名可读书内中文详情。也可以从[角色的跨阶段工作](../topics/roles/overview.md#role-overviews)或[专业实践](../development/practices.md#practices)查到同一份详情。总表列出一项活动涉及的角色，先后次序不能用来推断谁负主责。第 199 行写的是各专业共同参与。索引把原表简写的 Customer Support、Project Manager 和 QA/Tester 对应到书内各自的完整角色名。各表末列的“原卡”与行号分别通往英文原件和流程表原行。索引范围不含仓库的全部文件，也不表示正文逐条采用了原卡的要求。
 
-**在书内追一项决定。** [Verify](../development/verify.md#basis-work-verify) 原表第 499 行是项目经理定期汇集准备状态。[Launch](../development/launch.md#basis-work-launch) 第 546 行组织作决定所需的材料，第 547 行才由有权者决定是否开放。试用反馈良好，值守人员却无法辨别一笔中断的操作有没有生效，报告完全可以如实编完。此时缺的是接管条件，改报告的措辞无助于开放。书中据此拆开了专业意见、放行决定和现场执行。即使当地把材料和决定记在同一页，这几个判断仍然成立。
+**在书内追一项决定。** [Verify](../development/verify.md#basis-work-verify) [第 499 行](../topics/roles/verify.md#aws-l499)是项目经理定期汇集准备状态。[Launch](../development/launch.md#basis-work-launch) [第 546 行](../topics/roles/launch.md#aws-l546)组织作决定所需的材料，[第 547 行](../topics/roles/launch.md#aws-l547)才由有权者决定是否开放。试用反馈良好，值守人员却无法辨别一笔中断的操作有没有生效，报告完全可以如实编完。此时缺的是接管条件，改报告的措辞无助于开放。书中据此拆开了专业意见、放行决定和现场执行。即使当地把材料和决定记在同一页，这几个判断仍然成立。
 
 查阅 AWS 原卡时，以下字段有助于理解工作的起止条件。
 

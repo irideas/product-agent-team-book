@@ -7,22 +7,57 @@ const { Layout } = DefaultTheme
 const { page, frontmatter } = useData()
 const collapsed = ref(false)
 const mounted = ref(false)
+// VitePress remounts the chapter on Back. Reopen only the disclosure
+// from which the reader followed a result, without changing history URLs.
+const cardOrigins = new Map()
+let returningTo
+function rememberCard(event) {
+  if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  // The router changes the history entry in its window-level click listener.
+  const a = event.target.closest?.('.vp-doc details a[href*="#aws-l"]')
+  if (!a || a.target || a.origin !== location.origin || a.pathname === location.pathname) return
+  const key = window.navigation?.currentEntry?.key || location.href + ':' + window.scrollY
+  cardOrigins.set(key, a.href)
+  if (cardOrigins.size > 64) cardOrigins.delete(cardOrigins.keys().next().value)
+}
+function rememberReturn(event) {
+  const key = window.navigation?.currentEntry?.key || location.href + ':' + event.state?.scrollPosition
+  returningTo = cardOrigins.get(key)
+}
+function restoreCard() {
+  oldBookmark()
+  if (!returningTo) return
+  const link = [...document.querySelectorAll('.vp-doc details a[href*="#aws-l"]')]
+    .find(a => a.href === returningTo)
+  returningTo = undefined
+  if (!link) return
+  link.closest('details').open = true
+  requestAnimationFrame(() => {
+    if (!link.isConnected) return
+    link.focus({ preventScroll: true })
+    link.scrollIntoView({ block: 'center', inline: 'nearest' })
+  })
+}
 function oldBookmark() {
   if (!location.hash) return
   const link = document.getElementById(location.hash.slice(1))
-  if (link?.matches('details.result-card')) link.open = true
+  if (link?.matches('details.result-card, details[id^="aws-p"]')) link.open = true
   if (page.value.relativePath === 'index.md' && link?.matches('a.book-legacy')) location.replace(link.href)
 }
 onMounted(() => {
   mounted.value = true
   oldBookmark()
   window.addEventListener('hashchange',oldBookmark)
+  window.addEventListener('popstate',rememberReturn)
 })
-onUnmounted(() => window.removeEventListener('hashchange',oldBookmark))
+onUnmounted(() => {
+  window.removeEventListener('hashchange',oldBookmark)
+  window.removeEventListener('popstate',rememberReturn)
+})
 watch(() => page.value.relativePath, () => {
   preview.value?.close()
   collapsed.value = false
-  nextTick(oldBookmark)
+  nextTick(restoreCard)
 })
 
 const preview = ref(null)
@@ -64,7 +99,7 @@ function closeOutline(event) {
 </script>
 
 <template>
-  <div class="book-shell" @click="enlarge" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
+  <div class="book-shell" @pointerdown.capture="rememberCard" @keydown.enter.capture="rememberCard" @click="enlarge" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
     <Layout>
       <template #nav-bar-content-before>
         <button v-if="!page.isNotFound && frontmatter.sidebar !== false" type="button" class="book-toggle"
