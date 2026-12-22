@@ -4,7 +4,7 @@
 
 用户已经取得的服务、正在办理的请求和仍然有效的承诺，都可能跨越一次发布、一轮研发，甚至跨越团队成员的更替。人把工作交给 Personal Agent（个人智能体）和 Product Agent Team（产品智能体团队）以后，仍需要知道哪些责任有人承担，哪些情况必须亲自介入。
 
-[产品责任与专业组织](../organization/index.md#organization)说明谁对什么结果负责，[产品定义与开发体系](../development/basis.md#development-basis)说明工作依据，[产品开发生命周期](../development/index.md#development-cycle)说明专业成果如何接续。把这三者放回运行现场，才能判断扩大自主范围后，团队能否继续兑现承诺。
+[产品责任与专业组织](../organization/index.md#organization)说明谁对什么结果负责，[产品定义与开发体系](../development/basis.md#development-basis)说明工作依据，[产品开发生命周期](../development/index.md#development-cycle)说明专业成果如何接续。从 Discover 的调查到 Operate 的现场处置，每次改变分工都要判断，接手者能独立完成什么，谁会发现遗漏，出现偏差时还有多少时间保护使用者。
 
 ## 产品责任在交付前后持续存在 {#continuity-and-value}
 

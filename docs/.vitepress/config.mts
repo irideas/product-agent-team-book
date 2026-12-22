@@ -1,6 +1,6 @@
 import { labelTables } from './table-labels.mjs'
 import { readFileSync } from 'node:fs'
-import { defineConfig } from 'vitepress'
+import { defineConfig, type DefaultTheme } from 'vitepress'
 
 import chapters from './chapters.json'
 
@@ -15,9 +15,9 @@ const short: Record<string,string> = {
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
   'topic-engineering':'工程体系的构建与采用', 'topic-roles':'PDLC 专业角色',
-  collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'共同履责与提问', team:'团队与专业角色',
+  collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队与专业角色',
   responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
-  outcomes:'生命周期与成果', disciplines:'跨阶段专业判断',
+  outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
   service:'纠偏与恢复', autonomy:'自主范围与能力',
   'professional-autonomy':'回归、发布与接管', conclusion:'结语',
   terms:'术语', scope:'来源与取舍', 'talk-web':'逐页讲稿'
@@ -28,12 +28,17 @@ const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
 function sidebar(tree: typeof chapters) {
   return tree.map(topic => ({
     text: topic.text, link: topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-organization'].includes(topic.id) && tree.length>1,
-    items: topic.items.map(group => ({
-      text: short[group.id] ?? group.text, collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
-      items: group.items.filter(ch => !('lead' in ch && ch.lead)).map(({id, link, text}) => ({
+    items: topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
+      const links = group.items.filter(ch => !('lead' in ch && ch.lead)).map(({id, link, text}) => ({
         link, text: short[id] ?? text
       }))
-    }))
+      if ('compact' in group && group.compact) return links
+      return [{
+        text: short[group.id] ?? group.text,
+        collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
+        items: links
+      }]
+    })
   }))
 }
 const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
@@ -72,7 +77,8 @@ export default defineConfig({
     page.frontmatter.next = adjacent(i+1)
     if (page.relativePath === 'index.md') Object.assign(page.frontmatter,{sidebar:false,outline:false})
     if (page.relativePath === 'talks/web.md') page.frontmatter.outline = {level:2,label:'宣讲章节'}
-    if (page.relativePath.startsWith('topics/')) page.frontmatter.outline = false
+    // Long essays need in-page navigation. The directory already lists its sections.
+    if (page.relativePath === 'topics/index.md') page.frontmatter.outline = false
   },
   markdown: {
     headers: { level: [2, 3] },

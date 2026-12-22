@@ -1,6 +1,8 @@
 # 专题集 {#specials}
 
-专题集按专业问题查阅。岗位分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](./roles.md#role-matrix)。
+专题集按专业问题查阅。《团队组织与任职》目前只介绍研究范围和相关正文，其余十一篇可独立阅读。
+
+查专业分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](./roles.md#role-matrix)。
 
 换人后如何接续工作，取决于两件事。先在[研发信息治理](./workspace.md#governance-authority)中辨明哪些决定仍然有效，再看[工作环境与工程设施](./work-environment.md#facilities-recovery)中哪些资料和操作条件能够恢复。
 
@@ -23,7 +25,7 @@
 
 ## 团队组织与能力 {#special-team}
 
-- [团队组织与任职](../topics/team.md#topic-team)　怎样设置岗位、分配专业职责，在成员更替时保持团队能力。
+- [团队组织与任职](../topics/team.md#topic-team)　**简述**　怎样设置岗位、分配专业职责，在成员更替时保持团队能力。
 - [PDLC 专业角色](../topics/roles.md#topic-roles)　查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。
 - [研发自主程度](../topics/autonomy.md#topic-autonomy)　一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。
 
@@ -41,5 +43,3 @@
 [自定义状态从定义到实现](./prototype.md#status-sources)说明一项业务要求怎样贯穿研发。[工作依赖与中断接续](./work-management.md#work-dependencies)和[例外干预](./autonomy.md#autonomy-intervention)分别讨论工作何时能继续、人何时还来得及接管。
 
 预约取消时，先看[页面怎样解释受理回执](./web.md#web-practice-contract)。遇到中断，再看[服务恢复后怎样补救未结事项](./operations.md#operations-recovery)。
-
-《团队组织与任职》目前提供范围简介，其余十一篇可阅读全文。

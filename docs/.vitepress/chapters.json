@@ -17,7 +17,8 @@
             "link": "/read/",
             "id": "overview"
           }
-        ]
+        ],
+        "compact": true
       }
     ]
   },
@@ -44,17 +45,20 @@
           {
             "text": "Personal Agent 通用工作规范与要求",
             "id": "working-agreements",
-            "link": "/organization/working-agreements"
+            "link": "/organization/working-agreements",
+            "note": "六类 24 项，适用于日常协作。"
           },
           {
             "text": "共同履责与主动提问",
             "link": "/organization/owner",
-            "id": "owner"
+            "id": "owner",
+            "note": "Product Owner 如何调查、提问并组织产品选择。"
           },
           {
             "text": "Delegate 岗位职责与工作要求",
             "id": "delegate",
-            "link": "/organization/delegate"
+            "link": "/organization/delegate",
+            "note": "六类 22 项，受任后按授权履行。"
           }
         ]
       },
@@ -105,7 +109,8 @@
           {
             "text": "专业实践",
             "link": "/development/practices",
-            "id": "practices"
+            "id": "practices",
+            "note": "八组 30 项实践，按工作目的组合使用。"
           }
         ]
       },
@@ -131,11 +136,11 @@
         ]
       },
       {
-        "text": "跨专业协同",
+        "text": "成果依赖与专业判断",
         "id": "joint-work",
         "items": [
           {
-            "text": "生命周期与联合成果",
+            "text": "跨专业成果的依赖与接收",
             "link": "/development/lifecycle",
             "id": "outcomes"
           },
@@ -147,7 +152,7 @@
         ]
       }
     ],
-    "intro": "把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](../lookup/terms.md#terms-practice)　[区分产品、团队与项目](../development/product.md#initiation)"
+    "intro": "查清产品约定怎样成为各专业的工作依据，选用适当的方法，辨明哪些成果可以沿用、哪些条件需要重新确认。"
   },
   {
     "text": "产品开发生命周期",
@@ -246,7 +251,8 @@
             "link": "/evolution/service",
             "id": "service"
           }
-        ]
+        ],
+        "compact": true
       },
       {
         "text": "自主工作的条件与边界",
@@ -262,10 +268,11 @@
             "link": "/evolution/professional-autonomy",
             "id": "professional-autonomy"
           }
-        ]
+        ],
+        "compact": true
       }
     ],
-    "intro": "当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](../lookup/terms.md#terms-control)　[按具体活动判断自主程度](../evolution/autonomy.md#activity-levels)"
+    "intro": "产品承诺从作出时就约束后续工作。沿一项具体职责，判断谁能完成日常工作、谁发现例外、谁能及时介入。"
   },
   {
     "text": "结语",
@@ -281,7 +288,8 @@
             "id": "conclusion",
             "note": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。"
           }
-        ]
+        ],
+        "compact": true
       }
     ]
   },
@@ -298,7 +306,8 @@
             "id": "specials",
             "link": "/topics/"
           }
-        ]
+        ],
+        "compact": true
       },
       {
         "id": "special-common",
@@ -350,7 +359,7 @@
             "text": "团队组织与任职",
             "link": "/topics/team",
             "id": "topic-team",
-            "note": "怎样设置岗位、分配专业职责，在成员更替时保持团队能力。"
+            "note": "**简述**　怎样设置岗位、分配专业职责，在成员更替时保持团队能力。"
           },
           {
             "text": "PDLC 专业角色",
@@ -463,7 +472,8 @@
             "id": "reading-aids",
             "link": "/lookup/"
           }
-        ]
+        ],
+        "compact": true
       },
       {
         "text": "术语与出处",
@@ -479,13 +489,13 @@
             "text": "专业参照目录",
             "link": "/lookup/references",
             "id": "professional-references",
-            "note": "按资料类型查原始出处、适用范围和相应正文。"
+            "note": "已知标准、方法或工具的名称时，按资料类型找原件和引用章节。"
           },
           {
             "text": "来源与取舍",
             "link": "/lookup/sources",
             "id": "scope",
-            "note": "查原始依据、本书采用的部分和适用限制。"
+            "note": "要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。"
           }
         ]
       }
@@ -506,7 +516,8 @@
             "note": "独立阅读逐页讲稿或打开 PDF。"
           }
         ],
-        "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。"
+        "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。",
+        "compact": true
       }
     ]
   }

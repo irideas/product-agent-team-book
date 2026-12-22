@@ -1,10 +1,8 @@
 # 总纲与全书地图 {#overview}
 
-这项研究始于人与智能体的日常协作。助手有时误解了人的意思，有时做了未经授权的事。几次沟通以后，先前说清的条件又被遗漏，转述也可能走样。我们不得不反复解释，亲自把停下的工作接回来。
+本书研究个人怎样借助 **Personal Agent（个人智能体）** 组织 **Agent Team（智能体团队）** 开发 Web 软件产品。人的想法起初可以很不完整。助手能帮人查证、比较和持续跟进，专业团队则能指出原先没有想到的选择。
 
-请助手组织团队开发产品时，我们又遇到新的困难。即使助手准确传达了要求，接手的人也可能缺少作判断的专业知识、实施方案或必要的权限。要让团队持续工作，个人与助手的约定还得有一套专业研发体系来支持。
-
-本书研究个人怎样借助 **Personal Agent（个人智能体）** 组织 **Agent Team（智能体团队）** 开发 Web 软件产品。人希望少花精力反复协调，也希望借助不同专业的判断，看见自己原来没有想到的选择。
+协作中，误解、越权和遗漏已经说清的条件，都会让人反复回来解释。即使助手准确传达了意图，接手者也可能缺少专业知识、实施方案或必要的权限。本书讨论怎样让团队持续承担研发工作，减少人反复协调的负担，并使产品为用户创造预期价值。
 
 **自主产品开发**指团队能在授权范围内自行组织专业工作，查明问题，选择和实施方案，发现偏差时及时纠正或请有权者介入。某项具体工作仍可以[完全由人承担](../evolution/autonomy.md#activity-levels)。
 
@@ -20,7 +18,9 @@
 
 对希望独立评判这些方法的读者，书中给出选择的理由和依据。即使使用别的工具，也可以据此指出局限，提出更好的办法。
 
-顺读从[产品责任与专业组织](../organization/index.md#organization)开始。了解[产品约定与工程方法](#part-engineering)后，沿[产品开发生命周期](#routes)看各专业怎样合作，最后讨论[运行责任和自主范围](#part-service)。也可[按专业问题查阅](#by-question)，或打开[正文目录](#contents)。
+沿[产品开发生命周期](#routes)可以看清一项选择怎样成为用户能依赖的服务。顺读先从[产品责任与专业组织](../organization/index.md#organization)了解人怎样委托、团队怎样履责，再看[产品定义与开发体系](../development/basis.md#development-basis)怎样把承诺落实到各专业的工作中。随后进入[产品开发的各个阶段](../development/index.md#development-cycle)。读到[持续履行与自主性](../evolution/index.md#evolution)时，可以回到任一阶段，判断哪些工作能交给 Agent，何时需要人介入。
+
+需要定位章节时，可查[正文目录](#contents)，也可[按专业问题选读](#by-question)。
 
 ## 产品责任与专业研发的分工 {#participants}
 
@@ -115,7 +115,7 @@
 
 ### 导读 {#part-opening}
 
-#### 研究缘起与阅读路线 {#opening}
+<span id="opening"></span>
 
 - [引言：Personal Agent 与自主产品开发](../introduction.md#introduction)
 - [总纲与全书地图](#overview)
@@ -127,9 +127,9 @@
 #### 个人协作与产品决策 {#product-decisions}
 
 - [Personal Agent 的协作设计](../organization/collaboration.md#collaboration)
-- [Personal Agent 通用工作规范与要求](../organization/working-agreements.md#working-agreements)
-- [共同履责与主动提问](../organization/owner.md#owner)
-- [Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)
+- [Personal Agent 通用工作规范与要求](../organization/working-agreements.md#working-agreements)　六类 24 项，适用于日常协作。
+- [共同履责与主动提问](../organization/owner.md#owner)　Product Owner 如何调查、提问并组织产品选择。
+- [Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)　六类 22 项，受任后按授权履行。
 
 #### 团队分工与职责交接 {#team-roles}
 
@@ -138,13 +138,13 @@
 
 ### 产品定义与开发体系 {#part-engineering}
 
-[产品定义与开发体系 · 本组主文](../development/basis.md#development-basis)　把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](../lookup/terms.md#terms-practice)　[区分产品、团队与项目](../development/product.md#initiation)
+[产品定义与开发体系 · 本组主文](../development/basis.md#development-basis)　查清产品约定怎样成为各专业的工作依据，选用适当的方法，辨明哪些成果可以沿用、哪些条件需要重新确认。
 
 #### 产品约定与工程基础 {#toc-engineering-basis}
 
 - [产品模型与有效约定](../development/product.md#product)
 - [通用工程体系与项目采用](../development/engineering.md#system)
-- [专业实践](../development/practices.md#practices)
+- [专业实践](../development/practices.md#practices)　八组 30 项实践，按工作目的组合使用。
 
 #### 从需求到运行 {#engineering-practice}
 
@@ -152,9 +152,9 @@
 - [架构与设计](../development/architecture.md#architecture)
 - [交付与运行](../development/delivery.md#delivery)
 
-#### 跨专业协同 {#joint-work}
+#### 成果依赖与专业判断 {#joint-work}
 
-- [生命周期与联合成果](../development/lifecycle.md#outcomes)
+- [跨专业成果的依赖与接收](../development/lifecycle.md#outcomes)
 - [跨阶段的专业判断](../development/fields.md#disciplines)
 
 ### 产品开发生命周期 {#part-development}
@@ -183,20 +183,20 @@
 
 ### 持续履行与自主性 {#part-service}
 
-[持续履行与自主性 · 本组主文](../evolution/index.md#evolution)　当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](../lookup/terms.md#terms-control)　[按具体活动判断自主程度](../evolution/autonomy.md#activity-levels)
+[持续履行与自主性 · 本组主文](../evolution/index.md#evolution)　产品承诺从作出时就约束后续工作。沿一项具体职责，判断谁能完成日常工作、谁发现例外、谁能及时介入。
 
-#### 运行中的责任 {#service-obligations}
+<span id="service-obligations"></span>
 
 - [现场判断、纠偏与恢复](../evolution/service.md#service)
 
-#### 自主工作的条件与边界 {#delegated-work}
+<span id="delegated-work"></span>
 
 - [自主范围与能力保持](../evolution/autonomy.md#autonomy)
 - [回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#professional-autonomy)
 
 ### 结语 {#part-conclusion}
 
-#### 持续研发的条件 {#closing}
+<span id="closing"></span>
 
 - [可靠委托与持续研发的条件](../conclusion.md#conclusion)　对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。
 

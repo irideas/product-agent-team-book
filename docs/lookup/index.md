@@ -1,13 +1,15 @@
 # 查阅 {#reading-aids}
 
-按概念找定义，或按专业问题追溯依据。要按章节连续阅读，可[从引言开始](../introduction.md#introduction)。
+例如，读到“自主程度”时，先查[本书怎样界定自主与监督](./terms.md#terms-control)。若要核对原始框架，可在[专业框架与知识体系](./references.md#references-frameworks)找出处。若要弄清本书为何作这样的区分，再读[自主分工的参照与取舍](./sources.md#autonomy-sources)。
+
+要按章节连续阅读，可[从引言开始](../introduction.md#introduction)。
 
 <!-- chapters:start -->
 
 ## 术语与出处 {#references-guide}
 
 - [按领域查术语](../lookup/terms.md#terms)　查英文名称、书中含义和容易混淆的概念。
-- [专业参照目录](../lookup/references.md#professional-references)　按资料类型查原始出处、适用范围和相应正文。
-- [来源与取舍](../lookup/sources.md#scope)　查原始依据、本书采用的部分和适用限制。
+- [专业参照目录](../lookup/references.md#professional-references)　已知标准、方法或工具的名称时，按资料类型找原件和引用章节。
+- [来源与取舍](../lookup/sources.md#scope)　要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。
 
 <!-- chapters:end -->

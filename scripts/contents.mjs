@@ -25,7 +25,8 @@ for (const topic of selected) {
   for (const group of topic.items) {
     if (group.id.startsWith('browse-')) continue
     if (!group.items.length) throw Error('Empty section: '+group.text)
-    parts.push((main?'#### ':'## ')+group.text+' {#'+group.id+'}')
+    if (main && group.compact) parts.push('<span id="'+group.id+'"></span>')
+    else parts.push((main?'#### ':'## ')+group.text+' {#'+group.id+'}')
     const rows = group.items.filter(ch => !ch.lead).map(ch => {
       if (links.has(ch.link)) throw Error('Duplicate chapter: '+ch.link)
       links.add(ch.link)
