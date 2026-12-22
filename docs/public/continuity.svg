@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" role="img" aria-labelledby="t d">
+  <title id="t">从一句话到可以作出的选择</title>
+  <desc id="d">从左到右，先说出想法，再纠正理解。获准的云端与本地任务可以并行。实线带回已有依据，虚线标出尚未完成的调查。两种信息都能帮助人决定下一步。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#194cca" d="M0 0L10 5L0 10Z"/></marker>
+    <marker id="pending" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#924300" d="M0 0L10 5L0 10Z"/></marker>
+  </defs>
+  <rect width="1080" height="320" rx="18" fill="#f6f9ff"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#17243a" text-anchor="middle">
+    <g font-size="23" font-weight="700" fill="#194cca">
+      <text x="108" y="43">说出想法</text><text x="332" y="43">尽早对齐</text>
+      <text x="666" y="43">离开后，按条件继续</text><text x="952" y="43">回来作选择</text>
+    </g>
+    <g stroke="#194cca" fill="none" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M199 158H228"/><path d="M433 158H469V106H513"/><path d="M469 158V216H513"/>
+      <path d="M805 106H832V140H855"/>
+    </g>
+    <path d="M805 216H832V182H855" fill="none" stroke="#924300" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#pending)"/>
+    <g fill="#e7efff"><rect x="14" y="104" width="184" height="113" rx="14"/><rect x="232" y="104" width="201" height="113" rx="14"/></g>
+    <rect x="517" y="62" width="288" height="90" rx="12" fill="#ddf6ef"/>
+    <rect x="517" y="171" width="288" height="90" rx="12" fill="#fff1d6"/>
+    <rect x="860" y="104" width="204" height="113" rx="14" fill="#183e87"/>
+    <g font-size="22">
+      <text x="106" y="149">想少等几天</text><text x="106" y="184">再补一句……</text>
+      <text x="332" y="149">早点办完？</text><text x="332" y="184">还是早点知道？</text>
+      <text x="661" y="98" fill="#075c51" font-weight="700">云端 · 已查公开流程</text><text x="661" y="131">只说明最晚办结日</text>
+      <text x="661" y="207" fill="#924300" font-weight="700">本地 · 离线待查</text><text x="661" y="240">实际办理时间未知</text>
+      <g fill="#fff"><text x="962" y="149">现在能答应什么</text><text x="962" y="184">还要谁去查</text></g>
+    </g>
+    <text x="540" y="297" font-size="20" fill="#38587c">示例　实线传递已有信息，虚线带回未决事项。分头工作须有权限、可用环境和接续安排。</text>
+  </g>
+</svg>

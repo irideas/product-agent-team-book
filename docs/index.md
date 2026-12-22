@@ -8,7 +8,7 @@
 
 **开始阅读　[引言：从想法到可靠协作](./introduction.md#introduction)**
 
-先看几次反复返工的经历，分辨哪些问题出在最初的约定，哪些出在后来的执行。
+从随手说出一个想法开始，看看 Personal Agent 能帮你弄清什么，哪些工作可以托付，哪些选择还需要你。
 
 ## 价值选择与实现条件 {#purpose}
 
@@ -81,7 +81,7 @@
 
 ## 全书目录 {#contents}
 
-[引言里的协作基线](./introduction.md#intro-foundation)解释了团队动手前要共同明确什么。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。另见[专题集](#specials)，可查阅后续专题的范围。
+[引言里的协作基线](./introduction.md#intro-cooperation)解释了团队动手前要共同明确什么。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。另见[专题集](#specials)，可查阅后续专题的范围。
 
 <!-- chapters:start -->
 
@@ -169,7 +169,7 @@
 
 #### 协作成效回顾 {#closing}
 
-- [把工作托付出去以后](./conclusion.md#conclusion)　回到引言，找出每一次困难可以从哪里改变。
+- [把工作托付出去以后](./conclusion.md#conclusion)　回到最初的愿望，看看哪些选择让工作得以继续。
 
 #### 术语与出处 {#references-guide}
 

@@ -2,7 +2,7 @@
 
 [总纲与全书地图](./index.md#overview)　/　[结语与查阅](./index.md#reading-aids)　/　[协作成效回顾](./index.md#closing)　/　结语　·　[查术语](./lookup/terms.md#terms)
 
-回到[引言](./introduction.md#introduction)里那个让人疲惫的时刻。你已经把想法讲了好几遍，也听说工作有了进展。可一到要用的时候，还是得自己查清到底做了什么，再把不同的人叫到一起解释一遍。
+回到[引言](./introduction.md#introduction)里那句补充。即使事情不能早点办完，早些知道还来不来得及，也可能帮人作出选择。下次再谈起这个想法，你还得从头解释一遍吗？还是已经有人查清了用户何时需要消息、办理方何时能给出可靠答复，并把仍需你取舍的地方带了回来？
 
 先看当初的[协作基线](./introduction.md#intro-cooperation)。大家共同确认了什么目的、要求、职责和规则？接下来的人拿到成果，能据此做什么？把这两个问题分开，才能看出哪一次欠的是共同约定，哪一次约定已经清楚，实际工作却没跟上。下面用书中提出的做法重新判断当时的困难，效果还要在实践中检验。
 
@@ -16,7 +16,7 @@
 
 ## 原型做对了，产品仍然走样 {#after-alignment}
 
-对照[引言里两轮原型的差别](./introduction.md#intro-prototype)。如果团队已经选定方案，先找回[设计要求保留的行为](./development/design.md#prototype-to-build)，再对照实际产品。设计人员交出必须保留的用户选择和允许变化的部分。实现人员在 [Build](./development/build.md#basis-work-build) 说明哪次操作改变了业务状态。质量人员从用户的入口走完那段工作，查结果有没有改变。
+对照 [Design 中两轮原型的差别](./development/design.md#prototype-divergence)。如果团队已经选定方案，先找回[设计要求保留的行为](./development/design.md#prototype-to-build)，再对照实际产品。设计人员交出必须保留的用户选择和允许变化的部分。实现人员在 [Build](./development/build.md#basis-work-build) 说明哪次操作改变了业务状态。质量人员从用户的入口走完那段工作，查结果有没有改变。
 
 沿用改期的例子。旅客看过差价后退出，原票还能正常使用，即使界面换了布局，受保护的选择也可能仍在。若原票已经失效，哪怕画面与原型一模一样，也该追查实现或外部约束。[查清原票在哪一步失效](./development/verify.md#return-paths)，才能决定应当修正实现、改选方案，还是请有权者重议承诺。
 
