@@ -286,13 +286,13 @@
             "text": "通用工程体系与项目采用",
             "link": "/topics/engineering",
             "id": "topic-engineering",
-            "note": "团队如何定义、选用和改进可跨产品复用的工程方法。"
+            "note": "区分通用方法、项目裁剪和业务授权，让团队知道什么可以沿用，什么要重新决定。"
           },
           {
             "text": "持久工作空间与证据治理",
             "link": "/topics/workspace",
             "id": "topic-workspace",
-            "note": "工作跨越人员和环境时，怎样找回现行依据，辨清版本与效力。"
+            "note": "划分代码、工作项、决定、制品和经验的归属，使人员、环境或版本变化后仍能接续。"
           }
         ]
       },
@@ -304,43 +304,43 @@
             "text": "Product Owner 与 Delegate",
             "link": "/topics/owner",
             "id": "topic-owner",
-            "note": "人和 Personal Agent 怎样共同履责，哪些决定仍由人保留。"
+            "note": "说明怎样从模糊意图形成产品判断，明确主动提问、代理责任和授权边界。"
           },
           {
             "text": "Product Agent Team 的组织与能力建设",
             "link": "/topics/team",
             "id": "topic-team",
-            "note": "Chief 与 Worker 如何组织专业分工、形成能力并安排接替。"
+            "note": "说明怎样设置 Chief、Worker 等岗位，配置专业能力并保护独立判断。"
           },
           {
             "text": "PDLC 流程覆盖的 14 个专业角色",
             "link": "/topics/roles",
             "id": "topic-roles",
-            "note": "十四种专业角色在产品开发九阶段怎样衔接，为什么无需设置十四个岗位。"
+            "note": "逐一解释专业角色的活动、成果及跨阶段交接，说明为何不必设置十四个岗位。"
           }
         ]
       },
       {
-        "text": "产品实践",
+        "text": "开发实践",
         "id": "special-practice",
         "items": [
           {
             "text": "从产品约定、原型到实现",
             "link": "/topics/prototype",
             "id": "topic-prototype",
-            "note": "原型要帮助团队做出什么选择，开发怎样保留选定的行为。"
+            "note": "说明原型如何支持取舍、规格如何指导建设，避免体验选对却实现走样。"
           },
           {
             "text": "Web 软件产品的专业实践",
             "link": "/topics/web",
             "id": "topic-web",
-            "note": "体验、架构、数据、测试和运行怎样共同保障用户办成事。"
+            "note": "从用户任务出发，说明交互、可访问性、兼容性、性能和运行条件如何影响产品承诺。"
           },
           {
             "text": "持续研发、运行接管与渐进自主",
             "link": "/topics/operations",
             "id": "topic-operations",
-            "note": "遇到运行偏差时由谁接管，怎样据实际表现扩大或收窄委托。"
+            "note": "从服务表现决定改进方向，说明何时扩大委托、接管或收回责任。"
           }
         ]
       }
