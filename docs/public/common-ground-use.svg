@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 435" role="img" aria-labelledby="title desc">
+<title id="title">一段对话，三种工作依据</title>
+<desc id="desc">观察可供追查，生效的决定指导执行，未决设想支持探索。箭头表示信息的用途。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#286597" d="M0 0L10 5 0 10z"/></marker></defs>
+<rect width="1000" height="435" rx="16" fill="#fbfdff"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#162f49">
+<text x="32" y="47" font-weight="700" font-size="30">一段对话，三种工作依据</text>
+<g font-size="21" fill="#3a5773"><text x="33" y="90">对话里留下了什么</text><text x="559" y="90">它能支持的行动</text></g>
+<g transform="translate(0 104)">
+<rect x="32" width="391" height="74" rx="10" fill="#eaf4ff"/>
+<text x="51" y="32" font-size="24" font-weight="700" fill="#185889">现场观察</text>
+<text x="51" y="60" font-size="20">两个小组拿到了不同版本的规格</text>
+<path d="M442 37H538" fill="none" marker-end="url(#arrow)" stroke="#286597" stroke-width="3"/>
+<rect x="558" width="410" height="74" rx="10" fill="#e7f6f4"/>
+<text x="576" y="45" font-size="23" fill="#005f56">找出差异在哪次交接中产生</text></g>
+<g transform="translate(0 193)">
+<rect x="32" width="391" height="74" rx="10" fill="#eaf4ff"/>
+<text x="51" y="32" font-size="24" font-weight="700" fill="#185889">仍然有效的决定</text>
+<text x="51" y="60" font-size="20">已明确本次交付采用的版本</text>
+<path d="M442 37H538" fill="none" marker-end="url(#arrow)" stroke="#286597" stroke-width="3"/>
+<rect x="558" width="410" height="74" rx="10" fill="#e7f6f4"/>
+<text x="576" y="45" font-size="23" fill="#005f56">按约定的范围实施和测试</text></g>
+<g transform="translate(0 282)">
+<rect x="32" width="391" height="74" rx="10" fill="#eaf4ff"/>
+<text x="51" y="32" font-size="24" font-weight="700" fill="#185889">待研究的设想</text>
+<text x="51" y="60" font-size="20">有人提议合并两处资料</text>
+<path d="M442 37H538" fill="none" marker-end="url(#arrow)" stroke="#286597" stroke-width="3"/>
+<rect x="558" width="410" height="74" rx="10" fill="#fff0dc"/>
+<text x="576" y="45" font-size="23" fill="#8b430f">比较利弊，保留当前生效的依据</text></g>
+<text x="32" y="407" font-size="21" fill="#374f68">箭头表示用途。现场出现反证，有权者可以重议原决定。</text></g></svg>

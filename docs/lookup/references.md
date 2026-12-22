@@ -42,7 +42,7 @@
 | 主题与出处 | 书中用法与适用限制 | 正文位置 |
 | --- | --- | --- |
 | 数字服务设计与交付 · [GOV.UK Service Manual / Service Standard](https://www.gov.uk/service-manual/service-standard) | 借鉴用户研究、原型探索、团队配置、跨渠道服务和上线后的持续改进。英国政府服务的阶段名称及治理要求适用于其自身情境。 | [发现](../development/discover.md#phase-discover)、[原型](../development/design.md#prototype-purpose)、[Delegate](../organization/delegate.md#delegate)、[迭代](../development/iterate.md#phase-iterate) |
-| 系统工程手册 · [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/6-1-technical-planning/) | 参考第 4.4、5.3–5.5 及 6.1–6.5 节，区分设计方案、规格符合性、使用效果和移交条件。软件团队需按实际风险裁剪。 | [工程体系](../development/engineering.md#engineering-layers)、[Design](../development/design.md#phase-design)、[Verify](../development/verify.md#phase-verify) |
+| 系统工程手册 · [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/6-1-technical-planning/) | 参考第 4.4、5.3–5.5、6.1–6.5 及 [6.8 节](https://www.nasa.gov/reference/6-8-decision-analysis/)，区分[决策分析](../topics/owner.md#decision-analysis)与决定，说明设计方案、规格符合性、使用效果和移交条件。软件团队需按实际风险裁剪。 | [工程体系](../development/engineering.md#engineering-layers)、[Design](../development/design.md#phase-design)、[Verify](../development/verify.md#phase-verify) |
 | 服务可靠性工程 · [Google Site Reliability Engineering Book（2016）](https://sre.google/sre-book/table-of-contents/) | 用服务指标、服务目标和错误预算解释可靠性取舍。事故复盘分清影响与促成条件。具体业务义务和人员安排需另行确定。 | [Operate](../development/operate.md#phase-operate)、[事件纠偏](../evolution/service.md#learning)、[引言](../introduction.md#intro-cooperation) |
 | 可靠性工程实践 · [Google SRE Workbook（2018）](https://sre.google/workbook/table-of-contents/) | 借鉴小范围发布的比较方法和设备退役事故的复盘。案例中的影响范围和损失只适用于该事件。 | [Launch](../development/launch.md#phase-launch)、[纠偏](../evolution/service.md#learning) |
 | 软件架构说明 · [arc42](https://docs.arc42.org/) | 适配上下文、运行视图、架构决定、质量情境用于解释架构选择和专业约束。架构文档模板不能替代真实领域规则、产品责任及设计方案。 | [架构与设计](../development/architecture.md#architecture) |
@@ -53,6 +53,8 @@
 | 数据保护影响评估 · [Ireland DPC Data Protection Impact Assessments](https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-impact-assessments) | 参照 GDPR 制度下触发评估、事前评估、必要性、相称性与事先咨询等要求；未对任何现实组织作法律判断。 | [隐私评估](./sources.md#privacy-basis) |
 | 市场与竞争分析 · [U.S. SBA Market Research and Competitive Analysis](https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis) | 参照客户需求、市场规模、竞争与进入机会；不将美国市场指导当所有产品的强制研究流程。 | [Discover](../development/discover.md#phase-discover) |
 | 技术写作 · [Google Technical Writing](https://developers.google.com/tech-writing/) | 适配受众、信息组织、明确术语及精确句法，作为通用协作规范中实际可阅读成果的专业方法；不抹去领域术语和必要解释。 | [通用工作规范](../organization/working-agreements.md#working-agreements) |
+| 需求获取 · [IREB Requirements Elicitation v2.1](https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-elicitation-handbook/adc3d55045-1733311667/advanced_level_elicitation_handbook_en_v2.1.pdf) | 依据要取得的认识选择提问方法。访谈意见还需结合实际任务研究。 | [主动提问](../topics/personal-agent.md#questions-that-matter) |
+| 创新框架 · [Design Council 双钻方法](https://www.designcouncil.org.uk/resources/framework-for-innovation/) | 探索中可以重定问题。开发阶段仍按本书采用的模型组织。 | [产品研究](../topics/owner.md#organizing-discovery) |
 | 需求工程基础手册 · [IREB CPRE Foundation Level Handbook v1.2](https://cockpit.ireb.org/media/pages/downloads/cpre-foundation-level-handbook/943ee4272d-1733311662/cpre_foundationlevel_handbook_en_v1.2.pdf#page=74) | 借鉴第 3.7 节所述的原型方法。用原型消除不确定性，明确设计选择。产品质量与服务条件需另行落实。 | [Design](../development/design.md#prototype-purpose) |
 | 软件测试基础大纲 · [ISTQB Certified Tester Foundation Level Syllabus v4.0.1, §2.2.3](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30) | 区分确认测试和回归测试。前者核实特定缺陷已修复，后者查找变更对既有行为的影响。 | [Verify](../development/verify.md#phase-verify) |
 
@@ -60,6 +62,7 @@
 
 | 主题与出处 | 书中用法与适用限制 | 正文位置 |
 | --- | --- | --- |
+| 共同理解 · [Clark 与 Brennan，Grounding in Communication](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf) | 借人际沟通研究解释共同努力与理解所需的精度。智能体应用是本书的推论。 | [协作成本](../topics/personal-agent.md#shared-understanding) |
 | 人机交替主导 · [Eric Horvitz，Principles of Mixed-Initiative User Interfaces，CHI 1999](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/chi99horvitz.pdf) | 适配目标不确定性、打扰成本、动作后果、用户停止控制，解释何时主动问或受限行动。界面研究不直接证明长期代理岗位有效。 | [主动介入](../organization/collaboration.md#initiative) |
 | 人机交互设计指南 · [Amershi 等，Guidelines for Human-AI Interaction，CHI 2019](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/) | 适配能力局限、纠错、疑义时收窄、整体控制和变化告知。长期约定与代表权限由实际协作设计确定。 | [长期协作中的控制](../organization/collaboration.md#control) |
 | 人机协作的效果 · [Vaccaro、Almaatouq、Malone，When combinations of humans and AI are useful，2024](https://www.nature.com/articles/s41562-024-02024-1) | 据公开摘要讨论人、人工智能及人机组合在不同任务上的表现差异。实验均值无法预测某个岗位的长期效果。 | [协作带来的改变](../organization/collaboration.md#benefit) |

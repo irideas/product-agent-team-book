@@ -108,6 +108,12 @@ GitHub 的 [Pull request reviews](https://docs.github.com/en/pull-requests/refer
 
 **责任与退出。** [SFIA 9 职责层级](https://sfia-online.org/en/sfia-9/responsibilities)用于描述专业工作的责任要求。这里仅借它辨认岗位要求与具体能力，未把职业等级移植给 Agent。[NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) 的 GOVERN 2.1 涉及风险职责和沟通路径，MANAGE 2.4 涉及替代、脱离或停用不符合预期的系统，MANAGE 4.1 涉及部署后监测、干预、事件响应与恢复。本书把这些问题落实到[退出和恢复](../evolution/professional-autonomy.md#incident-duty)，具体人员、时间和允许的后果仍要在产品环境中确定。
 
+### 共同理解、访谈与决策分析 {#communication-and-choice}
+
+[Clark 与 Brennan 的研究](https://web.stanford.edu/~clark/1990s/Clark%2C%20H.H.%20_%20Brennan%2C%20S.E.%20_Grounding%20in%20communication_%201991.pdf)讨论人际沟通中建立共同理解的条件。本书用来解释[协作双方付出的共同成本](../topics/personal-agent.md#shared-understanding)，没有据此推断智能体具备人的心智。[IREB 的需求获取手册](https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-elicitation-handbook/adc3d55045-1733311667/advanced_level_elicitation_handbook_en_v2.1.pdf)与[GOV.UK 的深度访谈指南](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)帮助区分何时开放追问、何时确认明确范围。访谈能提供经历，改变服务范围仍需有效决定。
+
+[Design Council 的双钻方法](https://www.designcouncil.org.uk/resources/framework-for-innovation/)说明研究中可以重定问题。[NASA 决策分析](https://www.nasa.gov/reference/6-8-decision-analysis/)提供比较准则、方案和不确定性的方法。本书将两者用于[产品选择](../topics/owner.md#decision-analysis)，保留本书的生命周期和具体产品的权责安排。
+
 ## 技能包与工具　哪些做法可以复用 {#source-tools}
 
 一项实践可以有多种实现。选用某个工具时，先查它对什么输入产生什么结果，再看哪种错误仍会漏过。
