@@ -1,4 +1,5 @@
 import { labelTables } from './table-labels.mjs'
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vitepress'
 
 import chapters from './chapters.json'
@@ -87,6 +88,16 @@ export default defineConfig({
         const token = tokens[index]
         const src = token.attrGet('src')
         if (src?.includes('/public/')) token.attrSet('src', '/' + src.split('/public/')[1])
+        // Reserve local figures' actual aspect ratio before cross-chapter scrolling.
+        const localSvg = src?.match(/\/public\/([\w.-]+\.svg)$/)
+        if (localSvg) {
+          const svg = readFileSync(new URL('../public/' + localSvg[1], import.meta.url), 'utf8')
+          const size = svg.match(/<svg\b[^>]*\bviewBox=["']0\s+0\s+(\d+)\s+(\d+)["']/)
+          if (size) {
+            token.attrSet('width', size[1])
+            token.attrSet('height', size[2])
+          }
+        }
         if (src?.includes('/public/lecture/')) {
           token.attrSet('loading','lazy')
           token.attrSet('decoding','async')
