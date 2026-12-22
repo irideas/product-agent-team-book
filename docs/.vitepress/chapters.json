@@ -128,7 +128,7 @@
         ]
       }
     ],
-    "intro": "同一项承诺，谁可以改变它，谁要独立判断能否兑现？从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](./lookup/terms.md#terms-team)"
+    "intro": "[概览：角色、岗位、任职与权限](./organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](./organization/team.md#posts)　·　[产品责任与委任条件](./organization/owner.md#fit)\n\n同一项承诺，谁可以改变它，谁要独立判断能否兑现？从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](./lookup/terms.md#terms-team)"
   },
   {
     "text": "产品定义与开发体系",
@@ -188,7 +188,7 @@
         ]
       }
     ],
-    "intro": "把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](./lookup/terms.md#terms-practice)"
+    "intro": "把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](./lookup/terms.md#terms-practice)　[区分产品、团队与项目](./development/product.md#initiation)"
   },
   {
     "text": "持续履行与自主性",
@@ -222,7 +222,7 @@
         ]
       }
     ],
-    "intro": "当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](./lookup/terms.md#terms-control)"
+    "intro": "当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](./lookup/terms.md#terms-control)　[按具体活动判断自主程度](./evolution/autonomy.md#activity-levels)"
   },
   {
     "text": "结语与查阅",

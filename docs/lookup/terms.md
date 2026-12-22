@@ -18,7 +18,9 @@
 
 ## 个人、产品责任与委托 {#terms-owner}
 
-本书用 **Product Owner（产品负责人）** 说明持续判断产品价值、推动实现并对结果负责的职责。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。它可以只提供分析，也可以担任 **Delegate（受托代表）**，在授权范围内组织团队并跟进结果。
+本书用 **Product Owner（产品负责人）** 说明持续判断产品价值、推动实现并对结果负责的职责。**Human Owner（人类负责人）** 可以直接履责。本书重点研究 Human Owner 与 **Personal Agent（个人智能体）** 共同履责的安排。Human Owner 提供关键背景，作出保留给本人的决定。Personal Agent 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
+
+**Delegate（受托代表）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
@@ -28,7 +30,19 @@
 
 ## 专业组织与任职 {#terms-team}
 
-**Role（角色）** 描述专业职责，**Post（岗位）** 在组织中承载职责。**Member（成员）** 是参与者，**Membership（成员关系）** 说明参与者以何种身份加入组织。在 W3C 的组织本体中，**holds** 从任职者指向 Post，**heldBy** 从 Post 指回任职者。**postIn** 指出岗位设在哪个组织。**role** 可指出岗位或成员关系所涉及的角色。同一人可以担任多个岗位，**Authority（权限）** 则限定可以作哪些决定、采取哪些行动。
+先看[概览：角色、岗位、任职与权限](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
+
+**Role（角色）** 描述承担什么职责。同一种专业职责可以由多个岗位承担。
+
+**Post（岗位）** 是组织保留的承责位置。岗位可以暂时空缺。
+
+**Member（成员）** 是实际参加组织的人或智能体。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
+
+**Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
+
+**任职** 说明某个成员在什么时期、什么范围内担任某个岗位。
+
+**Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。
 
 本书所说的 **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
 

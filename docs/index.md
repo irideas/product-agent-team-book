@@ -24,7 +24,7 @@
 
 **Product Owner（产品负责人）** 承担一项持续的责任。要判断产品应当为谁改善什么，为此值得付出什么代价，还要看使用者最终有没有受益。**Human Owner（人类负责人）** 可以直接履行这项责任、组织团队，也可以请 **Personal Agent（个人智能体）** 只协助查证和分析。
 
-本书重点探索双方怎样共同履责。Personal Agent 受任为 **Delegate（受托代表）** 时，可以在授权内澄清意图、比较选择、组织团队并跟进使用结果。Human Owner 提供关键背景，作出保留给本人的决定。具体事项由谁决定、谁答责，要看有效授权和实际分工。
+本书重点探索双方怎样共同履责。**Delegate（受托代表）是 Product Owner 一侧的岗位（Post）。** Personal Agent 受任后，可以在授权内澄清意图、比较选择、组织团队并跟进使用结果。Human Owner 提供关键背景，作出保留给本人的决定。具体事项由谁决定、谁答责，要看有效授权和实际分工。
 
 **Agent Team（智能体团队）** 围绕共同结果分工。一名成员可以兼任多个岗位。反过来，即使开了多个会话，若没人承担相互依赖的职责，工作仍然组织不起来。
 
@@ -118,6 +118,8 @@
 
 ### 产品责任与专业组织 {#part-organization}
 
+[概览：角色、岗位、任职与权限](./organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](./organization/team.md#posts)　·　[产品责任与委任条件](./organization/owner.md#fit)
+
 同一项承诺，谁可以改变它，谁要独立判断能否兑现？从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](./lookup/terms.md#terms-team)
 
 #### 个人协作与产品决策 {#product-decisions}
@@ -132,7 +134,7 @@
 
 ### 产品定义与开发体系 {#part-engineering}
 
-把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](./lookup/terms.md#terms-practice)
+把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](./lookup/terms.md#terms-practice)　[区分产品、团队与项目](./development/product.md#initiation)
 
 #### 产品约定与工程基础 {#toc-engineering-basis}
 
@@ -152,7 +154,7 @@
 
 ### 持续履行与自主性 {#part-service}
 
-当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](./lookup/terms.md#terms-control)
+当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](./lookup/terms.md#terms-control)　[按具体活动判断自主程度](./evolution/autonomy.md#activity-levels)
 
 #### 运行中的责任 {#service-obligations}
 
