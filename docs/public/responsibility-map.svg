@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" viewBox="0 0 1200 633" width="1200" height="633" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">谁能改变承诺，谁来判断能否实现？</title><desc id="d">Human Owner 可以直接履责、接受辅助或在授权范围内委任 Delegate。Chief 统筹，Worker 形成独立专业结论。工程体系可跨团队复用，实际使用的证据同时反馈给产品和研发两侧。</desc>
+<rect x="1" y="1" width="1198" height="631" rx="20" fill="#FFFFFF" stroke="#D2DFEA" stroke-width="1.5"/>
+<rect x="34" y="29" width="9" height="31" rx="4" fill="#ED772B" stroke="none" stroke-width="1.5"/>
+<text x="62" y="56" fill="#172E44" font-size="30" font-weight="700" text-anchor="start">谁能改变承诺，谁来判断能否实现？</text>
+<text x="1158" y="54" fill="#125F9F" font-size="18" font-weight="700" text-anchor="end">01    /    组织</text>
+<path d="M36 85 H1164" fill="none" stroke="#D2DFEA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="110" width="440" height="252" rx="12" fill="#F7FAFE" stroke="#D2DFEA" stroke-width="1.5"/>
+<text x="60" y="151" fill="#172E44" font-size="28" font-weight="700" text-anchor="start">Product Owner</text>
+<text x="60" y="189" fill="#125F9F" font-size="22" font-weight="700" text-anchor="start">判断做什么、为谁做、值不值得</text>
+<path d="M60 208 h392" fill="none" stroke="#D2DFEA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="724" y="110" width="440" height="252" rx="12" fill="#F7FAFE" stroke="#D2DFEA" stroke-width="1.5"/>
+<text x="748" y="151" fill="#172E44" font-size="28" font-weight="700" text-anchor="start">Product Agent Team</text>
+<text x="748" y="189" fill="#125F9F" font-size="22" font-weight="700" text-anchor="start">判断怎样实现、凭什么能做到</text>
+<path d="M748 208 h392" fill="none" stroke="#D2DFEA" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="248" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">Human Owner 可直接组织团队</text>
+<text x="60" y="289" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">也可只请 Personal Agent 提供建议</text>
+<text x="60" y="330" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">或委任 Delegate，由个人或小组履责</text>
+<text x="748" y="248" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">Chief 统筹专业分工与综合判断</text>
+<text x="748" y="289" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">Worker 为各自的专业依据负责</text>
+<text x="748" y="330" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">14 种专业角色按需分配到岗位</text>
+<text x="600" y="173" fill="#125F9F" font-size="20" font-weight="700" text-anchor="middle">目的与授权范围</text>
+<path d="M493 195 L707 195" fill="none" stroke="#125F9F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 195 l-11.41 6.23" fill="none" stroke="#125F9F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 195 l-11.41 -6.23" fill="none" stroke="#125F9F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 271 L493 271" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+<path d="M493 271 l11.41 -6.23" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M493 271 l11.41 6.23" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="310" fill="#B1470B" font-size="20" font-weight="700" text-anchor="middle">依据、异议与取舍</text>
+<path d="M257 444 L257 378" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+<path d="M257 378 l6.23 11.41" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257 378 l-6.23 11.41" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M944 444 L944 378" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+<path d="M944 378 l6.23 11.41" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M944 378 l-6.23 11.41" fill="none" stroke="#B1470B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280" y="418" fill="#B1470B" font-size="20" font-weight="400" text-anchor="start">值得继续吗？</text>
+<text x="970" y="418" fill="#B1470B" font-size="20" font-weight="400" text-anchor="start">哪里未兑现？</text>
+<rect x="36" y="456" width="1128" height="61" rx="12" fill="#FFF1E3" stroke="none" stroke-width="1.5"/>
+<text x="600" y="495" fill="#172E44" font-size="23" font-weight="700" text-anchor="middle">真实使用反馈     /     用户从常用入口能否办成事？</text>
+<text x="42" y="558" fill="#44586C" font-size="21" font-weight="400" text-anchor="start">通用工程体系可由多支团队采用。项目怎样裁剪、谁能执行、现场是否有效，需要分别回答。</text>
+<text x="42" y="602" fill="#44586C" font-size="20" font-weight="400" text-anchor="start">实线表示工作依据，虚线表示反馈。决定权另看授权，派工、提出异议和批准变更各有边界。</text>
+</svg>

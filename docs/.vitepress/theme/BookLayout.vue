@@ -1,11 +1,13 @@
 <script setup>
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData } from 'vitepress'
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 
 const { Layout } = DefaultTheme
 const { page, frontmatter } = useData()
 const collapsed = ref(false)
+const mounted = ref(false)
+onMounted(() => { mounted.value = true })
 
 function closeOutline(event) {
   const panel = event.currentTarget
@@ -17,7 +19,7 @@ function closeOutline(event) {
 </script>
 
 <template>
-  <div class="book-shell" :class="{ 'book-focused': collapsed }">
+  <div class="book-shell" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
     <Layout>
       <template #nav-bar-content-before>
         <button v-if="!page.isNotFound" type="button" class="book-toggle"

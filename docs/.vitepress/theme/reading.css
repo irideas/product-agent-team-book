@@ -5,7 +5,7 @@
   overscroll-behavior-x: contain;
 }
 .book-figure:focus-visible, summary:focus-visible {
-  outline: 3px solid #405848;
+  outline: 3px solid #075e99;
   outline-offset: 3px;
 }
 .book-figure img {
@@ -15,15 +15,15 @@
   min-width: 620px;
 }
 .book-figure:has(img[alt*="组织"]) img { min-width: 740px; }
-details summary { cursor: pointer; color: #405848; font-weight: 600; padding: .5em 0; }
+details summary { cursor: pointer; color: #075e99; font-weight: 600; padding: .5em 0; }
 @media (max-width: 710px) {
   .book-figure::before {
-    content: "上文已说明图中关系，横向滚动可查看细节。";
+    content: "横向滚动可查看完整图示。";
     position: sticky;
     left: 0;
     display: block;
     font-size: .82rem;
-    color: #565950;
+    color: #50647a;
   }
   :is(main, .vp-doc) table,
   :is(main, .vp-doc) table tbody {
@@ -40,7 +40,7 @@ details summary { cursor: pointer; color: #405848; font-weight: 600; padding: .5
   }
   :is(main, .vp-doc) table tbody tr {
     display: block;
-    border: 1px solid #d9dad3;
+    border: 1px solid #dae5ef;
     margin-bottom: .8em;
     border-radius: 6px;
   }
@@ -55,7 +55,7 @@ details summary { cursor: pointer; color: #405848; font-weight: 600; padding: .5
   :is(main, .vp-doc) td[data-label]::before {
     content: attr(data-label);
     display: block;
-    color: #51564d;
+    color: #465d73;
     font-weight: 600;
     font-size: .92em;
   }
@@ -65,18 +65,20 @@ details summary { cursor: pointer; color: #405848; font-weight: 600; padding: .5
   main blockquote { margin-inline: 0; }
 }
 
-/* Topic, related work, and linked chapters. Keep all three visible by default. */
-.VPSidebar .level-0 > .item > .text { font-size: 15px; color: #252720; }
-.VPSidebar .level-1 > .item > .text { font-weight: 650; color: #51564d; }
-.VPSidebar .level-1 > .items { margin: 2px 0 8px 3px; padding-inline-start: 10px; border-inline-start: 2px solid #deddd5; }
-.VPSidebar .level-2.is-active > .item { background: #e9ede6; border-radius: 4px; }
+/* Topic, related work, and linked chapters. The current branch opens automatically. */
+.VPSidebar .level-0 > .item > .text { font-size: 15px; color: #1c3044; }
+.VPSidebar .level-1 > .item > .text { font-weight: 650; color: #465d73; }
+.VPSidebar .level-1 > .items { margin: 2px 0 8px 3px; padding-inline-start: 10px; border-inline-start: 2px solid #dae5ef; }
+.VPSidebar .level-2.is-active > .item { background: #e7f4ff; border-radius: 4px; }
 .VPSidebar .level-2.is-active > .item .link .text {
-  color: #334d40;
+  color: #075e99;
   font-weight: 700;
 }
 .vp-doc #contents ~ h4 {
-  color: #51564d;
+  color: #465d73;
   margin-top: 1.2em;
 }
 
 .book-figure img[src*="/lecture/"] { height: auto; aspect-ratio: 16 / 9; }
+
+.book-figure:has(img:is([src$="/intro-workbench.svg"],[src$="/book-route.svg"])) img { min-width: 680px; }

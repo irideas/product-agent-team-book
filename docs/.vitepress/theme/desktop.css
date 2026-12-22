@@ -1,22 +1,25 @@
 /* The site and the single-file reader share reading.css. This file only
    styles the VitePress shell and the flow of individual chapters. */
 :root {
-  --vp-c-bg: #fcfaf6;
-  --vp-c-bg-alt: #f5f4ef;
-  --vp-c-bg-soft: #f3f2ec;
-  --vp-c-text-1: #252720;
-  --vp-c-text-2: #565950;
-  --vp-c-text-3: #626559;
-  --vp-c-brand-1: #4a6254;
-  --vp-c-brand-2: #334d40;
-  --vp-c-brand-3: #4a6254;
-  --vp-c-brand-soft: #edf1ea;
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #fafcff;
+  --vp-c-bg-soft: #f5f9fd;
+  --vp-c-text-1: #222f3d;
+  --vp-c-text-2: #465d73;
+  --vp-c-text-3: #526579;
+  --vp-c-brand-1: #075e99;
+  --vp-c-brand-2: #104d7d;
+  --vp-c-brand-3: #075e99;
+  --vp-c-brand-soft: #e7f4ff;
   --vp-sidebar-bg-color: var(--vp-c-bg-alt);
   --vp-nav-bg-color: var(--vp-c-bg);
-  --vp-c-divider: #deddd5;
+  --vp-c-divider: #dce6ed;
   --vp-c-gutter: var(--vp-c-divider);
-  --book-link: #405848;
-  --book-measure: 43rem;
+  --book-link: #075e99;
+  --book-measure: 48.75rem;
+  --book-caution: #a33e08;
+  --book-caution-bg: #fff3e8;
+  --book-accent: #eb762c;
 }
 .book-shell :is(a, button, summary, [tabindex]):focus-visible {
   outline: 3px solid var(--book-link);
@@ -24,8 +27,8 @@
 }
 .book-toggle, .chapter-jump { display: none; }
 .book-shell .vp-doc {
-  font-size: 1.0625rem;
-  line-height: 1.86;
+  font-size: 1.125rem;
+  line-height: 1.82;
   overflow-wrap: anywhere;
 }
 .book-shell .vp-doc :is(p, li) { line-height: inherit; }
@@ -62,7 +65,7 @@
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .22em;
-  text-decoration-color: #748278;
+  text-decoration-color: #558bb1;
 }
 .book-shell .vp-doc a:not(.header-anchor):hover,
 .book-shell .chapter-jump a:hover {
@@ -70,30 +73,67 @@
   text-decoration-thickness: 2px;
 }
 .book-shell .vp-doc blockquote {
-  background: var(--vp-c-brand-soft);
-  border-left: 4px solid var(--vp-c-brand-1);
+  background: var(--book-caution-bg);
+  border-left: 4px solid var(--book-accent);
   border-radius: 0 .65rem .65rem 0;
   padding: .95rem 1.2rem;
 }
 .book-shell .vp-doc blockquote p { color: var(--vp-c-text-1); font-size: 1rem; line-height: 1.8; }
-.book-shell .vp-doc blockquote strong { color: var(--vp-c-brand-2); }
+.book-shell .vp-doc blockquote strong { color: var(--book-caution); }
 .book-shell .vp-doc details summary { color: var(--book-link); }
 .book-shell .vp-doc :is(th, td) { font-size: .9375rem; line-height: 1.65; }
-.book-shell .vp-doc th { background: #eeeee9; color: #393e34; }
+.book-shell .vp-doc th { background: #eff5fb; color: #283f54; }
 .book-shell .vp-doc .book-figure { margin-block: 1.7rem .6rem; }
 .book-shell .vp-doc .book-figure img { margin: 0; }
-.book-shell .vp-doc p:has(img[src$="/continuity.svg"]) + p {
+.book-shell .vp-doc p:has(img[src$="/intro-entry.svg"], img[src$="/intro-questions.svg"]) + p {
   font-size: .9375rem;
   line-height: 1.7;
   color: var(--vp-c-text-2);
 }
-.book-shell .vp-doc #intro-benefits + ul strong { color: var(--book-link); }
-.book-shell .vp-doc #intro-foundation + p {
-  border-inline-start: 3px solid #87653a;
-  padding-inline-start: 1rem;
-  color: #775c37;
-  background: #f7f1e7;
+.book-shell .vp-doc #intro-foundation + p strong { color: var(--book-caution); }
+.book-shell .vp-doc h2:not(#overview)::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: .8em;
+  border-radius: 3px;
+  background: #83c6f4;
+  margin-right: .55em;
 }
+.book-shell .vp-doc #overview {
+  font-size: 1.18rem;
+  padding-top: 0;
+  margin-top: 1rem;
+  border: 0;
+  color: var(--book-link);
+}
+.book-shell .vp-doc p:has(img:is([src$="/book-route.svg"], [src$="/intro-workbench.svg"])) .book-figure {
+  margin-block: .15rem;
+}
+.book-shell .vp-doc p > strong:only-child > a[href$="introduction.html#introduction"] {
+  display: inline-block;
+  padding: .4em .9em;
+  margin: .25em 0;
+  background: var(--vp-c-brand-soft);
+  border-radius: .5rem;
+}
+.book-shell .vp-doc p:has(>span[id]:only-child) { margin: 0; }
+.book-shell .vp-doc span[id] { scroll-margin-top: 7rem; }
+.book-shell .vp-doc :is(h1, h2, h3, h4, details)[id] { scroll-margin-top: 5rem; }
+.book-shell .VPSidebar .level-2 .link { padding-left: .6rem; }
+.book-shell .VPSidebar .level-2.is-active > .item {
+  border-radius: 0 .4rem .4rem 0;
+  box-shadow: inset 3px 0 var(--vp-c-brand-1);
+}
+.book-shell .VPSidebar .level-2 .link:hover { color: var(--book-link); }
+.book-shell .VPSidebar .level-1 > .item > .text { font-size: .83rem; }
+.book-shell .VPDoc .container { min-width: 0; }
+.book-shell .VPDoc .content-container { width: 100%; min-width: 0; }
+.book-shell .vp-doc p:has(.book-figure) { min-width: 0; }
+/* During initial rendering the current branch must already be visible.
+   After hydration VitePress controls expansion, including manual folds. */
+.book-shell:not(.book-mounted) .VPSidebarItem.has-active > .items { display: block; }
+.book-shell:not(.book-mounted) .VPSidebarItem.has-active > .item .caret-icon { transform: rotate(90deg); }
 /* Native fragment navigation can bypass the router offset on the same page. */
 @media (max-width: 959px) {
   .book-shell .vp-doc :is(h1, h2, h3, h4, h5, h6, details)[id] {
@@ -101,7 +141,7 @@
   }
 }
 @media (min-width: 960px) {
-  :root { --vp-sidebar-width: 248px; }
+  :root { --vp-sidebar-width: 246px; }
   .book-shell .VPLocalNav { display: none; }
   .book-shell .VPSidebar {
     padding-right: 16px;
@@ -111,8 +151,6 @@
   }
   .book-shell .VPSidebar .curtain { margin-inline: -18px -16px; }
   .book-shell .VPSidebar .level-2 .text { line-height: 1.55; padding-block: 5px; }
-  .book-shell .VPSidebar .level-2.is-active > .item { box-shadow: inset 3px 0 var(--vp-c-brand-1); }
-  .book-shell .VPSidebar .level-2.is-active .link { padding-left: .5rem; }
   .book-shell .VPNavBar .content-body > .VPNavBarSearch { padding-left: 12px; }
   .book-toggle {
     display: inline-flex;
@@ -127,18 +165,21 @@
     font-weight: 600;
     line-height: 1.45;
   }
-  .book-toggle:hover { background: #e5eae2; }
+  .book-toggle:hover { background: #d7edff; }
   .book-focused .book-toggle svg { transform: scaleX(-1); }
   .book-focused .VPSidebar { display: none; }
   .book-focused .VPContent.has-sidebar {
     padding-inline: max(0px, calc((100vw - var(--vp-layout-max-width)) / 2));
   }
   .book-focused .VPNavBar.has-sidebar > .wrapper { background: var(--vp-nav-bg-color); }
-  .book-shell .VPDoc { padding: 1.5rem 2.5rem 0; }
+  .book-shell .VPDoc .container { max-width: none; }
+  .book-shell .VPDoc { padding: 1.15rem 2rem 0; }
   .book-shell .VPDoc .container > .content {
     min-width: 0;
+    width: 100%;
+    margin-inline: auto;
     padding-inline: 0;
-    max-width: 60rem;
+    max-width: 61rem;
   }
   .book-shell .vp-doc > div > *,
   .book-shell .VPDocFooter,
@@ -152,14 +193,15 @@
     margin-inline: auto;
   }
   .book-shell .vp-doc > div > p:has(.book-figure) { width: 100%; }
-  .book-shell .vp-doc > div > p:has(img[src$="/continuity.svg"]) { max-width: 48rem; }
+
   .chapter-jump {
     display: block;
-    margin-bottom: 1rem;
+    margin-bottom: .5rem;
     font-size: .925rem;
     line-height: 1.65;
   }
   .chapter-jump summary {
+    margin-left: auto;
     width: fit-content;
     padding: .25rem .3rem .25rem 0;
     color: var(--vp-c-brand-1);
@@ -173,7 +215,7 @@
   .chapter-jump nav {
     padding: .8rem 1rem;
     margin-top: .4rem;
-    background: #f1f1eb;
+    background: #f5f9fd;
     border-radius: .5rem;
   }
   .chapter-jump nav > ul { columns: 2 16rem; column-gap: 1.4rem; }
