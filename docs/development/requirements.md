@@ -80,6 +80,14 @@ IREB 将质量需求和约束合称非功能需求。IIBA 在解决方案需求�
 
 产品能力、功能（Feature）和用例（Use Case）可以同名。是否分别维护，取决于它们的责任、变化规律和适用条件。
 
+OpenSpec 用 Capability 组织长期维护的系统行为规格。产品团队关注使用者能借助产品取得的结果，两者的划分粒度可以不同。对照同一版本中的三项变更提案，可以看到维护范围怎样随变更内容确定。
+
+- **在现有规格内扩展功能。** [查看差异的提案](https://github.com/Fission-AI/OpenSpec/blob/3a369962f6b0345c59a553a38c7d1fe4ffe85aa0/openspec/changes/archive/2026-10-19-spec-diffs/proposal.md)给已有的 `openspec show` 增加 `--diff` 选项。用户多了一种查看方式，展示行为仍可在原有规格内维护。
+- **用同一规则约束多个输出。** [本地日期修正](https://github.com/Fission-AI/OpenSpec/blob/3a369962f6b0345c59a553a38c7d1fe4ffe85aa0/openspec/changes/archive/2026-10-19-fix-cli-local-date-semantics/proposal.md)要求新记录的创建日期和归档目录的日期前缀都按命令运行环境的本地日期生成。两处可能分别出错，尤其应分别核对本地午夜附近的结果。
+- **一次变更跨越新旧范围。** [独立规划目录提案](https://github.com/Fission-AI/OpenSpec/blob/3a369962f6b0345c59a553a38c7d1fe4ffe85aa0/openspec/changes/archive/2026-12-10-add-dedicated-store-checkouts/proposal.md)为不同代码副本引入独立的规划资料目录绑定，同时修改原有的初始化行为。绑定、解除和绑定失效后的处理可在[同一份绑定规格](https://github.com/Fission-AI/OpenSpec/blob/3a369962f6b0345c59a553a38c7d1fe4ffe85aa0/openspec/specs/store-checkout-binding/spec.md)中查到。
+
+这三项提案说明了如何组织规格。判断某一版本的工具实际支持哪些行为，还要查该版本的实现与执行结果。
+
 ### 文档、使用情境与接受条件 {#requirement-records}
 
 组织可以按所要说明的问题安排需求文档。

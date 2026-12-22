@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:07:58 · [`31fc61a`](https://github.com/irideas/product-agent-team-book/commit/31fc61a74f357893dabd66c97d2e7b3b1d955307)　以更正邮箱后迟到的资格答复为例，说明怎样分别核实无障碍提示、用户恢复操作与后台受理对象。
+
 - 02:04:32 · [`a25e991`](https://github.com/irideas/product-agent-team-book/commit/a25e991c532665e950445c612798abfee3f4d684)　新增模型对象清单，与术语表共用定义。区分岗位、任职、授权与实际代理行为，说明规则生效范围和具体条款的使用依据，同步宣讲第 25、28 页。
 
 - 02:04:13 · [`cad0965`](https://github.com/irideas/product-agent-team-book/commit/cad0965d5968ddc9956a77bfe00f2f8902638fea)　补明 AWS 样例中完整回归套件、合规判定和生产就绪评议的要求，区分专业准备与签认权限。

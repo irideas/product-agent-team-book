@@ -206,6 +206,14 @@
 
 这个区别借鉴 [DeepSeek Harness 的 Agent Notes](../lookup/sources.md#engineering-methods)。在本书中，一份说明可以准确记录决定，却未必是作决定的原件。接手人还须查本产品是否采用、现场实现是否已经切换、旧结果有没有人继续使用。
 
+以 DeepSeek Harness 的会话格式为例。判断一份历史会话能否继续使用，需要分清三项依据。
+
+- **源码写入格式**由所查版本的 `SESSION_FORMAT_VERSION` 指定。
+- **兼容基线**记录项目已经确认的格式及读写约束。
+- **发布依据**来自可查的产品发布及其对应版本实际写入的格式。登记滞后时，不能仅据登记缺失断言某个版本从未发布。
+
+[9 月 18 日的记录](https://github.com/deepseek-ai/deepseek-harness/blob/0112eaf3a81b46c1a61d87ec7a0d4928314483b2/docs/session-format-status.md)已把兼容基线定为 V4，发布登记仍为 V3。[10 月 3 日的记录](https://github.com/deepseek-ai/deepseek-harness/blob/7c2242847134da2ec1d5d3a324d0856576a54178/docs/session-format-status.md)中两者均为 V4。[10 月 8 日的说明](https://github.com/deepseek-ai/deepseek-harness/blob/5c5b51257a42784d81babad9bb8abd5ccf9523fb/docs/session-format-status.md)仍登记 V4，同时明确了结构变化保留 V4 的条件，须满足既有读取程序的兼容规则并留有相应评议记录。接手人即使看到相同的格式编号，也要按适用的判据核对具体读写组合。现场安装了哪个版本、实际写出了什么内容，还需从运行环境和会话记录查明。
+
 ### 制品、行为和独立意见 {#practice-proof}
 
 一份发布包已通过本机检查，用户从正式入口取得的却仍是旧包。按 PSTACK 的验证原则，专业人员应当回到交付给使用者的对象，说明从哪里取得哪一版、能否完成所承诺的行为。若还未开放，只能先在获准的候选环境检验，明确保留现场差异。
