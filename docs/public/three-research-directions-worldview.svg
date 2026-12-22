@@ -15,7 +15,7 @@
 <rect x="30" y="290" width="1040" height="377" rx="16" fill="#f9f5ed" stroke="#e2d3b9"/>
 <text x="550" y="320" font-size="21" font-weight="700">③ 产品开发实践</text>
 <rect x="54" y="337" width="992" height="49" rx="9" fill="#fff" stroke="#bfcbcf"/>
-<text x="550" y="357" font-size="16" font-weight="650">Product Owner：Human Owner 独立履责，或与 Personal Agent（Delegate）共同履责</text><text x="550" y="378" font-size="14">依据产品目标、具体领域、决定权及实际资源条件</text>
+<text x="550" y="357" font-size="16" font-weight="650">Product Owner：Human Owner 独立履责，或与获任 Delegate 的 Personal Agent 共同履责</text><text x="550" y="378" font-size="14">依据产品目标、具体领域、决定权及实际资源条件</text>
 <g fill="#fff" stroke="#bfcbcf"><rect x="54" y="404" width="300" height="65" rx="9"/><rect x="388" y="404" width="324" height="65" rx="9"/><rect x="746" y="404" width="300" height="65" rx="9"/></g>
 <text x="204" y="431" font-size="18" font-weight="700">采用的工程体系</text><text x="204" y="453" font-size="14">当前有效规范与工程基线</text>
 <text x="550" y="431" font-size="18" font-weight="700">实际工作环境</text><text x="550" y="453" font-size="14">身份、授权、工具、资料与资源</text>

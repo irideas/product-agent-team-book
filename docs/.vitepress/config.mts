@@ -13,7 +13,7 @@ const short: Record<string,string> = {
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-engineering':'通用工程体系', 'topic-roles':'PDLC 专业角色',
+  'topic-engineering':'工程体系的构建与采用', 'topic-roles':'PDLC 专业角色',
   collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'共同履责与提问', team:'团队与专业角色',
   responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
   outcomes:'生命周期与成果', disciplines:'跨阶段专业判断',
