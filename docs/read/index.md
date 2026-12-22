@@ -138,7 +138,7 @@
 
 ### 产品定义与开发体系 {#part-engineering}
 
-把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](../lookup/terms.md#terms-practice)　[区分产品、团队与项目](../development/product.md#initiation)
+[产品定义与开发体系 · 本组主文](../development/basis.md#development-basis)　把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](../lookup/terms.md#terms-practice)　[区分产品、团队与项目](../development/product.md#initiation)
 
 #### 产品约定与工程基础 {#toc-engineering-basis}
 
@@ -158,7 +158,7 @@
 
 ### 产品开发生命周期 {#part-development}
 
-先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
+[产品开发生命周期 · 本组主文](../development/index.md#development-cycle)　先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
 
 [查看各阶段的目的与结果](#routes)。各章的“应用边界”用不同情形说明判断何时会改变。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。
 

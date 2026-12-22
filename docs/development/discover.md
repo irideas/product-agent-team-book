@@ -1,6 +1,6 @@
 # Discover　判断机会价值 {#phase-discover}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从机会到方案](../index.md#opportunity)　/　Discover
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从机会到方案](../index.md#opportunity)　/　Discover
 
 > **本章要点**　用户抱怨同一个步骤，可能有不同成因。先找能区分这些解释的事实，再决定是否值得投入，或只资助下一次调查。
 

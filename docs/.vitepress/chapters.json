@@ -86,6 +86,13 @@
         "id": "toc-engineering-basis",
         "items": [
           {
+            "text": "产品定义与开发体系",
+            "link": "/development/basis",
+            "id": "development-basis",
+            "label": "产品定义与开发体系 · 本组主文",
+            "lead": true
+          },
+          {
             "text": "产品模型与有效约定",
             "link": "/development/product",
             "id": "product"
@@ -145,6 +152,13 @@
         "text": "从机会到方案",
         "id": "opportunity",
         "items": [
+          {
+            "text": "产品开发生命周期",
+            "link": "/development/",
+            "id": "development-cycle",
+            "label": "产品开发生命周期 · 本组主文",
+            "lead": true
+          },
           {
             "text": "Discover　判断机会价值",
             "link": "/development/discover",
@@ -285,10 +299,10 @@
             "note": "区分通用方法、项目裁剪和业务授权，让团队知道什么可以沿用，什么要重新决定。"
           },
           {
-            "text": "持久工作空间与证据治理",
+            "text": "产品研发信息与工作环境",
             "link": "/topics/workspace",
             "id": "topic-workspace",
-            "note": "划分代码、工作项、决定、制品和经验的归属，使人员、环境或版本变化后仍能接续。"
+            "note": "区分产品、项目、岗位与成员的信息责任，说明换任后如何取得原件、恢复工作条件。"
           }
         ]
       },

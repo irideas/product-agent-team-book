@@ -1,6 +1,6 @@
 # Build　交付可用增量 {#phase-build}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从计划到可交付结果](../index.md#implementation)　/　Build
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从计划到可交付结果](../index.md#implementation)　/　Build
 
 > **本章要点**　各部件单独可用，组合后仍可能出错。要让下一位验证者知道交出了哪一组实现、配置与依赖，怎样重现它的行为。
 

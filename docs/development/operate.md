@@ -1,6 +1,6 @@
 # Operate　维持服务与价值 {#phase-operate}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从开放到持续改进](../index.md#improvement)　/　Operate
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从开放到持续改进](../index.md#improvement)　/　Operate
 
 > **本章要点**　服务恢复接收新请求时，旧请求可能仍在排队。分别追到每笔业务的结果、用户受到的影响和继续维持服务的代价。
 

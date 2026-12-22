@@ -20,7 +20,7 @@ for (const topic of selected) {
   const lead = topic.items[0]?.items.find(ch => ch.lead)
   if (lead) {
     links.add(lead.link)
-    parts.push('['+(lead.label || lead.text)+'](..'+lead.link+'index.md#'+lead.id+')' + (topic.intro ? '　'+topic.intro : ''))
+    parts.push('['+(lead.label || lead.text)+'](..'+lead.link+(lead.link.endsWith('/')?'index':'')+'.md#'+lead.id+')' + (topic.intro ? '　'+topic.intro : ''))
   } else if (topic.intro) parts.push(topic.intro)
   for (const group of topic.items) {
     if (group.id.startsWith('browse-')) continue

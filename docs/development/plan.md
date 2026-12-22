@@ -1,6 +1,6 @@
 # Plan　落实执行与服务条件 {#phase-plan}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从计划到可交付结果](../index.md#implementation)　/　Plan
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从计划到可交付结果](../index.md#implementation)　/　Plan
 
 > **本章要点**　预算已批，关键数据却还不能用。分清哪些工作可以先做，哪些必须等资料、权限或专业人员真正到位。
 

@@ -1,6 +1,6 @@
 # Iterate　依据成效重议方向 {#phase-iterate}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从开放到持续改进](../index.md#improvement)　/　Iterate
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从开放到持续改进](../index.md#improvement)　/　Iterate
 
 > **本章要点**　收益落空时，先分清原承诺没有兑现，还是兑现后仍无助于用户。前者可能要修复，后者需要重看最初的问题。
 

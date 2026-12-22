@@ -13,7 +13,7 @@ const short: Record<string,string> = {
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-engineering':'工程采用（预留）', 'topic-workspace':'工作空间与证据',
+  'topic-engineering':'工程采用（预留）', 'topic-workspace':'研发信息与环境',
   'topic-owner':'产品责任与委任', 'topic-team':'团队与能力建设',
   'topic-roles':'PDLC 14 种专业角色', 'topic-prototype':'约定、原型与实现',
   'topic-web':'Web 产品实践', 'topic-operations':'持续研发与接管',

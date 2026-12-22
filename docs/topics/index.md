@@ -7,7 +7,7 @@
 ## 工程基础 {#special-engineering}
 
 - [通用工程体系与项目采用](../topics/engineering.md#topic-engineering)　区分通用方法、项目裁剪和业务授权，让团队知道什么可以沿用，什么要重新决定。
-- [持久工作空间与证据治理](../topics/workspace.md#topic-workspace)　划分代码、工作项、决定、制品和经验的归属，使人员、环境或版本变化后仍能接续。
+- [产品研发信息与工作环境](../topics/workspace.md#topic-workspace)　区分产品、项目、岗位与成员的信息责任，说明换任后如何取得原件、恢复工作条件。
 
 ## 团队建设 {#special-team}
 
