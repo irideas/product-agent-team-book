@@ -89,11 +89,9 @@ Product Owner 要把允许开放的人群、渠道和已有义务讲给负责执
 
 AWS 的[初期稳定示例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/stabilized-launch-window.md)要求 Release Manager 核对开放期间的服务表现是否达到目标，逐项说明事件的严重程度和处置进展，确认转入日常值守的条件已经满足。
 
-主要入口按约工作，关键异常受到控制，值守人员也能接手未结事项，团队才可以撤出初期的集中支持。进入 [Operate](./operate.md#phase-operate)，日常值守人员要知道哪个版本和配置正在提供服务、哪些用户仍依赖过渡措施、出现偏差时该与谁联系、谁有权处置。若值守人员能收工单却无权暂停错误操作，就要先补齐[接手条件](../organization/team.md#handoff)，或让能够处置的人继续负责。
+主要入口按约工作、关键异常受到控制后，团队还须确认撤走临时人员和权限后，[日常负责者能从自己的环境接手](./delivery.md#operational-transfer)。即使前后由同一支团队负责，接手人也要能查明实际版本和配置、现行产品约定、未结事项及依赖方，在权限内执行恢复方案。若值守人员能收工单却无权暂停错误操作，应先补齐[接手条件](../organization/team.md#handoff)，或让有权处置的人继续负责。
 
-即使前后由同一支团队负责，撤走临时人员和权限后，仍要确认[接收方能否从自己的环境处理遗留工作](./delivery.md#operational-transfer)。
-
-接手常态运行的人员应能在[自己的工作环境](./basis.md#basis-information)中查明服务状态与现行产品约定，使用运行工具，联系依赖方，并在权限内执行恢复方案。对于尚有异常的服务，还应明确当前限制与实际负责者，保留临时支持直至有效责任转移。Product Owner 一侧的 Delegate 应掌握初期开放实际覆盖的产品承诺、受影响者、后备处置和长期负责者，推动用户结果与运行责任真正落定。
+进入 [Operate](./operate.md#phase-operate) 时，尚需临时保障的用户仍应有明确的支持和补救安排。若产品负责人委任了 Delegate，代理人应掌握实际开放的范围、受影响者、后备措施和长期负责者。未结事项的[服务责任](../topics/operations.md#operations-takeover)须持续到有人切实接手。
 
 ## 专业案例　试点范围与共用规则的影响 {#example-launch}
 

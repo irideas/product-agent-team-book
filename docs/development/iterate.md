@@ -95,6 +95,8 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 同一项失败可能同时牵涉[通用方法、成员胜任和产品目标](../organization/responsibility.md#continuing-responsibility)。更新方法不等于原来受阻的用户已经获得补救。
 
+把一项改进用于其他产品之前，团队要说明原来的失效原因、方法解决的问题和适用条件，再由维护者决定如何[修订共用方法](../topics/engineering.md#asset-feedback)。具体产品仍须决定采用哪个版本。面对[运行中的用户反馈](../topics/operations.md#operations-value)，产品负责人要分清哪些事属于兑现现有承诺，哪些新证据足以改变下一轮投入。
+
 从[运行后果反查共用办法](./delivery.md#engineering-feedback)。若原有演练只测了重新启动，要找回哪些产品曾据此断言积压可以按期处理。
 
 新的机会进入[下一轮产品选择](./product.md#investment)之前，应说明哪项假设被什么事实动摇、影响谁、还存在哪些解释、什么新观察能区分它们。把这些依据和预期价值交给 [Discover](./discover.md#basis-work-discover)，团队才知道要重新调查什么。原有责任范围内的修复可以同时继续。

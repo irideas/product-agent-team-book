@@ -79,9 +79,9 @@
 
 **三条箭头共同限制开放范围。** 三类证据可以并行取得。第一笔扣款是否生效仍然未知，客服就不能请旅客直接再付一次。团队据此建议暂缓开放受影响的渠道。有权者决定是否采纳及实际开放范围，其他渠道仍按各自的证据判断。
 
-**谁能证明用户办成了事？** 在 Amazon Web Services（AWS）的样例中，Business Analyst（业务分析师）协调 User Acceptance Testing（用户验收测试，UAT），记录参与者、情境和结果。QA / Tester（质量与测试人员）会同 Product Owner（产品负责人）依据接受条件和缺陷处置结果签认。
+**用户验收。** 在 Amazon Web Services（AWS）的样例中，Business Analyst（业务分析师）[组织用户验收测试](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/uat-coordination-results.md)（User Acceptance Testing，UAT），记录参与者、工作情境和结果。Web 产品要让使用者从自己的设备和获准入口尝试真实任务。AI 助手可以整理结果、对照接受条件、指出尚未处理的缺陷。[验收与试用签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/uat-beta-sign-off.md)由具有签认权限的质量与测试人员（QA / Tester）和产品负责人（Product Owner）依据验收结果与缺陷处置情况作出。助手提供的材料不能代替本人签认。
 
-**谁来判断故障时能否接手？** 在 Production Readiness Review（生产就绪评议，PRR）中，可靠性工程师、发布负责人和架构师核实值守安排、服务目标、观测与回退能力。就改期服务而言，团队需要演示值守人员能否在承诺时间内查到交易结果，或将问题交给有权处置的人并得到答复。
+**生产运行准备。** 在 Production Readiness Review（生产就绪评议，PRR）中，可靠性工程师、发布负责人和架构师核实值守安排、服务目标、观测与回退能力。就改期服务而言，团队需要演示值守人员能否在承诺时间内查到交易结果，或将问题交给有权处置的人并得到答复。[接管服务的条件](../topics/operations.md#operations-takeover)需要日常运行人员在开放前参与确认。
 
 若故障只影响一个地区，先查能否隔离该地区，以及已有用户能否继续得到支持。要在另一区域开放，仍要把适用范围交给[作出放行决定的人](./launch.md#basis-work-launch)。轻量试用可简化材料，不会使另一地区自动获得相同的运行条件。
 

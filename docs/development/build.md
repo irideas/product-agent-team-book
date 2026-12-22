@@ -63,7 +63,7 @@ Build 交付的是实现及其实际组合：相互兼容的组件、构建制�
 
 ### 从制品找回实际实现条件 {#build-origin}
 
-接手一份制品时，发布人员先核对它的内容标识，再查产生它的构建、源代码修订和依赖。以 [GitHub 的制品证明](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations)为例，验证来源可以帮助确认手里的文件来自预期的仓库和工作流。运行时另行载入的规则和数据仍须分别确认。
+发布人员接手一份制品，需要从制品的内容标识找回产生它的构建、源代码修订和依赖。[GitHub 的制品证明](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations)是一种可以支持来源判断的工程办法。它帮助判断制品来自哪个仓库、工作流与构建，并不说明运行时另行载入的规则和数据是否正确。工程人员还要维护[构建产物、配置和运行状态之间的关系](../topics/workspace.md#governance-identity)。对 Web 产品，客户端、服务和数据共同决定实际业务行为，需要验证[端到端的业务约束](../topics/web.md#web-practice-contract)。
 
 假设两处都装了同一程序，一处沿用旧状态映射，另一处启用了新映射。相同的文件可以把同一条旧记录显示为两种结果。开发人员交给 Verify 的材料还要能还原采用了哪套规则，以及哪些配置组合尚未试过。
 
