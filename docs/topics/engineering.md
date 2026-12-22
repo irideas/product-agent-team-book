@@ -81,6 +81,10 @@ AWS Samples 的 [Claude Code 插件 0.1.0](https://github.com/aws-samples/sample
 
 [看板状态脚本](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/templates/dashboard/update_status.py)按阶段、类别和文件名更新状态，方便读者定位成果。要判断某次交付有无得到接受，须回到实际版本和接受依据。若到期仍无结果，团队还需要可靠的触发和处理安排，不能指望下一次有人打开看板才发现遗漏。
 
+**知识主本、分发内容、环境启用与实际取用**各有依据。上述固定版的[手册主本](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)有最小可行产品成果卡。对照[插件中导航技能的同级目录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/skills/ai-pdlc-navigator/content/phases/5-build/artifacts)，能找到集成测试结果卡，找不到对应的 `mvp.md`。这项差异只发生在所比较的源码目录中。
+
+若成员获准从主本读取并实际用了适用版本，分发目录的缺项未必影响判断。若当前环境只能读取旧缓存，成员就要说明哪些条件尚不能核实。调查时应沿着主本修订、实际取得的包、目标环境启用的配置，追到本次工作引用的具体内容。
+
 以上依据固定版本的源码说明宿主如何使用专业知识，未据此判断插件的运行效果。
 
 ## 工程依据如何随产品进入实际使用 {#engineering-cycle}

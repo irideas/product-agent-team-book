@@ -42,6 +42,10 @@ WebDX 的 [Baseline](https://web.dev/baseline) 提供浏览器特性可用性的
 
 对于文本输入，使用者可能依赖语言输入法。在自行实现回车快捷提交时，选字的回车不应触发消息发送或业务提交。若输入内容需要换行，也应当预先给出合理的操作方式。Chrome Modern Web Guidance 在 [ime-safe-enter-submit 指南](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/forms/ime-safe-enter-submit/guide.md)中说明原生表单常能避免这个问题，以及自定义 Enter 处理需要关注 KeyboardEvent.isComposing。其启发在于从实际输入行为理解使用路径，而不是给所有控件都加一个事件处理函数。
 
+**每次确认都要指向这一次操作。** 如果两个预约共用一个[确认对话框](https://html.spec.whatwg.org/multipage/interactive-elements.html#dom-dialog-returnvalue)，再次打开后退出，程序可能仍读到上一次的返回值。打开时应清理旧值，将本次明确的确认与预约身份、操作和当前资格相联系。窗口关闭本身不足以证明同意取消。
+
+必要回执也应独立于动画。用户选择减少动效后，动画可能根本没有开始，等待动画结束才显示结果会让用户无从得知预约状态。[WCAG 2.3.3](https://www.w3.org/TR/WCAG22/#animation-from-interactions) 对交互触发的非必要运动动画提出 AAA 级要求。即使项目采用 AA 级目标，仍要保证没有动画时可以读取回执和继续操作。
+
 这些工作在 Design 就应明确核心交互条件。原型可以用来比较是否采用弹窗、在列表原地呈现状态，或保留足够的对照信息。让人试到合适的原型能消除对交互理解的分歧，真正的实现仍需要落实浏览器行为、服务事实、真实身份和异常路径。不能用制品功能更多来证明原型更有价值，也不能因原型中没有真实客户端服务交互而认为所有异常都已设计。
 
 ## 可访问性决定用户能否获知操作结果 {#web-practice-accessibility}
@@ -50,7 +54,14 @@ Web 可访问性不是专门为某一类人追加的一组视觉装饰，而是�
 
 假设服务拒绝了本次取消请求，设施方的现行记录也确认原预约仍有效。界面保留焦点，显示“本次取消未生效，原预约仍有效”。若暂时查不到预约现状，界面应说明“取消请求被拒绝，预约状态待确认”，并提供查询入口。看见消息的人可以由此决定下一步，但通过屏幕阅读器与键盘操作的人可能不知道它何时出现。如果此类消息无需移动焦点就提供程序状态更新，[WCAG 4.1.3 状态消息标准](https://www.w3.org/TR/WCAG22/#status-messages)便要求采用程序可识别的语义，使辅助技术能够向用户呈现信息而不必主动抢焦点。关键结果不仅是“网页写了什么”，还包括目标用户怎样取得它、怎样继续操作。
 
-可访问性的专业设计需要让视觉和程序语义共同反映真实状态。表单在用户刚打开时不应将所有空白输入都视为已经操作错误；当用户输入不合格数据或正式提交失败时，需指出具体原因与可纠正的输入。原生 HTML 标签和关联方式应优先提供必要语义；如果视觉状态无法自动与辅助技术一致，需要在合适的互动时点同步错误状态、提示和焦点。例如 Modern Web Guidance 的 [accessible-error-announcement 指南](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/accessibility/accessible-error-announcement/guide.md)直接解释了不同浏览器无障碍树对未交互的required字段、用户无效状态等方面的实现差异，提出以轻量桥接同步视觉和程序语义。该指南自身的原件标记仍在专业评审，不应把一个建议当成所有交互的唯一技术规定。
+可访问性的专业设计需要让视觉和程序语义共同反映真实状态。表单在用户刚打开时不应将所有空白输入都视为已经操作错误；当用户输入不合格数据或正式提交失败时，需指出具体原因与可纠正的输入。原生 HTML 标签和关联方式应优先提供必要语义；如果视觉状态无法自动与辅助技术一致，需要在合适的互动时点同步错误状态、提示和焦点。例如 Modern Web Guidance 的 [accessible-error-announcement 指南](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/accessibility/accessible-error-announcement/guide.md)直接解释了不同浏览器无障碍树对未交互的必填字段、用户无效状态等方面的实现差异，提出以轻量桥接同步视觉和程序语义。该指南自身的原件标记仍在专业评审，不应把一个建议当成所有交互的唯一技术规定。
+
+必填项初始为空可能已匹配 `:invalid`，`:user-invalid` 还涉及用户交互的时点。需要用 [aria-invalid](https://www.w3.org/TR/wai-aria-1.2/#aria-invalid) 传达错误时，应使辅助技术和可见提示得到一致的解释。输入格式改正后，若预约仍因资格失效被拒绝，界面还要保留这项独立原因。
+
+- **减少重复输入**。[WCAG 3.3.7（A 级）](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html)要求在同一流程再次需要已输入或已提供的信息时，自动填入或允许选择。重新输入确属必要、出于安全需要或信息已经失效时有例外。预约下一步可选用先前已填的有效地址。隔天续办则另须明确保存依据、期限与重新核对的条件。
+- **降低认证负担**。[WCAG 3.3.8（AA 级）](https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html)要求认证步骤中的记忆、转录或解题等认知测试有符合条件的替代方式、辅助机制或规定的例外。[NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html) 在其适用范围内要求允许使用密码管理器和自动填充，并建议允许粘贴。用户通过身份认证后，系统仍须核实其办理该笔预约的权限。
+
+[完整流程的符合性](https://www.w3.org/TR/WCAG22/#cc3)也涉及必经的第三方页面。若采用符合要求的替代版本，应提供同等信息与功能、相同语言、及时更新和可用入口。增设人工代办热线可以帮助用户，但不能据此宣称网页全程符合所选等级。
 
 同样，动态更新并非都要使用直播区域提示。一个频繁刷新状态的表格，如果每次刷新所有内容都被朗读，可能让已经开始操作的人无法完成当前工作。应当明确哪些变化需要立即知道，哪些仅需保留可查看的记录，以及失败后焦点放在哪里才能继续。重新安排用户的注意力也有代价。
 
