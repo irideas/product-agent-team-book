@@ -417,6 +417,13 @@
                 "link": "/topics/roles/iterate",
                 "id": "roles-iterate"
               }
+            ],
+            "profiles": [
+              {
+                "text": "业务分析师的跨阶段工作",
+                "link": "/topics/roles/business-analyst",
+                "id": "role-path-3"
+              }
             ]
           },
           {

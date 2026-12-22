@@ -7,6 +7,7 @@
 
 ### 2026-12-23
 
+- 01:19:20 · [`90ae65b`](https://github.com/irideas/product-agent-team-book/commit/90ae65b07d589d32fe97a360ba051da2a3b47d2e)　补充需求架构、业务能力与规格边界，说明完成定义、工程保障、技能深度及工作编排的实际用途。
 - 01:10:59 · [`930fdde`](https://github.com/irideas/product-agent-team-book/commit/930fdde580ebc90b59cb611e17e59e6478a54041)　首页增补全书简介与可放大的协作总图，区分需求批准和各专业的承接条件。
 
 ### 2026-12-22

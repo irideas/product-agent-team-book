@@ -8,9 +8,10 @@ const { page, frontmatter } = useData()
 const collapsed = ref(false)
 const mounted = ref(false)
 function oldBookmark() {
-  if (page.value.relativePath !== 'index.md' || !location.hash) return
+  if (!location.hash) return
   const link = document.getElementById(location.hash.slice(1))
-  if (link?.matches('a.book-legacy')) location.replace(link.href)
+  if (link?.matches('details.result-card')) link.open = true
+  if (page.value.relativePath === 'index.md' && link?.matches('a.book-legacy')) location.replace(link.href)
 }
 onMounted(() => {
   mounted.value = true

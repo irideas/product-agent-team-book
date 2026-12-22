@@ -58,6 +58,9 @@ for (const topic of chapters) {
     const ancestors:Crumb[] = main && ch!==directory ? [rootCrumb] : []
     if (parent && parent!==ch) ancestors.push(crumb(main ? parent : {link:parent.link,text:topic.text}))
     parents.set(ch.link, ancestors)
+    if ('profiles' in ch && ch.profiles && 'pages' in ch && ch.pages?.length) {
+      for (const profile of ch.profiles) parents.set(profile.link, [...ancestors, crumb(ch), crumb(ch.pages[0])])
+    }
     if ('pages' in ch) for (const detail of ch.pages ?? []) {
       parents.set(detail.link, [...ancestors,crumb(ch)])
     }

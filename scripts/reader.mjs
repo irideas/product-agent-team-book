@@ -15,7 +15,8 @@ if (roleTopic < 0) throw Error('Missing role topic')
 const cardData = JSON.parse(file('docs/topics/roles/data/primary-owners.json'))
 const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'topic-channel'}))
 if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
-chapters.splice(roleTopic+1,0,guide,...details)
+const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'topic-channel'}))
+chapters.splice(roleTopic+1,0,guide,...profiles,...details)
 // Keep the authored matrix, role headings and links to the original cards in sync.
 const matrixText = file('docs/topics/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
@@ -34,7 +35,7 @@ for (const [j,ch] of details.entries()) {
       continue
     }
     if (!part?.startsWith(name) || !matrixText.includes('href=".'+ch.link.slice('/topics'.length)+'.html#'+id+'">'+cards.length+'</a>') ||
-        part.split(sourceBase).length!==cards.length+1) throw Error('Role link: '+id)
+        part.split(sourceBase+'phases/').length!==cards.length+1) throw Error('Role link: '+id)
     for (const row of cards) if (!part.includes(row[5]+'（'+row[1]+' · ['+row[4]+']('+sourceBase+row[6]+')')) throw Error(row[6])
   }
 }
@@ -122,7 +123,15 @@ const content = chapters.map((ch,i)=>{
   const ids = [...md.matchAll(/\{#([\w-]+)\}/g)].map(m=>m[1])
   if(!ids.includes(ch.id))throw Error(source(ch)+' missing chapter anchor')
   for(const id of ids) if(html.split('id="'+id+'"').length!==2)throw Error('site '+id)
-  let body=reader.render(md).replace(/href="\.{1,2}\/[^"#]*#([^"]+)"/g,'href="#$1"')
+  let body=reader.render(md)
+  for (const role of profiles) {
+    const slug=role.link.split('/').pop()
+    body=body.replaceAll('href="./'+slug+'.html#aws-', 'href="#'+role.id+'-aws-')
+             .replaceAll('href="./'+slug+'.md#aws-', 'href="#'+role.id+'-aws-')
+  }
+  body=body.replace(/href="\.{1,2}\/[^"#]*#([^"]+)"/g,'href="#$1"')
+  // Role pages share phase hashes online. Scope those local headings in the single-file reader.
+  if (profiles.includes(ch)) body = body.replace(/(id="|href="#)(aws-\d+-[a-z]+)"/g, '$1'+ch.id+'-$2"')
   body = body.replaceAll('href="#lecture"','href="#talk-web"')
   body = body.replace(/<img [^>]*>/g, '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">$&</span>')
   body = body.replaceAll('href="/team-development.pdf', 'href="site/team-development.pdf')
