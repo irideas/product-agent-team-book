@@ -63,7 +63,7 @@ IIBA 将要求从业务、利益相关方、解决方案和过渡四个方面组
 
 接受条件进一步明确可观察现象。例如，当同一会议室在重叠时段已有有效分配时，系统不得在没有有效变更或合法覆盖决定的情况下向第二名申请人确认同一房间；若权威接口不可用，不得依据缓存中的未知状态宣布确认成功。测试人员据此选择场景和观察对象，Architect 分析实现和接口要满足哪些条件。是否采用数据库锁、集中分配服务或其他技术，是 Design 的专业选择。
 
-履行产品承诺可能涉及多个不同的结果。[系统发出通知、使用者拿到结果、外部办理机构承认结果有效](../organization/responsibility.md#define-responsibility)，对用户的意义各不相同。Product Owner 应明确答应把事情办到哪一步。若已委任 [Delegate](../organization/team.md#posts)（产品负责一侧的代表岗位），由它把不同选择的影响带回讨论。即使系统只能查到通知已发出，也不能据此把承诺缩减到这一步。
+履行产品承诺可能涉及多个不同的结果。[系统发出通知、使用者拿到结果、外部办理机构承认结果有效](../organization/responsibility.md#define-responsibility)，对用户的意义各不相同。Product Owner 应明确答应把事情办到哪一步。若已委任 [Delegate](../organization/team.md#posts)（Product Owner 一侧的代理人岗位），由它把不同选择的影响带回讨论。即使系统只能查到通知已发出，也不能据此把承诺缩减到这一步。
 
 若同一个人提交了两笔内容相同的请求，怎样确认交给他的结果对应哪一笔？沿[业务规则到设计和验收的交接](./requirements.md#requirements-handoff)追查要求里遗漏的条件。
 
@@ -136,9 +136,9 @@ Define 的主要结果是已形成的产品承诺及其适用依据，而不是�
 
 产品负责一侧维护已经决定的目标、范围与授权；团队负责专业依据的原件、适用版本、未解决依赖及专业工作条件。持有已有专业规格不代表全部工作都获准，实际获得授权也不代表所有工作条件已经具备。后续发现接口、资源、用户事实或者规则改变时，先判断影响哪些已经成立的要求，再在相应责任范围内回到 Define 或 Discover；已经有可靠依据且不受变化影响的工作可以继续。
 
-[按专业角色查阅 Define 的成果与主责](../topics/roles/define.md#roles-define)。下表保留阶段原表的参与分工。查找某一项成果的主要负责者时，以对应原卡为准。
-
 ## Define 的来源与应用范围 {#basis-define}
+
+[按专业角色查阅 Define 的成果与主责](../topics/roles/define.md#roles-define)。专题按成果卡的主责归类，下方索引保留流程原表为每项活动列出的参与角色。
 
 [Define 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/README.md) · [固定流程原表第 167–200 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L167-L200) · [全书对照与取舍](../lookup/sources.md#sources-phases)
 

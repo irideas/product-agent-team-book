@@ -109,9 +109,9 @@ AWS 样例对自建、采购、合作与复用分别考虑成本、控制能力�
 
 假如方案要求设备离线前取得最新图纸，实施团队首先要知道，谁能提供可辨认的修订和生效时间。若资料源本身无法提供，就得重新设计。若资料已经具备，下一步便是让负责同步和验证的成员能在获准的环境中实际使用它。这是 [Plan](./plan.md#phase-plan) 要落实的条件。
 
-[按专业角色查阅 Design 的成果与主责](../topics/roles/design.md#roles-design)。下表保留阶段原表的参与分工。查找某一项成果的主要负责者时，以对应原卡为准。
-
 ## Design 的来源与应用范围 {#basis-design}
+
+[按专业角色查阅 Design 的成果与主责](../topics/roles/design.md#roles-design)。专题按成果卡的主责归类，下方索引保留流程原表为每项活动列出的参与角色。
 
 [Design 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/README.md) · [固定流程原表第 242–276 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L242-L276) · [全书对照与取舍](../lookup/sources.md#sources-phases)
 

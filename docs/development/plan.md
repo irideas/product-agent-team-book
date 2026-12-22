@@ -87,9 +87,9 @@ Chief（团队负责人）安排[胜任且能履职的人](../organization/team.
 
 回到最初的排期。第一批工作可以先把顾客选店、下单和收到库存答复这几步接起来。模拟仓库能让团队及早看出缺货提示是否误导顾客。等到真实接口可用，[Build](./build.md#phase-build) 还要回答另一个问题。几个部件共同运行时，系统真的能为顾客保住那件货吗？
 
-[按专业角色查阅 Plan 的成果与主责](../topics/roles/plan.md#roles-plan)。下表保留阶段原表的参与分工。查找某一项成果的主要负责者时，以对应原卡为准。
-
 ## Plan 的来源与应用范围 {#basis-plan}
+
+[按专业角色查阅 Plan 的成果与主责](../topics/roles/plan.md#roles-plan)。专题按成果卡的主责归类，下方索引保留流程原表为每项活动列出的参与角色。
 
 [Plan 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/README.md) · [固定流程原表第 318–351 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318-L351) · [全书对照与取舍](../lookup/sources.md#sources-phases)
 
