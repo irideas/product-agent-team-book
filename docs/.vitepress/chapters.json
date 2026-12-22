@@ -4,22 +4,121 @@
     "id": "part-opening",
     "items": [
       {
-        "text": "全书结构与协作起点",
+        "text": "研究缘起与阅读路线",
         "id": "opening",
         "items": [
           {
-            "text": "总纲与全书地图",
-            "link": "/",
-            "id": "overview"
-          },
-          {
-            "text": "引言：能一起开头，怎样一起做完？",
+            "text": "引言：Personal Agent 与自主产品开发",
             "link": "/introduction",
             "id": "introduction"
+          },
+          {
+            "text": "总纲与全书地图",
+            "link": "/read/",
+            "id": "overview"
           }
         ]
       }
     ]
+  },
+  {
+    "text": "产品责任与专业组织",
+    "id": "part-organization",
+    "items": [
+      {
+        "text": "个人协作与产品决策",
+        "id": "product-decisions",
+        "items": [
+          {
+            "text": "Personal Agent 的协作设计",
+            "link": "/organization/collaboration",
+            "id": "collaboration"
+          },
+          {
+            "text": "共同履责与主动提问",
+            "link": "/organization/owner",
+            "id": "owner"
+          }
+        ]
+      },
+      {
+        "text": "团队分工与职责交接",
+        "id": "team-roles",
+        "items": [
+          {
+            "text": "团队组织与专业角色",
+            "link": "/organization/team",
+            "id": "team"
+          },
+          {
+            "text": "跨阶段的职责与交接",
+            "link": "/organization/responsibility",
+            "id": "responsibility"
+          }
+        ]
+      }
+    ],
+    "intro": "[概览：角色、岗位、任职与权限](../organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](../organization/team.md#posts)　·　[产品责任与委任条件](../organization/owner.md#fit)\n\n从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](../lookup/terms.md#terms-team)"
+  },
+  {
+    "text": "产品定义与开发体系",
+    "id": "part-engineering",
+    "items": [
+      {
+        "text": "产品约定与工程基础",
+        "id": "toc-engineering-basis",
+        "items": [
+          {
+            "text": "产品模型与有效约定",
+            "link": "/development/product",
+            "id": "product"
+          },
+          {
+            "text": "通用工程体系与项目采用",
+            "link": "/development/engineering",
+            "id": "system"
+          }
+        ]
+      },
+      {
+        "text": "从需求到运行",
+        "id": "engineering-practice",
+        "items": [
+          {
+            "text": "需求与规格",
+            "link": "/development/requirements",
+            "id": "requirements"
+          },
+          {
+            "text": "架构与设计",
+            "link": "/development/architecture",
+            "id": "architecture"
+          },
+          {
+            "text": "交付与运行",
+            "link": "/development/delivery",
+            "id": "delivery"
+          }
+        ]
+      },
+      {
+        "text": "跨专业协同",
+        "id": "joint-work",
+        "items": [
+          {
+            "text": "生命周期与联合成果",
+            "link": "/development/lifecycle",
+            "id": "outcomes"
+          },
+          {
+            "text": "跨阶段的专业判断",
+            "link": "/development/fields",
+            "id": "disciplines"
+          }
+        ]
+      }
+    ],
+    "intro": "把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](../lookup/terms.md#terms-practice)　[区分产品、团队与项目](../development/product.md#initiation)"
   },
   {
     "text": "产品开发生命周期",
@@ -89,106 +188,7 @@
         ]
       }
     ],
-    "intro": "先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](./development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](./lookup/terms.md#terms-product)\n\n[查看各阶段的目的与结果](#routes)。各章的“应用边界”用不同情形说明判断何时会改变。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](./development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。"
-  },
-  {
-    "text": "产品责任与专业组织",
-    "id": "part-organization",
-    "items": [
-      {
-        "text": "个人协作与产品决策",
-        "id": "product-decisions",
-        "items": [
-          {
-            "text": "Personal Agent 的协作设计",
-            "link": "/organization/collaboration",
-            "id": "collaboration"
-          },
-          {
-            "text": "共同履责与主动提问",
-            "link": "/organization/owner",
-            "id": "owner"
-          }
-        ]
-      },
-      {
-        "text": "团队分工与职责交接",
-        "id": "team-roles",
-        "items": [
-          {
-            "text": "团队组织与专业角色",
-            "link": "/organization/team",
-            "id": "team"
-          },
-          {
-            "text": "跨阶段的职责与交接",
-            "link": "/organization/responsibility",
-            "id": "responsibility"
-          }
-        ]
-      }
-    ],
-    "intro": "[概览：角色、岗位、任职与权限](./organization/team.md#posts-overview)　·　[详述：任职依据与兼岗限制](./organization/team.md#posts)　·　[产品责任与委任条件](./organization/owner.md#fit)\n\n同一项承诺，谁可以改变它，谁要独立判断能否兑现？从个人与团队的分工，读到换人后谁接下未完的责任。　[查术语 · 组织与任职](./lookup/terms.md#terms-team)"
-  },
-  {
-    "text": "产品定义与开发体系",
-    "id": "part-engineering",
-    "items": [
-      {
-        "text": "产品约定与工程基础",
-        "id": "toc-engineering-basis",
-        "items": [
-          {
-            "text": "产品模型与有效约定",
-            "link": "/development/product",
-            "id": "product"
-          },
-          {
-            "text": "通用工程体系与项目采用",
-            "link": "/development/engineering",
-            "id": "system"
-          }
-        ]
-      },
-      {
-        "text": "从需求到运行",
-        "id": "engineering-practice",
-        "items": [
-          {
-            "text": "需求与规格",
-            "link": "/development/requirements",
-            "id": "requirements"
-          },
-          {
-            "text": "架构与设计",
-            "link": "/development/architecture",
-            "id": "architecture"
-          },
-          {
-            "text": "交付与运行",
-            "link": "/development/delivery",
-            "id": "delivery"
-          }
-        ]
-      },
-      {
-        "text": "跨专业协同",
-        "id": "joint-work",
-        "items": [
-          {
-            "text": "生命周期与联合成果",
-            "link": "/development/lifecycle",
-            "id": "outcomes"
-          },
-          {
-            "text": "跨阶段的专业判断",
-            "link": "/development/fields",
-            "id": "disciplines"
-          }
-        ]
-      }
-    ],
-    "intro": "把承诺落实到有效要求、设计与可运行的产品。沿工程交接查明哪些做法能跨产品沿用，哪些证据必须重新取得。　[查术语 · 工程与运行](./lookup/terms.md#terms-practice)　[区分产品、团队与项目](./development/product.md#initiation)"
+    "intro": "先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)\n\n[查看各阶段的目的与结果](#routes)。各章的“应用边界”用不同情形说明判断何时会改变。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。"
   },
   {
     "text": "持续履行与自主性",
@@ -222,62 +222,41 @@
         ]
       }
     ],
-    "intro": "当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](./lookup/terms.md#terms-control)　[按具体活动判断自主程度](./evolution/autonomy.md#activity-levels)"
+    "intro": "当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](../lookup/terms.md#terms-control)　[按具体活动判断自主程度](../evolution/autonomy.md#activity-levels)"
   },
   {
-    "text": "结语与查阅",
-    "id": "reading-aids",
+    "text": "结语",
+    "id": "part-conclusion",
     "items": [
       {
-        "text": "协作成效回顾",
+        "text": "持续研发的条件",
         "id": "closing",
         "items": [
           {
-            "text": "把工作托付出去以后",
+            "text": "可靠委托与持续研发的条件",
             "link": "/conclusion",
             "id": "conclusion",
-            "note": "回到最初的愿望，看看哪些选择让工作得以继续。"
+            "note": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。"
           }
         ]
-      },
-      {
-        "text": "术语与出处",
-        "id": "references-guide",
-        "items": [
-          {
-            "text": "按领域查术语",
-            "link": "/lookup/terms",
-            "id": "terms",
-            "note": "查英文名称、书中含义和容易混淆的概念。"
-          },
-          {
-            "text": "来源与取舍",
-            "link": "/lookup/sources",
-            "id": "scope",
-            "note": "查原始依据、本书采用的部分和适用限制。"
-          }
-        ]
-      },
-      {
-        "text": "随书宣讲",
-        "id": "lecture",
-        "items": [
-          {
-            "text": "从想法到实际使用",
-            "link": "/talks/web",
-            "id": "talk-web",
-            "note": "从两轮返工谈起，用创作工作台推演九阶段。逐页看投影与讲解，也可查十四种专业角色。"
-          }
-        ],
-        "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。"
       }
     ]
   },
   {
     "text": "专题集",
-    "id": "specials",
-    "intro": "专题可独立选读。以下列出拟讨论的问题，正文尚未开放。",
+    "id": "topic-channel",
     "items": [
+      {
+        "text": "专题导览",
+        "id": "browse-topics",
+        "items": [
+          {
+            "text": "专题集目录",
+            "id": "specials",
+            "link": "/topics/"
+          }
+        ]
+      },
       {
         "text": "工程基础",
         "id": "special-engineering",
@@ -343,6 +322,60 @@
             "note": "从服务表现决定改进方向，说明何时扩大委托、接管或收回责任。"
           }
         ]
+      }
+    ]
+  },
+  {
+    "text": "查阅",
+    "id": "reference-channel",
+    "items": [
+      {
+        "text": "查阅导览",
+        "id": "browse-references",
+        "items": [
+          {
+            "text": "查阅指南",
+            "id": "reading-aids",
+            "link": "/lookup/"
+          }
+        ]
+      },
+      {
+        "text": "术语与出处",
+        "id": "references-guide",
+        "items": [
+          {
+            "text": "按领域查术语",
+            "link": "/lookup/terms",
+            "id": "terms",
+            "note": "查英文名称、书中含义和容易混淆的概念。"
+          },
+          {
+            "text": "来源与取舍",
+            "link": "/lookup/sources",
+            "id": "scope",
+            "note": "查原始依据、本书采用的部分和适用限制。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "随书宣讲",
+    "id": "talk-channel",
+    "items": [
+      {
+        "text": "随书宣讲",
+        "id": "lecture",
+        "items": [
+          {
+            "text": "从想法到实际使用",
+            "link": "/talks/web",
+            "id": "talk-web",
+            "note": "独立阅读逐页讲稿或打开 PDF。"
+          }
+        ],
+        "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。"
       }
     ]
   }

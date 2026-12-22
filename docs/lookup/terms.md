@@ -1,8 +1,8 @@
 # 按领域查术语 {#terms}
 
-[全书总纲](../index.md#overview)　/　[结语与查阅](../index.md#reading-aids)　/　[术语与出处](../index.md#references-guide)　/　按领域查术语
+[全书总纲](../read/index.md#overview)　/　[查阅](./index.md#reading-aids)　/　[术语与出处](./index.md#references-guide)　/　按领域查术语
 
-[全书目录](../index.md#contents) · [专业出处](./sources.md#scope) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../read/index.md#contents) · [专业出处](./sources.md#scope) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　先按用途找到相邻概念，再沿段内链接回到做决定的地方。查岗位时要区分职责、任职与权限，查结果时要区分受理、完成和取得。
 
@@ -104,4 +104,4 @@
 
 **Shadow operation（影子运行）** 在不改变正式处理结果的条件下，同步形成可对照的独立判断。可发现[人在替 Agent 补什么](../evolution/autonomy.md#complete-work)，不能证明现场处置已经奏效。[各术语采用的参照及边界](./sources.md#autonomy-sources)说明哪些是本书的设计。
 
-[返回全书目录](../index.md#contents)　·　[返回术语分组](#terms)
+[返回全书目录](../read/index.md#contents)　·　[返回术语分组](#terms)

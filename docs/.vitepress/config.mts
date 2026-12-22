@@ -6,7 +6,7 @@ import chapters from './chapters.json'
 // Compact labels belong only to the sidebar. The contents and chapter
 // footer keep the full titles from the same three-level catalogue.
 const short: Record<string,string> = {
-  overview:'总纲与目录', introduction:'引言', opening:'全书起点',
+  overview:'总纲与全书地图', introduction:'引言', opening:'研究缘起与读路',
   opportunity:'机会与方案', implementation:'计划与交付', improvement:'开放与改进',
   'phase-discover':'Discover 判断机会', 'phase-define':'Define 明确承诺',
   'phase-design':'Design 选择方案', 'phase-plan':'Plan 落实条件',
@@ -24,8 +24,21 @@ const short: Record<string,string> = {
   'professional-autonomy':'回归、发布与接管', conclusion:'结语',
   terms:'术语', scope:'来源与取舍', 'talk-web':'逐页讲稿'
 }
-const sequence = chapters.filter(t => t.id !== 'specials')
-  .flatMap(t => t.items.flatMap(g => g.items))
+const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
+const body = chapters.filter(t => !auxiliary.has(t.id))
+const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
+function sidebar(tree: typeof chapters) {
+  return tree.map(topic => ({
+    text: topic.text, collapsed: !['part-opening','part-organization'].includes(topic.id) && tree.length>1,
+    items: topic.items.map(group => ({
+      text: short[group.id] ?? group.text, collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
+      items: group.items.map(({id, link, text}) => ({
+        link, text: short[id] ?? text
+      }))
+    }))
+  }))
+}
+const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
 
 export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
@@ -33,23 +46,22 @@ export default defineConfig({
   base: '/', lastUpdated: false, appearance: false,
   srcExclude: ['talks/booking.md'],
   transformPageData(page) {
-    const i = sequence.findIndex(ch => (ch.link === '/' ? 'index' : ch.link.slice(1)) + '.md' === page.relativePath)
-    if (i >= 0) {
-      if (i > 0) page.frontmatter.prev ??= sequence[i - 1].text
-      if (i + 1 < sequence.length) page.frontmatter.next ??= sequence[i + 1].text
-    }
-    if (page.relativePath === 'talks/web.md') {
-      page.frontmatter.outline = {level:2,label:'宣讲章节'}
-      page.frontmatter.next = false
-    }
-    if (page.relativePath.startsWith('topics/')) {
-      Object.assign(page.frontmatter, { prev: false, next: false, outline: false })
-    }
+    const i = sequence.findIndex(ch => ch.link.slice(1) + (ch.link.endsWith('/') ? 'index' : '') + '.md' === page.relativePath)
+    const adjacent = (n: number) => i>=0 && sequence[n] ? {text: sequence[n].text, link:sequence[n].link} : false
+    page.frontmatter.prev = adjacent(i-1)
+    page.frontmatter.next = adjacent(i+1)
+    if (page.relativePath === 'index.md') Object.assign(page.frontmatter,{sidebar:false,outline:false})
+    if (page.relativePath === 'talks/web.md') page.frontmatter.outline = {level:2,label:'宣讲章节'}
+    if (page.relativePath.startsWith('topics/')) page.frontmatter.outline = false
   },
   markdown: {
     headers: { level: [2, 3] },
     config(md) {
       labelTables(md)
+      // Preserve links from existing source, including the PDF-bound lecture.
+      md.core.ruler.before('normalize','book-overview-links',state=>{
+        state.src = state.src.replaceAll('](../index.md#','](../read/index.md#')
+      })
       // Relative paths in the repository, site-root paths in the published HTML.
       const image = md.renderer.rules.image!
       md.renderer.rules.image = (tokens, index, options, env, self) => {
@@ -72,21 +84,16 @@ export default defineConfig({
     ['link', {rel: 'icon', type: 'image/svg+xml', href: '/mark.svg'}]
   ],
   themeConfig: {
-    aside: false, sidebarMenuLabel: '全书目录', outlineTitle: '本章导航',
+    aside: false, sidebarMenuLabel: '目录', outlineTitle: '本章导航',
     logo: {src: '/mark.svg', alt: ''},
     siteTitle: '自主产品开发',
-    sidebar: chapters.map(topic => ({
-      text: topic.text, collapsed: !['part-opening','part-development'].includes(topic.id),
-      items: topic.items.map(group => ({
-        text: short[group.id] ?? group.text, collapsed: !['opening','opportunity'].includes(group.id),
-        items: group.items.map(({id, link, text}) => ({
-          link,
-          text: short[id] ?? text
-        }))
-      }))
-    })),
-    nav: [{text:'总纲与目录',link:'/'},{text:'术语',link:'/lookup/terms'},{text:'来源',link:'/lookup/sources'},
-      {text:'九阶段',items:chapters.find(t => t.id === "part-development")!.items.map(g => ({text:g.text, items:g.items.map(({link,text})=>({link,text}))}))},{text:'专题集',link:'/#specials'},{text:'随书宣讲',link:'/talks/web'}],
+    sidebar: {
+      '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
+      '/talks/':section('talk-channel'), '/':sidebar(body)
+    },
+    nav: [{text:'正文',link:'/introduction',activeMatch:'^/(introduction|read/|development/|organization/|evolution/|conclusion)'},
+      {text:'专题集',link:'/topics/',activeMatch:'^/topics/'},{text:'查阅',link:'/lookup/',activeMatch:'^/lookup/'},
+      {text:'随书宣讲',link:'/talks/web',activeMatch:'^/talks/'}],
     search: {provider:'local'},
     outline: {level:[2,3],label:'本章导航'},
     docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,

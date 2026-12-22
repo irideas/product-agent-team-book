@@ -71,6 +71,6 @@
 
 [宣讲 64 · 还有两人联系不上，能说全部恢复了吗？](../talks/web.md#slide-64)
 
-接着读　[结语　把工作托付出去以后](../conclusion.md#conclusion)
+接着读　[结语　可靠委托与持续研发的条件](../conclusion.md#conclusion)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

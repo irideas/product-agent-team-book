@@ -1,8 +1,8 @@
 # 来源与取舍 {#scope}
 
-[全书总纲](../index.md#overview)　/　[结语与查阅](../index.md#reading-aids)　/　[术语与出处](../index.md#references-guide)　/　来源与取舍
+[全书总纲](../read/index.md#overview)　/　[查阅](./index.md#reading-aids)　/　[术语与出处](./index.md#references-guide)　/　来源与取舍
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../read/index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　标准说明适用要求，方法帮助组织判断，工具提供手段，样例展示一种安排。用到具体产品时，还要查哪些条件成立、谁有权采纳。
 
@@ -86,7 +86,7 @@ GitHub 的 [Pull request reviews](https://docs.github.com/en/pull-requests/refer
 
 ### 工程体系与专业判断的依据 {#engineering-basis}
 
-[引言](../introduction.md#intro-cooperation)借 [Google 的事故复盘实践](https://sre.google/workbook/postmortem-culture/)区分影响、触发动作和促成条件，用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论人工智能与组织条件的关系。运行事故与新产品开发的困难各有成因，组织层面的研究也无法确定某一项决定为何出错。
+[引言](../introduction.md#intro-cooperation)借 [Google SRE 的事故复盘方法](https://sre.google/sre-book/postmortem-culture/)区分影响与促成条件。另可参看[复盘实践](https://sre.google/workbook/postmortem-culture/)。引言还用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论人工智能与组织条件的关系。运行事故与新产品开发的困难各有成因，组织层面的研究也无法确定某一项决定为何出错。
 
 **从共用做法到项目采用。** NASA《系统工程手册》的 [§6.1 技术策划](https://www.nasa.gov/reference/6-1-technical-planning/)讨论结合项目条件裁剪工程工作，[§6.2 需求管理](https://www.nasa.gov/reference/6-2-requirements-management/)强调双向追溯与基线变更，[§6.3 接口管理](https://www.nasa.gov/reference/6-3-interface-management/)讨论分工后仍须保持的接口兼容，[§6.5 配置管理](https://www.nasa.gov/reference/6-5-configuration-management/)区分标识、变化控制、状态记录与核实。本书借这些关系说明[为什么工程能力需要持续维护](../development/engineering.md#engineering-layers)。共用体系、项目采用与一次实践的分层是本书的组织办法，不引入该机构的项目审批程序。
 
@@ -236,4 +236,4 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 
 [W3C WAI 的可排序表格示例](https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/)说明通过表头按钮发起排序、在当前排序列标出方向的做法。它是交互示例。PostgreSQL 17 [§7.6](https://www.postgresql.org/docs/17/queries-limit.html)说明限制返回数量时要明确唯一顺序，[§13.2](https://www.postgresql.org/docs/17/transaction-iso.html)说明“读已提交”下两次查询可能看到不同事实。本书在[翻页漏项](../development/fields.md#queue-order)中将两端分开判断。其他数据库要查实际隔离设置，不能套用同一默认值。
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](./terms.md#terms)
+[返回全书目录](../read/index.md#contents)　·　[查阅领域术语](./terms.md#terms)

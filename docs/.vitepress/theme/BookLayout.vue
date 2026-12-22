@@ -1,13 +1,27 @@
 <script setup>
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData } from 'vitepress'
-import { onMounted, ref } from 'vue'
+import { onMounted, ref, watch, nextTick, onUnmounted } from 'vue'
 
 const { Layout } = DefaultTheme
 const { page, frontmatter } = useData()
 const collapsed = ref(false)
 const mounted = ref(false)
-onMounted(() => { mounted.value = true })
+function oldBookmark() {
+  if (page.value.relativePath !== 'index.md' || !location.hash) return
+  const link = document.getElementById(location.hash.slice(1))
+  if (link?.matches('a.book-legacy')) location.replace(link.href)
+}
+onMounted(() => {
+  mounted.value = true
+  oldBookmark()
+  window.addEventListener('hashchange',oldBookmark)
+})
+onUnmounted(() => window.removeEventListener('hashchange',oldBookmark))
+watch(() => page.value.relativePath, () => {
+  collapsed.value = false
+  nextTick(oldBookmark)
+})
 
 function closeOutline(event) {
   const panel = event.currentTarget
@@ -22,7 +36,7 @@ function closeOutline(event) {
   <div class="book-shell" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
     <Layout>
       <template #nav-bar-content-before>
-        <button v-if="!page.isNotFound" type="button" class="book-toggle"
+        <button v-if="!page.isNotFound && frontmatter.sidebar !== false" type="button" class="book-toggle"
                 aria-controls="VPSidebarNav" :aria-expanded="!collapsed"
                 @click="collapsed = !collapsed">
           <svg width="18" height="18" viewBox="0 0 20 20" fill="none"

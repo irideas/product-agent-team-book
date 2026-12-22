@@ -73,9 +73,9 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 若只有人主动观察才能及时发现同一种错判，就由人重新承担这项监测，暂停依赖 Agent 独立监测的操作。若问题仅在新客户端出现，可先缩小适用环境。两种修正对其他工作的影响不同，参见[下调、退出与恢复](../evolution/professional-autonomy.md#incident-duty)。
 
-再看[引言中的期望](../introduction.md#intro-foundation)。假如更多创作者能开始起稿，却仍得重新输入刚才的想法，就要追查前一次输入在哪里失去作用。入口更好找，只能说明开始更容易，还不能说明创作者能接着做。
+再看 [Discover 中的起稿示例](./discover.md#phase-discover)。假如改进入口后，更多人能开始起稿，却仍得重新输入刚才的想法，就要查明前一次输入为什么没有保留下来。仅凭开始起稿的人数，还无法判断有多少人能接着创作。
 
-沿九阶段走过一遍，再回头看最初提出想法的人。哪些判断需要他亲自作出？哪些困难原本可以由协作者更早发现？第二篇从 [Personal Agent 的协作设计](../organization/collaboration.md#collaboration) 开始，讨论怎样分担这些工作，同时保留团队提出不同意见的能力。
+当使用结果与预期不符，团队可以根据[原有分工](../organization/collaboration.md#collaboration)查证原因，提出可行的调整。改变了目标、投入或服务承诺的建议，需要交给有相应决定权的人。
 
 ## Iterate 的来源与应用范围 {#basis-iterate}
 
@@ -126,7 +126,7 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 </details>
 
-如果新的问题值得调查，回到 [Discover](./discover.md#phase-discover)。沿全书继续读，下一篇转向[个人与团队怎样分工](../organization/collaboration.md#collaboration)。面对同一项新发现，哪些事可以交给 Personal Agent，哪些取舍仍要由人来做？
+如果新的问题值得调查，回到 [Discover](./discover.md#phase-discover)。用户眼前遇到的困难也需要有人处理。下一章讨论[现场判断、纠偏与恢复](../evolution/service.md#service)，说明谁能先保护用户，后续又由谁完成补救。
 
 [宣讲 66 · 同样要人帮忙，下一步该改哪里？](../talks/web.md#slide-66)
 
