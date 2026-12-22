@@ -1,6 +1,6 @@
 # 专题集 {#specials}
 
-专题集按专业问题组织。[PDLC 专业角色](./roles.md#topic-roles)已开放[十四角色中文导读](./roles/overview.md#role-overviews)和[九阶段主责分布表](./roles.md#role-matrix)。[Personal Agent 协作](./personal-agent.md#topic-personal-agent)讨论如何建立共同理解。[产品责任与委任](./owner.md#topic-owner)讨论研究、决策与授权。[通用工程体系](./engineering.md#topic-engineering)从共用方法的建设讲到实际采用。[产品定义、设计与实现](./prototype.md#status-sources)以 GitLab 的自定义状态说明一项业务要求怎样贯穿研发。[研发活动与工作管理](./work-management.md#work-dependencies)以会议室的分配为例，说明哪些工作可以并行、发生中断后怎样接续。
+专题集按专业问题组织。[PDLC 专业角色](./roles.md#topic-roles)已开放[十四角色中文导读](./roles/overview.md#role-overviews)和[九阶段主责分布表](./roles.md#role-matrix)。[Personal Agent 协作](./personal-agent.md#topic-personal-agent)讨论如何建立共同理解。[产品责任与委任](./owner.md#topic-owner)讨论研究、决策与授权。[通用工程体系](./engineering.md#topic-engineering)从共用方法的建设讲到实际采用。[产品定义、设计与实现](./prototype.md#status-sources)以 GitLab 的自定义状态说明一项业务要求怎样贯穿研发。[研发活动与工作管理](./work-management.md#work-dependencies)说明工作依赖和中断后的接续。[研发自主程度](./autonomy.md#autonomy-intervention)讨论何时能让人只接管例外。
 
 ![人机协作与产品责任是共同前提，十二个专题按读者关心的问题归类。各组可以交叉查阅。](../public/topics-knowledge-map.svg)
 

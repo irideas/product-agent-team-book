@@ -51,6 +51,12 @@ Iterate 是根据真实使用结果调整产品方向、工程安排与组织能
 
 </details>
 
+### 渠道采用、办理完成与净收益 {#channel-choice}
+
+[GOV.UK 的数字渠道采用口径](https://www.gov.uk/service-manual/measuring-success/measuring-digital-take-up)把数字渠道放在各渠道办理情况中比较。[完成率](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate)则从已经开始的办理过程看有多少走到终点。两个分母不同。入口难找的人可能根本没有开始，得到人工帮助的人也可能被计入完成者。
+
+假设新报表只统计了成功迁移的团队。若这些团队查明关闭原因所需的时间变短，说明它对这部分人有用。扩大投入之前，还要调查未迁移的团队卡在哪里，估算新状态给日常录入和支持增加的成本。若主要负担来自维护重复标签，先消除重复录入可能比扩大首批范围更有价值。
+
 ## 从专业判断到投入选择
 
 AWS 样例将收益评价、产品路线、经验回馈及进一步投入作为 Iterate 的专业交付内容。各专业根据实际产品需要贡献相应依据，具体工作安排由产品团队组织。

@@ -40,6 +40,12 @@ AWS 原表把两项容易混淆的工作分开。Architect（架构师）识别�
 
 AWS 样例另列合规证据计划，按控制项目说明来源、产生者和频率。若业务统计用匿名汇总就足够，不能借未来可能有争议之名保存全部正文。反过来，只有总数也无法证明一笔争议操作。[Build](./build.md#basis-work-build) 要能说明两种用途各自实现到了哪里。
 
+### 设计依据怎样交给实施人员 {#adoption-for-work}
+
+以[旧工作项的关闭原因](../topics/prototype.md#status-delivery)为教学例。如果产品要求保留原因未知的记录，数据迁移人员需要取得旧版样本及映射规则，开发人员需要明确旧客户端更新别的字段时应保留什么，质量人员还须能从迁移前的记录独立辨认原义。三方可以共用规则，却各有不同的工作条件。
+
+若只有设计者的临时环境能读取旧记录，交换文档也无法开始迁移演练。可先在允许的范围内准备脱敏样本，保留原因缺失、相互矛盾等能区分不同处理办法的情形。若样本只代表一种旧版本，就应把其他版本的迁移安排留待相应依据齐备后再定。
+
 ## 从计划到可开始的工作 {#ready-work}
 
 在 AWS 的[工作拆分示例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md)中，Product Owner 安排先后次序，Business Analyst（业务分析师）帮助明确每项工作的用途、依赖和可检验的接受条件。工程人员据此估算工作量。**一件事值得优先做，仍可能缺少开工条件。**
