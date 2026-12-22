@@ -14,7 +14,7 @@
 
 ## Discover：问题研究与投入判断 {#discover-responsibility}
 
-[Discover](../development/discover.md#phase-discover) 中，在 Discover，Delegate 先形成值得调查的产品问题：明确受影响者及情境，区分已观察现象与原因假设，说明调查权限，以及哪些发现可能影响投入方向。此时要求人先确定一个功能，会过早排除其他办法。
+在 [Discover](../development/discover.md#phase-discover) 阶段，Delegate 先明确谁在什么情境下遇到困难，区分已经观察到的现象和对原因的假设，再说明可以调查哪些事项、哪些发现会改变投入方向。此时要求人先确定一个功能，会过早排除其他办法。
 
 例如，服务对象反映“等得太久”。可能迟迟得不到受理，也可能早已受理，却无法及时取得能用于下一步工作的结果。两者涉及不同的人、环节和代价。
 
