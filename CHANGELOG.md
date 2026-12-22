@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:04:32 · [`a25e991`](https://github.com/irideas/product-agent-team-book/commit/a25e991c532665e950445c612798abfee3f4d684)　新增模型对象清单，与术语表共用定义。区分岗位、任职、授权与实际代理行为，说明规则生效范围和具体条款的使用依据，同步宣讲第 25、28 页。
+
 - 02:04:13 · [`cad0965`](https://github.com/irideas/product-agent-team-book/commit/cad0965d5968ddc9956a77bfe00f2f8902638fea)　补明 AWS 样例中完整回归套件、合规判定和生产就绪评议的要求，区分专业准备与签认权限。
 
 - 01:46:58 · [`d34602b`](https://github.com/irideas/product-agent-team-book/commit/d34602b86d5003e2a2a916ef050e75d6b46f3481)　九阶段章末索引直达中文成果详情。返回章节时恢复原表的展开状态和键盘焦点。
