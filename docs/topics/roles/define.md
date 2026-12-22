@@ -6,7 +6,7 @@
 
 设计人员需要知道哪一版要求已经获准，各执行方还要说明能在什么条件下交付。对照[获准采用的需求](#aws-l174)、[跨专业需求确认](#aws-l199)和[定义阶段出口决定](#aws-l200)，三者分别解决采用、承接和下一步投入问题。
 
-展开中文标题可查工作依据、完成条件、使用方式和最小可行产品（MVP）的裁剪条件。工作产物（Artifact）和结果（Outcome）沿用 [AWS 固定版](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define)的分类。下文结合本书的判断解释原卡，实际适用范围和决定权由项目确定。
+展开中文标题可查工作依据、完成条件、使用方式和最小可行产品（MVP）的裁剪条件。工作产物（Artifact）和结果（Outcome）沿用 [AWS 固定版](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define)的分类。原卡列举的关联资料供追查依据，项目按实际依赖选用。
 
 角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。跨角色共同签认的成果单独列出。
 
@@ -22,7 +22,9 @@
 - **使用与交接**　产品负责人和项目经理查日常权限，架构及安全人员查边界，财务和项目管理办公室跟踪预算。
 - **加速路径**　单一团队且没有跨组织承诺时可省去独立章程。
 
-主责　[产品赞助人](./overview.md#role-overview-1)　·　共同承担　[产品负责人](./overview.md#role-overview-2)　·　[流程表第 168 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L168)
+原卡列举的输入　[章程草案](./define.md#aws-l195)、[商业论证](./discover.md#aws-l122)、[战略契合说明](./discover.md#aws-l137)、[利益相关者分布](./discover.md#aws-l123)。
+
+主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　共同承担　[产品负责人](./product-owner.md#aws-2-define)　·　[流程表第 168 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L168)
 
 </details>
 <details class="result-card" id="aws-l167">
@@ -35,7 +37,7 @@
 - **使用与交接**　据此跟踪收益，范围变化要重新判断投入理由。
 - **加速路径**　可简化为重新确认初步估算及其依据。
 
-主责　[产品赞助人](./overview.md#role-overview-1)　·　[流程表第 167 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L167)
+主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　[流程表第 167 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L167)
 
 </details>
 <details class="result-card" id="aws-l169">
@@ -48,7 +50,7 @@
 - **使用与交接**　架构、定价、市场和法务据同一商业目标开展工作。
 - **加速路径**　首版不商业化时可省。
 
-主责　[产品赞助人](./overview.md#role-overview-1)　·　共同承担　[产品负责人](./overview.md#role-overview-2)、[架构师](./overview.md#role-overview-5)　·　[流程表第 169 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L169)
+主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　共同承担　[产品负责人](./product-owner.md#aws-2-define)、[架构师](./architect.md#aws-2-define)　·　[流程表第 169 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L169)
 
 </details>
 <details class="result-card" id="aws-l200">
@@ -61,7 +63,7 @@
 - **使用与交接**　决定继续且前提成立时，按已明确的范围、预算和约束开展设计。暂缓也是有效决定，但不授权进入下一阶段。
 - **加速路径**　样例允许明确声明已具备构建条件。具体行动权限仍以实际决定为准。
 
-主责　[产品赞助人](./overview.md#role-overview-1)　·　共同承担　[架构师](./overview.md#role-overview-5)　·　[流程表第 200 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L200)
+主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 200 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L200)
 
 </details>
 
@@ -77,7 +79,9 @@
 - **使用与交接**　架构和开发据此安排观测，分析师关联需求与测试，赞助人判断进展，市场核对商业成效。
 - **加速路径**　必需，首版也须能据以评价。
 
-主责　[产品负责人](./overview.md#role-overview-2)　·　共同承担　[产品赞助人](./overview.md#role-overview-1)　·　[流程表第 171 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L171)
+原卡列举的输入　[预期结果假设](./discover.md#aws-l121)、[商业论证](./discover.md#aws-l122)、[用户画像](./discover.md#aws-l129)。
+
+主责　[产品负责人](./product-owner.md#aws-2-define)　·　共同承担　[产品赞助人](./product-sponsor.md#aws-2-define)　·　[流程表第 171 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L171)
 
 </details>
 <details class="result-card" id="aws-l172">
@@ -90,7 +94,9 @@
 - **使用与交接**　分析、设计和开发据此限界，测试聚焦关键路径风险，市场据此准备首发。
 - **加速路径**　必需，直接约束首版交付。
 
-主责　[产品负责人](./overview.md#role-overview-2)　·　共同承担　[产品赞助人](./overview.md#role-overview-1)　·　[流程表第 172 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L172)
+原卡列举的输入　[签署生效的产品章程](./define.md#aws-l168)、[预期结果假设](./discover.md#aws-l121)、[用户画像](./discover.md#aws-l129)、[有证据的问题陈述](./discover.md#aws-l126)、[产品路线图](./define.md#aws-l170)、[技术可行性结论](./define.md#aws-l183)。
+
+主责　[产品负责人](./product-owner.md#aws-2-define)　·　共同承担　[产品赞助人](./product-sponsor.md#aws-2-define)　·　[流程表第 172 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L172)
 
 </details>
 <details class="result-card" id="aws-l170">
@@ -103,7 +109,9 @@
 - **使用与交接**　赞助人安排组合投入，分析师追踪需求和收益，市场人员准备推广，架构师安排平台工作。
 - **加速路径**　可只覆盖首版与后一至两次迭代。
 
-主责　[产品负责人](./overview.md#role-overview-2)　·　[流程表第 170 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L170)
+原卡列举的输入　[签署生效的产品章程](./define.md#aws-l168)、[最小可行产品范围](./define.md#aws-l172)、[关键绩效指标定义](./define.md#aws-l171)、[能力差距分析](./define.md#aws-l182)。
+
+主责　[产品负责人](./product-owner.md#aws-2-define)　·　[流程表第 170 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L170)
 
 </details>
 
@@ -119,7 +127,11 @@
 - **使用与交接**　架构师比较方案，产品负责人排路线图，项目经理识别风险，赞助人判断实际投入范围。
 - **加速路径**　现有能力足够时可省。
 
-主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./overview.md#role-overview-5)　·　[流程表第 182 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L182)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[非功能需求文档](./define.md#aws-l184)、[系统与流程映射](./define.md#aws-l180)、[技术可行性结论](./define.md#aws-l183)。
+
+原卡列举的后续成果　[解决方案建议](./define.md#aws-l178)、[依赖清单](./define.md#aws-l185)。
+
+主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 182 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L182)
 
 </details>
 <details class="result-card" id="aws-l181">
@@ -132,7 +144,9 @@
 - **使用与交接**　项目经理编排沟通，分析师随范围更新，支持和市场准备培训，赞助人判断组织承受能力。
 - **加速路径**　首版不影响下游系统时可省。
 
-主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./overview.md#role-overview-5)　·　[流程表第 181 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L181)
+原卡列举的输入　[业务流程模型](./define.md#aws-l179)、[系统与流程映射](./define.md#aws-l180)、[利益相关者分布](./discover.md#aws-l123)、[受影响群体清单](./define.md#aws-l194)、[支持流程模型](./define.md#aws-l193)。
+
+主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 181 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L181)
 
 </details>
 <details class="result-card" id="aws-l176">
@@ -145,7 +159,11 @@
 - **使用与交接**　架构师确定存储与地域，安全人员评估隐私和控制措施，开发落实日志、脱敏和保留规则。
 - **加速路径**　先列首版接触的个人与敏感数据，扩大规模时补全清单。
 
-主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./overview.md#role-overview-5)　·　[流程表第 176 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L176)
+原卡列举的输入　[数据敏感性初判](./discover.md#aws-l134)、[初步监管风险提示](./discover.md#aws-l133)、[适用法规清单](./define.md#aws-l186)、[业务流程模型](./define.md#aws-l179)、[系统与流程映射](./define.md#aws-l180)。
+
+原卡列举的后续成果　[数据模型](./design.md#aws-l253)、[隐私影响评估](./define.md#aws-l189)、[安全控制要求](./define.md#aws-l187)。
+
+主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 176 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L176)
 
 </details>
 <details class="result-card" id="aws-l179">
@@ -157,6 +175,10 @@
 - **完成条件**　每项范围内流程对照现状与目标。标明痛点、周期、错误路径和可量度的改进，按用户、系统、伙伴划分泳道，覆盖正常、替代与异常路径、交接数据和规则触发点。
 - **使用与交接**　架构师映射系统，产品负责人排范围和次序，支持及变革人员设计后续服务和沟通。
 - **加速路径**　不改变现有业务流程时可省。
+
+原卡列举的输入　[有证据的问题陈述](./discover.md#aws-l126)、[用户画像](./discover.md#aws-l129)。
+
+原卡列举的后续成果　[系统与流程映射](./define.md#aws-l180)、[支持流程模型](./define.md#aws-l193)、[受影响群体清单](./define.md#aws-l194)。
 
 主责　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 179 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L179)
 
@@ -171,6 +193,10 @@
 - **使用与交接**　架构师据此设计，开发估算和评议代码，测试追踪覆盖，分析师追到实际收益。
 - **加速路径**　可用待办中的用户故事或接受条件表达。
 
+原卡列举的输入　[最小可行产品范围](./define.md#aws-l172)、[有证据的问题陈述](./discover.md#aws-l126)、[用户画像](./discover.md#aws-l129)、[业务流程模型](./define.md#aws-l179)。
+
+原卡列举的后续成果　[测试与需求覆盖关系](./define.md#aws-l192)、[需求追溯矩阵](./define.md#aws-l177)。
+
 主责　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 173 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L173)
 
 </details>
@@ -184,7 +210,11 @@
 - **使用与交接**　赞助人决定自研或采购，架构师深化选项，项目经理排依赖，财务估预算和折旧。
 - **加速路径**　可用一段写清选什么、为什么。
 
-主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./overview.md#role-overview-5)　·　[流程表第 178 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L178)
+原卡列举的输入　[能力差距分析](./define.md#aws-l182)、[技术可行性结论](./define.md#aws-l183)、[非功能需求文档](./define.md#aws-l184)、[投资回报的技术成本依据](./discover.md#aws-l132)、[商业模式决定](./define.md#aws-l169)。
+
+原卡列举的后续成果　[自研、采购、合作或复用决定](./design.md#aws-l242)、[技术选项评估](./design.md#aws-l249)。
+
+主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 178 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L178)
 
 </details>
 <details class="result-card" id="aws-l175">
@@ -197,7 +227,11 @@
 - **使用与交接**　质量人员设计测试，开发补充完成定义，产品负责人接受增量，安全人员核实控制覆盖。
 - **加速路径**　必需，首版也要能检验结果。
 
-主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[质量与测试专业](./overview.md#role-overview-10)　·　[流程表第 175 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L175)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[业务流程模型](./define.md#aws-l179)、[非功能需求文档](./define.md#aws-l184)、[业务规则目录](./design.md#aws-l270)。
+
+原卡列举的后续成果　[控制与测试覆盖关系](./define.md#aws-l188)。
+
+主责　[业务分析师](./business-analyst.md#aws-2-define)　·　共同承担　[质量与测试专业](./qa-tester.md#aws-2-define)　·　[流程表第 175 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L175)
 
 </details>
 <details class="result-card" id="aws-l177">
@@ -209,6 +243,10 @@
 - **完成条件**　每项从用户、规则或法规逐步关联需求编号、非功能要求、设计、判据、测试、版本和收益，可双向查询。标明合规重点、维护者及更新时间，登记推迟、拒绝或排除的理由。
 - **使用与交接**　架构师核设计覆盖，质量人员界定回归范围，安全人员取审计和隐私依据，项目经理协调变更。
 - **加速路径**　待办工具已有完整追溯关系时可省独立矩阵。
+
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[可测试的接受条件](./define.md#aws-l175)、[非功能需求文档](./define.md#aws-l184)、[适用法规清单](./define.md#aws-l186)、[测试与需求覆盖关系](./define.md#aws-l192)、[控制与测试覆盖关系](./define.md#aws-l188)。
+
+原卡列举的后续成果　[更新后的需求追踪矩阵](./design.md#aws-l268)。
 
 主责　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 177 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L177)
 
@@ -239,7 +277,9 @@
 - **使用与交接**　项目经理跟踪和升级，赞助人协调跨项目问题，架构师深化约束，发布人员安排集成测试。
 - **加速路径**　必需。
 
-主责　[架构师](./overview.md#role-overview-5)　·　共同承担　[项目经理](./overview.md#role-overview-8)　·　[流程表第 185 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L185)
+原卡列举的输入　[系统与流程映射](./define.md#aws-l180)、[能力差距分析](./define.md#aws-l182)、[适用法规清单](./define.md#aws-l186)。
+
+主责　[架构师](./architect.md#aws-2-define)　·　共同承担　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 185 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L185)
 
 </details>
 <details class="result-card" id="aws-l184">
@@ -252,7 +292,11 @@
 - **使用与交接**　架构师据此设计接口和数据，开发配置观测，测试安排性能、韧性和安全检验，安全人员推导控制与隐私要求。
 - **加速路径**　可聚焦首版实际流量与数据敏感性涉及的要求。
 
-主责　[架构师](./overview.md#role-overview-5)　·　共同承担　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 184 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L184)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[适用法规清单](./define.md#aws-l186)、[数据清单与分级](./define.md#aws-l176)、[关键绩效指标定义](./define.md#aws-l171)。
+
+原卡列举的后续成果　[安全控制要求](./define.md#aws-l187)。
+
+主责　[架构师](./architect.md#aws-2-define)　·　共同承担　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 184 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L184)
 
 </details>
 <details class="result-card" id="aws-l180">
@@ -265,7 +309,11 @@
 - **使用与交接**　架构师深化集成图，分析师核实可操作性，安全人员找权威记录，开发估集成范围。
 - **加速路径**　无流程变化需要映射时可省。
 
-主责　[架构师](./overview.md#role-overview-5)　·　[流程表第 180 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L180)
+原卡列举的输入　[业务流程模型](./define.md#aws-l179)、[能力差距分析](./define.md#aws-l182)、[依赖清单](./define.md#aws-l185)、[数据清单与分级](./define.md#aws-l176)。
+
+原卡列举的后续成果　[系统集成关系图](./design.md#aws-l252)。
+
+主责　[架构师](./architect.md#aws-2-define)　·　[流程表第 180 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L180)
 
 </details>
 <details class="result-card" id="aws-l183">
@@ -278,7 +326,11 @@
 - **使用与交接**　分析师修订要求与判据，项目经理调整顺序，产品负责人辨认交付风险，架构师继续评估方案。
 - **加速路径**　可只说明风险最高的假设及首版如何检验。
 
-主责　[架构师](./overview.md#role-overview-5)　·　[流程表第 183 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L183)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[非功能需求文档](./define.md#aws-l184)、[系统与流程映射](./define.md#aws-l180)、[能力差距分析](./define.md#aws-l182)。
+
+原卡列举的后续成果　[技术选项评估](./design.md#aws-l249)。
+
+主责　[架构师](./architect.md#aws-2-define)　·　[流程表第 183 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L183)
 
 </details>
 
@@ -294,7 +346,11 @@
 - **使用与交接**　安全人员推导控制与隐私评估，架构师处理地域、加密和日志，分析师跟踪法规来源，赞助人估成本。
 - **加速路径**　必需，不能因加速缩减适用范围。
 
-主责　[安全与合规专业](./overview.md#role-overview-6)　·　共同承担　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 186 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L186)
+原卡列举的输入　[初步监管风险提示](./discover.md#aws-l133)、[数据敏感性初判](./discover.md#aws-l134)、[数据清单与分级](./define.md#aws-l176)。
+
+原卡列举的后续成果　[安全控制要求](./define.md#aws-l187)、[隐私影响评估](./define.md#aws-l189)、[需求追溯矩阵](./define.md#aws-l177)。
+
+主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　共同承担　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 186 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L186)
 
 </details>
 <details class="result-card" id="aws-l188">
@@ -307,7 +363,11 @@
 - **使用与交接**　质量人员实施测试，安全人员组织审计取证，发布人员核实控制，审计人员沿链接查证。
 - **加速路径**　仅使用平台默认控制时可省独立映射。
 
-主责　[安全与合规专业](./overview.md#role-overview-6)　·　共同承担　[质量与测试专业](./overview.md#role-overview-10)　·　[流程表第 188 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L188)
+原卡列举的输入　[安全控制要求](./define.md#aws-l187)、[测试与需求覆盖关系](./define.md#aws-l192)。
+
+原卡列举的后续成果　[合规证据采集计划](./plan.md#aws-l342)。
+
+主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　共同承担　[质量与测试专业](./qa-tester.md#aws-2-define)　·　[流程表第 188 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L188)
 
 </details>
 <details class="result-card" id="aws-l189">
@@ -320,7 +380,11 @@
 - **使用与交接**　架构人员落实保护措施，产品负责人决定数据最小化，安全人员用于威胁分析和审计。
 - **加速路径**　首版处理个人数据时必需。
 
-主责　[安全与合规专业](./overview.md#role-overview-6)　·　[流程表第 189 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L189)
+原卡列举的输入　[数据清单与分级](./define.md#aws-l176)、[适用法规清单](./define.md#aws-l186)、[业务流程模型](./define.md#aws-l179)、[系统与流程映射](./define.md#aws-l180)、[安全控制要求](./define.md#aws-l187)。
+
+原卡列举的后续成果　[威胁模型](./design.md#aws-l255)。
+
+主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　[流程表第 189 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L189)
 
 </details>
 <details class="result-card" id="aws-l187">
@@ -333,7 +397,11 @@
 - **使用与交接**　架构师选技术模式，开发落实控制，测试设计用例，安全人员深化威胁模型。
 - **加速路径**　触及敏感数据时必需，否则样例允许简化到平台标准控制。
 
-主责　[安全与合规专业](./overview.md#role-overview-6)　·　[流程表第 187 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L187)
+原卡列举的输入　[适用法规清单](./define.md#aws-l186)、[数据清单与分级](./define.md#aws-l176)、[非功能需求文档](./define.md#aws-l184)、[隐私影响评估](./define.md#aws-l189)。
+
+原卡列举的后续成果　[控制与测试覆盖关系](./define.md#aws-l188)、[威胁模型](./design.md#aws-l255)、[获准采用的安全模式](./design.md#aws-l256)。
+
+主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　[流程表第 187 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L187)
 
 </details>
 <details class="result-card" id="aws-l190">
@@ -346,7 +414,7 @@
 - **使用与交接**　架构师据此设计存储、访问和传输路径。
 - **加速路径**　必需。
 
-主责　[安全与合规专业](./overview.md#role-overview-6)　·　[流程表第 190 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L190)
+主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　[流程表第 190 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L190)
 
 </details>
 
@@ -362,7 +430,11 @@
 - **使用与交接**　项目经理制订沟通安排，分析师估算变更成本，市场和支持准备培训，赞助人提供协调。
 - **加速路径**　首版仅面向已明确的共创伙伴群体时可省。
 
-主责　[项目经理](./overview.md#role-overview-8)　·　[流程表第 194 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L194)
+原卡列举的输入　[变更影响分析](./define.md#aws-l181)、[利益相关者分布](./discover.md#aws-l123)、[业务流程模型](./define.md#aws-l179)。
+
+原卡列举的后续成果　[相关方沟通计划](./plan.md#aws-l347)。
+
+主责　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 194 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L194)
 
 </details>
 <details class="result-card" id="aws-l195">
@@ -375,7 +447,9 @@
 - **使用与交接**　架构和安全人员核范围及风险，赞助人审定或退回，产品负责人会签确认责任，项目经理维护生效版本。
 - **加速路径**　产品章程可省时草案也可省。
 
-主责　[项目经理](./overview.md#role-overview-8)　·　[流程表第 195 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L195)
+原卡列举的输入　[商业论证](./discover.md#aws-l122)、[战略契合说明](./discover.md#aws-l137)、[最小可行产品范围](./define.md#aws-l172)、[产品路线图](./define.md#aws-l170)、[利益相关者分布](./discover.md#aws-l123)。
+
+主责　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 195 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L195)
 
 </details>
 <details class="result-card" id="aws-l197">
@@ -388,7 +462,11 @@
 - **使用与交接**　赞助人判断窗口可行性，架构师识别技术瓶颈，分析师安排需求细化，项目经理在计划阶段形成正式日程。
 - **加速路径**　可只安排随后两次迭代的顺序。
 
-主责　[项目经理](./overview.md#role-overview-8)　·　[流程表第 197 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L197)
+原卡列举的输入　[工作量估算](./define.md#aws-l191)、[能力差距分析](./define.md#aws-l182)、[依赖清单](./define.md#aws-l185)。
+
+原卡列举的后续成果　[迭代计划](./plan.md#aws-l334)、[进度与预算基线承诺](./plan.md#aws-l321)。
+
+主责　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 197 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L197)
 
 </details>
 <details class="result-card" id="aws-l196">
@@ -401,7 +479,11 @@
 - **使用与交接**　分析师与架构师落实修订，产品负责人和赞助人核对意图，项目经理跟进并支持跨专业确认。
 - **加速路径**　日常工作会已经形成共识时可省专门研讨。
 
-主责　[项目经理](./overview.md#role-overview-8)　·　[流程表第 196 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L196)
+原卡列举的输入　[利益相关者分布](./discover.md#aws-l123)。
+
+原卡列举的后续成果　[跨专业需求确认](./define.md#aws-l199)。
+
+主责　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 196 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L196)
 
 </details>
 
@@ -417,7 +499,9 @@
 - **使用与交接**　项目经理拟订日程和预算，赞助人确认投入，分析师调序，架构师确定先调查什么。
 - **加速路径**　可按首版事项分为大、中、小等相对规模。
 
-主责　[开发人员](./overview.md#role-overview-9)　·　共同承担　[项目经理](./overview.md#role-overview-8)　·　[流程表第 191 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L191)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[非功能需求文档](./define.md#aws-l184)、[技术可行性结论](./define.md#aws-l183)、[能力差距分析](./define.md#aws-l182)。
+
+主责　[开发人员](./developer.md#aws-2-define)　·　共同承担　[项目经理](./project-manager.md#aws-2-define)　·　[流程表第 191 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L191)
 
 </details>
 
@@ -433,7 +517,11 @@
 - **使用与交接**　分析师维护追溯，开发在合入前查遗漏，测试人员按设计细化，发布人员核对关键路径。
 - **加速路径**　测试本身已完整表达接受判据时可省独立映射。
 
-主责　[质量与测试专业](./overview.md#role-overview-10)　·　[流程表第 192 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L192)
+原卡列举的输入　[需求文档](./define.md#aws-l173)、[可测试的接受条件](./define.md#aws-l175)、[非功能需求文档](./define.md#aws-l184)、[控制与测试覆盖关系](./define.md#aws-l188)。
+
+原卡列举的后续成果　[需求追溯矩阵](./define.md#aws-l177)、[与设计对应的测试设计](./design.md#aws-l272)。
+
+主责　[质量与测试专业](./qa-tester.md#aws-2-define)　·　[流程表第 192 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L192)
 
 </details>
 
@@ -449,7 +537,9 @@
 - **使用与交接**　产品负责人安排产品组合，赞助人看商业可行性，支持人员预估负荷，市场人员形成发布资料与定价方案。
 - **加速路径**　封闭测试或内部发布时可省。
 
-主责　[销售与市场专业](./overview.md#role-overview-13)　·　[流程表第 198 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L198)
+原卡列举的输入　[定价基准报告](./discover.md#aws-l131)、[竞争格局报告](./discover.md#aws-l130)、[用户画像](./discover.md#aws-l129)、[市场分析报告](./discover.md#aws-l125)、[最小可行产品范围](./define.md#aws-l172)、[产品路线图](./define.md#aws-l170)。
+
+主责　[销售与市场专业](./sales-marketing.md#aws-2-define)　·　[流程表第 198 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L198)
 
 </details>
 
@@ -465,7 +555,9 @@
 - **使用与交接**　项目经理安排支持准备，技术写作者规划文档，产品负责人识别可避免的求助，支持人员在运行中改进流程。
 - **加速路径**　首版没有对外支持工作时可省。
 
-主责　[客户支持与客户成功专业](./overview.md#role-overview-14)　·　[流程表第 193 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L193)
+原卡列举的输入　[用户画像](./discover.md#aws-l129)、[业务流程模型](./define.md#aws-l179)、[关键绩效指标定义](./define.md#aws-l171)。
+
+主责　[客户支持与客户成功专业](./customer-support.md#aws-2-define)　·　[流程表第 193 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L193)
 
 </details>
 

@@ -12,7 +12,9 @@
 
 与设计师访谈目标用户，核对问题发生的情境和影响范围。结合市场人员的竞品与定价资料、架构师的成本估计，测算机会规模和投资回报。区分实测数据与假设，方便产品负责人界定最小范围、产品赞助人判断投入。
 
-[本阶段的主责成果](./discover.md#p1-r3)
+**主责成果**　[市场分析报告](./discover.md#aws-l125)、[有证据的问题陈述](./discover.md#aws-l126)、[机会规模估算](./discover.md#aws-l127)、[投资回报模型](./discover.md#aws-l128)。
+
+**共同承担**　[用户画像](./discover.md#aws-l129)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/business-analyst.md)　·　[本阶段各专业成果](./discover.md#roles-discover)
 
@@ -30,7 +32,9 @@
 
 沿用户旅程核对设计能否实现业务规则，与安全专业分别检查业务要求和控制措施。评价采购方案时，业务分析师看功能适配，架构师看技术适配。用实际选项修订回报估计，向产品方说明取舍，把规则目录和需求与设计的对应关系交给计划人员。
 
-[本阶段的主责成果](./design.md#p3-r3)
+**主责成果**　[设计对需求的覆盖核对](./design.md#aws-l267)、[更新后的需求追踪矩阵](./design.md#aws-l268)、[供应商评估表](./design.md#aws-l269)、[业务规则目录](./design.md#aws-l270)、[更新后的投资回报模型](./design.md#aws-l271)。
+
+**共同承担**　[设计与商业价值的一致性复核](./design.md#aws-l243)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/business-analyst.md)　·　[本阶段各专业成果](./design.md#roles-design)
 
@@ -38,7 +42,9 @@
 
 与产品负责人拆分工作项。产品负责人安排价值顺序，业务分析师保留每项的需求来源、设计依据和接受条件，供开发与测试使用。把收益指标的基线、测量办法和负责人写进收益计划，交赞助人审定，并向项目经理说明各受影响群体需要了解的变化。
 
-[本阶段的主责成果](./plan.md#p4-r3)
+**主责成果**　[收益实现计划](./plan.md#aws-l345)、[相关方沟通计划](./plan.md#aws-l347)。
+
+**共同承担**　[可承接的交付工作项](./plan.md#aws-l326)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/business-analyst.md)　·　[本阶段各专业成果](./plan.md#roles-plan)
 
@@ -46,7 +52,9 @@
 
 解答开发与测试遇到的规则歧义，更新实现与需求的对应关系。新增请求涉及架构时，同架构师评估影响。若实现成本或可达效果动摇了收益假设，及时交产品负责人调整范围、赞助人重新判断投入，不能借澄清改写原承诺。
 
-[本阶段的主责成果](./build.md#p5-r3)
+**主责成果**　[澄清后的需求](./build.md#aws-l412)、[变更影响报告](./build.md#aws-l413)、[假设与收益跟踪记录](./build.md#aws-l414)。
+
+**共同承担**　[商业论证复核或重估](./build.md#aws-l395)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/business-analyst.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
@@ -54,7 +62,7 @@
 
 与测试人员协调业务用户按实际流程验收，记录结果和未满足条件。再与开发及可靠性工程师核对指标是否已有数据、基线和责任人。业务验收由有权者签认，收益能否测量则另供赞助人判断开放风险。
 
-[本阶段的主责成果](./verify.md#p6-r3)
+**主责成果**　[用户验收组织与结果](./verify.md#aws-l491)、[收益衡量就绪报告](./verify.md#aws-l494)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/business-analyst.md)　·　[本阶段各专业成果](./verify.md#roles-verify)
 

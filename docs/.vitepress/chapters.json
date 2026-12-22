@@ -420,9 +420,74 @@
             ],
             "profiles": [
               {
+                "text": "产品赞助人的跨阶段工作",
+                "link": "/topics/roles/product-sponsor",
+                "id": "role-path-1"
+              },
+              {
+                "text": "产品负责人的跨阶段工作",
+                "link": "/topics/roles/product-owner",
+                "id": "role-path-2"
+              },
+              {
                 "text": "业务分析师的跨阶段工作",
                 "link": "/topics/roles/business-analyst",
                 "id": "role-path-3"
+              },
+              {
+                "text": "界面与用户体验设计师的跨阶段工作",
+                "link": "/topics/roles/ui-ux-designer",
+                "id": "role-path-4"
+              },
+              {
+                "text": "架构师的跨阶段工作",
+                "link": "/topics/roles/architect",
+                "id": "role-path-5"
+              },
+              {
+                "text": "安全与合规专业的跨阶段工作",
+                "link": "/topics/roles/security-compliance",
+                "id": "role-path-6"
+              },
+              {
+                "text": "站点可靠性工程师的跨阶段工作",
+                "link": "/topics/roles/site-reliability-engineer",
+                "id": "role-path-7"
+              },
+              {
+                "text": "项目经理的跨阶段工作",
+                "link": "/topics/roles/project-manager",
+                "id": "role-path-8"
+              },
+              {
+                "text": "开发人员的跨阶段工作",
+                "link": "/topics/roles/developer",
+                "id": "role-path-9"
+              },
+              {
+                "text": "质量与测试专业的跨阶段工作",
+                "link": "/topics/roles/qa-tester",
+                "id": "role-path-10"
+              },
+              {
+                "text": "发布经理的跨阶段工作",
+                "link": "/topics/roles/release-manager",
+                "id": "role-path-11"
+              },
+              {
+                "text": "技术写作者的跨阶段工作",
+                "link": "/topics/roles/technical-writer",
+                "id": "role-path-12"
+              },
+              {
+                "text": "销售与市场专业的跨阶段工作",
+                "link": "/topics/roles/sales-marketing",
+                "id": "role-path-13"
+              },
+              {
+                "text": "客户支持与客户成功专业的跨阶段工作",
+                "link": "/topics/roles/customer-support",
+                "id": "role-path-14"
               }
             ]
           },
