@@ -137,6 +137,7 @@
 .book-shell:not(.book-mounted) .VPSidebarItem.has-active > .item .caret-icon { transform: rotate(90deg); }
 /* Native fragment navigation can bypass the router offset on the same page. */
 @media (max-width: 959px) {
+  .book-shell .vp-doc h3[id^="slide-"] { text-wrap: balance; }
   .book-shell .vp-doc :is(h1, h2, h3, h4, h5, h6, details)[id] {
     scroll-margin-block-start: calc(3.5rem + var(--vp-layout-top-height, 0px));
   }
@@ -188,7 +189,9 @@
     max-width: var(--book-measure);
     margin-inline: auto;
   }
-  .book-shell .vp-doc > div > :is(p:has(.book-figure img[src*="/lecture/"]), table) {
+  /* Lazy slides need their full 16:9 space even before the image is fetched. */
+  .book-shell .vp-doc > div > p:has(.book-figure img[src*="/lecture/"]) { max-width: 100%; }
+  .book-shell .vp-doc > div > table {
     max-width: 100%;
     width: fit-content;
     margin-inline: auto;
@@ -265,12 +268,21 @@
   .book-mounted .book-diagram img:focus-visible { outline-offset: -3px; }
   .book-mounted .book-diagram img { cursor: zoom-in; }
   @media screen {
-    .book-mounted .book-diagram .figure-open {
+    .book-shell .book-diagram .figure-open {
       display: block;
       margin: .35rem 0 0 auto;
       padding: .25rem .75rem;
       font-size: .875rem;
     }
+    /* Reserve the same space before hydration so bookmarked headings stay put. */
+    .book-shell:not(.book-mounted) .figure-open { visibility: hidden; }
+  }
+  @media screen and (scripting: enabled) {
+    .book-shell:not(.book-mounted) .vp-doc .book-diagram img { min-width: 0; width: 100%; }
+    .book-shell:not(.book-mounted) .book-diagram::before { display: none; }
+  }
+  @media (scripting: none) {
+    .book-shell .book-diagram .figure-open { display: none; }
   }
 }
 .figure-open, .figure-tools button {

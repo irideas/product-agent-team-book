@@ -53,9 +53,9 @@ Personal Agent 开始参与更长期的个人工作，组织不同专业的 Agen
 
 读图　2026年初开源探索深化，下半年商业产品发展，年末关注持续工作的真实质量。典型单次会话完成一项工作，新的持续协作形态围绕特定个人持续交流并积累上下文和经验，授权范围内连接云端和本地工具、组织专业团队主动工作。此为模式示意，不断言历史上不存在持续会话或其他产品形式。
 
-2025 年末至 2026 年初，OpenClaw、Hermes Agent 等项目开始探索这类用法。2026 年下半年，商业产品逐步推出。能否取回上下文、持续执行和主动联系用户，取决于具体产品、可用环境及授权。
+2025 年末至 2026 年初，OpenClaw、Hermes Agent 等项目开始探索这类用法。2026 年下半年，ChatGPT Dots 等商业产品开始支持长期协作。到年末，改进重点已包括减少重复询问和无效提醒，让受托工作完成得更充分。能否持续执行仍取决于产品能力、环境及授权。
 
-参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-products)　·　[OpenClaw](https://openclaw.ai/blog/introducing-openclaw)　·　[Hermes Agent](https://nousresearch.com/a-note-on-our-fundraise)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-products)　·　[OpenClaw](https://openclaw.ai/blog/introducing-openclaw)　·　[Hermes Agent](https://nousresearch.com/a-note-on-our-fundraise)　·　[OpenAI Dots](https://openai.com/index/introducing-dots/)　·　[Dots 更新](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
 
 [上一页](#slide-02)　·　[宣讲目录](#talk-contents)　·　[PDF 第 3 页](/team-development.pdf#page=3)　·　[下一页](#slide-07)
 
@@ -1815,9 +1815,9 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 ## 回到产品价值 {#talk-return}
 
-### 116　四类失效要从不同条件着手 {#slide-81}
+### 116　从四类事件回看专业工作条件 {#slide-81}
 
-![第 116 页投影，四类失效要从不同条件着手](../public/lecture/116.webp)
+![第 116 页投影，从四类事件回看专业工作条件](../public/lecture/116.webp)
 
 过去，人反复回来纠偏。改进工作首先要分清，究竟是什么让下一位无法继续。
 
@@ -1867,7 +1867,7 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 - **专业能力**　实际成果能被下一项工作使用，方法和经验能在不同产品间有条件地复用。
 - **人的投入**　常态工作可持续进行，人有时间处理新的取舍、重要例外和必须本人作出的决定。
 
-通过产品实际成效、团队承担的专业工作及人维持这类协作所需要的精力评价进展，而不是生成页数、操作次数或审批次数。这套安排的效果仍须长期实践继续说明。
+通过产品实际成效、团队承担的专业工作及人维持这类协作所需要的精力评价进展，而不是生成页数、操作次数或审批次数。本书提出了可靠委托的必要条件。实际能减少多少返工、带来多少产品收益，仍须长期实践检验。
 
 参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#research-outlook)
 

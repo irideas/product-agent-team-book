@@ -10,7 +10,12 @@
 
 **Delegate（代理人岗位）是本书设计的 Product Owner 一侧的岗位（Post）。** 它不是 Agent 的品类，也不是 Product Agent Team（产品智能体团队）内部的岗位。Personal Agent 是可以受任的协作者。Human Owner（人类负责人）可以自己组织团队，也可以委任 Personal Agent 承担部分产品责任。
 
-区分[角色与岗位](./team.md#posts-overview)能看清这项安排。**Role（角色）** 描述承担什么职责，**Post（岗位）** 是组织为承担责任保留的位置。即使换了任职者，岗位仍可保留。这里借用万维网联盟的组织本体（W3C ORG）区分两个概念。Delegate 这个岗位由本书提出，具体权限取决于委任和授权。
+区分[角色与岗位](./team.md#posts-overview)能看清这项安排。
+
+- **Role（角色）** 描述承担什么职责。
+- **Post（岗位）** 是组织为承担责任保留的位置。即使换了任职者，岗位仍可保留。
+
+本书借用万维网联盟的组织本体（W3C ORG）区分两个概念。Delegate 这个岗位由本书提出，具体权限取决于委任和授权。
 
 **示例：新价格与存量客户合同** 只提供建议时，Personal Agent 可以查旧合同，发现续订和自动扣费适用不同条款，提醒人尽快核对下一笔扣费。即使答复及时准确，也没有因此取得代表权。
 
@@ -95,4 +100,4 @@ Personal Agent 越了解人的习惯，越需要把**记得、建议和获准**�
 
 </details>
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[个人与委托术语](../lookup/terms.md#terms-owner)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)
+[返回全书目录](../read/index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[个人与委托术语](../lookup/terms.md#terms-owner)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

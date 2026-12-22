@@ -82,13 +82,29 @@ GitHub 的 [Pull request reviews](https://docs.github.com/en/pull-requests/refer
 
 ### 工程体系与专业判断的依据 {#engineering-basis}
 
-[引言](../introduction.md#intro-cooperation)用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论组织条件对 AI 辅助研发的影响，并借 [Google SRE 的事故复盘方法](https://sre.google/sre-book/postmortem-culture/)区分影响与促成条件。另可参看[复盘实践](https://sre.google/workbook/postmortem-culture/)。引言还用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论人工智能与组织条件的关系。运行事故与新产品开发的困难各有成因，组织层面的研究也无法确定某一项决定为何出错。
+[引言](../introduction.md#intro-cooperation)用 [DORA 2025 年研究](https://dora.dev/research/2025/dora-report/)讨论组织条件对 AI 辅助研发的影响，并借 [Google SRE 的事故复盘方法](https://sre.google/sre-book/postmortem-culture/)区分影响与促成条件。另可参看[复盘实践](https://sre.google/workbook/postmortem-culture/)。运行事故与新产品开发的困难各有成因，组织层面的研究也无法确定某一项决定为何出错。
 
-**从共用做法到项目采用。** NASA《系统工程手册》的 [§6.1 技术策划](https://www.nasa.gov/reference/6-1-technical-planning/)讨论结合项目条件裁剪工程工作，[§6.2 需求管理](https://www.nasa.gov/reference/6-2-requirements-management/)强调双向追溯与基线变更，[§6.3 接口管理](https://www.nasa.gov/reference/6-3-interface-management/)讨论分工后仍须保持的接口兼容，[§6.5 配置管理](https://www.nasa.gov/reference/6-5-configuration-management/)区分标识、变化控制、状态记录与核实。本书借这些关系说明[为什么工程能力需要持续维护](../development/engineering.md#engineering-layers)。共用体系、项目采用与一次实践的分层是本书的组织办法，不引入该机构的项目审批程序。
+**从共用做法到项目采用**
+
+本书采用了 NASA《系统工程手册》中四节有关技术管理的方法。
+
+- **[§6.1 技术策划](https://www.nasa.gov/reference/6-1-technical-planning/)** 讨论结合项目条件裁剪工程工作。
+- **[§6.2 需求管理](https://www.nasa.gov/reference/6-2-requirements-management/)** 强调双向追溯与基线变更。
+- **[§6.3 接口管理](https://www.nasa.gov/reference/6-3-interface-management/)** 讨论分工后仍须保持的接口兼容。
+- **[§6.5 配置管理](https://www.nasa.gov/reference/6-5-configuration-management/)** 区分标识、变化控制、状态记录与核实。
+
+本书借这些关系说明[为什么工程能力需要持续维护](../development/engineering.md#engineering-layers)。共用体系、项目采用与一次实践的分层是本书的组织办法，不引入该机构的项目审批程序。
 
 **需求工程。** [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) 与 [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) 分别作为需求过程与信息、产品质量模型的范围参照。这里只作公开摘要层面的说明。[四类规格](../development/requirements.md#specification-views)用业务、相关方、系统与软件四个对象说明分工。临时责任、业务例外与验收条件均为本书举例，不把表格当成标准规定的交件清单。AWS 样例的[可测试接受条件](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/testable-acceptance-criteria.md)和[追溯矩阵](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/traceability-matrix.md)给出了 Define 的实际工作内容，[设计阶段更新的对应关系](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-traceability-matrix.md)说明这些联系为何要随方案维护。追溯可以发现遗漏，不能自行证明某个判断正确。
 
-**架构表达。** arc42 [§3 上下文](https://docs.arc42.org/section-3/)区分业务交换与技术通道，[§6 运行视图](https://docs.arc42.org/section-6/)通过具体过程解释协作和失败，[§9 决策](https://docs.arc42.org/section-9/)保留可回查的选择，[§10 质量场景](https://docs.arc42.org/section-10/)使质量要求可判断。本书把这些方法用于[设计到建设的交接](../development/architecture.md#design-handoff)。AWS 样例另列了[架构说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md)与[根据设计调整的测试方案](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)。arc42 提供表达方法，AWS 样例展示专业活动与产出。外部决定何时生效要依靠业务依据，架构图不能规定外方权力。
+**用 arc42 表达架构**
+
+- **[§3 上下文](https://docs.arc42.org/section-3/)** 区分业务交换与技术通道。
+- **[§6 运行视图](https://docs.arc42.org/section-6/)** 通过具体过程解释协作和失败。
+- **[§9 决策](https://docs.arc42.org/section-9/)** 保留可回查的选择。
+- **[§10 质量场景](https://docs.arc42.org/section-10/)** 使质量要求可判断。
+
+本书把这些方法用于[设计到建设的交接](../development/architecture.md#design-handoff)。AWS 样例另列了[架构说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md)与[根据设计调整的测试方案](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)。arc42 提供表达方法，AWS 样例展示专业活动与产出。外部决定何时生效要依靠业务依据，架构图不能规定外方权力。
 
 ### 工程交接与效果归因 {#sources-practice}
 

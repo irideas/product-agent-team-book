@@ -4,6 +4,8 @@
 
 维持服务，处理真实使用与运行问题，收集使用效果、风险和反馈。本阶段共 37 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（5） {#p8-r1}
 
 - 衡量利润和获客成本/客户价值（Artifact · [margin & CAC/LTV report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/margin-cac-ltv-report.md)）

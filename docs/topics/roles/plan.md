@@ -4,6 +4,8 @@
 
 确定资源、人员、工作依赖与实施条件，支持团队可靠开展开发活动。本阶段共 34 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（6） {#p4-r1}
 
 - 确认收益计划可作为后续跟踪依据（Outcome · [approved benefits plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-benefits-plan.md)）

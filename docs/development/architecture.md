@@ -2,7 +2,10 @@
 
 > **本章要点**　架构与设计将产品要求落实为可以实施和持续维护的解决方案：明确系统边界、组成部分的责任、相互依赖、质量取舍及运行条件，并为后续建设和运行提供有效依据。应明确有权改变状态的外部系统失联时，本系统能保证哪些行为。相关工作见[通用工程体系](./engineering.md#engineering-paths)。
 
-**架构**说明产品为了满足关键要求，需要哪些相互依赖的部分，各自承担什么保证，以及这些选择会怎样限制后续改变。**设计**还要把选择落实到使用者的行动、服务间的交互、数据关系和运行条件。一个决定是否值得作为架构决定保留，取决于它影响多少其他工作、失败会损害什么，以及日后改变它有多困难。
+- **架构** 说明产品为了满足关键要求，需要哪些相互依赖的部分，各自承担什么保证，以及这些选择会怎样限制后续改变。
+- **设计** 还要把选择落实到使用者的行动、服务间的交互、数据关系和运行条件。
+
+一个决定是否值得作为架构决定保留，取决于它影响多少其他工作、失败会损害什么，以及日后改变它有多困难。
 
 [Define](./define.md#phase-define) 已经可能遇到架构问题。若只有外部机构有权确认办理结果，产品能否承诺即时答复，取决于对方提供什么保证。等页面和接口都做完才去问，就会把可行性风险留给最后一位接手者。
 
@@ -88,4 +91,4 @@
 
 [IREB 需求工程手册第 3.7 节](https://cockpit.ireb.org/media/pages/downloads/cpre-foundation-level-handbook/943ee4272d-1733311662/cpre_foundationlevel_handbook_en_v1.2.pdf#page=74)区分原型的探索、实验和演进用途。[AWS 的交互原型卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md)具体讨论高风险交互的研究。选择方法时，先明确[原型要支持的决定](../topics/prototype.md#status-intent)。
 
-[回到通用工程体系](./engineering.md#system)　·　[回看需求交接](./requirements.md#requirements-handoff)　·　[继续读交付与运行](./delivery.md#delivery)　·　[返回全书目录](../index.md#contents)
+[回到通用工程体系](./engineering.md#system)　·　[回看需求交接](./requirements.md#requirements-handoff)　·　[继续读交付与运行](./delivery.md#delivery)　·　[返回全书目录](../read/index.md#contents)

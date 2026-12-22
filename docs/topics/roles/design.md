@@ -4,6 +4,8 @@
 
 由有效需求发展专业方案，形成体验、架构、数据和接口等工作成果。本阶段共 35 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（7） {#p3-r1}
 
 - 确认设计仍支持预期业务价值（Artifact · [validated business-value alignment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/validated-business-value-alignment.md)）

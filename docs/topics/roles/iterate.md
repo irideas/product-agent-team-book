@@ -4,6 +4,8 @@
 
 依据用户和运行结果形成下一轮取舍，调整方向与专业工作。本阶段共 28 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（4） {#p9-r1}
 
 - 比较实际兑现的收益与计划（Artifact · [benefits-realization report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/benefits-realization-report.md)）

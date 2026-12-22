@@ -6,9 +6,16 @@
 
 负责产品的人可以亲自组织研发。这里沿用本书探讨的另一种安排。**Human Owner（人类负责人）** 和 **Personal Agent（个人智能体）** 共同履行 **Product Owner（产品负责人）** 的工作。Personal Agent 受任为 **Delegate（代理人岗位）** 时，承担一部分形成产品判断、组织推进和跟踪实际效果的职责。它能持续追查人一时没看到的冲突，也可能把一项临时偏好误认成长期要求。Human Owner 保留哪些决定、Delegate 能代行哪些事项，取决于有效委托。
 
-承担专业研发的 **Product Agent Team（产品智能体团队）** 对工作方法和专业结论负责。**Chief（团队负责人）** 安排如何求证和实施，解决各项成果之间的矛盾。**Worker（专业工作承担者）** 对自己作出的具体判断和交件负责，有义务指出不成立的前提，包括来自 Chief 的前提。提出异议所需的是专业依据，能否改变产品承诺还要看授权。
+**Product Agent Team（产品智能体团队）** 对研发方法和专业结论负责。两类岗位的任职者分别承担以下责任。
 
-**图例**　下图采用 Personal Agent 受任为 Delegate 的情形。实线从工作交出方指向使用方，虚线表示质疑和反馈。左侧蓝区是 Product Owner，右侧绿区是 Product Agent Team。人给出关键背景，Delegate 将用途和委托范围交给 Chief。Chief 把工作分给 Worker，综合他们带回的依据与异议，再把可行条件交回 Delegate。现场发现有人受阻，产品一侧要查原先希望保护的人是否受益，专业一侧要查设计和运行在哪里没有兑现。外部规则、经费和业务决定各有权源，图中没有一条箭头能授予这些权力。若人直接组织团队，左右两侧的判断仍然都需要，图中 Delegate 的工作由 Human Owner 承担。更多条件见[三种协作安排](./collaboration.md#arrangements)。
+- **Chief 类岗位** 的任职者统筹求证和实施，协调解决各项成果之间的矛盾。
+- **Worker 类岗位** 的任职者对自己作出的专业判断和交付的成果负责，有义务指出不成立的前提，包括团队负责人提出的前提。
+
+提出异议需要专业依据，改变产品承诺需要相应授权。
+
+**图中的关系**　下图采用 Personal Agent 受任为 Delegate 的情形。实线从工作交出方指向使用方，虚线表示质疑和反馈。左侧蓝区是 Product Owner，右侧绿区是 Product Agent Team。人给出关键背景，Delegate 将用途和委托范围交给 Chief。Chief 把工作分给 Worker，综合他们带回的依据与异议，再把可行条件交回 Delegate。现场发现有人受阻，产品一侧要查原先希望保护的人是否受益，专业一侧要查设计和运行在哪里没有兑现。
+
+**图的适用范围**　外部规则、经费和业务决定各有权源，图中没有一条箭头能授予这些权力。若人直接组织团队，左右两侧的判断仍然都需要，图中 Delegate 的工作由 Human Owner 承担。更多条件见[三种协作安排](./collaboration.md#arrangements)。
 
 ![受任情形下，Delegate 把用途与边界交给 Chief，专业成员回传证据与反例。现场结果同时改变产品选择和工程判断，保留决定回到有权者。](../public/responsibility.svg)
 
@@ -94,4 +101,4 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 [宣讲 26 · 专业团队应当能提出异议](../talks/web.md#slide-11)　·　[宣讲 31 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)
+[返回全书目录](../read/index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

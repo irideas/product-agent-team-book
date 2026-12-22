@@ -4,6 +4,8 @@
 
 识别值得投入的产品机会，形成问题与价值证据，并为后续产品定义提供依据。本阶段共 21 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（3） {#p1-r1}
 
 - 说明机会怎样服务组织战略（Artifact · [strategic alignment statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/strategic-alignment-statement.md)）

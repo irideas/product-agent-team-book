@@ -4,6 +4,8 @@
 
 落实方案、形成可运行增量及其工程证据，供后续专业判断。本阶段共 37 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 
+角色标题中括号内的数字表示该角色在本阶段主责的原始成果卡数量，与人数和岗位数无关。
+
 ## Product Sponsor（6） {#p5-r1}
 
 - 向管理层同步决定和风险（Artifact · [executive status update](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/executive-status-update.md)）

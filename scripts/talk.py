@@ -61,9 +61,9 @@ for a in pages:
 refs={}
 for file in ('introduction','lookup/sources','topics/roles/overview','evolution/autonomy','development/design','organization/team'):
     for link in re.findall(r'\]\((https://[^)]+)\)',(D/(file+'.md')).read_text()):
-        for match,label in [('w3.org/TR/vocab-org','W3C ORG'),('w3.org/TR/WCAG22','WCAG 2.2'),('modern-web-guidance-src','Google Modern Web Guidance'),('OpenSpec/blob','OpenSpec'),('cursor/plugins','PSTACK'),('obra/superpowers','Superpowers'),('deepseek-harness','DeepSeek Harness'),('maturity-assessment.md','AWS · 采用评估'),('the-14-roles','AWS · 角色说明'),('openclaw.ai/blog','OpenClaw'),('nousresearch','Hermes Agent'),('sfia-online','SFIA'),('saemobilus','SAE J3016'),('interactive-prototype.md','AWS · 交互原型'),('making-prototypes','GOV.UK'),('pull-request-reviews','GitHub'),('introducing-dots','OpenAI Dots')]:
+        for match,label in [('w3.org/TR/vocab-org','W3C ORG'),('w3.org/TR/WCAG22','WCAG 2.2'),('modern-web-guidance-src','Google Modern Web Guidance'),('OpenSpec/blob','OpenSpec'),('cursor/plugins','PSTACK'),('obra/superpowers','Superpowers'),('deepseek-harness','DeepSeek Harness'),('maturity-assessment.md','AWS · 采用评估'),('the-14-roles','AWS · 角色说明'),('openclaw.ai/blog','OpenClaw'),('nousresearch','Hermes Agent'),('sfia-online','SFIA'),('saemobilus','SAE J3016'),('interactive-prototype.md','AWS · 交互原型'),('making-prototypes','GOV.UK'),('pull-request-reviews','GitHub'),('introducing-dots','OpenAI Dots'),('bringing-dots-to-more-people-in-chatgpt','Dots 更新')]:
             if match in link:refs.setdefault(label,link)
-direct={3:['OpenClaw','Hermes Agent'],7:['OpenAI Dots'],12:['W3C ORG'],24:['AWS · 交互原型','GOV.UK'],36:['OpenSpec','DeepSeek Harness'],42:['PSTACK','Superpowers'],39:['GitHub'],43:['Google Modern Web Guidance'],44:['Google Modern Web Guidance'],45:['WCAG 2.2'],46:['WCAG 2.2'],79:['AWS · 采用评估'],99:['SFIA','SAE J3016'],84:['AWS · 角色说明']}
+direct={3:['OpenClaw','Hermes Agent','OpenAI Dots','Dots 更新'],7:['OpenAI Dots'],12:['W3C ORG'],24:['AWS · 交互原型','GOV.UK'],36:['OpenSpec','DeepSeek Harness'],42:['PSTACK','Superpowers'],39:['GitHub'],43:['Google Modern Web Guidance'],44:['Google Modern Web Guidance'],45:['WCAG 2.2'],46:['WCAG 2.2'],79:['AWS · 采用评估'],99:['SFIA','SAE J3016'],84:['AWS · 角色说明']}
 refs.update({
     'DORA 2025':'https://dora.dev/research/2025/dora-report/',
     'SRE 复盘':'https://sre.google/sre-book/postmortem-culture/',
@@ -219,6 +219,11 @@ for a in pages:
             rows=a['rows'];wide=key in (47,4,69,50,74,21,6,92,98,27,56,38,45,63,13,49,77,97,20,37,67,79,7,108,110,111,112,114,115,116,117,118,120,122,130,135,83)
             if key in (7,108):
                 tx(55,580,1150,60,'协作收益   /   '+('把不完整的想法变成可以比较、可以纠正的选择。' if key==7 else '让适任的专业成员接手工作，减少人反复督促和协调的负担。'),24,1,teal)
+            if key==83:
+                # Project the research limit from the final two sentences of the shared notes.
+                limit_note=a['note'].partition('。')[2]
+                assert limit_note
+                tx(55,572,1167,73,limit_note,23,1,teal,limit=20)
             if wide:
                 w=1190/len(rows)
                 for j,(head,body) in enumerate(rows):
@@ -248,7 +253,7 @@ for a in pages:
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
     tx(56,671,550,31,'正文   /   '+a['name'],17,1,blue,a['url'],limit=13)
-    x=632
+    x=548 if key==3 else 632
     for label,url in a['links'].items():
         tx(x,671,min(380,1030-x),30,label,16,0,blue,url,limit=14)
         x+=fonts[0].text_length(label,16)+25
