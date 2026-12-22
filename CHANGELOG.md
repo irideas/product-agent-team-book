@@ -8,6 +8,7 @@
 
 | 源提交 | 构建运行 | 制品 | 部署运行 |
 | --- | --- | --- | --- |
+| `1e7d028` | [51086831657](https://github.com/irideas/product-agent-team-book/actions/runs/51086831657) | `17558896587` | [51087069378](https://github.com/irideas/product-agent-team-book/actions/runs/51087069378) |
 | `4fbf97a` | [51086075390](https://github.com/irideas/product-agent-team-book/actions/runs/51086075390) | `17558531621` | [51086318526](https://github.com/irideas/product-agent-team-book/actions/runs/51086318526) |
 | `fdf7dde` | [51085045542](https://github.com/irideas/product-agent-team-book/actions/runs/51085045542) | `17557602353` | [51085284404](https://github.com/irideas/product-agent-team-book/actions/runs/51085284404) |
 | `7e63f5c` | [51084139349](https://github.com/irideas/product-agent-team-book/actions/runs/51084139349) | `17556919777` | [51084370197](https://github.com/irideas/product-agent-team-book/actions/runs/51084370197) |
@@ -21,6 +22,7 @@
 
 ### 2026-12-22
 
+- 22:48:03 · [`1e7d028`](https://github.com/irideas/product-agent-team-book/commit/1e7d02806b685eadb707a1ee8f77ee79a80879ce)　新增站内变更记录，与仓库共用同一份历史。页脚可直接查看构建来源、源提交及部署入口。
 - 22:44:42 · [`4fbf97a`](https://github.com/irideas/product-agent-team-book/commit/4fbf97ad53da3c04b29e3f7c9df346da01ac1a54)　更正取消请求被拒绝与预约现状的关系，补充构建保留期、配置生效和缺失结果对服务度量的影响。
 - 22:40:08 · [`fdf7dde`](https://github.com/irideas/product-agent-team-book/commit/fdf7dde4a36111c4a091f97217594657f56ee4c2)　澄清可复用专业技能、共同责任及方法依赖，补充书站固定构建的引用和相关编辑规格。
 - 22:35:58 · [`7e63f5c`](https://github.com/irideas/product-agent-team-book/commit/7e63f5caf5fa2bf2a3a2d5a94319c325b89117fe)　统一发布相关术语，改善窄屏图示与投影版的阅读。
