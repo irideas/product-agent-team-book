@@ -1,0 +1,136 @@
+# 变更记录
+
+本日志记录本仓库主分支中已经发生的内容、阅读设计、工程及出版机制变更。提交记录不同于实际部署记录；某条提交未必单独构建或部署。提交栏的日期与时间取自 Git 提交时间（北京时间 UTC+08:00），提交链接可查看完整变更。
+
+## 已有实际发布记录（节选）
+
+下表列出可追溯到同一制品的几次实际发布。其余提交未逐一列出部署记录。
+
+| 源提交 | 构建运行 | 制品 | 部署运行 |
+| --- | --- | --- | --- |
+| `4fbf97a` | [51086075390](https://github.com/irideas/product-agent-team-book/actions/runs/51086075390) | `17558531621` | [51086318526](https://github.com/irideas/product-agent-team-book/actions/runs/51086318526) |
+| `fdf7dde` | [51085045542](https://github.com/irideas/product-agent-team-book/actions/runs/51085045542) | `17557602353` | [51085284404](https://github.com/irideas/product-agent-team-book/actions/runs/51085284404) |
+| `7e63f5c` | [51084139349](https://github.com/irideas/product-agent-team-book/actions/runs/51084139349) | `17556919777` | [51084370197](https://github.com/irideas/product-agent-team-book/actions/runs/51084370197) |
+| `740dbd4` | [51076688171](https://github.com/irideas/product-agent-team-book/actions/runs/51076688171) | `17553713454` | [51076903671](https://github.com/irideas/product-agent-team-book/actions/runs/51076903671) |
+| `eb56e8f` | [51071316230](https://github.com/irideas/product-agent-team-book/actions/runs/51071316230) | `17551372807` | [51071476580](https://github.com/irideas/product-agent-team-book/actions/runs/51071476580) |
+
+这些记录只证明相应构建、制品和部署活动，不证明每名读者已取得或理解全部内容。
+
+## 提交变更
+
+
+### 2026-12-22
+
+- 22:44:42 · [`4fbf97a`](https://github.com/irideas/product-agent-team-book/commit/4fbf97ad53da3c04b29e3f7c9df346da01ac1a54)　更正取消请求被拒绝与预约现状的关系，补充构建保留期、配置生效和缺失结果对服务度量的影响。
+- 22:40:08 · [`fdf7dde`](https://github.com/irideas/product-agent-team-book/commit/fdf7dde4a36111c4a091f97217594657f56ee4c2)　澄清可复用专业技能、共同责任及方法依赖，补充书站固定构建的引用和相关编辑规格。
+- 22:35:58 · [`7e63f5c`](https://github.com/irideas/product-agent-team-book/commit/7e63f5caf5fa2bf2a3a2d5a94319c325b89117fe)　统一发布相关术语，改善窄屏图示与投影版的阅读。
+- 22:24:13 · [`de0974b`](https://github.com/irideas/product-agent-team-book/commit/de0974b292663f1263c2fa34f1eb08f79bfdaa33)　把发布依据关联到实际服务义务、恢复和价值观察。
+- 22:22:02 · [`7faaf13`](https://github.com/irideas/product-agent-team-book/commit/7faaf139d8effdfd7eabba76f9239abb6a164757)　区分工程采用、实际执行环境和出版依据。
+- 22:19:42 · [`cc0bad1`](https://github.com/irideas/product-agent-team-book/commit/cc0bad1e72a003effcfe28767eea2f9824f19010)　增加有效要求、规格表达、采用设计与实际专业评价的追溯关系。
+- 22:16:13 · [`69c5061`](https://github.com/irideas/product-agent-team-book/commit/69c506138e297036243ebf089696447f34723700)　固定正文图示版心，支持键盘操作放大。
+- 22:10:42 · [`ea2c97a`](https://github.com/irideas/product-agent-team-book/commit/ea2c97a1b9686eed5f9133429abe85948c7f801f)　统一十二个已完整展开专题的入口及内容规格范围。
+- 22:06:16 · [`59e8e1c`](https://github.com/irideas/product-agent-team-book/commit/59e8e1c94fb81c37e28596920ca3a48244f81760)　衔接生命周期正文与专业专题，回收四类典型失败原因。
+- 22:02:21 · [`740dbd4`](https://github.com/irideas/product-agent-team-book/commit/740dbd4389858af527ceda99217ecfa8cf05efcb)　在实际专业情境中澄清职责、工程选择及判断依据。
+- 21:59:23 · [`5628cd1`](https://github.com/irideas/product-agent-team-book/commit/5628cd148a355d77544b1719301aaf6a8d255324)　补充十二个专题之间的团队责任、实际任职及工作连续性关系。
+- 21:52:58 · [`895ce07`](https://github.com/irideas/product-agent-team-book/commit/895ce07417f4da699b2b06ada5b64143eae8c02c)　澄清各章专业依赖，简化阅读导航。
+- 21:41:46 · [`da23019`](https://github.com/irideas/product-agent-team-book/commit/da2301941f03ab2e67cdad9443d9f2ebb36c56e6)　明确正文、图源及专业定义等共同输入何时需要重新生成随书宣讲。
+- 21:36:45 · [`eb56e8f`](https://github.com/irideas/product-agent-team-book/commit/eb56e8f26172dd8afa9f82af046cea3f65b04637)　把 Web 交互关联到真实业务结果，深入服务交接与恢复。
+- 21:32:56 · [`e99dfea`](https://github.com/irideas/product-agent-team-book/commit/e99dfeaa773b9d8c5afcbec261b0d2507a7dc4a4)　展开研发信息治理与工作环境支持工程接续的关系。
+- 21:13:54 · [`14c8331`](https://github.com/irideas/product-agent-team-book/commit/14c83313191077f462ac761875ae3b1f16fd5429)　衔接后六阶段的交付依据，明确人工介入具备实际效果的条件。
+- 21:10:41 · [`b2fcfca`](https://github.com/irideas/product-agent-team-book/commit/b2fcfca1da422a24681fb2019ae4866f7e7b2d2c)　说明专业角色贡献及团队如何接续相互依赖的工作。
+- 21:06:48 · [`b86b08b`](https://github.com/irideas/product-agent-team-book/commit/b86b08b891dd9337e09c4780d09915f78ac8980a)　深入解释可复用工程实践及产品决定如何落实到实现。
+- 20:55:30 · [`dc8bca9`](https://github.com/irideas/product-agent-team-book/commit/dc8bca9aefc22b4fc95f0605fa813220df9d7d80)　明确接续研究中一项尚待解决的问题，同步宣讲第107页。
+- 20:45:35 · [`e534d2c`](https://github.com/irideas/product-agent-team-book/commit/e534d2c3e9f53c54b9cbc56857993acb678e03c3)　通过相互关联的专题展开共同理解、产品研究与委任决定。
+- 20:44:51 · [`b5076b1`](https://github.com/irideas/product-agent-team-book/commit/b5076b17c6bc7e5a938c7c7a0d55408ab03e8c23)　增加产品、内容设计和工程规格，明确正式书源及出版同源机制。
+- 20:35:39 · [`4b3138a`](https://github.com/irideas/product-agent-team-book/commit/4b3138a58f80a61bf10d481a1d9a7350acac2a33)　围绕专业工作、实际用户结果与有限自主重构唯一随书宣讲及其制品。
+- 20:10:25 · [`92988f6`](https://github.com/irideas/product-agent-team-book/commit/92988f644c7b637d5509dd038843b150ea451d80)　在结语中复合三个研究方向及持续产品结果，调整综合图和导航。
+- 19:22:07 · [`96ba4c9`](https://github.com/irideas/product-agent-team-book/commit/96ba4c94aa05a5aa93f0ac3c66eaf4129c15cf7e)　保留当时已有的岗位定义，恢复专业评价的条件和限度，澄清发现阶段的责任。
+- 19:14:18 · [`fe847c4`](https://github.com/irideas/product-agent-team-book/commit/fe847c43c40ba49fba044d6f6881a43d1ddbd1ee)　贯通专业责任、工程决定及依据在产品开发生命周期各章的解释。
+- 18:58:58 · [`3f494f0`](https://github.com/irideas/product-agent-team-book/commit/3f494f000588ea75a6966ba626e8ce43fafb4449)　联系共用工程、团队实践和产品工作；统一章节路径、十二个专题及专业参照结构。
+- 18:37:20 · [`05229ab`](https://github.com/irideas/product-agent-team-book/commit/05229ab0c39f26ed06b8eb8640a6c21df5e52b2d)　衔接运行、迭代与持续履责，按具体活动区分自主分工和异常接管。
+- 18:22:30 · [`4f0d934`](https://github.com/irideas/product-agent-team-book/commit/4f0d9343c539bbf52701e35f56d54f64a29d1a33)　贯通增量实现、检验依据与真实开放，区分候选、运行环境和业务结果。
+- 18:14:27 · [`8902ebc`](https://github.com/irideas/product-agent-team-book/commit/8902ebc56e9bc627130c5219bd4cd294b469e653)　从主责矩阵按角色读中文职责与阶段贡献，保留八十六处成果定位。
+- 18:11:11 · [`72fd104`](https://github.com/irideas/product-agent-team-book/commit/72fd104ab73e0259a9331f9d91b3ce51024e69ae)　用预约记录说明测试数据的隔离条件，补足两图的文字说明。
+- 18:09:00 · [`c28ddaf`](https://github.com/irideas/product-agent-team-book/commit/c28ddaf4f186a86a4cc4c2c0f65aa8f2863046f3)　统一 Define 至 Plan 的主责与参与索引位置及 Delegate 定义。
+- 18:08:04 · [`4f58bd9`](https://github.com/irideas/product-agent-team-book/commit/4f58bd91ec14bcfa650002799ec6c04d202dda11)　按成果主责与活动参与区分两种查阅方式，统一代理人岗位释义。
+- 18:07:47 · [`17c817b`](https://github.com/irideas/product-agent-team-book/commit/17c817b8ffabd4d04624eade772bcbdaece6a0da)　将同一行为落实到设计模型、资源可用条件与计划调整。
+- 18:07:37 · [`1a025bb`](https://github.com/irideas/product-agent-team-book/commit/1a025bbb985c6bddd6e6af1ee13480b4858c5d6c)　从机会研究到产品承诺，明确投入、承接与信息条件。
+- 18:05:54 · [`4341b7a`](https://github.com/irideas/product-agent-team-book/commit/4341b7a85dbd6248ef3cba9bd8316264dfd85e5c)　按折线绘制阶段与实践的对应范围，消除封闭填色。
+- 18:04:16 · [`727d790`](https://github.com/irideas/product-agent-team-book/commit/727d7902d90e51b24dc9dc1fb79354e04c31f595)　明确各阶段均可组合实践及旧端的受理和预约区别。
+- 18:01:38 · [`039f22f`](https://github.com/irideas/product-agent-team-book/commit/039f22f4be4e3ddaa33d8049278ba50941def227)　为八组专业实践提供独立正文和三十项方法，衔接项目采用与工作环境。
+- 17:54:04 · [`2442c3a`](https://github.com/irideas/product-agent-team-book/commit/2442c3af141cdb2e7831a2f778632be1554c1f88)　区分工作区和工作项，明确功能与产品能力的关系，统一正文图文版心。
+- 17:47:06 · [`4f9d033`](https://github.com/irideas/product-agent-team-book/commit/4f9d033f09190b6142ffc0b4acdc28aeea84d802)　按 AWS 原卡展示十四种专业角色的阶段主责与九页明细。
+- 17:39:34 · [`ec87d9b`](https://github.com/irideas/product-agent-team-book/commit/ec87d9b40d25ae3be54e3e1aca9f9f2d3dd9b070)　补写产品定义与开发体系、产品开发生命周期两篇主文及研发信息和工作环境的责任边界。
+- 17:22:36 · [`b78a627`](https://github.com/irideas/product-agent-team-book/commit/b78a62746c9f4caf6b97f52e3c4f5b380975bbc4)　明确产品责任与专业组织的分工，补入两篇工作规范和跨阶段交接。
+- 16:49:49 · [`969abf7`](https://github.com/irideas/product-agent-team-book/commit/969abf7dce616f45ca27a0d0e43b4a3f63e0d34c)　引言先读，分设正文、专题集、查阅与宣讲频道并保留旧定位。
+- 15:29:40 · [`5406e85`](https://github.com/irideas/product-agent-team-book/commit/5406e85267e210d78561c7717f4531d805be7389)　补全九阶段侧栏短释义，区分工程正文和预留专题。
+- 15:19:05 · [`69a4bd1`](https://github.com/irideas/product-agent-team-book/commit/69a4bd1c3309c8fb5acbda415b5cc5417e80569c)　调整书站阅读主题和三级目录，增补总纲、引言与专业判断图示。
+- 14:51:59 · [`7e0f370`](https://github.com/irideas/product-agent-team-book/commit/7e0f37060ca2cf2ff2c98c510f47c7b263b84068)　用两轮研发经历衔接引言与结语，同步九阶段和 91 页宣讲的网页、图源及 PDF。
+- 13:08:30 · [`b010eee`](https://github.com/irideas/product-agent-team-book/commit/b010eee0c33932d0fd43263104a72a775a81e81e)　说明专业活动覆盖范围和统计条件，显露尚未覆盖的工作。
+- 12:46:06 · [`57d38f5`](https://github.com/irideas/product-agent-team-book/commit/57d38f53e08fe4253dff0135427e7dd9e19e3ae2)　解释遗漏升级事项与降低主动监督条件之间的关系，同步宣讲。
+- 12:34:25 · [`e5537a8`](https://github.com/irideas/product-agent-team-book/commit/e5537a825dc67200bec8b413f0a5573674976758)　衔接分批开放时序、持续义务以及产品采用差距的不同原因。
+- 12:25:42 · [`79c7eb3`](https://github.com/irideas/product-agent-team-book/commit/79c7eb30fc386d16c5cc67b17f8a6bc6f99ed336)　调整窄屏锚点跳转的偏移，避免固定章节菜单遮挡。
+- 12:22:52 · [`c1668bc`](https://github.com/irideas/product-agent-team-book/commit/c1668bc202d8e2d393065c71f5f4a91d2283b0aa)　贯通 Plan、Build、Verify 的资源约束、增量接受及回归依据。
+- 12:15:51 · [`6235a9f`](https://github.com/irideas/product-agent-team-book/commit/6235a9f553f22cd234d223bdfe8a88823abf6758)　澄清持续委任责任，区分离线工作的历史图与当前图。
+- 12:14:20 · [`17d7473`](https://github.com/irideas/product-agent-team-book/commit/17d7473056c20128a13df17ff2db02723b6d9ae4)　用阅读本书的经历引入个人协作，同步正文与宣讲。
+- 11:57:12 · [`0ed28b0`](https://github.com/irideas/product-agent-team-book/commit/0ed28b03b3b17c647af23b7655b6ad4968cf1710)　统一书站页首与 favicon 的对话到产品标识。
+- 11:47:34 · [`52ef5d5`](https://github.com/irideas/product-agent-team-book/commit/52ef5d58ae6549963f79337db89dd859c9b21174)　调整阅读主题为暖白、深灰和克制的绿色，强化可见焦点。
+- 11:41:26 · [`959e57f`](https://github.com/irideas/product-agent-team-book/commit/959e57fa373a4d4f6e1c80964cf4bce5e60bb0bc)　在引言和演讲说明中贯通个人持续协作与项目接续。
+- 11:35:22 · [`869321d`](https://github.com/irideas/product-agent-team-book/commit/869321d7b54bfe3aeabe44c62af8be159bc3395a)　澄清工作分派权限、自助办理统计分母及数值舍入示例。
+- 11:21:10 · [`218e14a`](https://github.com/irideas/product-agent-team-book/commit/218e14a45f0edfcce15d81a2f44a20ea4c8a6895)　桌面阅读支持收起全书目录和按需展开本章导航，区分行宽与图表宽度。
+- 11:13:52 · [`a82a857`](https://github.com/irideas/product-agent-team-book/commit/a82a857558444714490d25fe0aa569fb256d425e)　在引言的使用场景与实际困难之间列出六项协作优势。
+- 11:11:20 · [`ddac60b`](https://github.com/irideas/product-agent-team-book/commit/ddac60bebc7ac45efd6645684db5f764944cc8c2)　从日常对话与条件接续引入专业协作，对齐九阶段宣讲并将两轮原型移至 Design。
+- 10:57:31 · [`a98e236`](https://github.com/irideas/product-agent-team-book/commit/a98e236800a4b5513dfb2806ff17aab26fb57a6a)　澄清跨专业判断图的替代文本，生产开放范围仍待决定。
+- 10:54:01 · [`ee0cbe6`](https://github.com/irideas/product-agent-team-book/commit/ee0cbe62c1770be58fbd3faa8cb75b49e91b187a)　用预约修复串起代码评议、制品验证和上线授权，同步随书宣讲。
+- 10:41:25 · [`2ab9118`](https://github.com/irideas/product-agent-team-book/commit/2ab91189f23ac7e48d28a6480449c3c1b0ca944d)　为八个随书专题补充内容简介，保留原有入口和待刊提示。
+- 10:33:56 · [`361350f`](https://github.com/irideas/product-agent-team-book/commit/361350f6e19fb470a8b9e8bb5db422580624e36f)　用岗位职责说明团队分工，明确十四种专业角色的适用范围。
+- 10:28:34 · [`9ec431f`](https://github.com/irideas/product-agent-team-book/commit/9ec431f2c9214cacb950f3934bb7ce1af3847680)　把组织职责落实到研发活动、总图与随书宣讲，区分专业建议和执行授权。
+- 10:24:49 · [`67fe59b`](https://github.com/irideas/product-agent-team-book/commit/67fe59bb81159a73efda4ea7418e61985bbfda56)　在组织章开头辨明角色、岗位、任职与权限，明确 Delegate 的归属和小组分工。
+- 10:16:00 · [`8a0f6d3`](https://github.com/irideas/product-agent-team-book/commit/8a0f6d3b3e7f4da360c9b2d8f85ba94587384c0a)　明确八项专题的用途并统一开发实践分组名称。
+- 10:14:36 · [`d5edd0b`](https://github.com/irideas/product-agent-team-book/commit/d5edd0b67c804cb2c47b40c55aec6b89c7529316)　专题集按工程基础、团队建设与产品实践分组，独立入口不进入正文顺读。
+- 10:07:03 · [`f28f07a`](https://github.com/irideas/product-agent-team-book/commit/f28f07afa79b7f90cc6e0370d2e55ee5c45038dd)　按主题、相关工作和独立章统一总目录、侧栏、章首位置与离线读序。
+- 09:54:43 · [`22ddc80`](https://github.com/irideas/product-agent-team-book/commit/22ddc80a4787279deac3d9f153b4d4f0c00c57ad)　以三类证据限定开放范围，集中章节宣讲入口并写明各方接手的工作。
+- 09:48:03 · [`5f216a1`](https://github.com/irideas/product-agent-team-book/commit/5f216a1e87099a972f649e50791fd8eac329e0c3)　重排引言与全书读路，图解原型偏差和验证后的回返。
+- 09:30:14 · [`af63aea`](https://github.com/irideas/product-agent-team-book/commit/af63aeaff0590d56df8dc4d95e8db25463a6979c)　用输入法选字说明 Web 指南的分发、评估与产品采用边界。
+- 08:43:08 · [`fc5a94d`](https://github.com/irideas/product-agent-team-book/commit/fc5a94d1c54be6c53a395ab4aec7b14d2b751d62)　说明集成测试的适用组合、跨专业承接与业务授权边界。
+- 07:32:23 · [`38f8c24`](https://github.com/irideas/product-agent-team-book/commit/38f8c24ad71b04cac115d3f260fa1e36a5339ab2)　从仓库直达全书，区分网页逐页讲稿和 PDF 投影版并声明文档语言。
+- 01:22:27 · [`e283a42`](https://github.com/irideas/product-agent-team-book/commit/e283a4296212bf69bf4a619e3a4b08c91dc69d70)　说明提案起草后现行要求改变时怎样识别冲突、重拟方案。
+- 01:16:37 · [`9dd6a16`](https://github.com/irideas/product-agent-team-book/commit/9dd6a1625e69b5a3df6025e9c86004c15c8a1c96)　合并篇章读路，区分交件与接责、授权更正与历史依据。
+- 01:07:32 · [`3c8d674`](https://github.com/irideas/product-agent-team-book/commit/3c8d674b7ab82c763d73f450cb702e483ea1d5c1)　让随书宣讲从协作困难走到实际使用，分清原型、增量与交接依据。
+- 00:57:51 · [`ebbb8c1`](https://github.com/irideas/product-agent-team-book/commit/ebbb8c1ca990e72d78742fbc46c6d29957d1211b)　补齐预订示例的产品承诺、联调交接与重复请求，沿九阶段选读。
+- 00:52:21 · [`2d484af`](https://github.com/irideas/product-agent-team-book/commit/2d484af3d0c8ea43a0a43537caa3bc305503ec94)　沿六章选读会议室预订，从出发前的判断追到实际使用与改进。
+- 00:45:22 · [`088345a`](https://github.com/irideas/product-agent-team-book/commit/088345a31f6223dc9030d04ec57ce4a2ae157b6d)　沿九阶段把上一步的判断交给下一步，补明受阻后的接续与结语。
+- 00:30:42 · [`b46f52c`](https://github.com/irideas/product-agent-team-book/commit/b46f52c4e250e33e93e409a33487299bae57bc3a)　区分实现未兑现设计意图与原型本身定义不清两类失败。
+- 00:28:07 · [`cb13944`](https://github.com/irideas/product-agent-team-book/commit/cb13944a056565e836e58409db27ae729a22e3ff)　明确原型支持哪类专业决定，并增加结语回收引言问题。
+- 00:25:23 · [`712c754`](https://github.com/irideas/product-agent-team-book/commit/712c7548ec184e05cf89fb64d275a138cc6fcc61)　在引言与九阶段中展开协作不可靠的原因，明确各阶段独立的专业判断。
+- 00:15:30 · [`94c7d29`](https://github.com/irideas/product-agent-team-book/commit/94c7d293d4da552b654a3f393b44f4b1c27a44b2)　增加面向读者的引言，联系九阶段的决策及正文入口。
+
+### 2026-12-21
+
+- 23:42:05 · [`5fd6398`](https://github.com/irideas/product-agent-team-book/commit/5fd63981653ce76a65b0e9397479c9387e5f764e)　衔接产品投入、工程采用、团队工作分派与实际服务结果。
+- 23:30:41 · [`a02bdb2`](https://github.com/irideas/product-agent-team-book/commit/a02bdb25de62ffe15e59f255cf5363cee9bfc225)　澄清专业评议权与可用增量、调整图示方向及讲稿版式，并修改主干构建规则。
+- 23:14:57 · [`8a4b6e2`](https://github.com/irideas/product-agent-team-book/commit/8a4b6e23cbd49326d2125037fbd571c1482a7ae1)　增加构建和手动 Pages 部署机制，限定打包对象为当时选定的 221754a 站点源码。
+- 22:35:22 · [`221754a`](https://github.com/irideas/product-agent-team-book/commit/221754a38e8b2dcf0128d6412254857f3ee094db)　连通九阶段的专业成果和共同责任，明确三种产品负责侧协作方式。
+- 22:17:33 · [`203124d`](https://github.com/irideas/product-agent-team-book/commit/203124d90a51d470100b02136326d8c3609eef42)　补充更正信息的接收者及决定关系，统一术语，增补接续和恢复图，同步宣讲。
+- 21:53:35 · [`5973eaa`](https://github.com/irideas/product-agent-team-book/commit/5973eaa0373274f659c3597a58ba4ffa290ddf68)　改善章节阅读路径、图示释义及表格在阅读页的呈现。
+- 21:40:08 · [`4325feb`](https://github.com/irideas/product-agent-team-book/commit/4325febc59c3cebd5a1431adeda54f4aaa546753)　区分专业活动覆盖、实际自主程度与组织工作条件。
+- 21:33:37 · [`a3ee31e`](https://github.com/irideas/product-agent-team-book/commit/a3ee31ec7d123ad8a1102d9f5aaa8fb8dccf250f)　把九阶段成果与十四种专业角色关联，细化接续与共同发布责任，同步正文和宣讲。
+- 21:14:46 · [`3ecaff8`](https://github.com/irideas/product-agent-team-book/commit/3ecaff8b720ae58186e4cc9a041406afeaff8496)　随书宣讲逐页对照九阶段，补充隐私评估与分批放行条件。
+- 20:54:01 · [`21c0f46`](https://github.com/irideas/product-agent-team-book/commit/21c0f46ea26451c547d4e27a78f17c817ac8590c)　贯通九阶段的活动与成果，补足 Web 实践和专业来源读路。
+- 20:36:34 · [`3ae4c9a`](https://github.com/irideas/product-agent-team-book/commit/3ae4c9aadbfee9bfb7d0df2925d454a6cbdfd0df)　明确专业活动的自主边界、接管与退出，用回归判断与发布工作贯通九阶段。
+- 20:22:53 · [`d9cf4f1`](https://github.com/irideas/product-agent-team-book/commit/d9cf4f1f05838e97d7a1a6403c9cd3961cd83cde)　从共用工程能力到项目采用，贯通需求规格、架构设计和交付运行。
+- 20:10:20 · [`41305c1`](https://github.com/irideas/product-agent-team-book/commit/41305c14cbb3fea6e0b99525cc578311ca68e41a)　贯通九阶段的产品责任、专业判断与换任交接，补充角色来源和职责关系图。
+- 19:59:01 · [`622f6f5`](https://github.com/irideas/product-agent-team-book/commit/622f6f524a35b793b2216f32722993485e08bdcd)　重写九阶段，从机会研究延伸到持续价值；补充通用职责、专业来源取舍及工程成果评议实例。
+- 19:43:34 · [`a3c2b1d`](https://github.com/irideas/product-agent-team-book/commit/a3c2b1d1548d89594eaa6855004f5456c1b10627)　以产品研发九阶段组织第一篇，接通专业判断、岗位责任与随书串读稿。
+- 19:19:22 · [`bf2d368`](https://github.com/irideas/product-agent-team-book/commit/bf2d3687e31d68b6865fedebb3c28625d6bc054e)　从立项建议追到实际开工，区分产品、团队和临时项目的责任。
+- 19:09:19 · [`d3436ef`](https://github.com/irideas/product-agent-team-book/commit/d3436effff0aa9e856332736fc4563db85887cc4)　从愿望与使用需要设计个人智能体协作，说明分工、专业异议和责任交还。
+- 18:58:12 · [`d3cadc7`](https://github.com/irideas/product-agent-team-book/commit/d3cadc7d3407e449e7ea50735f2982e33bf85677)　区分签认当时和当前接手条件，补上过渡期间的责任。
+- 18:55:14 · [`0186060`](https://github.com/irideas/product-agent-team-book/commit/0186060300c72a434d2266b39c9d0f56f2a1ad72)　以工作需要选择个人智能体分工，区分长期约定、交付对象与异常接续。
+- 18:53:19 · [`73faa7d`](https://github.com/irideas/product-agent-team-book/commit/73faa7d3689bcd562d45be3201646c94afc210d3)　从产品承诺追到方法采用、胜任证据与服务恢复，区分缺证与违反。
+- 18:43:52 · [`a2bc9e1`](https://github.com/irideas/product-agent-team-book/commit/a2bc9e1af67640afa980e183fee8d6cfb1090dcc)　按篇章组织全书，贯通主动提问、专业判断、现场恢复与两讲选段。
+- 18:28:32 · [`c0ffc0d`](https://github.com/irideas/product-agent-team-book/commit/c0ffc0d6f96b022fa0321c8c739a92e0de08a0d3)　从受益与约定追到工程采用、任职判断和现场履行。
+- 18:17:46 · [`20b1130`](https://github.com/irideas/product-agent-team-book/commit/20b113011e1daecad789c6ee212846359493126d)　补明发现期间的接触许可和现场差异仍未解释时的处置。
+- 18:15:28 · [`08d5b96`](https://github.com/irideas/product-agent-team-book/commit/08d5b9675ffcd27dca4948712ede19b97dcfb8ea)　从探索授权到运行复验：区分成员与岗位、工程体系与采用方，交叉核对配置和质量。
+- 18:00:44 · [`72ca6bf`](https://github.com/irideas/product-agent-team-book/commit/72ca6bfa8fd11dae1f1db351e23f2265e3ebce77)　以产品、工程条件、九阶段与跨专业依赖贯通全书概设，修正总图并验证 SVG。
+- 17:57:06 · [`0e0faef`](https://github.com/irideas/product-agent-team-book/commit/0e0faef48cbcc5571f44ec760cb42104fa9a8178)　概念设计：产品责任、专业团队与三项研究的关系及其反馈。
+- 14:58:20 · [`44c8569`](https://github.com/irideas/product-agent-team-book/commit/44c85695226da8ddee83c280b58dd1ca88608610)　建立电子书仓库的早期源稿与书站，纳入两份宣讲及独立构建、评议和部署流程。

@@ -1,4 +1,5 @@
 import './contents.mjs'
+import { publication, withChanges } from './edition.mjs'
 import { labelTables } from '../docs/.vitepress/table-labels.mjs'
 import {readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync, cpSync} from 'node:fs'
 import {createHash} from 'node:crypto'
@@ -43,24 +44,13 @@ labelTables(reader)
 const source = ch => 'docs/'+ch.link.slice(1)+(ch.link.endsWith('/')?'index':'')+'.md'
 const location = ch => ch.link+(ch.link.endsWith('/')?'index':'')+'.html'
 const inSequence = ch => ch && !auxiliary.has(ch.channel)
-// Stamp the complete static site once, outside the hydrated application. The
-// exact artifact ID and digest are recorded by build.yml after upload.
-function buildFooter(env) {
-  const local = '<footer class="edition-build">本地预览</footer>'
-  if (env.GITHUB_ACTIONS !== 'true' || env.GITHUB_EVENT_NAME !== 'workflow_dispatch' ||
-      env.GITHUB_REF !== 'refs/heads/main' || env.GITHUB_REPOSITORY !== 'irideas/product-agent-team-book' ||
-      !env.GITHUB_WORKFLOW_REF?.endsWith('/.github/workflows/build.yml@refs/heads/main')) return local
-  const { GITHUB_RUN_ID: run, GITHUB_RUN_ATTEMPT: attempt, GITHUB_SHA: sha } = env
-  if (!/^[1-9]\d*$/.test(run) || !/^[1-9]\d*$/.test(attempt) || !/^[a-f0-9]{40}$/.test(sha)) throw Error('Invalid publication metadata')
-  const instant = new Date().toISOString()
-  const label = new Date(Date.parse(instant) + 8 * 3600000).toISOString().slice(0,16).replaceAll('-', '.').replace('T',' ')
-  const link = 'https://github.com/' + env.GITHUB_REPOSITORY + '/actions/runs/' + run + '/attempts/' + attempt
-  if (env.GITHUB_STEP_SUMMARY) writeFileSync(env.GITHUB_STEP_SUMMARY,
-    'Build ' + label + ' (Asia/Shanghai) | UTC ' + instant + ' | Run ' + run + ' | Attempt ' + attempt + ' | Commit ' + sha + '\n', { flag:'a' })
-  return '<footer class="edition-build" data-commit="' + sha + '"><a href="' + link +
-    '" title="北京时间 · 查看构建记录">Build <time datetime="' + instant + '">' + label + '</time></a></footer>'
-}
-const footer = buildFooter(process.env)
+// Use the timestamp embedded in this build's server-rendered publication record.
+const stamped = file(root+'lookup/changes.html').match(/class="build-record"><strong>Build <time datetime="([^"]+)"/)
+const edition = publication(process.env, stamped?.[1])
+const {footer,instant,run,attempt,sha,label} = edition
+if (!file(root+'lookup/changes.html').includes(edition.panel)) throw Error('Inconsistent publication record')
+if (instant && process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY,
+  'Build ' + label + ' (Asia/Shanghai) | UTC ' + instant + ' | Run ' + run + ' | Attempt ' + attempt + ' | Commit ' + sha + '\n', {flag:'a'})
 for (const path of readdirSync(root, { recursive:true }).filter(path=>path.endsWith('.html'))) {
   const html = file(root+path)
   if (!html.includes('</body>') || html.includes('<footer class="edition-build"')) throw Error('Unexpected page layout: '+path)
@@ -115,7 +105,7 @@ for(const [path, html] of pages){
 if(slides.size !== sheetCount) throw Error('PDF page references')
 const step=(ch,dir)=>inSequence(ch)?'<a href="#'+ch.id+'">'+dir+' · '+ch.text+'</a>':''
 const content = chapters.map((ch,i)=>{
-  const md = file(source(ch))
+  const md = withChanges(file(source(ch)), edition)
   const html = pages.get(location(ch))
   const ids = [...md.matchAll(/\{#([\w-]+)\}/g)].map(m=>m[1])
   if(!ids.includes(ch.id))throw Error(source(ch)+' missing chapter anchor')

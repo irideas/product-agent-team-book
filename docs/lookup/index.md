@@ -12,4 +12,8 @@
 - [专业参照目录](../lookup/references.md#professional-references)　已知标准、方法或工具的名称时，按资料类型找原件和引用章节。
 - [来源与取舍](../lookup/sources.md#scope)　要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。
 
+## 出版记录 {#edition-history}
+
+- [变更记录](../lookup/changes.md#changes)　查看当前站点的构建来源、历次提交和可追溯的发布记录。
+
 <!-- chapters:end -->

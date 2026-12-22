@@ -318,3 +318,12 @@ html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .edition-build a { text-decoration: underline; text-underline-offset: .22em; }
 .edition-build a:hover { color: var(--vp-c-brand-1); }
 .edition-build a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.build-record {
+  border-inline-start: 3px solid var(--vp-c-brand-1);
+  padding: .65rem 1rem;
+  background: var(--vp-c-bg-soft);
+  overflow-wrap: anywhere;
+  line-height: 1.9;
+}
+.build-record code { white-space: normal; }
