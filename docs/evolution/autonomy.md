@@ -110,6 +110,6 @@ L2 的“完整”包括常规专业选择。若工程师每次都要补选遗�
 
 两项工作可以分开调整。Personal Agent 仍能可靠整理历史，但无人值守时不能发现新情况，就保留前一项帮助，把即时处置交给具备条件的人。重新取得访问权限后，还要看到它在实际可用的时间内识别变化、联系正确的承担者并核实处置结果。一次消息发送成功支持不了这整项承诺。
 
-**回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate)
+**回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Launch　开放服务与初期稳定](../development/launch.md#phase-launch) · [Operate　维持服务与价值](../development/operate.md#phase-operate)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

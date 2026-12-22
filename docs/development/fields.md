@@ -201,6 +201,6 @@ Web 产品依赖浏览器提供的能力，也受设备、输入方式、网络�
 
 跨专业意见冲突时，回到[联合成果](./lifecycle.md#joint)查各自采用的依据。若用户已经受到影响，先按[现场控制和恢复](../evolution/service.md#recovery)保护仍在进行的工作。
 
-**回到研发工作**　[Design　形成能够建设的方案](../development/design.md#phase-design) · [Build　交出能共同工作的增量](../development/build.md#phase-build) · [Verify　判断准备开放的范围](../development/verify.md#phase-verify) · [Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch)
+**回到研发工作**　[Design　形成可实施的方案](../development/design.md#phase-design) · [Build　交付可用增量](../development/build.md#phase-build) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Launch　开放服务与初期稳定](../development/launch.md#phase-launch)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

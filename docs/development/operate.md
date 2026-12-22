@@ -1,8 +1,6 @@
-# Operate　维持服务与持续价值 {#phase-operate}
+# Operate　维持服务与价值 {#phase-operate}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Operate
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　服务恢复接收新请求时，旧请求可能仍在排队。分别追到每笔业务的结果、用户受到的影响和继续维持服务的代价。
 
@@ -125,6 +123,6 @@ Product Owner（产品负责人）和 Product Sponsor（产品赞助人）要比
 
 </details>
 
-前一阶段　[Launch　使用户取得服务并稳定初期运行](./launch.md#phase-launch)　·　接着读　[Iterate　用真实结果重议方向](./iterate.md#phase-iterate)
+前一阶段　[Launch　开放服务与初期稳定](./launch.md#phase-launch)　·　接着读　[Iterate　依据成效重议方向](./iterate.md#phase-iterate)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

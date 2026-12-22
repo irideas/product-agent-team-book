@@ -136,6 +136,6 @@ Product Owner 需要保留的是一项选择为什么值得做、对谁有效、
 
 继续读[专业判断的独立性](./team.md#professional-review)，看真实异议怎样到达 Product Owner。若困难出在目标人群的选择，先看[谁承担改变的代价](../development/product.md#beneficiaries)。
 
-**回到研发工作**　[Discover　发现值得投入的机会](../development/discover.md#phase-discover) · [Define　确定要兑现的产品承诺](../development/define.md#phase-define) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
+**回到研发工作**　[Discover　判断机会价值](../development/discover.md#phase-discover) · [Define　明确产品承诺](../development/define.md#phase-define) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

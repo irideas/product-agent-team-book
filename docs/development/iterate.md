@@ -1,8 +1,6 @@
-# Iterate　用真实结果重议方向 {#phase-iterate}
+# Iterate　依据成效重议方向 {#phase-iterate}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Iterate
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　收益落空时，先分清原承诺没有兑现，还是兑现后仍无助于用户。前者可能要修复，后者需要重看最初的问题。
 
@@ -128,4 +126,4 @@ AWS 样例区分收益差距的成因、投入预测的修订和是否采纳预�
 
 如果新的问题值得调查，回到 [Discover](./discover.md#phase-discover)。沿全书继续读，下一篇转向[个人与团队怎样分工](../organization/collaboration.md#collaboration)。面对同一项新发现，哪些事可以交给 Personal Agent，哪些取舍仍要由人来做？
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

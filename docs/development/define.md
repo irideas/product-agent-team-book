@@ -1,8 +1,6 @@
-# Define　确定要兑现的产品承诺 {#phase-define}
+# Define　明确产品承诺 {#phase-define}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Define
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　把承诺写到能够分辨成功、失败和证据不足的程度。人群、用途或例外一变，原定的接受条件可能也要重议。
 
@@ -146,6 +144,6 @@ Product Owner 提出成功指标、基线、目标人群和观察期间，说明
 
 </details>
 
-前一阶段　[Discover　发现值得投入的机会](./discover.md#phase-discover)　·　接着读　[Design　形成能够建设的方案](./design.md#phase-design)
+前一阶段　[Discover　判断机会价值](./discover.md#phase-discover)　·　接着读　[Design　形成可实施的方案](./design.md#phase-design)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

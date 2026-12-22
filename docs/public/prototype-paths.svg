@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="558" viewBox="0 0 700 558" role="img" aria-labelledby="t d">
+<title id="t">两轮原型偏差，从哪里修起？</title>
+<desc id="d">左列是已选定的体验在开发中走样，要把约定交给开发和测试，核实实现行为。右列是原型不断增加功能却不能支持决定，要先说明想查清什么，再选择要做的部分。两列各自从上到下阅读。</desc>
+<defs>
+  <marker id="down" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#365777"/></marker>
+</defs>
+<rect width="700" height="558" fill="#f4f8fd" rx="16"/>
+<g font-family="'Microsoft YaHei','PingFang SC',sans-serif" text-anchor="middle">
+  <text x="350" y="45" font-size="29" font-weight="bold" fill="#15395f">两轮原型偏差，从哪里修起？</text>
+  <g fill="#154e89">
+    <rect x="16" y="75" width="324" height="62" rx="12"/>
+    <rect x="360" y="75" width="324" height="62" rx="12"/>
+  </g>
+  <g fill="white" font-size="24" font-weight="bold">
+    <text x="178" y="115">已选定的体验没实现</text>
+    <text x="522" y="115">做了原型仍无法选择</text>
+  </g>
+  <g stroke="#365777" stroke-width="4" marker-end="url(#down)">
+    <path d="M178 142V173"/><path d="M522 142V173"/>
+    <path d="M178 300V347"/><path d="M522 300V347"/>
+  </g>
+  <g fill="#ffedbf">
+    <rect x="16" y="178" width="324" height="116" rx="12"/>
+    <rect x="360" y="178" width="324" height="116" rx="12"/>
+  </g>
+  <g font-size="22" fill="#693f02">
+    <text x="178" y="225">原型演示了预期行为</text><text x="178" y="264">实际产品却做不到</text>
+    <text x="522" y="225">功能越做越多</text><text x="522" y="264">却说不清排除了哪种方案</text>
+  </g>
+  <g fill="#dcf2ef">
+    <rect x="16" y="352" width="324" height="124" rx="12"/>
+    <rect x="360" y="352" width="324" height="124" rx="12"/>
+  </g>
+  <g fill="#075b58" font-size="23" font-weight="bold">
+    <text x="178" y="393">查设计与实现的交接</text>
+    <text x="522" y="393">先明确要作的决定</text>
+  </g>
+  <g fill="#174563" font-size="21">
+    <text x="178" y="426">对照必须保留的行为</text><text x="178" y="455">查实际结果在哪一步改变</text>
+    <text x="522" y="426">找出能改变选择的观察</text><text x="522" y="455">据此决定原型要做到哪一步</text>
+  </g>
+  <text x="350" y="525" fill="#254662" font-size="21">两列分别代表两轮经历，沿箭头从现象读到应对办法。</text>
+</g>
+</svg>

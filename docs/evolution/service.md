@@ -96,7 +96,7 @@ Product Owner 还需判断，这项纠正能否由现有团队持续承担，还
 
 工程维护者需要知道什么前提曾被漏掉、哪种观察能提前发现它。Chief 要据此重查岗位所需的判断和可用的工具。Product Owner 重查用户真正得到的结果与代价。将教训记入资料库，使以后的人有机会找到它。要检验[经验能否迁移](../development/engineering.md#transfer)，还须看下一位采用者是否识别了相同条件，并据此改变了工作。
 
-**回到研发工作**　[Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
+**回到研发工作**　[Launch　开放服务与初期稳定](../development/launch.md#phase-launch) · [Operate　维持服务与价值](../development/operate.md#phase-operate) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
 [宣讲 64 · 团队已经做出来了，用户用上了吗？](../talks/web.md#slide-64)
 

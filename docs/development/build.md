@@ -1,8 +1,6 @@
-# Build　交出能共同工作的增量 {#phase-build}
+# Build　交付可用增量 {#phase-build}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Build
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　各部件单独可用，组合后仍可能出错。要让下一位验证者知道交出了哪一组实现、配置与依赖，怎样重现它的行为。
 
@@ -18,7 +16,11 @@
 
 当两个部件都符合各自接口、合起来却做不成一件事，先查接口有没有写清同一对象、状态和时点。业务分析人员解决规则歧义，架构人员评估设计偏差，必要时更新设计决定。若新解释会改变用户权益，须重开 Define 的取舍。实现者无权靠默认值替人作出这种选择。
 
-[接手设计方案](./architecture.md#design-handoff)时，要分清本地可以证明的行为和依赖外方才能证实的条件。
+### 从改期原型到票务记录 {#ticket-evidence}
+
+[接手设计方案](./architecture.md#design-handoff)时，要分清本地可以证明的行为和依赖外方才能证实的条件。以 [Design 选定的改期方案](./design.md#prototype-to-build)为例，旅客查看差价后可以退出，确认改期前原票应当仍能使用。原型能让人试着退出，却不能证明票务方保留了乘车资格。
+
+开发人员要把同一张测试票的初始状态、询价时实际调用的接口、退出后的票务记录对应起来，注明使用的构建和环境。若联调时用模拟服务代替票务方，就要告诉[后续核验人员](./verify.md#return-paths)哪一步仍需向票务方求证。
 
 ## 从合入记录到接受增量 {#basis-work-build}
 
@@ -125,6 +127,6 @@ AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organizati
 
 </details>
 
-前一阶段　[Plan　落实执行与服务条件](./plan.md#phase-plan)　·　接着读　[Verify　判断准备开放的范围](./verify.md#phase-verify)
+前一阶段　[Plan　落实执行与服务条件](./plan.md#phase-plan)　·　接着读　[Verify　核实开放条件](./verify.md#phase-verify)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

@@ -27,7 +27,7 @@ Agent 很快就有了答复，为什么工作还会停下来？
 
 过去一个月，我们反复向智能体（Agent）说出想法，想做出新产品，也想改进已有产品。很快就有了回应，可在这段实践里，许多工作经过反复解释和返工，仍没有交出真正可用的结果。最费精力的，恰恰是自己还要追问工作停在了哪里。先从一次交接说起。
 
-[PDF 第 1 页](/team-development.pdf#page=1)　·　[正文 · 引言　从一个想法到一次可靠的合作](../introduction.md#introduction)　·　[全书总纲](../index.md#overview)
+[PDF 第 1 页](/team-development.pdf#page=1)　·　[正文 · 引言：从想法到可靠协作](../introduction.md#introduction)　·　[全书总纲](../index.md#overview)
 
 ### 02　进度写着完成，开发人员拿什么动手？ {#slide-02}
 
@@ -133,7 +133,7 @@ Product Owner（产品负责人）要持续判断产品方向、权衡代价并�
 
 有人知道材料已经收到，就不再重复提交。有人要在改签期限前决定是否出行，只知道收件仍然没有帮助。研究人员要找已办理、改走人工和放弃的人，核实可靠消息最早何时可得。若消息总在期限后才出现，改页面很难帮到第二群人。只获准研究公开流程时，不能据此调阅个人记录。
 
-[PDF 第 7 页](/team-development.pdf#page=7)　·　[正文 · Discover　发现值得投入的机会](../development/discover.md#phase-discover)
+[PDF 第 7 页](/team-development.pdf#page=7)　·　[正文 · Discover　判断机会价值](../development/discover.md#phase-discover)
 
 ### 08　六成自助，分母究竟是谁 {#slide-08}
 
@@ -549,7 +549,7 @@ Increment（产品增量）要和已有产品一起工作，满足约定的完�
 
 回到 Design 的旅客。用模拟订单可以观察等待时会不会重复点击。技术探索可以查接口能否识别同一次请求。到了 Build，开发人员要把真实依赖接起来，交出能重现行为的实现、配置和异常处理办法。如果作为 Minimum Viable Product（最小可行产品，MVP）只开放一条线路来检验需求，仍得处理真实票款、失败恢复与支持。下一步就看确认时突然断线会怎样。
 
-[PDF 第 32 页](/team-development.pdf#page=32)　·　[正文 · Build　交出能共同工作的增量](../development/build.md#phase-build)　·　[Prototype、技术探索与 Increment](../development/design.md#prototype-limit)
+[PDF 第 32 页](/team-development.pdf#page=32)　·　[正文 · Build　交付可用增量](../development/build.md#phase-build)　·　[Prototype、技术探索与 Increment](../development/design.md#prototype-limit)
 
 ### 33　提交后断线，第二次点击会发生什么 {#slide-33}
 
@@ -649,7 +649,7 @@ Increment（产品增量）要和已有产品一起工作，满足约定的完�
 
 假设规格只要求错误旁边有文字。页面做到了，键盘使用者却找不到下一个错误。实现可能符合这一条要求，预期任务仍未完成。应追到需求与设计，不能只让测试人员重复原步骤。
 
-[PDF 第 38 页](/team-development.pdf#page=38)　·　[正文 · Verify　判断准备开放的范围](../development/verify.md#phase-verify)
+[PDF 第 38 页](/team-development.pdf#page=38)　·　[正文 · Verify　核实开放条件](../development/verify.md#phase-verify)
 
 ### 39　一次有用的测试，要让错误实现露出来 {#slide-39}
 
@@ -734,7 +734,7 @@ User Acceptance Testing（UAT）关注业务能否办成。Production Readiness 
 
 有条件开放要先找到条件已经满足的证据。有人批准试点，配置却仍指向旧服务，实际就没向这群人提供新能力。即使入口已切换，某个用户能否取到应得内容，要查到这一次请求与业务结果。
 
-[PDF 第 43 页](/team-development.pdf#page=43)　·　[正文 · Launch　使用户取得服务并稳定初期运行](../development/launch.md#phase-launch)
+[PDF 第 43 页](/team-development.pdf#page=43)　·　[正文 · Launch　开放服务与初期稳定](../development/launch.md#phase-launch)
 
 ### 44　首批稳定，能否扩大范围 {#slide-44}
 
@@ -943,7 +943,7 @@ User Acceptance Testing（UAT）关注业务能否办成。Production Readiness 
 
 从 Operate 带来的数字只能给出可能的范围。两条分支分别演算，不能合在一起。即使八成达标，如果只是原本就能自助的人换了入口，原来需要帮助的人仍然受阻，就要回到 Discover 研究原因。若原来的办法可行，只是某入口失效，就先恢复它。修复与重新调查可以同时做。
 
-[PDF 第 55 页](/team-development.pdf#page=55)　·　[正文 · Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)　·　[Operate 的首月记录](../development/operate.md#service-evidence)
+[PDF 第 55 页](/team-development.pdf#page=55)　·　[正文 · Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)　·　[Operate 的首月记录](../development/operate.md#service-evidence)
 
 ### 56　几支团队同时出错，先查各自用了什么 {#slide-56}
 

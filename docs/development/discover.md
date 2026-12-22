@@ -1,8 +1,6 @@
-# Discover　发现值得投入的机会 {#phase-discover}
+# Discover　判断机会价值 {#phase-discover}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Discover
-
-[全书目录](../index.md#contents) · [查术语 · 产品与阶段](../lookup/terms.md#terms-product) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　用户抱怨同一个步骤，可能有不同成因。先找能区分这些解释的事实，再决定是否值得投入，或只资助下一次调查。
 
@@ -117,6 +115,6 @@ Product Owner 的[投入建议](../organization/owner.md#recommendation)应当�
 
 </details>
 
-接着读　[Define　确定要兑现的产品承诺](./define.md#phase-define)
+接着读　[Define　明确产品承诺](./define.md#phase-define)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[产品与阶段术语](../lookup/terms.md#terms-product)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

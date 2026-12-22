@@ -82,6 +82,6 @@ Personal Agent 越了解人的习惯，越需要把**记得、建议和获准**�
 
 继续读[共同履责与主动提问](./owner.md#owner)，看产品选择如何形成。若要查团队何时应当反对当前方案，转到[专业判断的独立性](./team.md#professional-review)。
 
-**回到研发工作**　[Discover　发现值得投入的机会](../development/discover.md#phase-discover) · [Define　确定要兑现的产品承诺](../development/define.md#phase-define)
+**回到研发工作**　[Discover　判断机会价值](../development/discover.md#phase-discover) · [Define　明确产品承诺](../development/define.md#phase-define)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

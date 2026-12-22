@@ -179,7 +179,7 @@ Superpowers 把主张完成前重新取得证据，与协作时核规格、查�
 
 **继续横读**　[需求与规格](./requirements.md#requirements) → [架构与设计](./architecture.md#architecture) → [交付与运行](./delivery.md#delivery)
 
-**回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Build　交出能共同工作的增量](../development/build.md#phase-build) · [Verify　判断准备开放的范围](../development/verify.md#phase-verify) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
+**回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Build　交付可用增量](../development/build.md#phase-build) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
 [宣讲 56 · 几支团队同时出错，先查各自用了什么](../talks/web.md#slide-56)
 

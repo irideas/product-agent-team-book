@@ -1,8 +1,6 @@
-# Verify　判断准备开放的范围 {#phase-verify}
+# Verify　核实开放条件 {#phase-verify}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Verify
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　先对准拟开放的人群和实际候选，再区分业务接受、技术表现与运行准备。准备意见只能支持其证据覆盖的开放范围。
 
@@ -39,6 +37,20 @@
 
 </details>
 
+## 从一次失败找到需要重做的工作 {#return-paths}
+
+旅客办理改期时只是查看了差价，还没确认就退出了。他说原票已经不能用了。先别急着改页面。对照 [Design 选定的行为](./design.md#prototype-to-build)与 [Build 交出的调用记录](./build.md#ticket-evidence)，核验人员要查明这张票在询价前是否有效，在哪一步失效。若只有退出成功的画面，原票能否使用仍然未知。
+
+**图解**　每行从左向右读。根据查到的原因，沿箭头找需要重做的工作。改过方案或实现后，要对受影响的行为重新验证。
+
+- **Build**　设计要求只查价格，开发人员却把询价接到了改签接口。修正调用后，再用同一条件核对票的状态。
+- **Design**　实现遵循了设计，但所选接口一询价就会注销原票。即使代码完全符合接口说明，团队仍要另找能保住原票的办法。
+- **Define**　若可行方案都无法兑现承诺，团队须说明限制及受影响的人群，由有权者决定是否改变范围或停止这项服务。旧承诺在有效变更前仍须履行。
+
+![核实原票失效后，按原因分别回到 Build 修正调用、Design 改选方案，或 Define 重议承诺。](../public/return-paths.svg)
+
+负责查证的 Worker（专业工作承担者）交出证据和未决问题，Chief（团队负责人）组织各专业判断哪些结论仍有效。若 Human Owner（人类负责人）与受任的 Delegate（受托代表）共同履行 Product Owner（产品负责人）的职责，Delegate 要查明哪些旅客会受影响，比较替代方案的代价。遇到由 Human Owner 保留的取舍，须把证据和建议交给本人决定。若已经有旅客受损，[运行方要先保护受影响的人](./operate.md#phase-operate)，不能等到下一轮决定以后才补救。
+
 ## 用户认可与生产就绪可以得出相反结论 {#basis-work-verify}
 
 在 Amazon Web Services（AWS）的样例中，Business Analyst（业务分析师）协调 User Acceptance Testing（用户验收测试，UAT），记录参与者、情境和结果。QA / Tester（质量与测试人员）会同 Product Owner（产品负责人）依据接受条件和缺陷处置结果签认。
@@ -63,7 +75,7 @@ Production Readiness Review（生产就绪评议，PRR）另由可靠性工程�
 
 ## 质量、业务和运行意见的适用范围
 
-用户接受、生产运行就绪、合规判断、已知问题的风险接受和开放日期，各自有对象与有权者。一份准确解释产品为何不合格的报告，可以完全满足核验委托。受检产品却仍然不适合开放。Delegate（受托代表）可以说明收窄开放影响哪些人，Chief（团队负责人）负责综合实际可支持的范围，谁能[批准使用](./lifecycle.md#decision)另查权源。
+用户接受、生产运行就绪、合规判断、已知问题的风险接受和开放日期，各自有对象与有权者。一份准确解释产品为何不合格的报告，可以完全满足核验委托。受检产品却仍然不适合开放。Delegate 可以说明收窄开放影响哪些人，Chief 负责综合实际可支持的范围，谁能[批准使用](./lifecycle.md#decision)另查权源。
 
 准备开放时，要区分[提供专业材料、签认适用和授权执行](../organization/responsibility.md#release-responsibility)。能汇集用户试用证据的成员，未必有权代表用户作接受决定。
 
@@ -77,7 +89,7 @@ AWS 阶段概述将上市准备材料列在发布工作下。具体到章末原�
 
 试着算两笔各为 0.006 元的费用。按约定，合计 0.012 元，账单应收 0.01 元。逐笔取整则各收 0.01 元，合计 0.02 元。核验人员可以直接从有效计费规则和原始用量推出预期，再查实际账单。若只能确认账单生成成功，却看不到计费明细，还不能判断其中哪些运算符合规则。两份报告若都从同一个出错的计算程序取得预期，也可能把同一个错误判为正确。
 
-核实金额以后还要看用户能否发现和纠正差错。若约定允许用户逐项提出异议，键盘使用者能打开第一笔费用，却无法转到下一笔，就要区分是实现违背约定，还是原要求根本遗漏了必要的使用条件。前者回到 Build，后者回到 Define。参见[质量工程的近例](./fields.md#review-quality)与[可访问性](./fields.md#access)。
+核实金额以后还要看用户能否发现和纠正差错。若约定允许用户逐项提出异议，键盘使用者能打开第一笔费用，却无法转到下一笔，可沿用[上面的判断方法](#return-paths)。设计支持键盘而实现漏了按键处理，回到 Build。设计本身只考虑鼠标，回到 Design。若连哪些人须能独立完成操作都没说清，还得回到 Define。参见[质量工程的近例](./fields.md#review-quality)与[可访问性](./fields.md#access)。
 
 即使换一个 Agent 执行原脚本，也不能补上预期值的独立依据。[回归意见](../evolution/professional-autonomy.md#regression-duty)要说明哪些预期独立成立、哪些承诺仍然未证。
 
@@ -135,6 +147,6 @@ AWS 阶段概述将上市准备材料列在发布工作下。具体到章末原�
 
 </details>
 
-前一阶段　[Build　交出能共同工作的增量](./build.md#phase-build)　·　接着读　[Launch　使用户取得服务并稳定初期运行](./launch.md#phase-launch)
+前一阶段　[Build　交付可用增量](./build.md#phase-build)　·　接着读　[Launch　开放服务与初期稳定](./launch.md#phase-launch)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

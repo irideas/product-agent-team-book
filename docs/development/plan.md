@@ -2,8 +2,6 @@
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Plan
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　预算已批，关键数据却还不能用。分清哪些工作可以先做，哪些必须等资料、权限或专业人员真正到位。
 
 资料提供方答应提供数据，负责实现的人今天却连一条获准使用的记录都拿不到。假如你负责安排第一批工作，会让整组人都等，还是让他们先用模拟数据动手？答案取决于每项工作要解决的专业问题。
@@ -126,6 +124,6 @@ Chief（团队负责人）安排[胜任且能履职的人](../organization/team.
 
 </details>
 
-前一阶段　[Design　形成能够建设的方案](./design.md#phase-design)　·　接着读　[Build　交出能共同工作的增量](./build.md#phase-build)
+前一阶段　[Design　形成可实施的方案](./design.md#phase-design)　·　接着读　[Build　交付可用增量](./build.md#phase-build)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

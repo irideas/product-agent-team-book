@@ -124,7 +124,7 @@ Define 决定要把哪个问题纳入产品范围。若证据支持符合条件�
 
 这些约定同时影响[核验规则](./engineering.md#system)和[配置与质量判断](./fields.md#configuration)。现场出现偏差时，先保留当时有效的依据，再查[谁真正受益](../evolution/service.md#effects)。
 
-**回到研发工作**　[Discover　发现值得投入的机会](../development/discover.md#phase-discover) · [Define　确定要兑现的产品承诺](../development/define.md#phase-define) · [Iterate　用真实结果重议方向](../development/iterate.md#phase-iterate)
+**回到研发工作**　[Discover　判断机会价值](../development/discover.md#phase-discover) · [Define　明确产品承诺](../development/define.md#phase-define) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
 [宣讲 60 · 改变一个生效条件，结论就会翻转](../talks/web.md#slide-60)
 

@@ -1,4 +1,4 @@
-# 团队组织与独立判断 {#team}
+# 团队组织与专业角色 {#team}
 
 [全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　团队组织与独立判断
 
@@ -259,7 +259,7 @@ Chief 先在权限内安排临时承担者，约定谁可以继续发出操作�
 
 接着读[跨阶段的职责与交接](./responsibility.md#responsibility)，从形成推荐追到换人以后谁能解除暂停。
 
-**回到研发工作**　[Design　形成能够建设的方案](../development/design.md#phase-design) · [Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Verify　判断准备开放的范围](../development/verify.md#phase-verify) · [Operate　维持服务与持续价值](../development/operate.md#phase-operate)
+**回到研发工作**　[Design　形成可实施的方案](../development/design.md#phase-design) · [Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Operate　维持服务与价值](../development/operate.md#phase-operate)
 
 [宣讲 57 · 换了成员，哪些东西仍然有效](../talks/web.md#slide-57)
 

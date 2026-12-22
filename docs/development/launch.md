@@ -1,8 +1,6 @@
-# Launch　使用户取得服务并稳定初期运行 {#phase-launch}
+# Launch　开放服务与初期稳定 {#phase-launch}
 
 [全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Launch
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 
 > **本章要点**　把获准开放、实际可达、用户能办成事和服务有人接手分开查证。发现其中一步落空，就要决定是否暂停扩大范围。
 
@@ -115,6 +113,6 @@ Product Owner 要把允许开放的人群、渠道和已有义务讲给负责执
 
 </details>
 
-前一阶段　[Verify　判断准备开放的范围](./verify.md#phase-verify)　·　接着读　[Operate　维持服务与持续价值](./operate.md#phase-operate)
+前一阶段　[Verify　核实开放条件](./verify.md#phase-verify)　·　接着读　[Operate　维持服务与价值](./operate.md#phase-operate)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

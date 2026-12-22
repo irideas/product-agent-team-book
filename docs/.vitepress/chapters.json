@@ -8,7 +8,7 @@
         "id": "overview"
       },
       {
-        "text": "引言　从一个想法到一次可靠的合作",
+        "text": "引言：从想法到可靠协作",
         "link": "/introduction",
         "id": "introduction"
       }
@@ -18,17 +18,17 @@
     "text": "第一篇　产品开发九阶段",
     "items": [
       {
-        "text": "Discover　发现值得投入的机会",
+        "text": "Discover　判断机会价值",
         "link": "/development/discover",
         "id": "phase-discover"
       },
       {
-        "text": "Define　确定要兑现的产品承诺",
+        "text": "Define　明确产品承诺",
         "link": "/development/define",
         "id": "phase-define"
       },
       {
-        "text": "Design　形成能够建设的方案",
+        "text": "Design　形成可实施的方案",
         "link": "/development/design",
         "id": "phase-design"
       },
@@ -38,27 +38,27 @@
         "id": "phase-plan"
       },
       {
-        "text": "Build　交出能共同工作的增量",
+        "text": "Build　交付可用增量",
         "link": "/development/build",
         "id": "phase-build"
       },
       {
-        "text": "Verify　判断准备开放的范围",
+        "text": "Verify　核实开放条件",
         "link": "/development/verify",
         "id": "phase-verify"
       },
       {
-        "text": "Launch　使用户取得服务并稳定初期运行",
+        "text": "Launch　开放服务与初期稳定",
         "link": "/development/launch",
         "id": "phase-launch"
       },
       {
-        "text": "Operate　维持服务与持续价值",
+        "text": "Operate　维持服务与价值",
         "link": "/development/operate",
         "id": "phase-operate"
       },
       {
-        "text": "Iterate　用真实结果重议方向",
+        "text": "Iterate　依据成效重议方向",
         "link": "/development/iterate",
         "id": "phase-iterate"
       }
@@ -78,7 +78,7 @@
         "id": "owner"
       },
       {
-        "text": "团队组织、十四种角色与独立判断",
+        "text": "团队组织与专业角色",
         "link": "/organization/team",
         "id": "team"
       },
@@ -178,7 +178,7 @@
     "text": "宣讲附录",
     "items": [
       {
-        "text": "随书宣讲 · 从愿望到可用的 Web 产品",
+        "text": "从愿望到可用的 Web 产品",
         "link": "/talks/web",
         "id": "talk-web"
       }

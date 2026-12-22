@@ -14,12 +14,12 @@
 <text x="69" y="212">③　Personal Agent 受任为 Delegate，与 Human Owner 共同履责</text>
 </g>
 <path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M156 232 V330"/>
-<path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M343 334 V233"/>
-<text x="76" y="285" font-size="20" fill="#173c62" font-weight="500">范围</text>
-<text x="250" y="285" font-size="20" fill="#173c62" font-weight="500">反馈</text>
+<path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M343 334 V233"/>
+<text x="76" y="285" font-size="20" fill="#173c62" font-weight="500">工作范围</text>
+<text x="250" y="285" font-size="20" fill="#A73A31" font-weight="500">专业判断</text>
 <rect x="32" y="334" width="395" height="376" rx="14" fill="#E0F4F1"/>
 <text x="229" y="375" font-size="27" fill="#075B58" font-weight="700">Product Agent Team</text>
-<text x="229" y="411" font-size="21" fill="#075B58" font-weight="500">Chief 与 Worker 按条件兼岗</text>
+<text x="229" y="411" font-size="21" fill="#075B58" font-weight="500">Chief 统筹，Worker 提供专业依据</text>
 <rect x="54" y="438" width="351" height="99" rx="14" fill="white"/>
 <text x="229" y="477" font-size="23" fill="#075B58" font-weight="700">团队建设与胜任</text>
 <text x="229" y="512" font-size="20" fill="#173c62" font-weight="500">谁能判断、谁须独立复核</text>
@@ -47,5 +47,5 @@
 <path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M707 858 H752 V156 H708"/>
 <path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M592 796 V750 H399 V712"/>
 <text x="390" y="961" font-size="21" fill="#1265BC" font-weight="700">实线　工作依赖，不转授决定权</text>
-<text x="390" y="999" font-size="21" fill="#A73A31" font-weight="700">虚线　现场反馈，可能改变产品选择、团队判断或通用方法</text>
+<text x="390" y="999" font-size="21" fill="#A73A31" font-weight="700">虚线　专业意见与现场结果，供各方修正判断</text>
 </g></svg>
