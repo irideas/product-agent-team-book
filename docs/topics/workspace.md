@@ -58,6 +58,25 @@
 
 对于真实的版本化软件开发，配置管理提供识别具体组成、协调改变和追踪状态的通用专业基础。它不仅保护代码，也可保护正式规格和工程配置的适用关系。[ISO 10007:2017 的公开说明](https://committee.iso.org/sites/tc176/home/projects/published/iso-10007-2017.html)覆盖配置识别、变化控制、状态记录及相关管理职责。信息治理还包含业务事实、组织权限、知识来源与保留处置，范围比源码或配置管理更广。
 
+### 本书的一次出版记录 {#book-release-evidence}
+
+本书的[工程规格](https://github.com/irideas/product-agent-team-book/blob/740dbd4389858af527ceda99217ecfa8cf05efcb/specs/engineering.md)要求把核对过的同一份构建制品用于正式部署。修订 [da23019](https://github.com/irideas/product-agent-team-book/commit/da2301941f03ab2e67cdad9443d9f2ebb36c56e6) 只改工程规格，明确哪些变化需要重新生成宣讲制品。从这笔提交可以查到规则的变化。要查读者所见内容的来源，还要找到一次具体出版的实际记录。
+
+![内容提交 740dbd4 对应一次确定的构建。该次构建生成的制品由发布流程核对并用于正式部署。](../public/book-release-evidence.svg)
+
+*图　从一次出版回查内容来源。实线连接构建与部署依据，虚线指向仍需从读者入口观察的结果。图中编号只标识这一次出版。*
+
+[内容修订 740dbd4](https://github.com/irideas/product-agent-team-book/commit/740dbd4389858af527ceda99217ecfa8cf05efcb) 是[构建 51076688171](https://github.com/irideas/product-agent-team-book/actions/runs/51076688171) 的输入。构建生成制品 `17553713454`。[部署 51076903671](https://github.com/irideas/product-agent-team-book/actions/runs/51076903671) 的记录列出相同的提交、构建编号、制品编号及归档摘要，核对文件清单后部署到 GitHub Pages。
+
+<details>
+<summary>制品身份和内容摘要分别能说明什么</summary>
+
+该次归档的 SHA-256 摘要为 `8139f24863ba27955467cdc1332b47cc84b24f74dfe1e758d1ceb9d76689ffd2`。制品有原生编号和可定位的内容。若记录摘要，要保留算法及摘要对应的对象，归档摘要与站内单个文件的摘要用途不同。能找到生成活动时，保留活动引用。两次构建即使产出相同字节，也各有运行记录。同样，部署记录中出现与提交相同的标识文字，仍须按记录的来源和用途区分两者。
+
+</details>
+
+[W3C PROV-DM](https://www.w3.org/TR/prov-dm/) 用使用与生成关系说明活动、输入和产物的来源。要判断当次工作符合哪些要求，还要查[生效的采用决定](./engineering.md#adoption-effect)。要判断当时哪些人从哪个入口读到了新内容，还需要相应的运行观察。旧部署记录无法说明今天在提供哪个版本。
+
 ## 按用途选择存放原件的系统 {#governance-services}
 
 团队使用的服务各有擅长的能力，信息治理不能由某个平台的栏目名称来决定。下面是软件产品常见的一种组织方式。具体产品可用 GitLab、Jira、Confluence、独立资料空间、设计平台、CI/CD 及制品库等不同组合，不必同时启用下列所有服务。
