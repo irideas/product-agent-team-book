@@ -77,6 +77,12 @@
 
 [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) 用使用与生成关系说明活动、输入和产物的来源。要判断当次工作符合哪些要求，还要查[生效的采用决定](./engineering.md#adoption-effect)。要判断当时哪些人从哪个入口读到了新内容，还需要相应的运行观察。旧部署记录无法说明今天在提供哪个版本。
 
+### 构建来源与旧制品的保存 {#build-retention}
+
+[GitHub Actions 的运行编号](https://docs.github.com/en/actions/reference/workflows-and-actions/variables)在重跑时保持不变。需要定位某次执行时，还要给出尝试编号（run attempt）。本书页脚标明生成静态站的北京时间。核对一次发布，要从构建运行和尝试找到提交、输入条件与输出制品，再查部署实际选用的制品。这里借鉴 [SLSA 的构建来源说明](https://slsa.dev/spec/v1.2/build-provenance)，不据此主张满足某一认证等级。
+
+本书的[构建工作流](https://github.com/irideas/product-agent-team-book/blob/fdf7dde4a36111c4a091f97217594657f56ee4c2/.github/workflows/build.yml)为站点归档设置了 7 天保留期。交付时能沿用同一制品，数月后则可能只剩记录和摘要。需要取回旧版时，应先查原件是否仍可取得。按原提交重新构建，即使字节一致，也要保留新一次构建的来源。这个限制说明保存条件，不能据此推断前例实际发生过重跑或归档丢失。
+
 ## 按用途选择存放原件的系统 {#governance-services}
 
 团队使用的服务各有擅长的能力，信息治理不能由某个平台的栏目名称来决定。下面是软件产品常见的一种组织方式。具体产品可用 GitLab、Jira、Confluence、独立资料空间、设计平台、CI/CD 及制品库等不同组合，不必同时启用下列所有服务。
