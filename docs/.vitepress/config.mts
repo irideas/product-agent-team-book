@@ -138,7 +138,6 @@ export default defineConfig({
   themeConfig: {
     aside: false, sidebarMenuLabel: '目录', outlineTitle: '本章导航',
     logo: {src: '/mark.svg', alt: ''},
-    siteTitle: '自主产品开发',
     sidebar: {
       '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
       '/talks/':section('talk-channel'), '/':sidebar(body)

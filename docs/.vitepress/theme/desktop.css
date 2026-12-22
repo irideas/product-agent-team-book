@@ -327,3 +327,30 @@ html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   line-height: 1.9;
 }
 .build-record code { white-space: normal; }
+
+/* The title and the available controls share a row, independently of the contents rail. */
+.book-shell .VPNavBar .container > .title {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.book-shell .VPNavBar .container > .content { flex-shrink: 0; }
+.book-shell .VPNavBarTitle .logo { flex: none; }
+.book-shell .VPNavBarTitle .title span {
+  white-space: normal;
+  line-height: 1.32;
+  text-wrap: balance;
+  word-break: normal;
+}
+@media (min-width: 960px) {
+  .book-shell .VPNavBar.has-sidebar .container > .title {
+    position: static;
+    width: auto;
+    background: var(--vp-nav-bg-color);
+    padding-right: 12px;
+  }
+  .book-shell .VPNavBar.has-sidebar .container > .content { padding-left: 0; }
+}
+@media (max-width: 539px) {
+  :root { --vp-nav-height: 76px; }
+  .book-shell .VPNavBarTitle .title { font-size: .9375rem; }
+}

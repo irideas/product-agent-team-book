@@ -14,6 +14,6 @@
 
 ## 出版记录 {#edition-history}
 
-- [变更记录](../lookup/changes.md#changes)　查看当前站点的构建来源、历次提交和可追溯的发布记录。
+- [变更记录](../lookup/changes.md#changes)　查看当前构建时间、对应提交和历次修改。
 
 <!-- chapters:end -->

@@ -15,12 +15,11 @@ export function publication(env, instant = builtAt) {
   const { GITHUB_RUN_ID: run, GITHUB_RUN_ATTEMPT: attempt, GITHUB_SHA: sha } = env
   if (!/^[1-9]\d*$/.test(run) || !/^[1-9]\d*$/.test(attempt) || !/^[a-f0-9]{40}$/.test(sha)) throw Error('Invalid publication metadata')
   const label = new Date(Date.parse(instant) + 8 * 3600000).toISOString().slice(0,16).replaceAll('-', '.').replace('T',' ')
-  const link = 'https://github.com/' + env.GITHUB_REPOSITORY + '/actions/runs/' + run + '/attempts/' + attempt
   if(new Date(instant).toISOString()!==instant) throw Error('Missing build timestamp')
   const time = '<time datetime="'+instant+'">'+label+'</time>'
   return {
     instant, run, attempt, sha, label,
-    panel: '<aside class="build-record"><strong>Build '+time+'</strong>（北京时间）<br>源提交 <a href="'+repo+'/commit/'+sha+'"><code>'+sha+'</code></a><br><a href="'+link+'">构建 '+run+' · 第 '+attempt+' 次执行</a>　<a href="'+repo+'/actions/workflows/pages.yml">部署工作流</a></aside>',
+    panel: '<aside class="build-record"><strong>Build '+time+'</strong>（北京时间）<br>源提交 <a href="'+repo+'/commit/'+sha+'"><code>'+sha.slice(0,7)+'</code></a></aside>',
     footer: '<footer class="edition-build" data-commit="' + sha + '"><a href="/lookup/changes.html" title="北京时间 · 查看变更记录">Build ' + time + '</a></footer>'
   }
 }
