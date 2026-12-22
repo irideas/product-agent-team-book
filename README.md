@@ -1,14 +1,18 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-**[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/)**
+**[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/read/)**
 
-在仓库中阅读 Markdown 源文件，可从[总纲与目录](docs/index.md)进入，先读[引言](docs/introduction.md)，再沿 [Discover](docs/development/discover.md) 至 [Iterate](docs/development/iterate.md) 九阶段顺读。读完四篇，可从[结语](docs/conclusion.md)回看协作中的具体困难。专业专题可查[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[跨阶段的职责与交接](docs/organization/responsibility.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)。[随书宣讲](docs/talks/web.md)沿九阶段串读全书。[完整宣讲 PDF](docs/public/team-development.pdf) 含可检索文字和分节书签。
+在仓库中阅读 Markdown 源文件，可从[总纲与目录](docs/read/index.md)进入，先读[引言](docs/introduction.md)，再沿 [Discover](docs/development/discover.md) 至 [Iterate](docs/development/iterate.md) 九阶段顺读。读完四篇，可从[结语](docs/conclusion.md)回看协作中的具体困难。专业专题可查[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[跨阶段的职责与交接](docs/organization/responsibility.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)。[随书宣讲](docs/talks/web.md)沿九阶段串读全书。[完整宣讲 PDF](docs/public/team-development.pdf) 含可检索文字和分节书签。
 
-阅读[研发九阶段](docs/index.md#routes)，各章先讲通用工作和交付，再以局部应用说明边界。章末可展开查看固定样例中本阶段的工作产物与结果。横读[通用工程体系与项目采用](docs/development/engineering.md)，可接着读[需求与规格](docs/development/requirements.md)、[架构与设计](docs/development/architecture.md)及[交付与运行](docs/development/delivery.md)，从服务恢复反查接续条件与方法修订。
+阅读[研发九阶段](https://product-agent-team.irideas.pro/read/#routes)，各章先讲通用工作和交付，再以局部应用说明边界。章末可展开查看固定样例中本阶段的工作产物与结果。横读[通用工程体系与项目采用](docs/development/engineering.md)，可接着读[需求与规格](docs/development/requirements.md)、[架构与设计](docs/development/architecture.md)及[交付与运行](docs/development/delivery.md)，从服务恢复反查接续条件与方法修订。
 
 [自主范围与能力保持](docs/evolution/autonomy.md)把一项专业活动中的工作分配、监测、接管与权限区分开。对照[回归判断、发布建议与运行接管](docs/evolution/professional-autonomy.md)，可沿九阶段反查何时应交还工作。
 
 各阶段的原件表按专业活动、原表列出的 Role、成果与原表行号查找。可从[四种成果关系](docs/development/lifecycle.md#result-relations)、[Web 使用条件](docs/development/fields.md#web-work)进入，再查[依据的类型与取舍](docs/lookup/sources.md#scope)。
+
+## 仓库维护
+
+[产品规格与项目范围](specs/product.md)　·　[内容设计与写作出版规范](specs/content-design.md)　·　[工程采用与维护](specs/engineering.md)
 
 各章 Markdown 是内容源，篇章顺序见 docs/.vitepress/chapters.json。VitePress 1.6.4 使用 Node 24.24.0 和 npm 11.21.3。执行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`，从输出的本地 HTTP 入口进入。
 
