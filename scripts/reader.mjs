@@ -16,7 +16,7 @@ const details = cardData.phases.map(phase=>{
   const slug = phase.toLowerCase()
   return {text:phase, link:'/topics/roles/'+slug, id:'roles-'+slug, channel:'topic-channel'}
 })
-chapters.splice(roleTopic+1,0,...details)
+chapters.splice(roleTopic+1,0,{text:'十四个专业角色的全生命周期职责', link:'/topics/roles/overview', id:'role-overviews', channel:'topic-channel'},...details)
 // Keep the authored matrix, role headings and links to the original cards in sync.
 const matrixText = file('docs/topics/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
