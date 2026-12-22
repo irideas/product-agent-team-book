@@ -32,7 +32,7 @@
 
 ## 要求、风险控制与接受条件 {#basis-work-define}
 
-怎样才算办完？[系统发出通知、使用者拿到结果、外部办理机构承认结果有效](../organization/responsibility.md#define-responsibility)，对用户的意义各不相同。Delegate（受托代表）要把影响带回产品判断，不能让系统当前能观察到的最后一步替各方决定产品目标。
+怎样才算办完？[系统发出通知、使用者拿到结果、外部办理机构承认结果有效](../organization/responsibility.md#define-responsibility)，对用户的意义各不相同。Product Owner 应明确答应把事情办到哪一步。若已委任 [Delegate](../organization/team.md#posts)（产品负责一侧的代表岗位），由它把不同选择的影响带回讨论。即使系统只能查到通知已发出，也不能据此把承诺缩减到这一步。
 
 若同一个人提交了两笔内容相同的请求，怎样确认交给他的结果对应哪一笔？沿[业务规则到设计和验收的交接](./requirements.md#requirements-handoff)追查要求里遗漏的条件。
 
