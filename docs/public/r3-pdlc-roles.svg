@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">专业角色如何共同支撑产品成果</title><desc id="desc">本书按贡献分组概览 AWS 十四个角色，不表示组织结构、签认权限或岗位数量。</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#40729a"/></marker><marker id="feedback" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a6531b"/></marker></defs><rect x="1" y="1" width="958" height="528" rx="14" fill="#fafbfc" stroke="#e1e6ec"/><text x="28" y="42" font-size="25" font-weight="700" fill="#26384c">专业角色如何共同支撑产品成果</text><rect x="34" y="68" width="426" height="128" rx="14" fill="#edf5fb" stroke="#c9d8e6"/><text x="48" y="95" font-size="19" font-weight="700" fill="#26384c">产品方向与责任</text><text x="48" y="121" font-size="17" font-weight="400" fill="#26384c">Product Sponsor · Product Owner</text><text x="48" y="144" font-size="18" font-weight="400" fill="#26384c">投入与产品方向、范围和优先顺序</text><rect x="498" y="68" width="426" height="128" rx="14" fill="#edf5fb" stroke="#c9d8e6"/><text x="512" y="95" font-size="19" font-weight="700" fill="#26384c">需求与体验</text><text x="512" y="121" font-size="17" font-weight="400" fill="#26384c">Business Analyst · UI/UX Designer</text><text x="512" y="144" font-size="18" font-weight="400" fill="#26384c">需求与验证口径；交互路径和体验设计</text><rect x="34" y="218" width="426" height="128" rx="14" fill="#fff4e8" stroke="#c9d8e6"/><text x="48" y="245" font-size="19" font-weight="700" fill="#26384c">工程实现与质量</text><text x="48" y="271" font-size="17" font-weight="400" fill="#26384c">Architect · Developer · QA / Tester</text><text x="48" y="294" font-size="17" font-weight="400" fill="#26384c">Site Reliability Engineer · Security &amp; Compliance</text><text x="48" y="317" font-size="18" font-weight="400" fill="#26384c">架构、实现、运行环境与安全质量证据</text><rect x="498" y="218" width="426" height="128" rx="14" fill="#edf5fb" stroke="#c9d8e6"/><text x="512" y="245" font-size="19" font-weight="700" fill="#26384c">交付、运行与学习</text><text x="512" y="271" font-size="17" font-weight="400" fill="#26384c">Project Manager · Release Manager</text><text x="512" y="294" font-size="17" font-weight="400" fill="#26384c">Technical Writer · Sales &amp; Marketing</text><text x="512" y="317" font-size="18" font-weight="400" fill="#26384c">Customer Support / Success</text><rect x="117" y="394" width="726" height="58" rx="14" fill="#fff" stroke="#c6d7e6"/><path d="M247 196 V206 H18 V422 H112" fill="none" stroke="#40729a" stroke-width="2" marker-end="url(#arrow)"/><path d="M711 196 V206 H941 V422 H848" fill="none" stroke="#40729a" stroke-width="2" marker-end="url(#arrow)"/><path d="M247 348 V389" fill="none" stroke="#40729a" stroke-width="2"  marker-end="url(#arrow)"/><path d="M711 348 V389" fill="none" stroke="#40729a" stroke-width="2"  marker-end="url(#arrow)"/><text x="144" y="430" font-size="20" font-weight="700" fill="#26384c">共同支撑：清楚的问题、可信的设计、可交付实现、可持续运行</text><text x="37" y="493" font-size="17" font-weight="400" fill="#26384c">分组是本书归纳，不授予批准权，也不决定需要多少岗位或成员。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 502" width="840" height="502" role="img" aria-labelledby="title desc">
+<title id="title">十四种专业角色共同支撑产品成果</title>
+<desc id="desc">按贡献将十四种专业角色分为四组。四条箭头表示对同一产品成果的贡献，不表示上下级、审批顺序或岗位数量。</desc>
+<defs><marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#37779D"/></marker><marker id="alt" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#AE4F0F"/></marker></defs>
+<rect width="840" height="502" fill="#fff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<text x="420" y="36" font-size="26" font-weight="700" fill="#18334B">十四种专业角色怎样共同支撑产品成果</text>
+<rect x="5" y="62" width="202" height="55" rx="10" fill="#EBF6FF"/>
+<text x="106" y="96.5" font-size="20" font-weight="700" fill="#145C88">产品方向与责任</text>
+<text x="106" y="148" font-size="16" font-weight="400" fill="#18334B">Product Sponsor</text>
+<text x="106" y="172" font-size="16" font-weight="400" fill="#18334B">Product Owner</text>
+<text x="106" y="196" font-size="16" font-weight="400" fill="#18334B"></text>
+<text x="106" y="309" font-size="19" font-weight="700" fill="#18334B">确定投入方向</text>
+<text x="106" y="335" font-size="19" font-weight="700" fill="#18334B">与产品优先次序</text>
+<path d="M106 351 v37" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
+<rect x="214" y="62" width="202" height="55" rx="10" fill="#EBF6FF"/>
+<text x="315" y="96.5" font-size="20" font-weight="700" fill="#145C88">需求与体验</text>
+<text x="315" y="148" font-size="16" font-weight="400" fill="#18334B">Business Analyst</text>
+<text x="315" y="172" font-size="16" font-weight="400" fill="#18334B">UI/UX Designer</text>
+<text x="315" y="196" font-size="16" font-weight="400" fill="#18334B"></text>
+<text x="315" y="309" font-size="19" font-weight="700" fill="#18334B">明确使用情境</text>
+<text x="315" y="335" font-size="19" font-weight="700" fill="#18334B">与接受条件</text>
+<path d="M315 351 v37" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
+<rect x="423" y="62" width="202" height="55" rx="10" fill="#EBF6FF"/>
+<text x="524" y="96.5" font-size="20" font-weight="700" fill="#145C88">工程实现与质量</text>
+<text x="524" y="148" font-size="16" font-weight="400" fill="#18334B">Architect · Developer</text>
+<text x="524" y="172" font-size="16" font-weight="400" fill="#18334B">QA / Tester</text>
+<text x="524" y="196" font-size="16" font-weight="400" fill="#18334B">Site Reliability</text>
+<text x="524" y="220" font-size="16" font-weight="400" fill="#18334B">Engineer</text>
+<text x="524" y="244" font-size="16" font-weight="400" fill="#18334B">Security &amp; Compliance</text>
+<text x="524" y="309" font-size="19" font-weight="700" fill="#18334B">落实技术约束</text>
+<text x="524" y="335" font-size="19" font-weight="700" fill="#18334B">提供质量依据</text>
+<path d="M524 351 v37" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
+<rect x="632" y="62" width="202" height="55" rx="10" fill="#EBF6FF"/>
+<text x="733" y="96.5" font-size="20" font-weight="700" fill="#145C88">交付、运行与学习</text>
+<text x="733" y="148" font-size="16" font-weight="400" fill="#18334B">Project Manager</text>
+<text x="733" y="172" font-size="16" font-weight="400" fill="#18334B">Release Manager</text>
+<text x="733" y="196" font-size="16" font-weight="400" fill="#18334B">Technical Writer</text>
+<text x="733" y="220" font-size="16" font-weight="400" fill="#18334B">Sales &amp; Marketing</text>
+<text x="733" y="244" font-size="16" font-weight="400" fill="#18334B">Customer Support /</text>
+<text x="733" y="268" font-size="16" font-weight="400" fill="#18334B">Success</text>
+<text x="733" y="309" font-size="19" font-weight="700" fill="#18334B">协调交付</text>
+<text x="733" y="335" font-size="19" font-weight="700" fill="#18334B">跟踪使用反馈</text>
+<path d="M733 351 v37" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
+<rect x="5" y="390" width="830" height="60" rx="10" fill="#EBF6FF"/>
+<text x="420" y="427" font-size="22" font-weight="700" fill="#145C88">同一产品成果　有明确用途、能实际使用、可持续改进</text>
+<text x="420" y="482" font-size="18" font-weight="400" fill="#41576C">箭头表示专业贡献。分组便于理解，不决定岗位数、汇报关系或批准权。</text>
+</g>
+</svg>

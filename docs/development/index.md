@@ -69,7 +69,7 @@
 - **工程实现与质量**　Architect、Developer、QA / Tester、Site Reliability Engineer、Security & Compliance。共同形成架构约束、实现、质量证据、运行能力和安全合规要求。
 - **交付、运行与学习**　Project Manager、Release Manager、Technical Writer、Sales & Marketing、Customer Support / Success。支撑协调、发布、可理解的产品资料、面向受众的交付及使用反馈。
 
-![专业角色如何共同支撑产品成果](../public/r3-pdlc-roles.svg)
+![产品方向与责任、需求与体验、工程实现与质量、交付运行与学习四组贡献处于同一层次，共同支撑产品成果。](../public/r3-pdlc-roles.svg)
 
 *图 2　专业角色如何共同支撑产品成果。箭头表示不同专业对同一成果的贡献。*
 

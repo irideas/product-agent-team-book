@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:22:41 · [`fdb495c`](https://github.com/irideas/product-agent-team-book/commit/fdb495c6278112cbe38605b987ce29ae2d7c3df9)　顶栏提供四个频道、全书搜索和 GitHub 入口，简化标题装饰，修正窄窗横向滚动。
+
 - 02:11:18 · [`2ff0fcf`](https://github.com/irideas/product-agent-team-book/commit/2ff0fcf53c684399712e66171556bab4734cfb6b)　补充零漏报估计的适用条件、会话格式的兼容与发布依据、配置管理技能组合及规格维护边界。
 
 - 02:07:58 · [`31fc61a`](https://github.com/irideas/product-agent-team-book/commit/31fc61a74f357893dabd66c97d2e7b3b1d955307)　以更正邮箱后迟到的资格答复为例，说明怎样分别核实无障碍提示、用户恢复操作与后台受理对象。
