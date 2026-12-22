@@ -115,9 +115,9 @@ Product Owner 的[投入建议](../organization/owner.md#recommendation)应当�
 
 Product Owner 汇总这些结果，标明哪些决定已经生效，Chief 明确参与 Define 的专业责任、实际资料入口与工作条件。已有项目的 Iterate 可以带来新的观察及方向，重新进入 Discover 可以沿用结论仍然适用的调查，也无需停止与新问题无关的获准工作。
 
-[按专业角色查阅 Discover 的成果与主责](../topics/roles/discover.md#roles-discover)。下表保留阶段原表的参与分工。查找某一项成果的主要负责者时，以对应原卡为准。
-
 ## Discover 的来源与应用范围 {#basis-discover}
+
+[按专业角色查阅 Discover 的成果与主责](../topics/roles/discover.md#roles-discover)。专题按成果卡的主责归类，下方索引保留流程原表为每项活动列出的参与角色。
 
 [Discover 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/README.md) · [固定流程原表第 119–139 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119-L139) · [全书对照与取舍](../lookup/sources.md#sources-phases)
 
