@@ -7,6 +7,7 @@
 
 ### 2026-12-22
 
+- 23:10:39 · [`0985e38`](https://github.com/irideas/product-agent-team-book/commit/0985e382a64a6bd1e65b688e9c7cb2f786f75d18)　并列术语逐行列出，概念关系和例外保留在正文。更新产品、需求、组织、工程、运行和术语等页面及编辑规范。
 - 23:06:33 · [`1e3051b`](https://github.com/irideas/product-agent-team-book/commit/1e3051b3a2f23d2ea3a1838626b1d3adb0a72e96)　随书宣讲增至 135 页，补充持续委托、专业分工、产品实践与运行责任。网页和 PDF 同版，保留原有链接并校正正文页码。
 - 23:03:55 · [`f89c133`](https://github.com/irideas/product-agent-team-book/commit/f89c13334416c1eeb3b2f3b38d7e1a6aa2f1c46b)　页眉完整显示书名，窄窗可换行。变更记录保留构建时间、对应提交和历次修改摘要。
 - 22:50:55 · [`cf26824`](https://github.com/irideas/product-agent-team-book/commit/cf268247a763ae723d5405597b01cad9f65e6565)　厘清产品决定权、下授与派工，补充服务执行状态与未完责任、成员接续及主查询独立加载实例。

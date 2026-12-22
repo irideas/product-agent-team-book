@@ -36,8 +36,8 @@ AWS 原表把两项容易混淆的工作分开。Architect（架构师）识别�
 
 制定服务目标要先明确测量方法。
 
-- **Service Level Indicator（服务水平指标，SLI）** 是实际观测量。
-- **Service Level Objective（服务水平目标，SLO）** 是在一定观察范围内希望达到的水平。
+- **Service Level Indicator（服务水平指标，SLI）** 定义要量化的服务表现和测量方法。团队按这套方法观察实际运行，才得到相应时段的实测值。
+- **Service Level Objective（服务水平目标，SLO）** 规定该指标在指定范围和期间内的目标。
 
 在 Plan 就应说清分母、时间窗和失败口径。例如，授权请求成功率要看有效请求实际办成了多少，不能把正确拒绝无权请求视为必须消除的失败。即使成功率很高，把资料交给无权取得的人仍是一次越权披露。业务分析人员另要说明何时、怎样观察预期收益，参见[服务目标与发布条件](../lookup/sources.md#discipline-sources)。
 

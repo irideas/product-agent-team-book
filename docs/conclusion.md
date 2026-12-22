@@ -28,7 +28,7 @@ Personal Agent 可以帮助人延续先前的判断，与专业团队分担研�
 
 <span id="shared-design"></span>**一项承诺要成为几个专业都能使用的工作依据。** Design 确定如何向用户表达结果、哪一方能够确认业务事实、发生冲突时怎样保护原有权益。Plan 将方案落实到人员、资源、环境和[实际接手条件](./development/plan.md#ready-work)。Build 将实现与配置组合起来，交付[可运行的增量](./development/build.md#build-increment-package)。设计人员提供的方案、开发人员做出的制品和测试人员采用的预期，都应指向当时有效的要求。
 
-在本书的组织安排中，Product Agent Team 承担专业研发。Chief 组织各专业协作并综合判断，Worker 在职责范围内完成专业工作。Role 描述专业职责，Post 是组织中承载持续责任的位置。Member 指人或智能体在特定组织中的成员身份，Membership 说明成员以何种身份参与组织。[谁担任哪个岗位、何时任职、可以作哪些决定](./organization/team.md#posts)还要分别查明。成员能取得资料、具备判断能力并获得必要授权，才能实际接手工作。
+Product Agent Team 承担专业研发。团队以 Chief、Worker 两类岗位组织分工，具体岗位按需配置 Role（专业角色）。担任 Chief 的成员组织团队协作并综合判断，担任 Worker 的成员在专业职责范围内独立研究与实施。Post（岗位）承载的责任在成员更替时仍然有效。Member 指人或智能体在特定组织中的成员身份，Membership 说明成员以何种身份参与组织。[谁担任哪个岗位、何时任职、可以作哪些决定](./organization/team.md#posts)还要分别查明。成员能取得资料、具备判断能力并获得必要授权，才能实际接手工作。
 
 <span id="after-use"></span>**判断服务的成效要追到用户取得结果的地方。** [Verify](./development/verify.md#basis-work-verify) 分别判断实现是否符合要求、目标用户能否办成事、运行人员能否承接。Launch 根据有效决定安排开放，再核对真实入口、适用人群和部署范围。Operate 持续提供服务，也要追查中断前已经受理的请求。系统恢复后，有人可能仍在等待，有的请求已经过期，须由有权处置的一方完成[后续补救](./evolution/service.md#outstanding)。Iterate 再比较原先的困难、实际成效及持续投入，据此修订方案、调整方向或停止无益的投入。
 

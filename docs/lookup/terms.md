@@ -64,10 +64,10 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 
 - **Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。
-- **Chief（团队负责人）** 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
-- **Worker（专业工作承担者）** 对所承担的具体专业判断和交件负责。
+- **Chief（团队负责人）** 岗位的任职者组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
+- **Worker（专业工作承担者）** 岗位的任职者对所承担的具体专业判断和交件负责。
 
-Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
+Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该类别的共同组织职责，行使相应职权。具体岗位可以配置不同的专业角色，任职者还要具备相应的专业能力。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
 
 见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
@@ -87,7 +87,10 @@ Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的�
 - **Solution（解决办法）** 是在一定情境下满足需要的具体方式。
 - **Initiative（改变举措）** 说明为推动改变而采取的行动。
 - **Project（项目）** 临时组织一段有明确结果和结束条件的工作。
-- **Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。
+- **Mandate（委托）** 规定谁为谁承担什么责任、适用范围和持续条件。
+- **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。
+
+委托、任职与授权可在同一决定中明确。任何一项单独成立，都不足以证明其余两项成立。具体行权还要满足适用的任职、授权及现场条件。参见[持续委任与实际授权](../topics/team.md#team-mandate)。
 
 见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
@@ -105,7 +108,7 @@ Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的�
 
 - **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
 - **Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。
-- **Activity（专业活动）** 指为专业目的开展的实际工作。
+- **Activity（专业活动）** 是为专业目的开展的工作。PDLC 描述其目标、典型做法和成果。具体产品的记录还要区分计划中的活动与实际发生的活动。
 - **Artifact（工作产物）** 是其中可识别、保存和使用的交件。
 - **Outcome（结果）** 通常说明哪些变化或决定已经发生。
 - **Increment（产品增量）** 是能与原有能力一起使用的改变。
@@ -127,7 +130,7 @@ Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的�
 
 - **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 - **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
-- **Work Issue（工作项）** 指团队需要跟进的具体工作，例如处理一项缺陷或落实一项变更。GitHub Issues 是记录和跟踪工作项的一种服务。见[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Work Issue（工作项）** 记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
 
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
@@ -161,9 +164,14 @@ Chief 和 Worker 是团队内部的两类岗位。本书采用 AWS 样例中的�
 
 见[Verify 的专业任务](../development/verify.md#phase-verify)。
 
-- **Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现。
-- **Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。
-- **Error Budget（错误预算）** 是按服务目标和统计周期计算的可容许偏差，用于权衡可靠性和变更投入，不能豁免安全或业务义务。
+- **Service Level Indicator（服务水平指标，SLI）** 定义要量化的服务表现。实测值来自对指定时段和范围的实际观测。
+- **Service Level Objective（服务水平目标，SLO）** 规定指标在指定范围及期间内要达到的水平。
+- **Error Budget（错误预算）** 由目标和统计口径确定。按事件比例计算时，99.9% 的合格率目标对应 0.1% 的不合格额度。预算用于管理变更风险，不能豁免安全或业务义务。
+- **Service Level Agreement（服务水平协议，SLA）** 约定向适用的使用方提供怎样的服务，也可规定未履行约定时的处理方式。
+- **Recovery Time Objective（恢复时间目标，RTO）** 规定中断后应在多长时间内恢复服务。
+- **Recovery Point Objective（恢复点目标，RPO）** 规定数据需要恢复到的时间点。
+
+恢复目标用于设计和安排投入。事故中的实际恢复情况与[受影响事项的补救](../topics/operations.md#operations-recovery)须分别确认。
 
 见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
 

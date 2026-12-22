@@ -2,6 +2,8 @@
 
 AWS 的产品开发生命周期（PDLC）样例用成果卡描述工作产物（Artifact）和取得的结果（Outcome），每张卡标明主要负责者（Primary owner）。沿行读，可以看到同一专业在哪些阶段承担主要责任。沿列读，可以找到一个阶段交给不同专业的工作。卡片数量不能用来推算岗位编制、工作量或签字权限。
 
+本专题沿用原卡分类。卡片描述团队应取得的成果。以[增量接受记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md)为例，原卡要求列明接纳和退回的工作及理由。实际项目要说明本次评议针对哪份制品、有权者作出了什么决定，才能形成相应记录。即使增量已经接受，获准开放的范围和用户实际取得的结果还需分别查明。
+
 以投资为例，Discover 由 Product Owner 准备[商业论证](./roles/discover.md#p1-r2)，说明投资理由、成本和关键假设。到了 Define，[获批的商业论证](./roles/define.md#p2-r1)由 Product Sponsor 主责。第一项为决定提供依据，第二项记录决定产生的结果。
 
 [按专业角色理解全生命周期职责](./roles/overview.md#role-overviews)　从产品投入到运行支持，了解每种专业角色在什么阶段提供什么成果、谁会用到这些成果。需要查具体分工时，可回到下方矩阵。

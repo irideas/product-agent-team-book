@@ -22,7 +22,13 @@ Operate 是持续履行当前产品责任的阶段。产品已经由用户实际
 | 观察经营与产品实际价值 | Business Analyst、Product Owner、Product Sponsor | 经营表现、业务指标与收益跟踪、续约和收入相关信息、运营评议和决定；为后续产品选择及资源调整提供依据 |
 | 运行接续与专业协调 | Project Manager、Chief 及实际运行岗位 | 常态运行的责任安排与实际工作条件、未结事项、工作记录与处置关系；保障团队或环境变化后的持续履行 |
 
-站点可靠性工程（Site Reliability Engineering，SRE）以用户依赖的服务行为为出发点。[Google SRE 的服务水平目标方法](https://sre.google/sre-book/service-level-objectives/)区分实际表现和目标。Service Level Indicator（SLI，服务水平指标）表达可以观察的服务表现，例如合格请求按期完成比例；Service Level Objective（SLO，服务水平目标）规定相应指标的目标与计算时期。对采用错误预算（Error Budget）办法的团队，预算说明在约定时期允许偏离目标的数量或比例，用于权衡可靠性改进和新变化。业务结果的正确性以及适用的不可豁免安全要求仍须按本身的要求处理，不能以平均可用性达标抵消。
+站点可靠性工程（Site Reliability Engineering，SRE）从用户依赖的服务行为出发。[Google SRE 的服务水平目标方法](https://sre.google/sre-book/service-level-objectives/)区分指标、实测值和目标。
+
+- **服务水平指标（SLI）** 定义需要量化的服务表现，例如符合条件的请求中按期办结的比例。按约定口径统计，才能得到一段时间内的实测值。
+- **服务水平目标（SLO）** 规定指标要达到的水平、适用范围和计算时期。
+- **[错误预算（Error Budget）](https://sre.google/workbook/implementing-slos/)** 按同一口径从目标推算，供团队权衡可靠性改进和变更风险。
+
+例如，若目标是符合条件的请求每月按期办结率至少达到 99.9%，错误预算就是该月这类请求总数的 0.1%。一万笔中已有十笔未按期办结，预算就已用完。低于目标后没有额外额度。这个算法适用于按事件比例设定的目标。平均可用性达标也不能抵消错误的业务结果或豁免安全要求。
 
 ## 维持服务与保护权益
 
