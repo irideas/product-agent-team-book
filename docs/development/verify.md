@@ -18,6 +18,16 @@
 
 [迁移演练](./delivery.md#migration)要能暴露总数相同却发生逐笔错配的问题。没有存量和迁移责任时，这一项可以不适用。
 
+### 修好重复扣款，另一笔付款还能成功吗
+
+接着看 [Build 交来的付款变更](./build.md#example-build)。假设旧程序在银行已扣款、回执却丢失时，会把重试当成新付款。开发人员修正了识别重复请求的办法。下一次测试只付了一笔钱，能说明问题解决了吗？
+
+**先重现原来的触发条件。** 在测试环境中，等支付方记账后截住第一条回执，再从原入口重试。查扣款记录和订单状态，确认只扣了一次，订单也正确显示为已付款。若这次回执立即到达，就没有试到原来出错的那一步。Confirmation Testing（修复确认测试）查的是原缺陷是否消除，前面说的 Validation 关心的是产品能否满足使用需要。
+
+**再试一笔本来就应该成功的付款。** 同一个人紧接着支付另一笔同额订单。若新规则只按账户和金额去重，它会防住重复扣款，也会拦住这次正当支付。Regression Testing（回归测试）要查改变有没有破坏应当保持的行为。这里沿用 [ISTQB 基础级大纲 v4.0.1 第 2.2.3 节](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30)的区分。
+
+质量人员据此补充容易漏掉的测试。如果项目采用了 AWS [回归结果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/regression-test-results.md)的要求，还须在接近生产的环境中，对确切的发布候选运行完整回归测试集，说明每项接受条件由什么证据覆盖。影响分析能指出还缺哪些试验，[不能自行免掉已约定的检查](./engineering.md#method-choice)。
+
 <details id="booking-verify">
 <summary>应用示例　会议室预订（选读） · 演示通过，组织者能放心通知大家吗？</summary>
 
@@ -83,7 +93,7 @@
 
 AWS 阶段概述将上市准备材料列在发布工作下。Project Manager (Delivery)（项目经理）定期汇总准备状态，Release Manager（发布负责人）据此跟踪部署条件。Product Sponsor（产品赞助人）综合各方意见评估上市准备程度。资料由谁汇集，不能用来判定谁有权放行。
 
-交给 [Launch](./launch.md#phase-launch) 时，团队要说明每项证据适用的人群与环境、待处理问题，以及拟开放的批次和日期。下一步由有权者决定是否按这些条件执行。另见[接受的限度](./lifecycle.md#acceptance)。
+**首批用户已经选定，服务仍可能需要推迟开放。** AWS 的[首批用户示例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-launch-cohort.md)由 Product Sponsor 和 Product Owner 确认首批人群，写明扩大范围的条件和退出或回退办法。团队把适用的版本、环境、待处理的问题和拟开放日期交给 [Launch](./launch.md#phase-launch) 的负责人，由有权者根据实际部署条件决定能否执行。即使名单没有变化，共用的付款服务一旦换版，团队仍须说明[原来的意见还能支持哪些判断](./lifecycle.md#acceptance)。
 
 ## 应用边界　使两种实现给出不同结果 {#example-verify}
 
