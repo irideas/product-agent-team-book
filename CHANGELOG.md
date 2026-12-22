@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 01:46:58 · [`d34602b`](https://github.com/irideas/product-agent-team-book/commit/d34602b86d5003e2a2a916ef050e75d6b46f3481)　九阶段章末索引直达中文成果详情。返回章节时恢复原表的展开状态和键盘焦点。
+
 - 01:39:30 · [`c5928dd`](https://github.com/irideas/product-agent-team-book/commit/c5928dd05af7928a8e97741090e12db059e62777)　补充收益临界值、迁移后的资格与写入、规格组合冲突、技能评测、测试层级、无障碍认证和服务退出。
 - 01:35:51 · [`0d95a68`](https://github.com/irideas/product-agent-team-book/commit/0d95a685e9dd890465e5c1db02c79f45bd04c97f)　补全上线、运行与迭代的成果详情。三十项专业实践可按阶段展开，查阅相关成果及其主责。
 - 01:32:21 · [`f480e1b`](https://github.com/irideas/product-agent-team-book/commit/f480e1b234321e62c15b3a009929d49dd2c8b5ac)　十四种专业角色可按阶段查分工与交接，补全从机会研究到检验的成果条件和裁剪范围。

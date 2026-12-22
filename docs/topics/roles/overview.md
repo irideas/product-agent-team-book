@@ -8,7 +8,7 @@
 
 以下内容依据 [AWS 产品开发生命周期样例中的十四种角色](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)及成果卡编写。从角色名下的跨阶段工作进入，可查各阶段专业分工、具体交接与成果。展开阶段贡献可按主责数量快速定位。
 
-**主责与参与的区别**　[原角色表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)区分成果主责（A，Accountable）与共同承担（R，Responsible）。征询意见（C，Consulted）和接收通知（I，Informed）按实际组织安排。角色表未单列 Build 的最小可行产品，矩阵按原成果卡计入开发人员一次。Define 的跨专业确认另列，不分摊给十四个角色。成员任职与批准权由实际组织确定。
+**主责与参与的区别**　[原角色表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)区分成果主责（A，Accountable）与共同承担（R，Responsible）。征询意见（C，Consulted）和接收通知（I，Informed）按实际组织安排。角色表未单列 Build 的最小可行产品，矩阵按原成果卡计入开发人员一次。[Define 的跨专业确认](./define.md#aws-l199)按具体要求和执行责任确定参与者，不要求十四个角色全员签字。成员任职与批准权由实际组织确定。
 
 ## Product Sponsor（产品赞助人） {#role-overview-1}
 

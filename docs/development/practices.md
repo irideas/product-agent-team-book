@@ -40,6 +40,8 @@
 <details id="aws-p01">
 <summary>跨阶段查阅　·　持续发现与问题验证</summary>
 
+用户研究可为问题陈述提供直接证据。设计合作方的承诺有助于接触研究对象，尚不足以证明用户遇到了所说的问题。
+
 - **发现**　[机会说明](../topics/roles/discover.md#aws-l119)、[利益相关者分布](../topics/roles/discover.md#aws-l123)、[有证据的问题陈述](../topics/roles/discover.md#aws-l126)、[用户画像](../topics/roles/discover.md#aws-l129)
 - **实现**　[设计合作方承诺](../topics/roles/build.md#aws-l396)
 - **运行**　[客户支持与反馈趋势](../topics/roles/operate.md#aws-l634)、[带分类标签的工单数据集](../topics/roles/operate.md#aws-l635)
@@ -77,6 +79,8 @@
 
 <details id="aws-p03">
 <summary>跨阶段查阅　·　投入与商业可行性评估</summary>
+
+投资回报模型直接支持方案比较。成交与失单分析能帮助解释收益假设发生了什么变化，投资决定仍由有权方作出。
 
 - **发现**　[商业论证](../topics/roles/discover.md#aws-l122)、[可行性初评](../topics/roles/discover.md#aws-l124)、[市场分析报告](../topics/roles/discover.md#aws-l125)、[机会规模估算](../topics/roles/discover.md#aws-l127)、[投资回报模型](../topics/roles/discover.md#aws-l128)、[竞争格局报告](../topics/roles/discover.md#aws-l130)、[定价基准报告](../topics/roles/discover.md#aws-l131)、[投资回报的技术成本依据](../topics/roles/discover.md#aws-l132)、[获批预算与投入承诺](../topics/roles/discover.md#aws-l138)
 - **定义**　[获批的投入理由](../topics/roles/define.md#aws-l167)、[商业模式决定](../topics/roles/define.md#aws-l169)
