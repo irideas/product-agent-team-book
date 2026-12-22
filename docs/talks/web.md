@@ -873,9 +873,9 @@ User Acceptance Testing（UAT）关注业务能否办成。Production Readiness 
 
 **若人每次仍须指出漏查的入口，完整活动就还没有交出去。**
 
-回到预约修复。若每次都要人提醒补测旧客户端的重试查询，Agent 即使能写完整报告，仍在辅助。若它能自行发现共用的写入逻辑，选择两条路径、查证并形成判断，人继续主动找漏并能及时拦下，才有 L2 的分工。换到另一类产品，还要重看这些条件是否具备。
+回到预约修复。若每次都要人提醒补测旧客户端的重试查询，Agent 即使能写完整报告，仍在辅助。若它能自行发现共用的写入逻辑，选择两条路径、查证并形成判断，人继续主动找漏并能及时拦下，才有 L2 的分工。换到另一类产品，还要重看这些条件是否具备。要进一步让人只接管例外，还得看没有报上来的报告。假设 20 份必须复核的报告中，Agent 只识别出 18 份。人把收到的报告看得再快，也接不到漏掉的两份。接下来，看看已经报上来的例外还来不来得及处理。
 
-[PDF 第 51 页](/team-development.pdf#page=51)　·　[正文 · 回归判断从发现风险开始](../evolution/professional-autonomy.md#regression-duty)
+[PDF 第 51 页](/team-development.pdf#page=51)　·　[正文 · 回归判断从发现风险开始](../evolution/professional-autonomy.md#regression-duty)　·　[示例 · 没报上来的例外](../evolution/autonomy.md#missed-exceptions)
 
 ### 52　告警送达，仍要留出判断与阻断的时间 {#slide-52}
 
