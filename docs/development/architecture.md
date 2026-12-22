@@ -80,4 +80,10 @@
 
 若开发只能得到模拟返回，仍可在 [Build](./build.md#phase-build) 证明本地会拒绝旧通知覆盖新结果。若外方并不提供修订关系，则不能在 [Verify](./verify.md#phase-verify) 宣称真实环境也能辨认先后。团队应补上外方保证、改用权威回查，或缩小开放范围。直到[真实交付组合](./delivery.md#release-combination)中也具备这些条件，原设计意见才能支持相应的运行判断。
 
+### 从原型观察到实施约束 {#prototype-evidence}
+
+[预约时段的例子](./requirements.md#effective-expression)中，交互原型能让设计人员观察用户能否分清相邻、冲突与已取消的预约。若两个入口同时确认同一时段，系统还必须在写入时保证最多一笔确认生效。模拟页面演示不了这项保证。架构人员可用实验性原型在实际存储条件下制造并发冲突，观察写入和失败恢复。若计划沿用原型代码，还要界定哪些部分进入正式实现，补齐数据保护、测试和运行条件。
+
+[IREB 需求工程手册第 3.7 节](https://cockpit.ireb.org/media/pages/downloads/cpre-foundation-level-handbook/943ee4272d-1733311662/cpre_foundationlevel_handbook_en_v1.2.pdf#page=74)区分原型的探索、实验和演进用途。[AWS 的交互原型卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md)具体讨论高风险交互的研究。选择方法时，先明确[原型要支持的决定](../topics/prototype.md#status-intent)。
+
 [回到通用工程体系](./engineering.md#system)　·　[回看需求交接](./requirements.md#requirements-handoff)　·　[继续读交付与运行](./delivery.md#delivery)　·　[返回全书目录](../index.md#contents)
