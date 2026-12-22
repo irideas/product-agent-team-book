@@ -5,9 +5,9 @@
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
 
 - [个人与委托](#terms-owner)　Product Owner、Human Owner、Personal Agent、Delegate、Bot、协作基线
-- [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Handoff
+- [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Post Holding、Handoff
 - [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
-- [工程与隐私](#terms-practice)　AWS、DPIA、规格与架构决定
+- [工程实践与运行证据](#terms-practice)　规格、架构决定、隐私影响、验证与确认、服务目标
 - [版本与回退](#terms-revision)　Revision、Pull Request、commit、构建制品、部署范围、Rollback
 - [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT、PRR
 - [自主与监督](#terms-control)　Autonomy、Supervision、Fallback
@@ -38,7 +38,7 @@
 
 **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
 
-**任职（Post Holding）** 说明某个成员在什么时期、什么范围内担任某个岗位。W3C ORG 用 holds 和 heldBy 表示成员与岗位的关联。任职的生效条件和具体权限由组织确定。
+**Post Holding（任职关系）** 说明某个成员在什么时期、什么范围内担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查组织的任职决定和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
 
 **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
 
@@ -70,13 +70,19 @@
 
 **Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
-**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。**Requirement（需求）** 表达产品、系统或工作必须满足的要求。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
+
+**Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
 **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Activity（专业活动）** 指为专业目的开展的实际工作。**Artifact（工作产物）** 是其中可识别、保存和使用的交件。**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
 
-**Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。**Release（发布）** 使确定的版本或制品可供获取。**Deployment（部署）** 将制品和配置装到指定环境。**Launch（开放服务与初期稳定）** 还包括实际向用户开放、支持使用、稳定初期运行。见[开放条件](../development/launch.md#phase-launch)。
+**Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。
+
+**Release（发布）** 使确定的版本或制品可供获取。软件发行记录标明这次发布包含的内容。需要跨多次发布追踪同一版产品时，用 **Product Version（产品版本）** 辨认它。
+
+**Deployment（部署）** 将制品和配置安装到指定环境。**Launch（开放服务与初期稳定）** 包括向用户开放、支持使用和稳定初期运行。[部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
 
 **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。**Decision（决定）** 是有权一方作出的选择。**Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
@@ -102,7 +108,7 @@
 
 **Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现，**Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。**Error Budget（错误预算）** 是按服务目标和统计周期计算的可容许偏差，用于权衡可靠性和变更投入，不能豁免安全或业务义务。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
 
-**通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。**项目采用** 指团队就本次工作选用、裁剪和补充这些内容，明确生效版本及适用范围。**工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+**通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。**项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。**工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
 
 **Principle（原则）** 说明作取舍时应保护的价值。**Policy（政策）** 规定组织的治理边界。**Standard（标准）** 为同类对象提供共同遵循的规定。**Norm（规范）** 明确适用主体应遵守的行为要求。
 
@@ -126,7 +132,7 @@
 
 **Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。**Entry criteria（进入条件）** 说明开始工作的前提。**Exit signal（出口信号）** 指从什么可观察的情形辨认一项工作如何结束。例如发布可能执行、延后或取消，要查明实际发生了哪一种。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
 
-**User Acceptance Testing（用户验收测试，UAT）** 看业务使用者能否按接受条件完成工作。**Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
+**User Acceptance Testing（用户验收测试，UAT）** 由业务使用者按接受条件试办实际任务。智能体可以协助准备证据。需要正式签认时，由有权的业务方作出决定。**Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
 
 ## 自主与监督 {#terms-control}
 

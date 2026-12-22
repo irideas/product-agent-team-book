@@ -34,7 +34,10 @@ async function enlarge(event) {
   if (!trigger || !preview.value?.showModal) return
   const group = trigger.closest('.book-diagram')
   const img = group.querySelector('img')
-  opener = group.querySelector('button')
+  // For a tall figure the button below it may be outside the viewport.
+  opener = trigger
+  if (trigger === img) img.tabIndex = -1
+  opener.focus({ preventScroll: true })
   diagram.value = { src: img.currentSrc || img.src, alt: img.alt }
   width.value = Math.max(1080, Math.ceil(img.clientWidth * 1.5))
   await nextTick()
@@ -45,7 +48,7 @@ function scale(factor) {
   width.value = Math.max(240, Math.min(3600, Math.round((width.value || canvas.value.clientWidth) * factor)))
 }
 function restore() {
-  opener?.focus({ preventScroll: true })
+  if (opener?.isConnected) opener.focus({ preventScroll: true })
   opener = null
   diagram.value = null
 }
@@ -82,8 +85,8 @@ function closeOutline(event) {
         </nav>
         <details v-if="page.headers.length && frontmatter.outline !== false"
                  :key="page.relativePath" class="chapter-jump" @keydown.esc="closeOutline">
-          <summary>本章导航<span aria-hidden="true">{{ page.headers.length }} 节</span></summary>
-          <nav aria-label="本章导航">
+          <summary>{{ frontmatter.outline?.label || '本章导航' }}<span aria-hidden="true">{{ page.headers.length }} 节</span></summary>
+          <nav :aria-label="frontmatter.outline?.label || '本章导航'">
             <ul>
               <li v-for="section in page.headers" :key="section.link">
                 <a :href="section.link">{{ section.title }}</a>
@@ -98,7 +101,7 @@ function closeOutline(event) {
         </details>
       </template>
     </Layout>
-    <dialog ref="preview" class="figure-dialog" aria-label="放大图示" @close="restore">
+    <dialog ref="preview" class="figure-dialog" :aria-label="diagram?.alt || '放大图示'" @close="restore">
       <div class="figure-tools">
         <button type="button" @click="scale(.8)" :disabled="width === 240">缩小</button>
         <button type="button" @click="scale(1.25)" :disabled="width === 3600">放大</button>

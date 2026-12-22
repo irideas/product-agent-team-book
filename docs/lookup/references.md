@@ -11,8 +11,10 @@
 | 主题与出处 | 书中用法与适用限制 | 正文位置 |
 | --- | --- | --- |
 | Web 内容无障碍指南 · [WCAG 2.2，W3C](https://www.w3.org/TR/WCAG22/) | 用焦点顺序、错误识别、状态消息和完整流程等要求分析访问障碍。声称符合某一等级，需要满足该等级的全部适用要求。 | [体验与质量](../development/fields.md#access) |
-| 组织与成员关系 · [W3C Organization Ontology（ORG），2014 Recommendation](https://www.w3.org/TR/vocab-org/) | 借用 Role、Post、Membership 和 holds 等关系。ORG 中的 Agent 有更广泛的含义。本书另行设计 Delegate、Chief 和 Worker 岗位。 | [组织与任职](../organization/team.md#posts) |
+| 组织与成员关系 · [W3C Organization Ontology（ORG），2014 Recommendation](https://www.w3.org/TR/vocab-org/) | 借用 Role、Post、Membership 和 holds 等关系。ORG 中的 Agent 有更广泛的含义。本书另行设计 Delegate、Chief 和 Worker 岗位。 | [组织与任职](../organization/team.md#posts)、[任职与成员关系](../topics/team.md#team-posts) |
 | 来源与修订关系 · [W3C PROV-DM，2013 Recommendation](https://www.w3.org/TR/prov-dm/) | 用来源、修订和代表关系追溯成果由谁形成、基于哪个版本。代表关系的记录本身不能授予权限。 | [岗位责任与委托](../organization/responsibility.md#post-work)、[工作记录](../development/engineering.md#records) |
+| 需求的关联 · [OSLC RM 2.1 约束](https://docs.oasis-open-projects.org/oslc-op/rm/v2.1/requirements-management-shapes.html) | 区分细化、实现与评价关系。具体哪份要求适用，还需要查业务决定。 | [要求表达与生效范围](../development/requirements.md#effective-expression) |
+| 配置管理 · [ISO 10007:2017 公开说明](https://committee.iso.org/sites/tc176/home/projects/published/iso-10007-2017.html) | 依据配置标识、变更控制和状态记录追查版本。另从实际运行记录确认使用条件。 | [版本与定位](../topics/workspace.md#governance-identity) |
 | 需求工程 · [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) | 据公开摘要区分需求工程过程与信息内容。项目按用途选择规格形式。 | [需求与规格](../development/requirements.md#specification-views) |
 | 产品质量模型 · [ISO/IEC 25010:2023](https://www.iso.org/standard/78176.html) | 据公开摘要说明功能之外的质量特性。产品团队确定适用的指标及测量方式。 | [专业领域判断](../development/fields.md#review-requirements) |
 | 以人为中心的设计 · [ISO 9241-210:2019](https://www.iso.org/standard/77520.html) | 据公开摘要说明设计需要持续关注用户及使用情境。阶段划分和设计交件由项目另定。 | [专业活动委托](../organization/owner.md#professional-activity) |
@@ -33,6 +35,8 @@
 | 项目管理术语 · [PMI Lexicon 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95#page=24) | 适配 Project Charter 的授权含义及项目暂时性，区分项目成立与具备开工条件。项目管理协会[项目说明](https://www.pmi.org/about/learn-about-pmi/what-is-project-management)补充理解，不把 9 阶段视作 PMI 过程组。 | [投入和实际启动](../development/lifecycle.md#commitments) |
 | 专业能力与责任层次 · [SFIA 9](https://sfia-online.org/en/sfia-9/responsibilities) | 适配专业知识能力与七级责任层次；使用产品管理、业务处境分析、需求定义与管理、利益相关方关系、功能测试等技能条目描述实际工作。专业能力、岗位条件、Agent自主程度和具体授权分别判断。 | [团队胜任](../organization/team.md#competence)、[Delegate](../organization/delegate.md#delegate) |
 | 人工智能风险管理 · [NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) | 借鉴风险治理、使用背景和监督要求。接管条件、时限和 L0–L4 分工由本书结合专业任务讨论。 | [岗位边界](../organization/owner.md#fit)、[自主性](../evolution/professional-autonomy.md#incident-duty) |
+| 控制基线 · [NIST OSCAL Profile](https://pages.nist.gov/OSCAL/learn/concepts/layer/control/profile/) | 说明从目录中选择、组合和调整控制项的办法。选编完成后还要明确本项目的生效条件。 | [采用与生效](../topics/engineering.md#adoption-effect) |
+| 业务连续性 · [NIST SP 800-34 Rev. 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) | 通过业务影响分析确定系统的恢复目标。旧请求的补救还要逐件追查。 | [服务恢复与用户补救](../topics/operations.md#operations-recovery) |
 | 安全软件开发 · [NIST SP 800-218，SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) | 把安全开发实践纳入已有研发活动。产品团队仍需分析具体风险，选择有效的保护措施。 | [Build](../development/build.md#phase-build) |
 | 软件配置管理 · [IEEE SWEBOK Guide V4，Configuration Management](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) | 参照知识域中的配置标识、变更控制、状态记录、审核和发布管理，辨认实际版本及恢复所需的原件。 | [研发信息与工作条件](../development/basis.md#basis-information) |
 | 产品开发生命周期样例 · [AWS Samples AI-PDLC 固定 55797ac5](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) | 选用九阶段、十四种专业角色和工作产物与结果的区分。用样例的成熟度评估区分自动化深度、覆盖面和组织准备。实际项目另行安排岗位和授权。 | [PDLC](../development/index.md#development-cycle)、[角色专题](../topics/roles.md#role-matrix)、[自主](../evolution/autonomy.md#activity-levels) |
@@ -55,7 +59,7 @@
 | 技术写作 · [Google Technical Writing](https://developers.google.com/tech-writing/) | 适配受众、信息组织、明确术语及精确句法，作为通用协作规范中实际可阅读成果的专业方法；不抹去领域术语和必要解释。 | [通用工作规范](../organization/working-agreements.md#working-agreements) |
 | 需求获取 · [IREB Requirements Elicitation v2.1](https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-elicitation-handbook/adc3d55045-1733311667/advanced_level_elicitation_handbook_en_v2.1.pdf) | 依据要取得的认识选择提问方法。访谈意见还需结合实际任务研究。 | [主动提问](../topics/personal-agent.md#questions-that-matter) |
 | 创新框架 · [Design Council 双钻方法](https://www.designcouncil.org.uk/resources/framework-for-innovation/) | 探索中可以重定问题。开发阶段仍按本书采用的模型组织。 | [产品研究](../topics/owner.md#organizing-discovery) |
-| 需求工程基础手册 · [IREB CPRE Foundation Level Handbook v1.2](https://cockpit.ireb.org/media/pages/downloads/cpre-foundation-level-handbook/943ee4272d-1733311662/cpre_foundationlevel_handbook_en_v1.2.pdf#page=74) | 借鉴第 3.7 节所述的原型方法。用原型消除不确定性，明确设计选择。产品质量与服务条件需另行落实。 | [Design](../development/design.md#prototype-purpose) |
+| 需求工程基础手册 · [IREB CPRE Foundation Level Handbook v1.2](https://cockpit.ireb.org/media/pages/downloads/cpre-foundation-level-handbook/943ee4272d-1733311662/cpre_foundationlevel_handbook_en_v1.2.pdf#page=74) | 借鉴第 3.7 节所述的原型方法。用原型消除不确定性，明确设计选择。产品质量与服务条件需另行落实。 | [Design](../development/design.md#prototype-purpose)、[原型观察与实施约束](../development/architecture.md#prototype-evidence) |
 | 软件测试基础大纲 · [ISTQB Certified Tester Foundation Level Syllabus v4.0.1, §2.2.3](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=30) | 区分确认测试和回归测试。前者核实特定缺陷已修复，后者查找变更对既有行为的影响。 | [Verify](../development/verify.md#phase-verify) |
 
 ## 研究与行业案例 {#references-research}
@@ -89,7 +93,7 @@
 
 | 主题与出处 | 书中用法与适用限制 | 正文位置 |
 | --- | --- | --- |
-| 协作与版本管理 · [GitHub Docs](https://docs.github.com/) | 区分 Code、Issues、Projects、PR、Actions 和 Releases 各自记录的工程事实。实现同样的治理关系也可以采用其他工具。 | [工作信息治理](../development/basis.md#information-services) |
+| 协作与版本管理 · [GitHub Docs](https://docs.github.com/) | 区分 Code、Issues、Projects、PR、Actions 和 Releases 各自记录的工程事实。实现同样的治理关系也可以采用其他工具。 | [研发信息的载体](../development/basis.md#information-services)、[本书的一次出版记录](../topics/workspace.md#book-release-evidence) |
 | 分页与事务隔离 · [PostgreSQL 17](https://www.postgresql.org/docs/17/queries-limit.html) | 参照 §7.6 分页顺序和[§13.2事务隔离](https://www.postgresql.org/docs/17/transaction-iso.html)用于讨论不同查询可能观察到不同状态，具体数据库及配置另核。 | [分页与排序](../development/fields.md#queue-order) |
 | 持续个人协作 · [OpenAI Introducing dots](https://openai.com/index/introducing-dots/) | 观察个人持续协作与主动跟进的产品机制。产品说明不能证明具体岗位的履责成效。 | [通用工作规范](../organization/working-agreements.md#working-agreements)、[引言](../introduction.md#intro-products) |
 | 资料协作 · [OpenAI ChatGPT Space](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt) | 说明共享资料和协作的入口。资料权限与具体执行环境的权限分别确定。 | [研发信息治理](../development/basis.md#information-services) |

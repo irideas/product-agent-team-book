@@ -120,9 +120,13 @@ export default defineConfig({
           token.attrSet('height','1080')
         }
         const tag = image(tokens, index, options, env, self)
-        if (localSvg) return '<span class="book-figure book-diagram">' + tag +
-          '<button hidden type="button" class="figure-open" aria-haspopup="dialog">放大查看</button></span>'
-        return src?.includes('/public/') ? '<span class="book-figure" tabindex="0" role="group" aria-label="投影片，超出宽度时可横向滚动">' + tag + '</span>' : tag
+        if (localSvg || src?.includes('/public/lecture/')) {
+          const label = md.utils.escapeHtml('放大查看' + (token.content || '图示'))
+          return '<span class="book-figure book-diagram">' + tag +
+            '<button hidden type="button" class="figure-open" aria-label="' + label +
+            '" aria-haspopup="dialog">放大查看</button></span>'
+        }
+        return tag
       }
     }
   },

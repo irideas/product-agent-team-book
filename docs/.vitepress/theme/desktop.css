@@ -260,8 +260,9 @@
 
 /* Keep the entire diagram in the text column. Enlarge only on request. */
 @supports selector(dialog:modal) {
-  .book-shell .vp-doc .book-diagram img { min-width: 0; width: 100%; }
-  .book-shell .book-diagram::before { display: none; }
+  .book-mounted .vp-doc .book-diagram img { min-width: 0; width: 100%; }
+  .book-mounted .book-diagram::before { display: none; }
+  .book-mounted .book-diagram img:focus-visible { outline-offset: -3px; }
   .book-mounted .book-diagram img { cursor: zoom-in; }
   @media screen {
     .book-mounted .book-diagram .figure-open {
@@ -285,12 +286,13 @@
   outline: 3px solid #2466a1;
   outline-offset: -3px;
 }
-body:has(.figure-dialog[open]) { overflow: hidden; }
+html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .figure-dialog {
   width: min(96vw, 90rem);
   max-width: 96vw;
-  max-height: 94vh;
-  max-height: 94dvh;
+  height: 94vh;
+  height: 94dvh;
+  max-height: none;
   border: 0;
   padding: 0;
   margin: auto;
@@ -302,5 +304,6 @@ body:has(.figure-dialog[open]) { overflow: hidden; }
 .figure-tools { display: flex; flex-wrap: wrap; gap: .4rem; padding: .55rem; }
 .figure-tools button { padding: .45rem .65rem; font-size: .9rem; }
 .figure-tools button:last-child { margin-left: auto; }
-.figure-canvas { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.figure-canvas { display: grid; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; }
+.figure-dialog .figure-canvas img { align-self: center; }
 .figure-canvas img { max-width: none; height: auto; margin: 0 auto; }
