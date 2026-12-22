@@ -1,3 +1,4 @@
+import './models.mjs'
 // Keep the Markdown legible on GitHub as well as in the web and offline editions.
 // After editing the tree, run node scripts/contents.mjs --write.
 import { readFileSync, writeFileSync } from 'node:fs'

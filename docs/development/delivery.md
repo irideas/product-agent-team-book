@@ -38,6 +38,8 @@
 
 [GitHub Deployments API](https://docs.github.com/en/rest/deployments/deployments) 中的 Deployment 首先表示部署请求，执行方另行上报状态。如果有人从未经批准的入口取得了服务，运行人员仍要记录实际开放范围，追查越界原因。后续处置见[服务恢复与预约补救](../topics/operations.md#reservation-remedy)。
 
+[旧文件迁移](../topics/workspace.md#governance-runtime)展示如何从一笔申请查回实际处理它的实例和当时加载的配置。
+
 ## 新旧版本共存期间的兼容性 {#compatibility-window}
 
 一份结果过去只有“已完成”才会返回编号。新服务为了便于追踪，在“已受理”时也返回同样格式的编号。字段、类型和长度都没改。旧客户端把收到编号解释为办成，用户就可能错过必须继续完成的步骤。

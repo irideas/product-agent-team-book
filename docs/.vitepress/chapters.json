@@ -548,7 +548,7 @@
         "compact": true
       },
       {
-        "text": "术语与出处",
+        "text": "术语、模型与出处",
         "id": "references-guide",
         "items": [
           {
@@ -556,6 +556,12 @@
             "link": "/lookup/terms",
             "id": "terms",
             "note": "查英文名称、书中含义和容易混淆的概念。"
+          },
+          {
+            "text": "模型对象清单",
+            "link": "/lookup/models",
+            "id": "models",
+            "note": "按类型与问题域查对象身份、关联条件和具体例证。"
           },
           {
             "text": "专业参照目录",

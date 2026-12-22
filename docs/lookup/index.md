@@ -6,9 +6,10 @@
 
 <!-- chapters:start -->
 
-## 术语与出处 {#references-guide}
+## 术语、模型与出处 {#references-guide}
 
 - [按领域查术语](../lookup/terms.md#terms)　查英文名称、书中含义和容易混淆的概念。
+- [模型对象清单](../lookup/models.md#models)　按类型与问题域查对象身份、关联条件和具体例证。
 - [专业参照目录](../lookup/references.md#professional-references)　已知标准、方法或工具的名称时，按资料类型找原件和引用章节。
 - [来源与取舍](../lookup/sources.md#scope)　要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。
 

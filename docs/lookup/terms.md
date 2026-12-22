@@ -4,6 +4,8 @@
 
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
 
+需要辨认一个对象、查明它属于哪一类或怎样与其他对象关联时，参见[模型对象清单](./models.md#models)。例如，[任职与授权](./models.md#relation-organization)分开说明谁在任、谁能代表负责人作出决定。
+
 - [个人与委托](#terms-owner)　Product Owner、Human Owner、Personal Agent、Delegate、Bot、协作基线
 - [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Post Holding、Handoff
 - [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
@@ -16,13 +18,17 @@
 
 [通用工作规范](../organization/working-agreements.md#working-agreements)适用于不同领域的协作。[Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)适用于受任承担产品责任的具体工作。
 
-- **Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指组织中承担这些职责的主体。
+- **Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指承担这些职责的个人或组织安排。
 - **Human Owner（人类负责人）** 可以直接履责，提供关键背景，作出保留给本人的决定。
 - **Personal Agent（个人智能体）** 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
 
 本书重点研究 Human Owner 与 Personal Agent 共同履责的安排。
 
 **Delegate（代理人岗位）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
+
+- **Mandate（持续委任）** 规定代理人岗位为谁、就哪一产品承担哪些持续职责。一般的工作委托未必形成这项委任。
+- **actedOnBehalfOf（代表行为）** 在 W3C PROV-DM 中说明一个主体代表另一个主体开展了工作。
+- **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。具体[代表权限](./models.md#model-authorization)可以只授予一名任职者。
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
@@ -34,14 +40,17 @@
 
 从[产品承诺与专业分工](../organization/index.md#organization-promise)理解组织关系。要区分岗位、任职和权限，先看[团队章概览](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
 
-- **Role（角色）** 描述承担什么职责。同一种专业职责可以由多个岗位承担。
-- **Post（岗位）** 是组织保留的承责位置。岗位可以暂时空缺。
+- **Role（角色）** 描述一类专业工作的职责、活动和预期成果。同一种专业职责可以由多个岗位承担。
+- **Post（岗位）** 是负责人一侧或团队为持续承担职责设置的位置。岗位可以暂时空缺。
+- **PostCategory（岗位类别）** 区分岗位归属及共同职责和职权。参见[三类岗位及各自的归属](./models.md#model-postcategory)。
 - **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
 - **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
-- **Post Holding（任职关系）** 说明某个成员在什么时期、什么范围内担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查组织的任职决定和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
+- **Post Holding（任职关系）** 说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查适用的任职依据和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
+- **Actor（行动主体）** 在本书的工作记录中指实际行事的人或智能体。
 - **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
 
-本书所说的 **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
+- **Person（个人）** 是实际参与工作或作出决定的自然人。
+- **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
 
 - **Responsibility（责任）** 说明应当承担哪些工作及结果。
 - **Accountability（答责）** 说明谁有义务解释结果、推动改进。
@@ -63,6 +72,8 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 
+- **Organization（组织）** 由按共同规则协作、承担相应责任的成员构成。
+- **Team（团队）** 是围绕共同成果持续协作的组织。本书主要讨论 Product Agent Team。
 - **Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。
 - **Chief（团队负责人）** 岗位的任职者组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
 - **Worker（专业工作承担者）** 岗位的任职者对所承担的具体专业判断和交件负责。
@@ -86,30 +97,29 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 - **Need（需要）** 是要处理的问题或可以把握的机会。
 - **Solution（解决办法）** 是在一定情境下满足需要的具体方式。
 - **Initiative（改变举措）** 说明为推动改变而采取的行动。
-- **Project（项目）** 临时组织一段有明确结果和结束条件的工作。
-- **Mandate（委托）** 规定谁为谁承担什么责任、适用范围和持续条件。
-- **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。
+- **Project（项目）** 是为取得特定成果而组织的临时工作，有明确的结束条件。
 
 委托、任职与授权可在同一决定中明确。任何一项单独成立，都不足以证明其余两项成立。具体行权还要满足适用的任职、授权及现场条件。参见[持续委任与实际授权](../topics/team.md#team-mandate)。
 
 见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
 - **Business Case（投入论证）** 解释为什么值得付出代价。
-- **Product Charter（产品章程）** 在 Amazon Web Services（AWS）样例中 明确产品范围、决策权和经费使用权。
-- **Project Charter（项目章程）** 按项目管理协会（PMI）的定义， 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。
+- **Product Charter（产品章程）** 在 Amazon Web Services（AWS）样例中明确产品范围、决策权和经费使用权。
+- **Project Charter（项目章程）** 按项目管理协会（PMI）的定义，由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。
 
 具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
 - **Product Goal（产品目标）** 指将要达到的产品状态或使用结果。
-- ****Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。
-- ****Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
+- **Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。
+- **Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
 - **Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。
-- ****Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+- **Requirement Expression（需求表达）** 把一项可追踪的要求定位到特定规格修订中的条款。具体效力见[新旧约定的适用范围](../topics/prototype.md#requirement-supersession)。
+- **Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
 - **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
 - **Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。
-- **Activity（专业活动）** 是为专业目的开展的工作。PDLC 描述其目标、典型做法和成果。具体产品的记录还要区分计划中的活动与实际发生的活动。
-- **Artifact（工作产物）** 是其中可识别、保存和使用的交件。
+- **Activity（专业活动）** 指研究、设计、实现或评价等有明确专业目的的工作。PDLC 描述其目标、典型做法和成果。具体产品的记录还要区分计划中的活动与实际发生的活动。
+- **Artifact（工作产物）** 是可识别、保存和使用的交件。本书使用 Work Product 泛指工作产物，AWS 样例用 Artifact 作为成果类别之一。
 - **Outcome（结果）** 通常说明哪些变化或决定已经发生。
 - **Increment（产品增量）** 是能与原有能力一起使用的改变。
 
@@ -118,16 +128,27 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 ## 工程实践与运行证据 {#terms-practice}
 
 - **Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。
+- **Service（服务）** 按适用范围和条件持续为使用者提供约定的能力。
+- **Reservation（预约）** 在本书示例中指用户就特定时段申请使用一项资源的业务事项。
+- **Incident（服务事件）** 指需要处置的服务中断或质量下降等异常情况。
+- **Release Authorization（开放许可）** 确定执行方有权在什么条件下向哪些用户开放服务。
+- **Runtime Configuration（运行配置）** 说明实际处理请求的实例加载了哪些设置。
 - **Release（发布）** 使确定的版本或制品可供获取。软件发行记录标明这次发布包含的内容。需要跨多次发布追踪同一版产品时，用 **Product Version（产品版本）** 辨认它。
 - **Deployment（部署）** 将制品和配置安装到指定环境。
-- ****Launch（开放服务与初期稳定）** 包括向用户开放、支持使用和稳定初期运行。
+- **Launch（开放服务与初期稳定）** 包括向用户开放、支持使用和稳定初期运行。
 
 [部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
 
+- **Responsibility for Work（工作主责）** 标明谁对一项已承接工作及其结果负责。
+- **Execution Record（执行记录）** 标明某项工具执行及其实际经过。参见[执行与工作项](../topics/work-management.md#execution-and-work)。
 - **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。
 - **Decision（决定）** 是有权一方作出的选择。
+- **Adoption（采用）** 指有权方明确选定哪些内容在约定范围内适用。
+- **Supersession（替代）** 指新决定在指定范围内改变原有约定的效力。
+- **Acceptance（接受）** 指有权方确认具体成果可用于约定目的。
 - **Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
+- **Engineering System（工程体系）** 规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。
 - **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 - **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
 - **Work Issue（工作项）** 记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
@@ -149,6 +170,8 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 
 见[方案比较](../development/architecture.md#quality-scenario)。
 
+- **Content Location（内容定位）** 指明一份确定内容在来源中的位置。
+- **Usage（取用）** 在这里指一次具体活动实际利用了某项输入。
 - **Configuration Item（配置项）** 是需要辨认和控制变化的对象。
 - **Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
 
@@ -176,8 +199,8 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
 
 - **通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。
-- ****项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。
-- ****工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+- **项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。
+- **工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
 
 - **Principle（原则）** 说明作取舍时应保护的价值。
 - **Policy（政策）** 规定组织的治理边界。
@@ -199,13 +222,13 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 
 ### 版本与回退 {#terms-revision}
 
-- **Revision（修订）** 是相对原对象产生的新版本。
+- **Revision（修订）** 是一个配置项的一份确定版本。同一配置项可以多次修订，一次提交也可改变多个配置项。具体效力要查[采用决定](../topics/workspace.md#governance-use)。
 - **commit（提交）** 在 Git 中记录一份代码快照及其历史关系。
 - **Pull Request（PR）** 是提出、讨论和请求合入一组变更的方式。
 
 同一 PR 可追加提交。要判断评议覆盖哪些改动，应回到当时比较的差异。
 
-- **构建制品** 是由指定输入生成的文件或文件集合。
+- **Build Artifact（构建制品）** 是由指定输入生成的文件或文件集合。
 - **候选制品** 是团队选定用于本轮验证或发布的构建制品。
 
 同一提交也可能因依赖或构建参数不同而生成不同制品。
@@ -232,15 +255,16 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 例如发布可能执行、延后或取消，要查明实际发生了哪一种。材料可以齐全而授权仍未发生，见[成果关系](../development/lifecycle.md#result-relations)。
 
 - **User Acceptance Testing（用户验收测试，UAT）** 由业务使用者按接受条件试办实际任务。智能体可以协助准备证据。需要正式签认时，由有权的业务方作出决定。
-- ****Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。
+- **Production Readiness Review（生产就绪评议，PRR）** 查上线所需的运行条件。
 
 分别对照[用户与运行两种结论](../development/verify.md#basis-work-verify)和[实际开放](../development/launch.md#basis-work-launch)。
 
 ## 自主与监督 {#terms-control}
 
-- **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。
+- **Autonomy（自主性）** 体现在一项活动中谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。
+- **Autonomy Level（自主等级）** 描述具体活动在明确起点、终点和适用条件下的分工。
 - **Coverage（覆盖范围）** 说明涉及哪些工作。
-- **Authority（权限）** 决定哪些动作可由谁使其生效。
+- [权限（Authority）](#terms-team)的边界须依据具体工作确定。自主程度提高后，原有授权范围仍然适用，除非有权者另作决定。
 
 同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="t d">
+<title id="t">同一份规格在不同专业活动中的取用</title><desc id="d">迁移规格内只采用按受理时间分流的条款。开发实际取用和测试独立预期各有依据。以跨期申请查明实际执行结果。</desc>
+<defs><marker id="a" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#17658a"/></marker><marker id="b" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#a64b14"/></marker></defs>
+<rect width="840" height="460" fill="#fff"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="420" y="40" fill="#193247" text-anchor="middle" font-size="25" font-weight="700">同一份规格，三种不同的依据</text>
+<rect x="150" y="68" width="540" height="78" rx="9" fill="#f2f5f7"/>
+<text x="420.0" y="99" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">迁移规格　·　固定修订</text>
+<text x="420.0" y="128" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">方案一按受理时间，方案二按后台执行时间</text>
+<path d="M420 146 V179 H143 V211" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<path d="M420 146 V211" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<path d="M420 179 H697 V211" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<rect x="15" y="212" width="256" height="78" rx="9" fill="#eaf5fc"/>
+<text x="143.0" y="243" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">有效决定</text>
+<text x="143.0" y="272" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">只选定方案一</text>
+<rect x="292" y="212" width="256" height="78" rx="9" fill="#fff1df"/>
+<text x="420.0" y="243" fill="#934110" text-anchor="middle" font-size="21" font-weight="700">开发实际取用</text>
+<text x="420.0" y="272" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">追到实现条款和代码</text>
+<rect x="569" y="212" width="256" height="78" rx="9" fill="#eaf5fc"/>
+<text x="697.0" y="243" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">独立测试预期</text>
+<text x="697.0" y="272" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">依据原约和分界事件</text>
+<text x="420" y="343" fill="#185b80" text-anchor="middle" font-size="21" font-weight="700">3 月 31 日已受理，4 月 1 日才执行。旧件应继续处理。</text>
+<text x="420" y="392" fill="#193247" text-anchor="middle" font-size="19" font-weight="500">若程序拒绝了申请，先查处理它的实例、实际配置和业务记录。</text>
+<text x="420" y="430" fill="#9d450e" text-anchor="middle" font-size="19" font-weight="500">若缺少实现依据，可确认行为偏差，仍不能推断开发时选了哪一条。</text>
+</g></svg>

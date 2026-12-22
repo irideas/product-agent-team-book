@@ -171,6 +171,8 @@ IREB 将质量需求和约束合称非功能需求。IIBA 在解决方案需求�
 
 [IIBA 业务分析标准](https://www.iiba.org/knowledgehub/the-business-analysis-standard/)将需要、解决方案与价值联系起来。[OSLC RM 2.1 的关系约束](https://docs.oasis-open-projects.org/oslc-op/rm/v2.1/requirements-management-shapes.html)帮助区分要求的细化、实现和评价。表中的记录方式适用于本书的例子，项目可以沿用自己的规格格式和原生标识。
 
+[清运预约的试点](../topics/prototype.md#requirement-supersession)说明，同一条通知义务改变后，如何依据每笔申请的受理时间和地点判断适用范围。
+
 ### 从差异提案到现行约定 {#spec-delta}
 
 一项改变把“保留原结果”改成“允许更正”。两个团队都在主规格里查到了更正条款。甲处理的是已经受理、仍须按旧约出具原件的申请，乙处理的是新规则生效后的申请。两边读的是同一行，正确行为却可能相反。

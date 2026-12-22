@@ -68,7 +68,7 @@
 | 落实办法 | 从一条已采用要求找到有关方法与资产。可有多种组合，尚无可用办法时明确缺口。相反，一个组件也可能支持多项要求。 |
 | 受控基线 | 一份固定清单或既有配置标识，列出至少一个确定的组成版本，并注明控制用途、适用范围和生效依据。 |
 
-以 [OSCAL 选编示例](https://pages.nist.gov/OSCAL/learn/tutorials/control/basic-profile/)为例，选择条目并调整参数可以表达一项本地约定。接下来仍需知道该约定何时适用，以及[这次工作实际用了什么](./workspace.md#book-release-evidence)。上游更新后，先看原决定是否已经规定更新条件。超出原范围时重新决定。强制义务也不会因项目标了“不适用”而解除。
+以 [OSCAL 选编示例](https://pages.nist.gov/OSCAL/learn/tutorials/control/basic-profile/)为例，选择条目并调整参数可以表达一项本地约定。接下来仍需知道该约定何时适用，以及[这次工作实际用了什么](./workspace.md#governance-use)。上游更新后，先看原决定是否已经规定更新条件。超出原范围时重新决定。强制义务也不会因项目标了“不适用”而解除。
 
 ### 专业手册在执行工具中的用法 {#aws-host-example}
 

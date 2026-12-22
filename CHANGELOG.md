@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:04:13 · [`cad0965`](https://github.com/irideas/product-agent-team-book/commit/cad0965d5968ddc9956a77bfe00f2f8902638fea)　补明 AWS 样例中完整回归套件、合规判定和生产就绪评议的要求，区分专业准备与签认权限。
+
 - 01:46:58 · [`d34602b`](https://github.com/irideas/product-agent-team-book/commit/d34602b86d5003e2a2a916ef050e75d6b46f3481)　九阶段章末索引直达中文成果详情。返回章节时恢复原表的展开状态和键盘焦点。
 
 - 01:39:30 · [`c5928dd`](https://github.com/irideas/product-agent-team-book/commit/c5928dd05af7928a8e97741090e12db059e62777)　补充收益临界值、迁移后的资格与写入、规格组合冲突、技能评测、测试层级、无障碍认证和服务退出。
