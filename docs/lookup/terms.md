@@ -48,7 +48,7 @@
 
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 
-**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责，**Worker（专业工作承担者）** 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
+**Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。**Chief（团队负责人）** 和 **Worker（专业工作承担者）** 是团队内部的岗位安排。十四种专业角色共同覆盖产品开发全程，团队按需要分工。Chief 组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责，Worker 对具体专业判断和交件负责。见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 **Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。见[从任职到可靠接续](../organization/team.md#handoff)。
 

@@ -67,6 +67,8 @@ Chief（团队负责人）组织各专业检查增量能否[共同使用](./life
 
 AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organization/team.md#role-qa-tester) 和 [Developer（开发人员）](../organization/team.md#role-developer)。[集成测试结果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md)进一步明确，QA / Tester 对这份结果负主责，Developer 参与测试和排查。
 
+例如，Developer 根据调用记录定位接口差异，交出修复和复现条件。QA / Tester 对照预期与实测结果，说明哪些新旧组合仍未覆盖。Chief 据此组织补测，或提出缩小本轮交付范围。即使交期迫近，Chief 也不能把专业人员标明的“未测”改成“通过”。
+
 ## Build 的来源与应用范围 {#basis-build}
 
 [Build 阶段说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/README.md) · [固定流程原表第 392–428 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L392-L428) · [全书对照与取舍](../lookup/sources.md#sources-phases)

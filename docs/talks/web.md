@@ -87,15 +87,15 @@ Agent 很快就有了答复，为什么工作还会停下来？
 
 <!-- layout: owner -->
 
-人可以直接组织团队。下图只画 Personal Agent（个人智能体）受任为 Delegate（受托代表）的情形。
+人可直接组织团队。图中展示委任 Delegate（受托代表）共同履责的安排。
 
-- **Product Owner**　共同判断产品方向与价值
-- **Product Agent Team**　组织求证、实现和运行
+- **Product Owner**　Delegate 岗位可由小组共同承担
+- **Product Agent Team**　按需分担十四种专业角色的工作
 - **共同结果**　用户实际得到了什么，还有谁受阻
 
 **实线交付工作，虚线带回异议和结果。箭头不授予决定权。**
 
-Product Owner（产品负责人）要持续判断产品方向、权衡代价并对结果负责。Human Owner（人类负责人）可以直接履责。即使请 Personal Agent 整理资料，也可以仍由本人组织团队。图中画的是本书着重探索的另一种分工。Human Owner 和 Personal Agent 共同履责，人保留约定的决定，受任的 Delegate 带着用途和约束与 Product Agent Team（产品智能体团队）的 Chief（团队负责人）商议。Chief 组织各位 Worker（专业工作承担者）求证。有根据的反例可以推翻方案，却不一定改变产品承诺。沿两条虚线从实际结果往回看，Product Owner 判断方向是否选对，Product Agent Team 查承诺有没有兑现。
+Product Owner（产品负责人）要持续判断产品方向、权衡代价并对结果负责。Human Owner（人类负责人）可以直接履责。即使请 Personal Agent（个人智能体）整理资料，也可以仍由本人组织团队。图中，Personal Agent 受任后与 Human Owner 共同履责。Delegate 是 Product Owner 一侧的岗位，可以由多名成员共同承担。本书沿用 AWS 样例的十四种专业角色，支撑九阶段的主要工作。团队按需设岗，还要承担本产品特有的行业责任。Delegate 不计入这十四种角色。人保留约定的决定，受任的 Delegate 带着用途和约束与 Product Agent Team（产品智能体团队）的 Chief（团队负责人）商议。Chief 组织各位 Worker（专业工作承担者）求证。有根据的反例可以推翻方案，却不一定改变产品承诺。沿两条虚线从实际结果往回看，Product Owner 判断方向是否选对，Product Agent Team 查承诺有没有兑现。
 
 [PDF 第 5 页](/team-development.pdf#page=5)　·　[正文 · 跨阶段的职责与交接](../organization/responsibility.md#responsibility)
 
@@ -171,15 +171,15 @@ Product Owner（产品负责人）要持续判断产品方向、权衡代价并�
 
 <!-- layout: matrix -->
 
-先看这项工作需要什么，再安排协助。
+只提供建议不会产生代表权。共同受任时，谁能代表小组也要说清。
 
 - **人直接组织**　简单、可逆，专业方能直接说清
 - **Personal Agent 辅助**　找回历史，标出冲突，决定仍由人作
-- **受任 Delegate**　跨期组织接续，持续追踪偏差和补救
+- **受任 Delegate**　组织工作，跟进异议和实际结果
 
 **若人还得重整全部资料，就要调整 Personal Agent 的职责。**
 
-第 5 页画的是第三种安排。前两种安排由 Human Owner 组织团队，第二种多了 Personal Agent 的辅助。无论选哪一种，Chief 和 Worker 都要独立作出专业判断。长期协作的额外价值在于节省反复说明，同时补足人的注意力、知识和记忆。若人仍要重做调查，还要纠正 Personal Agent 对历史偏好的误用，就要缩小委托或取消这一层。
+第 5 页画的是第三种安排。小组可以分头查证、澄清和跟进，共同形成建议。谁能对外承诺、谁能决定扩围要分别说明，一人的特许不能转给全组。前两种安排由 Human Owner 组织团队，第二种多了 Personal Agent 的辅助。无论选哪一种，Chief 和 Worker 都要独立作出专业判断。长期协作的额外价值在于节省反复说明，同时补足人的注意力、知识和记忆。若人仍要重做调查，还要纠正 Personal Agent 对历史偏好的误用，就要缩小委托或取消这一层。
 
 [PDF 第 10 页](/team-development.pdf#page=10)　·　[正文 · 直接组织、限定辅助与委任 Delegate](../organization/collaboration.md#arrangements)
 

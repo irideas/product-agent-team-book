@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="790" height="1030" viewBox="0 0 790 1030" role="img" aria-labelledby="t d">
 <title id="t">产品责任与专业研发如何相互检验</title>
-<desc id="d">Human Owner 可直接组织团队，可请 Personal Agent 仅辅助查证，也可委任其担任 Delegate 共同履责。三种安排都保留人的决定与团队独立的专业判断。通用工程体系可由独立建设者维护，团队按条件采用并反馈失效。现场证据分别检验产品选择和团队专业判断。</desc>
+<desc id="d">Human Owner 可直接组织团队，可请 Personal Agent 仅辅助查证，也可委任其担任 Delegate 共同履责。Delegate 岗位可由多人共同承担。团队内的 Chief 和 Worker 按需分担十四种专业角色的工作。三种安排都保留人的决定与团队独立的专业判断。通用工程体系可由独立建设者维护，团队按条件采用并反馈失效。现场证据分别检验产品选择和团队专业判断。</desc>
 <defs><marker id="fwd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1265BC"/></marker>
 <marker id="back" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#A73A31"/></marker></defs>
 <g text-anchor="middle" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', sans-serif">
@@ -11,7 +11,7 @@
 <g font-size="20" fill="#183B67" text-anchor="start">
 <text x="69" y="142">①　Human Owner 直接履责，组织专业团队</text>
 <text x="69" y="177">②　Human Owner 组织，Personal Agent 协助查证</text>
-<text x="69" y="212">③　Personal Agent 受任为 Delegate，与 Human Owner 共同履责</text>
+<text x="69" y="212">③　委任 Delegate 共同履责，岗位可由小组承担</text>
 </g>
 <path fill="none" stroke="#1265BC" stroke-width="3" marker-end="url(#fwd)" d="M156 232 V330"/>
 <path fill="none" stroke="#A73A31" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#back)" d="M343 334 V233"/>
@@ -19,10 +19,10 @@
 <text x="250" y="285" font-size="20" fill="#A73A31" font-weight="500">专业判断</text>
 <rect x="32" y="334" width="395" height="376" rx="14" fill="#E0F4F1"/>
 <text x="229" y="375" font-size="27" fill="#075B58" font-weight="700">Product Agent Team</text>
-<text x="229" y="411" font-size="21" fill="#075B58" font-weight="500">Chief 统筹，Worker 提供专业依据</text>
+<text x="229" y="411" font-size="21" fill="#075B58" font-weight="500">Chief 统筹职责，Worker 承担专业工作</text>
 <rect x="54" y="438" width="351" height="99" rx="14" fill="white"/>
 <text x="229" y="477" font-size="23" fill="#075B58" font-weight="700">团队建设与胜任</text>
-<text x="229" y="512" font-size="20" fill="#173c62" font-weight="500">谁能判断、谁须独立复核</text>
+<text x="229" y="512" font-size="20" fill="#173c62" font-weight="500">十四种专业角色按需分工</text>
 <rect x="54" y="557" width="351" height="103" rx="14" fill="white"/>
 <text x="229" y="597" font-size="23" fill="#075B58" font-weight="700">持续研发与履职</text>
 <text x="229" y="632" font-size="20" fill="#173c62" font-weight="500">处理变化、接续原有义务</text>
