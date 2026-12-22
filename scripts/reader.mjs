@@ -80,6 +80,18 @@ for (let n=1; n<=sheetCount; n++) {
   imageDigest.update(data)
 }
 if (!pdfFile.includes('deck-'+deck+' assets-'+imageDigest.digest('hex'))) throw Error('Deck or images changed')
+// Stable slide IDs survive reordering. The printed page number follows the current PDF.
+const pageForSlide = new Map()
+for (const [, no, id] of manuscript.matchAll(/^### (\d+)　.+ \{#(slide-\d+)\}$/gm)) {
+  if (pageForSlide.has(id) || Number(no) !== pageForSlide.size + 1) throw Error('Lecture sequence: '+id)
+  pageForSlide.set(id, Number(no))
+}
+if (pageForSlide.size !== sheetCount) throw Error('Lecture headings')
+for (const [path, html] of pages) {
+  for (const [, id, no] of html.matchAll(/<a\b[^>]*href="[^"]*talks\/web\.html#(slide-\d+)"[^>]*>宣讲\s+(\d+)\s*·/g)) {
+    if (pageForSlide.get(id) !== Number(no)) throw Error(path+' stale lecture page: '+id)
+  }
+}
 let checked = 0
 const slides = new Set()
 for(const [path, html] of pages){

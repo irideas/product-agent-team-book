@@ -141,9 +141,9 @@ Product Owner 需要保留的是一项选择为什么值得做、对谁有效、
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 34 · 先调查能查到的事实，留下真正的取舍](../talks/web.md#slide-19)
+[宣讲 49 · 先调查能查到的事实，留下真正的取舍](../talks/web.md#slide-19)
 
-[宣讲 36 · Define　把期待分成三种不同的承诺](../talks/web.md#slide-21)
+[宣讲 51 · Define　把期待分成三种不同的承诺](../talks/web.md#slide-21)
 
 </details>
 

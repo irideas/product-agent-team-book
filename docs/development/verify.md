@@ -177,13 +177,13 @@ AWS 阶段概述将上市准备材料列在发布工作下。Project Manager (De
 <details>
 <summary>用宣讲回看验证依据与放行取舍</summary>
 
-[宣讲 60 · 规格符合性和真实可用性要分别确认](../talks/web.md#slide-50)
+[宣讲 82 · 规格符合性和真实可用性要分别确认](../talks/web.md#slide-50)
 
-[宣讲 59 · 修复确认和回归判断各有任务](../talks/web.md#slide-49)
+[宣讲 81 · 修复确认和回归判断各有任务](../talks/web.md#slide-49)
 
-[宣讲 58 · 用独立的业务记录确定预期结果](../talks/web.md#slide-48)
+[宣讲 80 · 用独立的业务记录确定预期结果](../talks/web.md#slide-48)
 
-[宣讲 62 · Launch　许可、部署与用户访问](../talks/web.md#slide-52)
+[宣讲 84 · Launch　许可、部署与用户访问](../talks/web.md#slide-52)
 
 </details>
 

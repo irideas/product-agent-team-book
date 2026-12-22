@@ -386,15 +386,15 @@ Chief 先在权限内安排临时承担者，约定谁可以继续发出操作�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 18 · 专业职责、岗位和任职分别说明什么](../talks/web.md#slide-12)
+[宣讲 27 · 专业职责、岗位和任职分别说明什么](../talks/web.md#slide-12)
 
-[宣讲 21 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
+[宣讲 31 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
 
-[宣讲 67 · 从发布值守转入日常服务](../talks/web.md#slide-60)
+[宣讲 90 · 从发布值守转入日常服务](../talks/web.md#slide-60)
 
-[宣讲 58 · 用独立的业务记录确定预期结果](../talks/web.md#slide-48)
+[宣讲 80 · 用独立的业务记录确定预期结果](../talks/web.md#slide-48)
 
-[宣讲 19 · 接替一项工作，其他职责仍然存在](../talks/web.md#slide-13)
+[宣讲 29 · 接替一项工作，其他职责仍然存在](../talks/web.md#slide-13)
 
 </details>
 

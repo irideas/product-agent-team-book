@@ -64,6 +64,25 @@ for file in ('introduction','lookup/sources','topics/roles/overview','evolution/
         for match,label in [('w3.org/TR/vocab-org','W3C ORG'),('w3.org/TR/WCAG22','WCAG 2.2'),('modern-web-guidance-src','Google Modern Web Guidance'),('OpenSpec/blob','OpenSpec'),('cursor/plugins','PSTACK'),('obra/superpowers','Superpowers'),('deepseek-harness','DeepSeek Harness'),('maturity-assessment.md','AWS · 采用评估'),('the-14-roles','AWS · 角色说明'),('openclaw.ai/blog','OpenClaw'),('nousresearch','Hermes Agent'),('sfia-online','SFIA'),('saemobilus','SAE J3016'),('interactive-prototype.md','AWS · 交互原型'),('making-prototypes','GOV.UK'),('pull-request-reviews','GitHub'),('introducing-dots','OpenAI Dots')]:
             if match in link:refs.setdefault(label,link)
 direct={3:['OpenClaw','Hermes Agent'],7:['OpenAI Dots'],12:['W3C ORG'],24:['AWS · 交互原型','GOV.UK'],36:['OpenSpec','DeepSeek Harness'],42:['PSTACK','Superpowers'],39:['GitHub'],43:['Google Modern Web Guidance'],44:['Google Modern Web Guidance'],45:['WCAG 2.2'],46:['WCAG 2.2'],79:['AWS · 采用评估'],99:['SFIA','SAE J3016'],84:['AWS · 角色说明']}
+refs.update({
+    'DORA 2025':'https://dora.dev/research/2025/dora-report/',
+    'SRE 复盘':'https://sre.google/sre-book/postmortem-culture/',
+    'WebDX Baseline':'https://web.dev/baseline',
+    'Web Vitals':'https://web.dev/articles/vitals',
+    'OWASP ASVS':'https://owasp.org/projects/ASVS',
+    'RFC 9110':'https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3',
+    'A2A Task':'https://a2a-protocol.org/v1.0.1/specification/',
+    'SRE 指标':'https://sre.google/workbook/implementing-slos/',
+    '构建记录':'https://github.com/irideas/product-agent-team-book/actions/runs/51076688171',
+    '部署记录':'https://github.com/irideas/product-agent-team-book/actions/runs/51076903671',
+    'Kubernetes':'https://kubernetes.io/docs/concepts/configuration/configmap/',
+    'Essence':'https://www.omg.org/spec/Essence/1.2/PDF',
+    'SPEM':'https://www.omg.org/spec/SPEM/2.0/PDF/',
+})
+direct.update({108:['OpenAI Dots'],111:['SRE 复盘'],112:['DORA 2025'],115:['Kubernetes'],116:['Essence','SPEM'],
+    118:['WebDX Baseline'],119:['RFC 9110'],120:['OWASP ASVS'],121:['Web Vitals'],125:['W3C ORG'],
+    128:['A2A Task'],131:['构建记录','部署记录'],134:['SRE 指标']})
+assert all(t in refs for group in direct.values() for t in group)
 print('External references:',sorted(refs),flush=True)
 for a in pages:a['links']={k:refs[k] for k in direct.get(a['k'],['AWS · 角色说明'] if a['counts'] else []) if k in refs}
 
@@ -109,7 +128,7 @@ for w in ['Regular','Bold']:
 pdf=fitz.open()
 ppt=Presentation()
 ppt.slide_width=Pt(960);ppt.slide_height=Pt(540)
-ppt.core_properties.title='从想法到实际使用'
+ppt.core_properties.title='从产品构想到可用的 Web 软件产品'
 ppt.core_properties.author='Product Agent Team'
 def u(n):return Pt(n*.75)
 ink='112C45';blue='1664A8';pale='EAF4FE';mute='39566C';orange='A94817';gold='FFF0DC';line='C9DFEE';teal='006B65'
@@ -166,21 +185,21 @@ for a in pages:
     box(0,0,1280,720,'FCFDFE')
     box(53,37,8,19,'F18B44')
     tx(73,32,720,28,f'{section:02}   /   '+group if num>2 else '个人智能体与产品开发',19,1,blue)
-    tag='实践回顾' if key in [8,93,4,5,94,95,96] else '教学推演' if group in sections_list[4:8] or key in [74,76] else '专业查阅' if group=='专业角色与专题查阅' else '随书宣讲'
+    tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '专业查阅' if group=='专业角色与专题查阅' else '随书宣讲'
     tx(1109,32,120,27,tag,18,1,orange if tag=='实践回顾' else mute)
     if key==1:
-        tx(56,151,970,112,title,82,1)
-        tx(62,295,654,138,a['claim'],35,1,blue)
+        tx(56,128,1170,101,title,66,1,limit=52)
+        tx(62,277,770,145,a['claim'],35,1,blue)
         tx(62,464,680,125,'个人与智能体持续协作，专业团队共同交付，最终由用户的实际体验检验成果。',29,0,mute)
         data,ratio=raster(assets/'mark.svg')
-        w=min(308,308*ratio);h=w/ratio
-        r=fitz.Rect(970-w/2,353-h/2,970+w/2,353+h/2)
+        w=min(234,234*ratio);h=w/ratio
+        r=fitz.Rect(1050-w/2,401-h/2,1050+w/2,401+h/2)
         page.insert_image(r,stream=data)
         slide.shapes.add_picture(io.BytesIO(data),u(r.x0),u(r.y0),u(w),u(h))
     else:
         tx(53,68,1180,66,title,43,1,ink,limit=31)
         if key==2:
-            tx(56,150,1150,64,a['claim'],25,0,mute)
+            tx(56,143,1168,62,a['claim'],24,0,mute)
             for j,(s,(n,_)) in enumerate(sections.items()):
                 x=55+(j//6)*600;y=214+j%6*71
                 box(x,y+57,546,1,line);tx(x,y,57,42,f'{j+1:02}',26,1,blue,n)
@@ -197,7 +216,9 @@ for a in pages:
             tx(56,610,1168,33,'— 表示该阶段没有单列的主责卡，仍可参与。各图按本角色峰值绘制，跨页请比较数字。',18,0,mute)
         elif 'rows' in a:
             tx(55,147,1165,96,a['claim'],29,0,mute)
-            rows=a['rows'];wide=key in (47,4,69,50,74,21,6,92,98,27,56,38,45,63,13,49,77,97,20,37,67,79)
+            rows=a['rows'];wide=key in (47,4,69,50,74,21,6,92,98,27,56,38,45,63,13,49,77,97,20,37,67,79,7,108,110,111,112,114,115,116,117,118,120,122,130,135,83)
+            if key in (7,108):
+                tx(55,580,1150,60,'协作收益   /   '+('把不完整的想法变成可以比较、可以纠正的选择。' if key==7 else '让适任的专业成员接手工作，减少人反复督促和协调的负担。'),24,1,teal)
             if wide:
                 w=1190/len(rows)
                 for j,(head,body) in enumerate(rows):
@@ -216,7 +237,7 @@ for a in pages:
                     if j<2:box(115,y+103,1106,1,line)
         else:
             data,ratio=raster(assets/(fig+'.svg'))
-            w=min(798,487*ratio);h=w/ratio
+            w=min(841 if key in (109,119,125,126,127,128,129,131,132,133,134) else 798,498*ratio);h=w/ratio
             x=1220-w
             r=fitz.Rect(x,392-h/2,x+w,392+h/2)
             page.insert_image(r,stream=data)
@@ -229,7 +250,7 @@ for a in pages:
     tx(56,671,550,31,'正文   /   '+a['name'],17,1,blue,a['url'],limit=13)
     x=632
     for label,url in a['links'].items():
-        tx(x,671,380,30,label,16,0,blue,url,limit=14)
+        tx(x,671,min(380,1030-x),30,label,16,0,blue,url,limit=14)
         x+=fonts[0].text_length(label,16)+25
     tx(1040,670,90,29,'目录 ↗',17,1,blue,2)
     tx(1140,670,100,28,f'{num:02} / {len(pages)}',17,1,mute)
@@ -242,11 +263,12 @@ ppt.save(src)
 print('Rendered',len(pages),flush=True)
 
 images=assets/'lecture'
+images.mkdir(exist_ok=True)
 digest=hashlib.sha256()
 sections2=list(sections.items())
-web=['# 从想法到实际使用　逐页讲稿 {#talk-web}',
-     '《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书宣讲。开场回顾真实研发经历，会议室预订、计费和接管时间的例子用于教学推演。网页保留每页图文说明、讲解和正文依据。',
-     '[开始阅读](#slide-03)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)',
+web=['# 从产品构想到可用的 Web 软件产品　逐页讲稿 {#talk-web}',
+     '《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书宣讲。开场回顾实际研发经历。会议室预约、计费和接管时间用于教学推演。出版记录展示本书一次真实发布的依据。网页保留每页图文说明、讲解和正文依据。',
+     '[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)',
      '## 按主题选读 {#talk-contents}',
      '\n'.join(f'- [{g}](#{anchor})　{n}–{sections2[j+1][1][0]-1 if j+1<len(sections2) else len(pages)}' for j,(g,(n,anchor)) in enumerate(sections2))]
 aliases={18:'talk-discover',21:'talk-define',24:'web-evidence',26:'talk-plan',47:'web-proof',52:'talk-launch',65:'talk-iterate'}
@@ -260,10 +282,12 @@ for a in pages:
     digest.update(dest.read_bytes())
     web+=['### '+f'{num:02}　'+title+' {#'+a['id']+'}',f'![第 {num} 页投影，{title}](../public/lecture/{num:02}.webp)',a['claim']]
     if 'rows' in a:web+=['\n'.join('- **'+x+'**　'+y for x,y in a['rows'])]
-    elif a['counts']:
+    if key in (7,108):
+        web+=['协作收益　'+('把不完整的想法变成可以比较、可以纠正的选择。' if key==7 else '让适任的专业成员接手工作，减少人反复督促和协调的负担。')]
+    if a['counts']:
         n=int(a['ref'].split('-')[-1])
         web+=['主责成果　'+'　·　'.join(f'[{stages[j-1]}（{value}）](../topics/roles/{stages[j-1].lower()}.md#p{j}-r{n})' for j,value in a['counts'].items())]
-    elif a['desc']:web+=['读图　'+a['desc']]
+    elif 'rows' not in a and a['desc']:web+=['读图　'+a['desc']]
     web+=[a['note']]
     links=['['+a['name']+'](../'+a['ref'].replace('#','.md#')+')']+['['+label+']('+url+')' for label,url in a['links'].items()]
     web+=['参阅　'+'　·　'.join(links)]
@@ -273,7 +297,7 @@ for a in pages:
 data=('\n\n'.join(web)+'\n').encode()
 (D/'talks/web.md').write_bytes(data)
 stamp=f'source-{sha(data)}-pages-{len(pages)} deck-{sha(src.read_bytes())} assets-{digest.hexdigest()}'
-pdf.set_metadata({'title':'从想法到实际使用','subject':'探索 Personal Agent 组织 Agent Team 开展自主产品开发','keywords':stamp})
+pdf.set_metadata({'title':'从产品构想到可用的 Web 软件产品','subject':'探索 Personal Agent 组织 Agent Team 开展自主产品开发','keywords':stamp})
 pdf.save(str(assets/'team-development.pdf'),garbage=4,deflate=True)
 pdf.close()
 with fitz.open(assets/'team-development.pdf') as check:

@@ -178,9 +178,9 @@ AWS 样例对自建、采购、合作与复用分别考虑成本、控制能力�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 39 · Design　原型要帮助团队作出选择](../talks/web.md#slide-24)
+[宣讲 55 · Design　原型要帮助团队作出选择](../talks/web.md#slide-24)
 
-[宣讲 41 · 把同一条规则写进设计、实现和测试](../talks/web.md#slide-35)　·　[宣讲 40 · 撤销旧预约，不能误伤同一时段的新预约](../talks/web.md#slide-25)
+[宣讲 57 · 把同一条规则写进设计、实现和测试](../talks/web.md#slide-35)　·　[宣讲 56 · 撤销旧预约，不能误伤同一时段的新预约](../talks/web.md#slide-25)
 
 </details>
 

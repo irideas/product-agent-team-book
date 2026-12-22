@@ -154,6 +154,6 @@ AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organizati
 
 前一阶段　[Plan　落实执行与服务条件](./plan.md#phase-plan)　·　接着读　[Verify　核实开放条件](./verify.md#phase-verify)
 
-[宣讲 45 · 一次重试与另一次新申请](../talks/web.md#slide-34)
+[宣讲 63 · 一次重试与另一次新申请](../talks/web.md#slide-34)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

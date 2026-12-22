@@ -22,7 +22,7 @@
 
 **工程资产**包括能够复用的规则、模型、范例、验证方法、运行环境与工具，以及让使用者知道何时需要修订它们的理由。若只留下脚本，下一支团队便无从知道它模拟了哪一种中断。若只留下原则，使用者又可能不知道从哪里取得外部结果。维护者应把两者与真实可用的条件联系起来，给出能暴露误用的反例。
 
-[宣讲 28 · 五类模型共同说明一项产品承诺](../talks/web.md#slide-31)
+[宣讲 41 · 五类模型共同说明一项产品承诺](../talks/web.md#slide-31)
 
 ## 项目怎样按风险采用 {#tailoring}
 
@@ -107,7 +107,7 @@
 
 到 [Verify](./verify.md#phase-verify)，Superpowers 技能包中的完成前验证提醒团队拿出当前行为的实际依据。选一个费率发生过变化的月份，分别查原账和重算结果，两者应能各自解释。即使执行者已算对，若委托要求独立评价，仍须由满足条件的判断者据原始要求形成意见。[这些方法及记录实例](../lookup/sources.md#engineering-methods)分别解决区分变化、表达设计、保留理由和支持声明的问题。采用其中一种，不能推出其他保证也已获得。
 
-[宣讲 51 · 工具可以同步规格，不能替产品作决定](../talks/web.md#slide-36)　·　[宣讲 50 · 客户端与服务要按组合判断](../talks/web.md#slide-41)　·　[宣讲 53 · 上游指南如何进入项目](../talks/web.md#slide-43)
+[宣讲 69 · 工具可以同步规格，不能替产品作决定](../talks/web.md#slide-36)　·　[宣讲 68 · 客户端与服务要按组合判断](../talks/web.md#slide-41)　·　[宣讲 75 · 上游指南如何进入项目](../talks/web.md#slide-43)
 
 ## 从下游决定反推工程条件 {#practice}
 
@@ -161,7 +161,7 @@
 
 **从现行依据到责任接续。** 同一条操作说明可以被多支团队采用，各自的生效决定、实际使用版本与恢复权限可能不同。交接时，接手人还要知道当前实例是否仍在暂停、有哪些操作已经在途。通用方法可以规定怎样辨认重复操作，本地业务方才掌握哪一笔实际受理。见[换任与恢复](../organization/responsibility.md#continuing-responsibility)。
 
-[宣讲 30 · 研发信息要能在不同环境里继续使用](../talks/web.md#slide-53)
+[宣讲 43 · 研发信息要能在不同环境里继续使用](../talks/web.md#slide-53)
 
 ## 决定与工作记录的有效性 {#records}
 
@@ -203,7 +203,7 @@ Superpowers 把主张完成前重新取得证据，与协作时核规格、查�
 
 若要核查材料来源能否支持独立意见，先分清[两份转录与两条来源](../organization/team.md#evidence)，再查[接受条件](./lifecycle.md#acceptance)。这一区分直接约束[专业验证](./fields.md#configuration)。如果规则已覆盖而现场没有实施，修订共用文件不一定有帮助。若团队完整执行仍然漏查，就应把反例带回维护者，判断是否需要修改方法并通知其他采用方。
 
-[宣讲 25 · 共用方法要经过项目选择](../talks/web.md#slide-28)
+[宣讲 36 · 共用方法要经过项目选择](../talks/web.md#slide-28)
 
 ### 工程方法为何会在交接处失效 {#method-interface}
 
@@ -229,6 +229,6 @@ Superpowers 把主张完成前重新取得证据，与协作时核规格、查�
 
 **回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Build　交付可用增量](../development/build.md#phase-build) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
-[宣讲 74 · 把现场教训带回适当的地方](../talks/web.md#slide-67)
+[宣讲 101 · 把现场教训带回适当的地方](../talks/web.md#slide-67)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
