@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 564" width="720" height="564" role="img" aria-labelledby="t d">
+<title id="t">试用通过，运行方仍可能接不住</title>
+<desc id="d">技术核验、用户试用与运行准备各自限制开放范围。上方三项证据同时汇入开放建议。程序没有重复收款，试用者也拿到了票，但值守人员查不到扣款状态，无法安全处置支付中断。这项风险未解决时不能建议开放依赖该处置的服务。最终决定须另查授权。</desc>
+<defs><marker id="e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path fill="#185894" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect width="720" height="564" rx="18" fill="#f4f8fd"/>
+<g font-family="'Microsoft YaHei','PingFang SC',sans-serif" text-anchor="middle" fill="#173b61">
+  <text x="360" y="48" font-size="29" font-weight="bold">试用通过，运行方仍可能接不住</text>
+  <text x="360" y="90" font-size="22">Verify · 同一版本、同一人群、同一服务范围</text>
+  <path d="M19 118H701" stroke="#9ab5ce"/>
+  <g font-size="24" font-weight="bold">
+    <text x="126" y="163">技术表现</text>
+    <text x="360" y="163">用户所得</text>
+    <text x="594" y="163">运行准备</text>
+  </g>
+  <path d="M243 144V268 M477 144V268" stroke="#b2c9dd" stroke-width="2"/>
+  <g font-size="21">
+    <text x="126" y="207">受检请求重试后</text><text x="126" y="239">只扣了一次款</text>
+    <text x="360" y="207">试用者办完改期</text><text x="360" y="239">取得了有效车票</text>
+    <text x="594" y="207" fill="#943c29">支付中断时</text><text x="594" y="239" fill="#943c29">值守人员查不到款项</text>
+  </g>
+  <g stroke="#185894" stroke-width="4" marker-end="url(#e)">
+    <path d="M126 267V320"/><path d="M360 267V320"/><path d="M594 267V320"/>
+  </g>
+  <rect x="20" y="330" width="680" height="111" rx="13" fill="#ffedbf"/>
+  <text x="360" y="373" font-size="25" font-weight="bold" fill="#69430a">缺少安全处置办法，暂缓受影响的范围</text>
+  <text x="360" y="413" font-size="21" fill="#69430a">即使另有可用渠道，也要确认它与故障路径能隔离。</text>
+  <text x="360" y="486" font-size="21">箭头表示三项判断共同限制建议范围，没有审批顺序。</text>
+  <text x="360" y="529" font-size="23" font-weight="bold" fill="#115a68">Launch · 由有权者结合其他适用条件决定是否开放</text>
+</g>
+</svg>

@@ -2,8 +2,6 @@
 
 [全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　共同履责与主动提问
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　把能查明的事实带回来，把专业疑点交给能解释的人。只有当人掌握的背景或取舍会改变产品选择时，才值得打断他。
 
 **Product Owner（产品负责人）** 要弄清人为什么想要一种改变，比较能带来这种改变的办法，再让专业团队有依据地质疑和实现选定的方案。人只说出一个愿望时，这项工作就可以开始。这项工作需要人的处境和价值判断，也需要持续跟踪散在不同地方的依据。本章讨论 **Human Owner（人类负责人）** 和 **Personal Agent（个人智能体）** 如何共同履行这项责任。
@@ -35,8 +33,6 @@
 
 提问的时机取决于何时会因此作错决定。等到方案定型后再问，纠偏可能已经要付出返工代价。反复追问团队自己能查清的细节，又会把组织工作交还给人。[发现与定义](../development/product.md#definition)应当显示澄清具体改变了哪项研究或判据。
 
-[宣讲 09 · 主动提问要改变下一项决定](../talks/web.md#slide-09)
-
 ## Discover 中的产品判断与投入推荐 {#recommendation}
 
 在[发现机会](../development/discover.md#phase-discover)时，无论人亲自组织，还是由 Personal Agent 协助，Product Owner 都得说明**什么改变值得投入，为什么现在值得做**。听到一项功能要求，先弄清使用者在什么场合要完成什么事，现有安排在哪一步妨碍了他，谁会受益，谁会付出新的代价。还要查清已经作过的选择。过去排除一种办法的理由可能仍在，眼前最受欢迎的方案也可能损害现有用户的权利。
@@ -53,8 +49,6 @@
 这些选择可以组合。先维持服务，同时查明故障原因，往往比一开始就承诺替换产品更能保护用户。若已知现状正造成损害，有权者还须采取合适的保护措施，不能让调查成为放任损害的理由。推荐应当讲清偏向哪一项、放弃了什么机会、需要谁作哪项决定。Chief 可以据专业事实得出相反建议。
 
 **先辨明目标，再理解人的选择。** 例如，讲者希望听众能从复杂材料中辨认决定权。他起初喜欢把所有关系画在一张图上，看过后觉得太挤，转而希望逐层揭示。呈现偏好改变了，听众需要理解的关系仍在。如果讲者后来要求听众能亲自处理一次权责冲突，预期能力就变了，是否需要练习和反馈也要重新考虑。判断依据是对使用结果的影响，不能只比较两次表述有几个词不同。
-
-[宣讲 11 · Delegate 的建议要让人看得见代价](../talks/web.md#slide-11)
 
 ### 把专业活动交给智能体 {#professional-activity}
 
@@ -138,4 +132,13 @@ Product Owner 需要保留的是一项选择为什么值得做、对谁有效、
 
 **回到研发工作**　[Discover　判断机会价值](../development/discover.md#phase-discover) · [Define　明确产品承诺](../development/define.md#phase-define) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+<details>
+<summary>随书宣讲 · 本章相关页</summary>
+
+[宣讲 09 · 主动提问要改变下一项决定](../talks/web.md#slide-09)
+
+[宣讲 11 · Delegate 的建议要让人看得见代价](../talks/web.md#slide-11)
+
+</details>
+
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

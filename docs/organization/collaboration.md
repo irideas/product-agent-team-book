@@ -2,8 +2,6 @@
 
 [全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　Personal Agent 的协作设计
 
-[全书目录](../index.md#contents) · [查术语 · 个人与委托](../lookup/terms.md#terms-owner) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　从人缺少的判断或精力出发，选择直接组织、让 Personal Agent 提供资料，或交出一部分持续责任。若人还得重做关键工作，就要调整分工。
 
 一个人可以很清楚自己为什么不满意，却说不清值得开发什么产品。有时他已经想好一个功能，真正想改善的处境反而没有说出来。要求他先写好需求、排定优先级、挑出所需专业，再交给智能体，等于把最需要帮助的工作留给了他。
@@ -25,8 +23,6 @@
 即使证实设置保存完好，目标仍然有分歧。个人想免去重复选择，团队可能希望每次启动都采用现行的共同设置。允许恢复个人上次的选择，可能把团队刚撤回的配置带回来。此时应查明哪些选项允许个人保留、哪些有共同约束、冲突时以什么为准。若限制来自产品必须遵守的规定，个人偏好不能取代它。若两种目标都合理，可以把个人的显示偏好和团队共同的执行规则分开设计。
 
 人的一句话已经足以启动这种辨析。Personal Agent 可以先把旧约定和当前表现分开，说明仍解释不了什么。团队在许可内查明保存、加载和实际生效的过程。人补足只有自己知道的处境，决定在允许取舍的范围内优先保护哪种利益。结果可能是修复现有行为、调整约定，甚至放弃新增功能。进入 [Discover 的专业调查](../development/product.md#discovery)时，团队需要知道哪些解释还值得追查，不能被要求只为某个既定功能寻找理由。
-
-[宣讲 61 · 讲了好几遍，为什么还得重讲？](../talks/web.md#slide-61)
 
 ## 介入的时机与代价 {#initiative}
 
@@ -53,8 +49,6 @@ Delegate 在授权范围内组织产品工作。Chief（团队负责人）负责
 **委任 Delegate。** 当产品选择需要持续传到多个专业、反对意见必须及时带回来、失联时仍有人保护已作出的承诺，Personal Agent 可以受任承担这部分组织责任。它需要取得有效决定、联络承担者、识别分歧并推动有权者处置。Human Owner 通过 Delegate 了解各个方案的代价，作出保留给本人的取舍，团队保留独立判断。Delegate 若只能转发消息，既不能指出哪项决定受影响，又不能把专业异议带回给 Human Owner，这项安排就缺少成立条件。
 
 三种方式可以分别用于同一个人的不同工作。例如，人亲自决定服务对象，Personal Agent 协助比较成本，又受托组织已确定范围内的跨团队接续。应让相关人知道此刻 Personal Agent 在提供意见还是代表人行事。某项工作已约定由 Delegate 统一对接时，改回直接组织还要[交还正在承担的责任](./collaboration.md#return)。否则团队可能同时收到两个仍自认为有效的指令。
-
-[宣讲 10 · 直接组织、限定辅助与委任 Delegate](../talks/web.md#slide-10)
 
 ## 长期协作中的纠正与控制 {#control}
 
@@ -84,4 +78,13 @@ Personal Agent 越了解人的习惯，越需要把**记得、建议和获准**�
 
 **回到研发工作**　[Discover　判断机会价值](../development/discover.md#phase-discover) · [Define　明确产品承诺](../development/define.md#phase-define)
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+<details>
+<summary>随书宣讲 · 本章相关页</summary>
+
+[宣讲 10 · 直接组织、限定辅助与委任 Delegate](../talks/web.md#slide-10)
+
+[宣讲 61 · 讲了好几遍，为什么还得重讲？](../talks/web.md#slide-61)
+
+</details>
+
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[个人与委托术语](../lookup/terms.md#terms-owner)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

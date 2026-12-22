@@ -30,13 +30,9 @@
 
 交给设计人员的应是明确的限制。例如只交付按环节汇总的结果，须考虑小样本会不会暴露个人。验证时检查报表、导出和下游接收方，而不只检查页面。运行后若新增关联数据使个人重新可辨，或新增接收者改变了风险，就重开相关判断。
 
-[宣讲 16 · 清点个人资料以后，还要判断用途和影响](../talks/web.md#slide-16)
-
-[宣讲 17 · 风险判断会改变能否开始处理](../talks/web.md#slide-17)
-
 ## 要求、风险控制与接受条件 {#basis-work-define}
 
-即使各方赞成同一个目标，也可能在[发出、取得与外方认可](../organization/responsibility.md#define-responsibility)之间选了不同的完成条件。Delegate（受托代表）要把影响带回产品判断，不能让系统当前能观察到的最后一步替各方决定产品目标。
+怎样才算办完？[系统发出通知、使用者拿到结果、外部办理机构承认结果有效](../organization/responsibility.md#define-responsibility)，对用户的意义各不相同。Delegate（受托代表）要把影响带回产品判断，不能让系统当前能观察到的最后一步替各方决定产品目标。
 
 若同一个人提交了两笔内容相同的请求，怎样确认交给他的结果对应哪一笔？沿[业务规则到设计和验收的交接](./requirements.md#requirements-handoff)追查要求里遗漏的条件。
 
@@ -145,5 +141,14 @@ Product Owner 提出成功指标、基线、目标人群和观察期间，说明
 </details>
 
 前一阶段　[Discover　判断机会价值](./discover.md#phase-discover)　·　接着读　[Design　形成可实施的方案](./design.md#phase-design)
+
+<details>
+<summary>随书宣讲 · 本章相关页</summary>
+
+[宣讲 16 · 清点个人资料以后，还要判断用途和影响](../talks/web.md#slide-16)
+
+[宣讲 17 · 风险判断会改变能否开始处理](../talks/web.md#slide-17)
+
+</details>
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

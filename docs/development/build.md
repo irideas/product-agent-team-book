@@ -8,8 +8,6 @@
 
 设计时约定的接口能否配合，要把部件接起来才知道。进入 Build，团队先挑选已在 Plan 落实条件的工作，一边实现一边集成和测试，把能与原有产品共同工作的改变交给后续使用者。这样一份可以实际使用的改变称为 Increment（产品增量）。交付时还要说明怎样观察它的行为。
 
-[宣讲 32 · 部件部署后，用户能否办完一件事](../talks/web.md#slide-32)
-
 ## 从设计假设到实际行为
 
 开发人员实现业务规则和接口，维护代码、依赖与生成说明，通过同行评议、自动化检查和集成试验辨认偏差。质量人员把典型任务、边界和过去失效条件变成能重复观察的测试。可靠性岗位核对日后能否查明故障范围，安全人员持续评估组件和变更带来的风险，根据影响范围处理问题。美国国家标准与技术研究院（NIST）的 [Secure Software Development Framework（安全软件开发框架，SSDF）](../lookup/sources.md#discipline-sources)强调把防护融入开发过程。本章据此把问题的发现和修复安排在每次变更中。
@@ -128,5 +126,7 @@ AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organizati
 </details>
 
 前一阶段　[Plan　落实执行与服务条件](./plan.md#phase-plan)　·　接着读　[Verify　核实开放条件](./verify.md#phase-verify)
+
+[宣讲 32 · 部件部署后，用户能否办完一件事](../talks/web.md#slide-32)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

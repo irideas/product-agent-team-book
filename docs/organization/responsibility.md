@@ -2,8 +2,6 @@
 
 [全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　跨阶段的职责与交接
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　一项产品选择要交代保护谁、可改什么。专业团队带回能推翻方案的事实，改变承诺的决定再交给有相应权限的人。
 
 产品开发中，一件事常常需要两种判断。第一种判断要说明，值得为哪些人争取什么结果，愿意为此付出多少代价。第二种判断要说明，这个结果在什么条件下做得到，怎样才知道真的做到了。**两种判断要能彼此纠正，也要知道谁有权把选择变成承诺。**
@@ -15,8 +13,6 @@
 **图例**　下图采用 Personal Agent 受任为 Delegate 的情形。实线从工作交出方指向使用方，虚线表示质疑和反馈。左侧蓝区是 Product Owner，右侧绿区是 Product Agent Team。人给出关键背景，Delegate 将用途和委托范围交给 Chief。Chief 把工作分给 Worker，综合他们带回的依据与异议，再把可行条件交回 Delegate。现场发现有人受阻，产品一侧要查原先希望保护的人是否受益，专业一侧要查设计和运行在哪里没有兑现。外部规则、经费和业务决定各有权源，图中没有一条箭头能授予这些权力。若人直接组织团队，左右两侧的判断仍然都需要，图中 Delegate 的工作由 Human Owner 承担。更多条件见[三种协作安排](./collaboration.md#arrangements)。
 
 ![受任情形下，Delegate 把用途与边界交给 Chief，专业成员回传证据与反例。现场结果同时改变产品选择和工程判断，保留决定回到有权者。](../public/responsibility.svg)
-
-[宣讲 05 · 产品选择与专业判断需要彼此纠正](../talks/web.md#slide-05)　·　[宣讲 27 · 分派与交件](../talks/web.md#slide-27)
 
 ## 发现机会时，先分开处境与解释 {#discover-responsibility}
 
@@ -54,9 +50,9 @@
 
 ## 从专业意见到有权行动 {#release-responsibility}
 
-[Verify](../development/verify.md#phase-verify) 中，质量岗位交出的是对一个确定组合、适用人群与实际用途的意见。它能证明本服务正确显示已知状态，却可能还不能证明外方已接收。运行岗位另须说明异常怎样发现、谁能接手、如何恢复。一份准确的不通过意见也可以是合格的专业交件。接纳这份意见，意味着后续工作要响应它。
+[Verify](../development/verify.md#phase-verify) 中，质量岗位交出的是对一个确定组合、适用人群与实际用途的意见。它能证明本服务正确显示已知状态，却可能还不能证明外方已接收。运行岗位另须说明异常怎样发现、谁能接手、如何恢复。**准确指出不能开放的原因，质量岗位就可能已经完成了委托。** 例如[支付中断时，值守人员查不到扣款结果](../development/verify.md#basis-work-verify)。Chief 应说明哪些渠道依赖这项查询，安排能取得交易记录的 Worker 查明如何恢复。即使团队接受了这份报告，也不能据此开放受影响的渠道。
 
-[Launch](../development/launch.md#phase-launch) 中，发布负责人据有效决定组织开放，运行人员观察真实入口。若只有一个地区能取得外方登记，团队可提出分区开放，Delegate 说明延期和继续使用旧办法影响谁，获授权者据此决定。即使只开放具备条件的地区，执行者仍要确认路由确实把其他地区留在原安排中。权限、操作成功和受影响人群三者要对得上。
+[Launch](../development/launch.md#phase-launch) 中，发布负责人据有效决定组织开放，运行人员观察真实入口。若只有一个地区能取得外方登记，团队可提出分区开放，若已委任 Delegate，由其说明延期和继续使用旧办法影响谁，获授权者据此决定。即使只开放具备条件的地区，执行者仍要确认路由确实把其他地区留在原安排中。权限、操作成功和受影响人群三者要对得上。
 
 [AWS 的角色与成果原件](../lookup/sources.md#responsibility-sources)展示了一个容易误判的分工。发布负责人参与生产就绪签认，其智能体助手可以汇集材料、监看信号，却没有因此获得签认和决定客户回退的权力。换一家机构，须从实际采用的规则确认谁有权处置，不能把样例改写成普遍的人工作业要求。
 
@@ -92,4 +88,6 @@
 
 沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。第三篇从[产品模型与有效约定](../development/product.md#product)接着看，一项承诺怎样落实到规格、设计和运行。
 
-[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)
+[宣讲 05 · 产品选择与专业判断需要彼此纠正](../talks/web.md#slide-05)　·　[宣讲 27 · 分派与交件](../talks/web.md#slide-27)
+
+[返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

@@ -10,8 +10,6 @@ Discover 从现有做法和实际阻碍出发，比较维持现状、改进既�
 
 本章采用 Amazon Web Services（AWS）公开的产品研发样例。读后面各章时，先看谁要用这一阶段的结果作决定。章末的 **Artifact（工作产物）** 与 **Outcome（结果）** 沿用样例分类。前者侧重团队交出了什么，后者侧重哪些状态或决定已经成立。两类有交集。拿到决定所需的全部材料，仍须查决定本身。详见[四种成果关系](./lifecycle.md#result-relations)。
 
-[宣讲 07 · 先确认困难，再判断机会](../talks/web.md#slide-07)
-
 ## 需要、替代办法与可达范围
 
 同一种需要可以有多种解决办法。Product Owner 要把用户的处境和组织的目标联系起来，说明为什么现在值得考虑这项改变。业务分析和用户研究人员核对实际工作、未满足的需要、已经奏效的办法及其代价。提出要求的人、实际使用的人、承担成本的人和最终受益者可能各不相同。若只调查已经进入产品的人，就会漏掉原有条件排除的人。见[使用与受益](./product.md#beneficiaries)。
@@ -27,8 +25,6 @@ Discover 从现有做法和实际阻碍出发，比较维持现状、改进既�
 愿景说明想改变什么。要据此投入，还得指出，哪群人目前采取什么办法，改变其中哪一步以后，什么结果应当不同。即使用户频繁求助，若求助都由一次临时中断造成，修复以后困难便消失，长期建设一套新产品的理由就削弱了。业务分析师要把支持与反驳这项解释的材料一并交给 Product Owner。
 
 AWS 样例允许在愿景与结果假设已经说清机会时，省去单独的机会概述。合并文档时仍要保留足以推翻建议的条件。
-
-[宣讲 08 · 六成自助，分母究竟是谁](../talks/web.md#slide-08)
 
 <details id="booking-discover">
 <summary>应用示例　会议室预订（选读） · 出发前还要打电话，究竟缺什么？</summary>
@@ -116,5 +112,14 @@ Product Owner 的[投入建议](../organization/owner.md#recommendation)应当�
 </details>
 
 接着读　[Define　明确产品承诺](./define.md#phase-define)
+
+<details>
+<summary>随书宣讲 · 本章相关页</summary>
+
+[宣讲 07 · 先确认困难，再判断机会](../talks/web.md#slide-07)
+
+[宣讲 08 · 六成自助，分母究竟是谁](../talks/web.md#slide-08)
+
+</details>
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[产品与阶段术语](../lookup/terms.md#terms-product)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)
