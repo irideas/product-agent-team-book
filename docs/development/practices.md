@@ -6,7 +6,7 @@
 
 **Practice（专业实践）** 是为解决反复出现的专业问题而形成的可复用做法。团队需要说明它在什么条件下有效，需要哪些资料和能力，怎样判断结果以及结论适用于哪些情况。**Activity（活动）** 描述本次工作要做什么。一次变更可能需要组合多个实践，同一种实践也可以支持不同阶段的活动。例如，接口兼容性核验贯穿 Design、Build、Verify 和 Launch，运行中的异常又可能促使团队重新核验。
 
-本书按 Web 软件产品研发中的专业问题归纳出八组、30 项实践。编号只供查阅，团队按实际依赖组合使用。分类借鉴 [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) 的软件工程知识领域、[AWS AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases) 对产品过程与专业贡献的描述，以及 [OMG Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF) 对可组合实践的定义；具体划分属于本书。从[产品开发生命周期（PDLC）](./index.md#cycle-stages)可以查每个阶段的工作目的，从下列分组可以查具体做法。章末用[旧客户端的支持承诺](#practice-composition)说明怎样组合这些实践。
+本书按 Web 软件产品研发中的专业问题归纳出八组、30 项实践。编号只供查阅，团队按实际依赖组合使用。分类借鉴 [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) 的软件工程知识领域、[AWS AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases) 对产品过程与专业贡献的描述，以及 [OMG Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF) 对可组合实践的定义；具体划分属于本书。从[产品开发生命周期（PDLC）](./index.md#cycle-stages)可以查每个阶段的工作目的，从下列分组可以查具体做法。章末用[旧客户端的支持承诺](#practice-composition)说明怎样组合这些实践。 怎样让不同实践使用相同的对象和判断依据，见[共同概念与完整方法的形成](./engineering.md#method-composition-foundation)。
 
 [A　产品方向与价值](#practices-a)　·　[B　业务、需求与体验](#practices-b)
 

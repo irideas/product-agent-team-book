@@ -120,6 +120,9 @@ GitHub 的 [Pull request reviews](https://docs.github.com/en/pull-requests/refer
 
 ### 方法、工具和决定记录 {#engineering-methods}
 
+- OMG [Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF)：共同内核及专业实践的组合目的、关联和充分性；用于专业方法的设计，不声称全书采用其形式模型或阶段定义。
+- OMG [SPEM 2.0](https://www.omg.org/spec/SPEM/2.0/PDF/) §14.2：从方法知识库选择具体使用范围以及独立导出所需依赖；用于理解工程知识及可采用资产的组织，具体产品的采用授权仍需另有依据。
+
 下列材料各支持一种较窄的判断。共用工程体系要说明采用哪种保障、容许怎样替代、哪些结果另需证明。取用一种方法，并不要求团队采用它原来的宿主或工具。
 
 - [OpenSpec 的规格同步说明](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)说明差异可以合入主规格，归档与同步可以分开。本书据此分辨[提案、规格修订和实际效力](../development/requirements.md#spec-delta)。工具完成同步不会改变一笔已受理事项的适用规则。

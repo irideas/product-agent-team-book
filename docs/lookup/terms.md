@@ -48,7 +48,11 @@
 
 **Role Profile（角色说明）** 记录专业职责、目标、所需技能、成果与依赖。**Skills Profile（技能要求）** 列明一组技能及其适用要求。任职者需要用实际工作表现说明自己具备相应能力。
 
-**Knowledge（知识）** 包括专业原理、事实和领域规则。**Skill（技能）** 是完成一类工作的技巧。**Capability（能力）** 指在一定条件下取得所需结果的能力。**Competence（胜任）** 强调在具体职责和质量要求下可靠地履责。见[专业胜任](../organization/team.md#competence)。
+- **Knowledge（知识）** 包括专业原理、事实和领域规则。
+- **Skill（专业技能）** 是运用知识和方法完成一类专业活动的本领。
+- **Skill package（技能包）** 承载可复用的方法、规范及辅助资源。能调用技能包的成员，仍需在实际工作条件下展现专业技能。见[专业能力知识](../organization/team.md#shared-professional-knowledge)。
+- **Capability（能力）** 指在一定条件下取得所需结果的能力。
+- **Competence（胜任）** 强调在具体职责和质量要求下可靠地履责。见[专业胜任](../organization/team.md#competence)。
 
 **Product Sponsor（产品赞助人）** 是 AWS 样例中判断战略适配、投入和投资价值的专业角色。具体授权取决于组织安排。见[专业角色主责分布](../topics/roles.md#role-matrix)。
 
