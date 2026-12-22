@@ -18,6 +18,7 @@ export default defineConfig({
     }
   },
   markdown: {
+    headers: { level: [2, 3] },
     config(md) {
       labelTables(md)
       // Relative paths in the repository, site-root paths in the published HTML.
@@ -33,7 +34,7 @@ export default defineConfig({
   },
   head: [['meta', {name: 'robots', content:'noindex,nofollow'}]],
   themeConfig: {
-    sidebarMenuLabel: '全书目录', outlineTitle: '本页结构',
+    aside: false, sidebarMenuLabel: '全书目录', outlineTitle: '本章导航',
     siteTitle: '自主产品开发',
     sidebar: chapters.map(topic => ({
       text: topic.text, collapsed: false,
@@ -45,7 +46,7 @@ export default defineConfig({
     nav: [{text:'总纲与目录',link:'/'},{text:'术语',link:'/lookup/terms'},{text:'来源',link:'/lookup/sources'},
       {text:'九阶段',items:chapters.find(t => t.id === "part-development")!.items.map(g => ({text:g.text, items:g.items.map(({link,text})=>({link,text}))}))},{text:'专题集',link:'/#specials'},{text:'随书宣讲',link:'/talks/web'}],
     search: {provider:'local'},
-    outline: {level:[2,3],label:'本页结构'},
+    outline: {level:[2,3],label:'本章导航'},
     docFooter: {prev:'上一章', next:'下一章'}, outlineBadges: false,
     returnToTopLabel:'返回顶部', darkModeSwitchLabel:'切换主题'
   }

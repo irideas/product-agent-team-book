@@ -1,0 +1,173 @@
+/* The site and the single-file reader share reading.css. This file only
+   styles the VitePress shell and the flow of individual chapters. */
+:root {
+  --vp-c-bg: #fffcf7;
+  --vp-c-text-1: #17243a;
+  --vp-c-text-2: #40536b;
+  --vp-c-brand-1: #194cca;
+  --vp-c-brand-2: #103aa5;
+  --vp-c-brand-soft: #ecf3ff;
+  --vp-sidebar-bg-color: #f4f8ff;
+  --vp-nav-bg-color: #fffcf7;
+  --vp-c-divider: #d6e0ec;
+  --book-teal: #08766a;
+  --book-measure: 43rem;
+}
+.book-shell :is(a, button, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+.book-toggle, .chapter-jump { display: none; }
+.book-shell .vp-doc {
+  font-size: 1.0625rem;
+  line-height: 1.86;
+  overflow-wrap: anywhere;
+}
+.book-shell .vp-doc :is(p, li) { line-height: inherit; }
+.book-shell .vp-doc h1 {
+  font-size: clamp(1.75rem, 2.6vw, 2.3rem);
+  line-height: 1.32;
+  text-wrap: balance;
+}
+.book-shell .vp-doc h1::before {
+  content: "";
+  display: block;
+  width: 3.6rem;
+  height: 5px;
+  margin-bottom: .85rem;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #194cca 68%, #08766a 68%);
+}
+.book-shell .vp-doc h1 + p:has(a:first-child) {
+  font-size: .875rem;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+  margin-block: .65rem 1.25rem;
+}
+.book-shell .vp-doc h2 {
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: 1.3rem;
+  margin-top: 2.5rem;
+  line-height: 1.45;
+}
+.book-shell .vp-doc h3 { line-height: 1.5; color: #194883; }
+.book-shell .vp-doc a { text-underline-offset: .2em; }
+.book-shell .vp-doc blockquote {
+  background: var(--vp-c-brand-soft);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 0 .65rem .65rem 0;
+  padding: .95rem 1.2rem;
+}
+.book-shell .vp-doc blockquote p { color: var(--vp-c-text-1); font-size: 1rem; line-height: 1.8; }
+.book-shell .vp-doc blockquote strong { color: #123995; }
+.book-shell .vp-doc details summary { color: var(--book-teal); }
+.book-shell .vp-doc :is(th, td) { font-size: .9375rem; line-height: 1.65; }
+.book-shell .vp-doc th { background: #e5f8f4; color: #095e56; }
+.book-shell .vp-doc .book-figure { margin-block: 1.7rem .6rem; }
+.book-shell .vp-doc .book-figure img { margin: 0; }
+.book-shell .vp-doc p:has(img[src$="/continuity.svg"]) + p {
+  font-size: .9375rem;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+.book-shell .vp-doc #intro-benefits + ul strong { color: var(--book-teal); }
+.book-shell .vp-doc #intro-foundation + p {
+  border-inline-start: 3px solid #d89335;
+  padding-inline-start: 1rem;
+  color: #783900;
+}
+@media (min-width: 960px) {
+  :root { --vp-sidebar-width: 248px; }
+  .book-shell .VPLocalNav { display: none; }
+  .book-shell .VPSidebar {
+    padding-right: 16px;
+    padding-left: max(18px, calc((100vw - var(--vp-layout-max-width)) / 2 + 18px));
+    border-right: 1px solid var(--vp-c-divider);
+    scrollbar-width: thin;
+  }
+  .book-shell .VPSidebar .curtain { margin-inline: -18px -16px; }
+  .book-shell .VPSidebar .level-2 .text { line-height: 1.55; padding-block: 5px; }
+  .book-shell .VPSidebar .level-2.is-active > .item { box-shadow: inset 3px 0 #194cca; }
+  .book-shell .VPSidebar .level-2.is-active .link { padding-left: .5rem; }
+  .book-shell .VPNavBar .content-body > .VPNavBarSearch { padding-left: 12px; }
+  .book-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 6px;
+    padding: 7px 9px;
+    flex: none;
+    background: var(--vp-c-brand-soft);
+    color: var(--vp-c-brand-1);
+    font-size: .875rem;
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  .book-toggle:hover { background: #dce9ff; }
+  .book-focused .book-toggle svg { transform: scaleX(-1); }
+  .book-focused .VPSidebar { display: none; }
+  .book-focused .VPContent.has-sidebar {
+    padding-inline: max(0px, calc((100vw - var(--vp-layout-max-width)) / 2));
+  }
+  .book-focused .VPNavBar.has-sidebar > .wrapper { background: var(--vp-nav-bg-color); }
+  .book-shell .VPDoc { padding: 1.5rem 2.5rem 0; }
+  .book-shell .VPDoc .container > .content {
+    min-width: 0;
+    padding-inline: 0;
+    max-width: 60rem;
+  }
+  .book-shell .vp-doc > div > *,
+  .book-shell .VPDocFooter,
+  .chapter-jump {
+    max-width: var(--book-measure);
+    margin-inline: auto;
+  }
+  .book-shell .vp-doc > div > :is(p:has(.book-figure), table) {
+    max-width: 100%;
+    width: fit-content;
+    margin-inline: auto;
+  }
+  .book-shell .vp-doc > div > p:has(.book-figure) { width: 100%; }
+  .book-shell .vp-doc > div > p:has(img[src$="/continuity.svg"]) { max-width: 48rem; }
+  .chapter-jump {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: .925rem;
+    line-height: 1.65;
+  }
+  .chapter-jump summary {
+    width: fit-content;
+    padding: .25rem .3rem .25rem 0;
+    color: var(--vp-c-brand-1);
+  }
+  .chapter-jump summary span {
+    color: var(--vp-c-text-2);
+    margin-left: .7rem;
+    font-size: .8125rem;
+    font-weight: 400;
+  }
+  .chapter-jump nav {
+    padding: .8rem 1rem;
+    margin-top: .4rem;
+    background: #ecf3ff;
+    border-radius: .5rem;
+  }
+  .chapter-jump nav > ul { columns: 2 16rem; column-gap: 1.4rem; }
+  .chapter-jump nav > ul > li { break-inside: avoid; }
+  .chapter-jump ul ul { padding-left: .95rem; }
+  .chapter-jump a { display: block; padding-block: .25rem; color: #1745ac; }
+  .chapter-jump ul ul a { color: var(--vp-c-text-2); }
+  .chapter-jump a:hover { text-decoration: underline; }
+}
+@media (min-width: 960px) and (max-width: 1119px) {
+  .book-shell .VPNavBar .content-body .DocSearch-Button-Keys { display: none; }
+  .book-shell .VPNavBar .content-body .VPNavBarMenuLink,
+  .book-shell .VPNavBar .content-body .VPNavBarMenuGroup .button { padding-inline: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-shell *, .book-shell *::before, .book-shell *::after { transition: none !important; }
+}
+@media print {
+  .book-toggle, .chapter-jump, .book-shell .VPSidebar { display: none; }
+  .book-shell .VPContent.has-sidebar { padding-inline: 0; }
+}
