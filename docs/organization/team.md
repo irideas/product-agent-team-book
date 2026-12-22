@@ -342,15 +342,15 @@ Chief 先在权限内安排临时承担者，约定谁可以继续发出操作�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 12 · 加入团队、担任岗位、获得权限有什么区别？](../talks/web.md#slide-12)
+[宣讲 18 · 专业职责、岗位和任职分别说明什么](../talks/web.md#slide-12)
 
-[宣讲 15 · 看得见任务窗口，就能派工吗？](../talks/web.md#slide-15)
+[宣讲 21 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
 
-[宣讲 60 · 前任联系不上，下一位能从哪里接着做？](../talks/web.md#slide-60)
+[宣讲 67 · 从发布值守转入日常服务](../talks/web.md#slide-60)
 
-[宣讲 51 · 两份报告都写“成功”，各自看到了什么？](../talks/web.md#slide-51)
+[宣讲 58 · 用独立的业务记录确定预期结果](../talks/web.md#slide-48)
 
-[宣讲 13 · 人换了，哪些决定还有效？](../talks/web.md#slide-13)
+[宣讲 19 · 接替一项工作，其他职责仍然存在](../talks/web.md#slide-13)
 
 </details>
 

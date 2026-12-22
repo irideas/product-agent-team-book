@@ -196,9 +196,9 @@ Define 的主要结果是已形成的产品承诺及其适用依据，而不是�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 23 · 为了让人认出作品，可以显示最后一句吗？](../talks/web.md#slide-23)
+[宣讲 38 · 能看到预约，不代表能看到所有资料](../talks/web.md#slide-23)
 
-[宣讲 56 · 不能公开作品内容，还能追查错版吗？](../talks/web.md#slide-56)
+[宣讲 63 · 追查一次失败，不必公开全部内容](../talks/web.md#slide-56)
 
 </details>
 

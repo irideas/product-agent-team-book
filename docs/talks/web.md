@@ -1,1398 +1,1673 @@
 # 从想法到实际使用　逐页讲稿 {#talk-web}
 
-这份宣讲配合《探索 Personal Agent 组织 Agent Team 开展自主产品开发》。开头和结尾回看两轮真实的产品试做。中间的《潮汐》用来推演一位创作者怎样跨设备接着写，作品、数字与故障均为教学设定。
+《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书宣讲。开场回顾真实研发经历，会议室预订、计费和接管时间的例子用于教学推演。网页保留每页图文说明、讲解和正文依据。
 
-可以[从开场读起](#slide-03)，也可以[查十四种专业角色](#slide-84)或打开[完整 PDF 投影版](/team-development.pdf)。
+[开始阅读](#slide-03)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)
 
-## 按问题选读 {#talk-contents}
+## 按主题选读 {#talk-contents}
 
-- [从一份可试的原型开始](#web-intent)　我们把什么交出去了，又接回了什么？（第 3–6 页）
-- [谁能代表人，谁作专业判断](#talk-organization)　从个人协作到团队分工（第 7–16 页）
-- [值得做什么，怎样交给团队](#talk-map)　Discover 到 Plan 的四个问题（第 17–26 页）
-- [方法怎样进入这次保存](#talk-methods)　项目采用、岗位胜任与 Build（第 27–41 页）
-- [让创作者真正用得上](#talk-web-practice)　Web 实践与 Verify（第 42–52 页）
-- [把依据留给接手的人](#talk-continuity)　工作空间、Launch 与在途交接（第 53–60 页）
-- [恢复到哪一步才算数](#talk-operate)　Operate 与 Iterate（第 61–68 页）
-- [可以放心交出去多少](#web-autonomy)　渐进自主、监督与接管（第 69–80 页）
-- [两轮返工，从哪里改起](#talk-return)　回到开场的真实经历（第 81–83 页）
-- [附页 · 十四种专业角色](#talk-roles)　按贡献和接手关系查阅（第 84–91 页）
+- [协作的起点](#web-intent)　1–6
+- [委托为何中断](#talk-origins)　7–13
+- [个人委托与专业分工](#talk-organization)　14–22
+- [通用基础与产品实践](#talk-methods)　23–31
+- [从机会到实施准备](#talk-map)　32–43
+- [实现、集成与证据](#talk-build)　44–52
+- [Web 体验与专业判断](#talk-web-practice)　53–61
+- [开放服务与持续履责](#talk-continuity)　62–67
+- [运行、补救和下一轮选择](#talk-operate)　68–75
+- [渐进自主与接管](#web-autonomy)　76–88
+- [回到产品价值](#talk-return)　89–91
+- [专业角色与专题查阅](#talk-roles)　92–107
 
-### 01　探索 Personal Agent 组织 Agent Team 开展自主产品开发 {#slide-01}
+## 协作的起点 {#web-intent}
 
-![第 1 页投影，探索 Personal Agent 组织 Agent Team 开展自主产品开发](../public/lecture/01.webp)
+### 01　从想法到实际使用 {#slide-01}
 
-为什么有的想法很快能试，到了交付时仍要人一遍遍解释？先从我们亲历的两轮返工谈起，再用一份创作的保存和找回，看看专业工作怎样接续。实线从意图指向使用，虚线表示实际结果会改变原来的选择。
+![第 1 页投影，从想法到实际使用](../public/lecture/01.webp)
 
-参阅　[回到正文](../introduction.md#introduction)
+探索 Personal Agent 组织 Agent Team 开展自主产品开发
+
+把产品开发交给智能体团队，最难的地方常出现在第一次交件之后。人的想法在变，团队在换人，使用者却仍然需要一个可靠的结果。
+
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#introduction)
 
 [宣讲目录](#talk-contents)　·　[PDF 第 1 页](/team-development.pdf#page=1)　·　[下一页](#slide-02)
 
-### 02　从愿意托付，到有依据地接手 {#slide-02}
+### 02　从个人委托到持续研发 {#slide-02}
 
-![第 2 页投影，从愿意托付，到有依据地接手](../public/lecture/02.webp)
+![第 2 页投影，从个人委托到持续研发](../public/lecture/02.webp)
 
-开场和结尾取自两轮不同的实践。中段创作工作台里的作品、数字、权限、故障和补救都是教学推演。附页解释 AWS 样例的十四种专业角色。
+先看人的经历，再看专业团队如何把一项选择持续落实到产品里。
 
-参阅　[回到正文](../index.md#routes)
+开场来自实际协作记录。中段用会议室预订推演专业分工。书中的其他例子只解释某一处需要换个角度看的问题。
+
+参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#conclusion)
 
 [上一页](#slide-01)　·　[宣讲目录](#talk-contents)　·　[PDF 第 2 页](/team-development.pdf#page=2)　·　[下一页](#slide-03)
 
-## 从一份可试的原型开始 {#web-intent}
+### 03　个人助手开始接手持续的工作 {#slide-03}
 
-[03　为什么想把研发工作交出去？](#slide-03)　·　[04　试用版能登录，进去以后呢？](#slide-04)　·　[05　两次都要返工，先查的事相同吗？](#slide-05)　·　[06　怎样让团队持续做出符合目的的产品？](#slide-06)
+![第 3 页投影，个人助手开始接手持续的工作](../public/lecture/03.webp)
 
-### 03　为什么想把研发工作交出去？ {#slide-03}
+Personal Agent 是能围绕个人目标持续协作的智能体。它的价值首先体现在两次交谈之间。
 
-我们想做一个创作工作台，却还说不清它该长什么样。
+读图　2026年初开源探索深化，下半年商业产品发展，年末关注持续工作的真实质量。典型单次会话完成一项工作，新的持续协作形态围绕特定个人持续交流并积累上下文和经验，授权范围内连接云端和本地工具、组织专业团队主动工作。此为模式示意，不断言历史上不存在持续会话或其他产品形式。
 
-![第 3 页投影，为什么想把研发工作交出去？](../public/lecture/03.webp)
+过去，人要在每次对话前补齐背景。现在，一些产品能在获准的环境里取回记录、继续研究，等到有重要变化再请人介入。具体能力因产品和授权而异。
 
-**我们希望少花精力反复解释和催办，关键的产品选择仍由人来做。**
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-products)　·　[OpenClaw](https://openclaw.ai/blog/introducing-openclaw)　·　[Hermes Agent](https://nousresearch.com/a-note-on-our-fundraise)
 
-原型把大家各自想象的东西摆到了一起。这给了我们把后续工作交出去的理由。下一页对照试原型时表达的期望和试用版能直接看到的入口。
+[上一页](#slide-02)　·　[宣讲目录](#talk-contents)　·　[PDF 第 3 页](/team-development.pdf#page=3)　·　[下一页](#slide-07)
 
-参阅　[回到正文](../introduction.md#intro-benefits)
+### 04　人离开以后，哪些工作能继续 {#slide-07}
 
-[上一页](#slide-02)　·　[宣讲目录](#talk-contents)　·　[PDF 第 3 页](/team-development.pdf#page=3)　·　[下一页](#slide-04)
+![第 4 页投影，人离开以后，哪些工作能继续](../public/lecture/04.webp)
 
-### 04　试用版能登录，进去以后呢？ {#slide-04}
+提出想法时可以不完整。要让工作继续，接手的一方得知道已经决定了什么。
 
-试原型时，我们说清了想要的体验。至于原型里该怎么开始对话，当时我们也没看明白。
+- **持续交流**　回应够快，人能当场指出误解。下次还要能找回纠正后的依据。
+- **独立推进**　资料可用，任务明确，执行环境能持续运行，离场期间才可继续。
+- **云端与本地**　资料、工具和身份可分别在不同环境。跨环境使用须有连接和许可。
 
-![第 4 页投影，试用版能登录，进去以后呢？](../public/lecture/04.webp)
+想法在对话里出现，工作却可能在另一个环境中发生。上一回合的结论、仍未解决的分歧和下一步的权限，缺一项都有可能改变做法。
 
-**登录后点进“对话起稿”，首先看到的却还是表单。**
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-products)　·　[OpenAI Dots](https://openai.com/index/introducing-dots/)
 
-当时能看到的是这个入口先显示表单。这不排除后面还有对话功能，也不能拿开发环境的多轮演示证明试用版已经做到。对布局与风格的肯定不等于认可整套原型。要解释返工，先分清原型在当时起了什么作用。
+[上一页](#slide-03)　·　[宣讲目录](#talk-contents)　·　[PDF 第 4 页](/team-development.pdf#page=4)　·　[下一页](#slide-08)
 
-参阅　[回到正文](../introduction.md#intro-foundation)
+### 05　从谈想法到亲手试原型 {#slide-08}
 
-[上一页](#slide-03)　·　[宣讲目录](#talk-contents)　·　[PDF 第 4 页](/team-development.pdf#page=4)　·　[下一页](#slide-05)
+![第 5 页投影，从谈想法到亲手试原型](../public/lecture/05.webp)
 
-### 05　两次都要返工，先查的事相同吗？ {#slide-05}
+最初只有零散想法。几轮交流后，我们很快有了能亲手试的原型，这使彼此的理解差异变得具体。
 
-原想交出去的协调工作，又得自己接回来。两轮经历里，问题可能出在不同的地方。
+- **起初**　想法还不成熟，很难写出完整的产品要求。
+- **试用**　实际走一遍，才说得清希望保留哪种体验，哪里仍然困惑。
+- **下一步**　能查的事实交给助手研究，影响目标和代价的取舍留给人。
 
-![第 5 页投影，两次都要返工，先查的事相同吗？](../public/lecture/05.webp)
+人愿意进一步委托，是因为试用让讨论有了共同对象。主动研究和组织不同专业一起工作，是把这种便利延续到产品交付的两项关键能力。
 
-**先问原型能帮人作什么选择，再追问哪些选择有依据交给团队实现。**
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-domains)
 
-这两组问题还需要证据。复杂的交互有时就需要做得逼真。关键在于它能帮助作出什么决定，以及决定以后怎样交给下一位。
+[上一页](#slide-07)　·　[宣讲目录](#talk-contents)　·　[PDF 第 5 页](/team-development.pdf#page=5)　·　[下一页](#slide-92)
 
-参阅　[回到正文](../development/design.md#prototype-divergence)
+### 06　一处改动会影响哪些专业工作 {#slide-92}
 
-[上一页](#slide-04)　·　[宣讲目录](#talk-contents)　·　[PDF 第 5 页](/team-development.pdf#page=5)　·　[下一页](#slide-06)
+![第 6 页投影，一处改动会影响哪些专业工作](../public/lecture/06.webp)
 
-### 06　怎样让团队持续做出符合目的的产品？ {#slide-06}
+个人助手可以组织其他智能体分工。哪些人需要重新判断，取决于作品或产品中真实的专业依赖。
 
-把眼光从一次返工移开。换个产品、换一批人，这套协作还能不能兑现承诺？
+- **小说**　人物经历改了，编辑要重读后面的行动，判断动机是否仍然成立。
+- **短剧**　一场戏改写，分镜和剪辑要重新判断前后镜头能否衔接。
+- **音乐**　编曲改变，录音和混音要辨认哪些素材仍然适用。
 
-![第 6 页投影，怎样让团队持续做出符合目的的产品？](../public/lecture/06.webp)
+这三例只说明分工的依据。接下来专讲 Web 软件产品，需要结合软件的工程规范、运行环境和用户使用结果来理解协作。
 
-**先看人能把什么交给助手，再跟随一项创作任务，看专业团队怎样接手。**
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-domains)
 
-接下来把三件事放在一起看。人可以很快说出目标，但对外代表需要授权，判断能否做到需要专业依据。先分开这些责任，随后再用同一个人的两份作品检验。
+[上一页](#slide-08)　·　[宣讲目录](#talk-contents)　·　[PDF 第 6 页](/team-development.pdf#page=6)　·　[下一页](#slide-93)
 
-参阅　[回到正文](../introduction.md#intro-next)
+## 委托为何中断 {#talk-origins}
 
-[上一页](#slide-05)　·　[宣讲目录](#talk-contents)　·　[PDF 第 6 页](/team-development.pdf#page=6)　·　[下一页](#slide-07)
+### 07　人把协调工作又接了回来 {#slide-93}
 
-## 谁能代表人，谁作专业判断 {#talk-organization}
+![第 7 页投影，人把协调工作又接了回来](../public/lecture/07.webp)
 
-[07　离开对话以后，工作靠什么继续？](#slide-07)　·　[08　“接着做”究竟卡在哪一步？](#slide-08)　·　[09　哪部分由人亲自承担，哪部分可以托付？](#slide-09)　·　[10　几位成员一起担任 Delegate，谁能对外答复？](#slide-10)　·　[11　有人说“加个预览就好”，谁可以提出反对？](#slide-11)　·　[12　加入团队、担任岗位、获得权限有什么区别？](#slide-12)　·　[13　人换了，哪些决定还有效？](#slide-13)　·　[14　Dot 和 Codex 能怎样配合？](#slide-14)　·　[15　看得见任务窗口，就能派工吗？](#slide-15)　·　[16　先让哪些专业参与，才能弄清受阻的原因？](#slide-16)
+在一段实际研发实践中，我们整理出十三起严重受阻或返工的事件。它们涉及四类工作。
 
-### 07　离开对话以后，工作靠什么继续？ {#slide-07}
+读图　四起版本研发过程中的失效；五次工作停摆或等待（两次停摆，三次等待）；三次工作环境与执行条件问题；一次工程换人后丢失原有规范与缺口，总计十三。另有整套历史接续文稿退回，不混计。不表示完整错误数量或时间损失。
 
-有了能试的原型，我们愿意把更多工作交出去。先看个人智能体（Personal Agent）能接住哪一段。
+这是已能辨认的事件，不能据此估算全部损失或行业失败率。分组帮助我们找到先查哪一项事实，具体原因还需追溯当时的工作。
 
-![第 7 页投影，离开对话以后，工作靠什么继续？](../public/lecture/07.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**一个助手能接上谈话，换一位成员却可能只拿到一句“继续做”。**
+[上一页](#slide-92)　·　[宣讲目录](#talk-contents)　·　[PDF 第 7 页](/team-development.pdf#page=7)　·　[下一页](#slide-04)
 
-不同产品提供的能力各异。主动研究可读取获准的信息，后续改动还需权限。云端和本地举的是可能的配置，不能假定互通。下一位接手者需要知道做什么、为什么、谁作了决定和哪里还有分歧。
+### 08　版本研发中，原型与实现有两种偏差 {#slide-04}
 
-参阅　[产品示例 · ChatGPT Dots](https://openai.com/index/introducing-dots/)　·　[OpenAI · 主动研究的只读边界](https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/)　·　[本书 · 协作条件](../introduction.md#intro-benefits)
+![第 8 页投影，版本研发中，原型与实现有两种偏差](../public/lecture/08.webp)
 
-[上一页](#slide-06)　·　[宣讲目录](#talk-contents)　·　[PDF 第 7 页](/team-development.pdf#page=7)　·　[下一页](#slide-08)
+原型能帮人选方向。试用版能登录，却未必让用户按原来期待的方式继续工作。
 
-### 08　“接着做”究竟卡在哪一步？ {#slide-08}
+- **体验落差**　试原型时希望像聊天一样有来有回。试用版进入对话起稿，首先看到提交表单。
+- **另一轮**　原型逐渐接近一套裁剪过的系统，却说不清试过以后要作什么选择。
 
-下面是创作工作台的教学推演。假设有人希望继续昨天的创作，暂时还不知道他遇到了什么。
+第一处观察只涉及这个入口。还要追查具体的体验要求如何传到设计和实现。第二轮即便把功能补齐，也回答不了原先要学到什么。同轮发生的签收撤回另有待查原因。
 
-![第 8 页投影，“接着做”究竟卡在哪一步？](../public/lecture/08.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**用户少催了几次，和团队更早发现读错版本，要分别拿结果说明。**
+[上一页](#slide-93)　·　[宣讲目录](#talk-contents)　·　[PDF 第 8 页](/team-development.pdf#page=8)　·　[下一页](#slide-05)
 
-先用现有信息查清事实。只有人能补足且会影响选择的背景，才值得主动问。对照全部本应服务的人，包含没人接手、失败、需要补救的情形。重述、跟催和返工成本下降，与产品判断更准确，是两种待证收益。
+### 09　专业准备不足会让整轮工作停住 {#slide-05}
 
-参阅　[本书 · 协作带来的实际改变](../organization/collaboration.md#benefit)　·　[本书 · 主动提问与专业取证](../organization/owner.md#inquiry)
+![第 9 页投影，专业准备不足会让整轮工作停住](../public/lecture/09.webp)
 
-[上一页](#slide-07)　·　[宣讲目录](#talk-contents)　·　[PDF 第 8 页](/team-development.pdf#page=8)　·　[下一页](#slide-09)
+有人接到任务，却没有足够的技术资料或可用环境。另有调试因误判限制范围而中断。
 
-### 09　哪部分由人亲自承担，哪部分可以托付？ {#slide-09}
+- **开工前**　关键技术方案尚未明确，后续开发已经开始。
+- **调试时**　把一个环境的限制推及全部工作，错过安排合适人员接替的机会。
+- **追查**　先确认哪些工作确实依赖该环境，哪些可以独立继续。
 
-本书用 Product Owner 表示持续的产品责任。人类负责人（Human Owner）可以直接组织团队。
+把几起经历放在一起，能看到一种同样的代价。到了约定交件的时候，才发觉接手人从一开始就缺少工作条件。
 
-![第 9 页投影，哪部分由人亲自承担，哪部分可以托付？](../public/lecture/09.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**同一位 Personal Agent 可以只提建议，也可以受任。两种安排的责任不同。**
+[上一页](#slide-04)　·　[宣讲目录](#talk-contents)　·　[PDF 第 9 页](/team-development.pdf#page=9)　·　[下一页](#slide-94)
 
-举例说，获准调查本人工作台上的受阻原因，并不意味着能把作品交给其他用户查阅。Delegate 不是一种产品类型，也不是专业执行团队中的指挥岗位。人和助手如何共同履责，要随实际条件调整。
+### 10　监测到停顿，仍可能无人接手 {#slide-94}
 
-参阅　[本书 · 三种安排](../organization/collaboration.md#arrangements)　·　[本书 · Delegate 的岗位范围](../organization/owner.md#fit)
+![第 10 页投影，监测到停顿，仍可能无人接手](../public/lecture/10.webp)
 
-[上一页](#slide-08)　·　[宣讲目录](#talk-contents)　·　[PDF 第 9 页](/team-development.pdf#page=9)　·　[下一页](#slide-10)
+两支团队夜间停工，另有一次会话中断后直到次日上午才换人。等待期间，工作没有恢复。
 
-### 10　几位成员一起担任 Delegate，谁能对外答复？ {#slide-10}
+- **识别错误**　两次安装中一次停止，另一次仍在进行，数小时后才单独报告停住的那次。
+- **等待落空**　团队等待意见，后来才发现征询材料尚未发出。
+- **缺少接替**　负责人看到了停滞，更新了进度，却没有把求助交给能继续工作的人。
 
-教学设定。人只授权小组查清原因、安排一次受限试用。扩大试用和改变产品承诺仍由本人决定。
+这些是五起不同事件。知道哪里停了、找得到能处理的人、对方实际开始处置，各有可观察的事实。催办次数无法说明哪一步已经完成。
 
-![第 10 页投影，几位成员一起担任 Delegate，谁能对外答复？](../public/lecture/10.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**共同履责不把个人特许扩给全组。意见相左时，要说明依据和仍待决定的事。**
+[上一页](#slide-05)　·　[宣讲目录](#talk-contents)　·　[PDF 第 10 页](/team-development.pdf#page=10)　·　[下一页](#slide-95)
 
-示意图按职责分开画，不限定人数。成员可以兼任，Leader 也可以另获授权。若争议来自不同版本，回到生效依据。若争议来自价值取舍，保留两种选择的实际影响，交有权者决定。
+### 11　日常使用的条件也要交付 {#slide-95}
 
-参阅　[本书 · 共同依据与分工复核](../organization/owner.md#review)　·　[本书 · 代表权的收回](../organization/collaboration.md#return)
+![第 11 页投影，日常使用的条件也要交付](../public/lecture/11.webp)
 
-[上一页](#slide-09)　·　[宣讲目录](#talk-contents)　·　[PDF 第 10 页](/team-development.pdf#page=10)　·　[下一页](#slide-11)
+工作目录、身份和启动方式都会改变实际结果。三次受阻各自暴露了不同条件。
 
-### 11　有人说“加个预览就好”，谁可以提出反对？ {#slide-11}
+- **开发**　工作目录不可见，登录失效，团队只能改换工作位置。
+- **试用**　未备齐浏览器登录条件和人员安排，三种身份的验证被迫缩小范围。
+- **运行**　网页与数据库检查正常，按日常方式启动服务却未观察到模型调用。
 
-Product Agent Team 是承担专业研发的团队。产品一侧说明目的，团队要能提出有依据的异议。
+前两处分别影响能否继续开发、能否按计划验收。第三处要比较日常启动路径与当时测试的配置，才能知道服务实际调用了什么。
 
-![第 11 页投影，有人说“加个预览就好”，谁可以提出反对？](../public/lecture/11.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**Chief 要说明何时能安全显示预览。要不要为此缩小首批范围，交有权者决定。**
+[上一页](#slide-94)　·　[宣讲目录](#talk-contents)　·　[PDF 第 11 页](/team-development.pdf#page=11)　·　[下一页](#slide-96)
 
-图中是责任位置，不能用格子数推定人数。Chief 综合的对象必须是同一版本和环境下的专业证据，不能把未验证的路径改成通过。Delegate 可以带回选择，不能替代 Chief 作专业判断。
+### 12　换人后，正确的成果也可能丢失 {#slide-96}
 
-参阅　[本书 · 独立专业判断](../organization/team.md#professional-review)　·　[本书 · 分派与转交](../organization/team.md#assignment)
+![第 12 页投影，换人后，正确的成果也可能丢失](../public/lecture/12.webp)
 
-[上一页](#slide-10)　·　[宣讲目录](#talk-contents)　·　[PDF 第 11 页](/team-development.pdf#page=11)　·　[下一页](#slide-12)
+一次规范补缺变成了整套重写。新任者没有接续已有规范和明确缺口，正确内容随之丢失，团队反复返工。
 
-### 12　加入团队、担任岗位、获得权限有什么区别？ {#slide-12}
+- **应当保留**　原来已经成立的专业结论及其适用条件。
+- **有待改变**　哪些缺口确有证据，改变后会影响哪些使用者。
+- **实际接续**　接任者能从有效原件继续完成余下工作，并说明为何改变。
 
-以质量顾问为例。上行举例说明任职，下行说明他以什么身份参与组织。这两条关系可以分别成立。
+这起事件把注意力引向更早的问题。个人对话可以持续，但共同工作的依据如果留不下来，每次换人都可能从头开始。
 
-![第 12 页投影，加入团队、担任岗位、获得权限有什么区别？](../public/lecture/12.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-foundation)
 
-**顾问参加了团队，也可能没有接任质量岗位。岗位空缺时，职责仍要有人接手。**
+[上一页](#slide-95)　·　[宣讲目录](#talk-contents)　·　[PDF 第 12 页](/team-development.pdf#page=12)　·　[下一页](#slide-06)
 
-上行假设另有任职依据，下行本身不能推出上行。ORG 的 member 从成员关系指向参与者，组织可沿 organization 找到，memberDuring 可选。heldBy 能反查任职者，postIn 指向岗位所在组织。本书借用关系词，另外定义 Delegate、Chief、Worker 的分工及胜任、授权和独立性要求。
+### 13　把人的选择落实到使用者的结果 {#slide-06}
 
-参阅　[W3C ORG §2.2 · 岗位与成员关系](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)　·　[§5.3 · Membership](https://www.w3.org/TR/vocab-org/#class-membership)　·　[本书应用 · 角色与任职](../organization/team.md#posts)
+![第 13 页投影，把人的选择落实到使用者的结果](../public/lecture/13.webp)
 
-[上一页](#slide-11)　·　[宣讲目录](#talk-contents)　·　[PDF 第 12 页](/team-development.pdf#page=12)　·　[下一页](#slide-13)
+产品研发有两项相互依赖的工作。先把模糊意图变成值得承担的产品承诺，再让专业团队持续履行。
 
-### 13　人换了，哪些决定还有效？ {#slide-13}
+- **产品价值**　能说明谁会受益，也能在证据不足时停止投入。
+- **可靠委托**　让专业人员承担判断，减少人反复提醒、解释与补做。
+- **持续积累**　同一产品换人能接续，换产品能采用合适的方法。
 
-质量负责人暂时离开。团队收到“已接手”的回复，能否让接替者立刻开放新入口？
+即使没有专用插件，这些方法、规范和分工也应当可以独立讨论与改进。下一步先辨认哪些选择需要人参与。
 
-![第 13 页投影，人换了，哪些决定还有效？](../public/lecture/13.webp)
+参阅　[引言：Personal Agent 与自主产品开发](../introduction.md#intro-next)
 
-**先核对指定成员拿到了什么、已经做了什么。通道确认收到，只能说明消息被受理。**
+[上一页](#slide-96)　·　[宣讲目录](#talk-contents)　·　[PDF 第 13 页](/team-development.pdf#page=13)　·　[下一页](#slide-97)
 
-真正接手需要接受责任、能取到现行条件、能继续做未完工作。把本人临时特许同仍有效的产品决定分开。即便两人确实分别作答，若两人依据都是同一份未经确认的转述，也不能认作两份独立事实。
+## 个人委托与专业分工 {#talk-organization}
 
-参阅　[本书 · 换任后的职责与权限](../organization/team.md#succession)　·　[本书 · 实际胜任](../organization/team.md#performance)
+### 14　讨论中的一句话，有几种用途 {#slide-97}
 
-[上一页](#slide-12)　·　[宣讲目录](#talk-contents)　·　[PDF 第 13 页](/team-development.pdf#page=13)　·　[下一页](#slide-14)
+![第 14 页投影，讨论中的一句话，有几种用途](../public/lecture/14.webp)
 
-### 14　Dot 和 Codex 能怎样配合？ {#slide-14}
+人提出一个办法，可能只是在举例。Personal Agent 要让事实、建议、决定和授权各有来处。
 
-三种可选安排。D1 是担任 Delegate 的 Dot，C 指 Codex 成员，B 指 Dot 后台成员。
+- **已知事实**　先查已有记录，带回相互冲突的依据及其影响。
+- **需要取舍**　把可选办法和代价讲清。只有差异会改变行动时，才需要人作选择。
+- **决定生效**　说明谁作了什么决定，何时适用，哪些先前约定仍然有效。
 
-![第 14 页投影，Dot 和 Codex 能怎样配合？](../public/lecture/14.webp)
+人在纠正一个细节时，不应被迫重新解释其余要求。对已经开展的工作，还要找到正在使用旧解释的人，确认他们已改用有效依据。
 
-**第三行中 D1 也召集 B1。即使后台成员不能互访，仍由 B1 组织分工、综合判断。**
+参阅　[Personal Agent 的协作设计](../organization/collaboration.md#intent)
 
-三个横行相互独立，代号只在各自安排中有效。首行由 C1 作专业分工，D1 按约向后台成员派工。中行是 Codex 自己委派。末行 D1 按约召集 B1、B2、B3，再按 B1 的专业安排发出专项任务。虚线可以经有权中转者完成，不假定跨工具直接互访。
+[上一页](#slide-06)　·　[宣讲目录](#talk-contents)　·　[PDF 第 14 页](/team-development.pdf#page=14)　·　[下一页](#slide-09)
 
-参阅　[产品机制 · Dot 任务](https://learn.chatgpt.com/docs/dots/tasks-and-memory)　·　[Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)　·　[本书的分派安排](../organization/team.md#assignment)
+### 15　产品负责人可以直接组织，也可以委任 {#slide-09}
 
-[上一页](#slide-13)　·　[宣讲目录](#talk-contents)　·　[PDF 第 14 页](/team-development.pdf#page=14)　·　[下一页](#slide-15)
+![第 15 页投影，产品负责人可以直接组织，也可以委任](../public/lecture/15.webp)
 
-### 15　看得见任务窗口，就能派工吗？ {#slide-15}
+Product Owner 指产品负责人职责及其组织承载。Human Owner 是承担产品责任的人。
 
-Subagent 指由另一位智能体委派任务的成员。它可以担任不同岗位，判断职责要回到具体委托。
+- **直接协作**　人亲自决定目标，与专业团队商定投入和范围。
+- **限定辅助**　Personal Agent 查资料、比较方案，把判断交还给人。
+- **正式委任**　由 Personal Agent 受任产品一侧的代理人岗位 Delegate，在约定范围内共同履责。
 
-![第 15 页投影，看得见任务窗口，就能派工吗？](../public/lecture/15.webp)
+查证时取得的信息不自动赋予代表权。产品负责人可以保留范围扩大或新增投入的决定，让 Delegate 组织已同意的工作并带回异议。
 
-**工具决定消息能走哪条路。谁能派工、谁能转交、谁对结论负责，分别有据可查。**
+参阅　[Personal Agent 的协作设计](../organization/collaboration.md#arrangements)
 
-沿前页三个安排阅读。可以受任不表示每个运行环境都具备这些能力。若通道中断且无法送达，保留未接手状态，找获准的替代交接路径。不能把能看到会话当作同意承担工作，更不能把工具能力当作上线许可。
+[上一页](#slide-97)　·　[宣讲目录](#talk-contents)　·　[PDF 第 15 页](/team-development.pdf#page=15)　·　[下一页](#slide-10)
 
-参阅　[Dot 任务与记忆](https://learn.chatgpt.com/docs/dots/tasks-and-memory)　·　[Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)　·　[本书 · 从任职到接续](../organization/team.md#handoff)
+### 16　一个代理人岗位可由小组共同履责 {#slide-10}
 
-[上一页](#slide-14)　·　[宣讲目录](#talk-contents)　·　[PDF 第 15 页](/team-development.pdf#page=15)　·　[下一页](#slide-16)
+![第 16 页投影，一个代理人岗位可由小组共同履责](../public/lecture/16.webp)
 
-### 16　先让哪些专业参与，才能弄清受阻的原因？ {#slide-16}
+Delegate 可以由多名成员共同承担。对外代表、决定权限和持续跟进要分别说明。
 
-亚马逊云科技（AWS）样例的十四种角色贯穿产品开发生命周期（PDLC）。团队按需设岗。
+- **研究**　一名成员整理已有事实，列出还不能确定的影响。
+- **协调**　另一名成员与团队核实可行范围，持续跟进已经决定的事项。
+- **代表**　有权者汇总为一份明确答复，超出委任的取舍交还本人。
 
-![第 16 页投影，先让哪些专业参与，才能弄清受阻的原因？](../public/lecture/16.webp)
+人给其中一名成员的个人特许不会扩展到组内其他人。人撤回代表权后，还要查明哪些安排已经生效，谁负责接续。
 
-**先回到 Discover，看看面对两份同名作品，创作者究竟在哪里停了下来。**
+参阅　[共同履责与主动提问](../organization/owner.md#fit)
 
-十四种专业角色支撑九阶段的主要工作，不规定要有十四个人。Role 按专业贡献查，Post 按组织责任查。不同产品还要补足各自的义务。具体角色何时进入及向谁交付可查角色附页。顺读接“昨天写到一半，今天该打开哪一份”。接下来借用九阶段看同一项工作会怎样变。阶段给我们一条读路，负责判断的人和实际使用的条件仍要逐项确认。
+[上一页](#slide-09)　·　[宣讲目录](#talk-contents)　·　[PDF 第 16 页](/team-development.pdf#page=16)　·　[下一页](#slide-11)
 
-参阅　[AWS 样例 · 十四种专业角色](../organization/team.md#aws-roles)　·　[本书 · 阶段中的专业职责](../organization/team.md#professional-posts)
+### 17　专业团队应当能提出异议 {#slide-11}
 
-[上一页](#slide-15)　·　[宣讲目录](#talk-contents)　·　[PDF 第 16 页](/team-development.pdf#page=16)　·　[下一页](#slide-17)
+![第 17 页投影，专业团队应当能提出异议](../public/lecture/17.webp)
 
-## 值得做什么，怎样交给团队 {#talk-map}
+Product Agent Team 是承担产品研发的智能体团队。Chief 统筹专业工作，Worker 在职责范围内形成专业结论。
 
-[17　怎样把“接着做”交到创作者手里？](#slide-17)　·　[18　昨天写到一半，今天该打开哪一份？](#slide-18)　·　[19　什么值得问人，什么该由团队查清？](#slide-19)　·　[20　只看打开作品的人，会漏掉谁？](#slide-20)　·　[21　现在值得做什么，哪些事先不做？](#slide-21)　·　[22　打开一份同名作品，就算找回了吗？](#slide-22)　·　[23　为了让人认出作品，可以显示最后一句吗？](#slide-23)　·　[24　多显示一句话，能帮人选对吗？](#slide-24)　·　[25　选对了作品，为什么还不能直接保存？](#slide-25)　·　[26　联调之前，各专业需要共同准备什么？](#slide-26)
+- **用户需要**　为了让人辨认记录，产品侧建议在列表增加内容预览。
+- **专业异议**　隐私与安全人员发现，共用设备上的预览可能向无权者暴露内容。
+- **产品选择**　团队给出可行替代办法。产品侧在适用规则以内重选方案。
 
-### 17　怎样把“接着做”交到创作者手里？ {#slide-17}
+Chief 需要让冲突显现，说明其对整体的影响。决定是否投入与判断某种披露是否允许，必须分别找到相应的依据。
 
-产品开发生命周期（PDLC）按九类工作展开。每一步都要给下一位留下能用的判断。
+参阅　[产品责任与专业组织](../organization/index.md#organization)
 
-![第 17 页投影，怎样把“接着做”交到创作者手里？](../public/lecture/17.webp)
+[上一页](#slide-10)　·　[宣讲目录](#talk-contents)　·　[PDF 第 17 页](/team-development.pdf#page=17)　·　[下一页](#slide-12)
 
-[18　昨天写到一半，今天该打开哪一份？](#slide-18)　·　[22　打开一份同名作品，就算找回了吗？](#slide-22)　·　[24　多显示一句话，能帮人选对吗？](#slide-24)　·　[26　联调之前，各专业需要共同准备什么？](#slide-26)　·　[33　手机已经保存，电脑上的几行字怎么办？](#slide-33)　·　[49　收到两次保存请求，应该写入几次？](#slide-49)　·　[58　同一个人换回旧客户端，会不会把新版盖掉？](#slide-58)　·　[61　保存看板一片正常，为什么又少了一句？](#slide-61)　·　[65　完成续写的人多了，为什么还要追问？](#slide-65)
+### 18　专业职责、岗位和任职分别说明什么 {#slide-12}
 
-**工作可以并行、沿用或返回。先从创作者上次停下来的地方看起。**
+![第 18 页投影，专业职责、岗位和任职分别说明什么](../public/lecture/18.webp)
 
-本书借用 AWS 的九阶段样例。它为研发工作提供顺序线索，不要求所有项目逐项审批。看见错版要区分选错、读错以及上次没有成功保存。
+Role 表示专业职责。Post 是组织中持续承责的岗位。Member 是实际成员。Membership 说明成员怎样参与组织。
 
-参阅　[AWS · 九阶段](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)　·　[本书 · 阶段与成果](../development/lifecycle.md#phases)
+读图　开发岗由乙承担，测试岗由丙承担。丁同时承担配置管理岗和发布与运行岗，后者包含两项专业职责。
 
-[上一页](#slide-16)　·　[宣讲目录](#talk-contents)　·　[PDF 第 17 页](/team-development.pdf#page=17)　·　[下一页](#slide-18)
+在这个教学安排中，五项专业职责由四个岗位承接，三名成员任职。任职还要看范围和时期。要求由独立人员核验时，一个人兼任两岗仍然只有一个判断来源。
+
+参阅　[团队组织与专业角色](../organization/team.md#configuration-posts)　·　[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)
+
+[上一页](#slide-11)　·　[宣讲目录](#talk-contents)　·　[PDF 第 18 页](/team-development.pdf#page=18)　·　[下一页](#slide-13)
+
+### 19　接替一项工作，其他职责仍然存在 {#slide-13}
+
+![第 19 页投影，接替一项工作，其他职责仍然存在](../public/lecture/19.webp)
+
+丁兼任配置管理与发布。戊只接替配置管理时，丁仍可负责发布。
+
+- **原决定**　确认原决定的适用范围和有效时期。换人本身不会撤销它。
+- **现任者**　查明任职何时生效、能作出什么决定，哪些特许只适用于前任。
+- **未完工作**　取得原版本、接口约定和待核差异，实际查清哪些报告还能用。
+
+戊能读取报告，仍要有权签认且具备判断能力。若只能看到相同的版本号，接口授权规则的差异仍未查清。
+
+参阅　[团队组织与专业角色](../organization/team.md#posts)
+
+[上一页](#slide-12)　·　[宣讲目录](#talk-contents)　·　[PDF 第 19 页](/team-development.pdf#page=19)　·　[下一页](#slide-14)
+
+### 20　不同执行环境可以支持同一种分工 {#slide-14}
+
+![第 20 页投影，不同执行环境可以支持同一种分工](../public/lecture/20.webp)
+
+以 Dot 和 Codex 为例，能开会话、共享资料或传回结果，只说明存在技术通道。
+
+- **直接委托**　人直接与专业成员协作，确定工作目标与决定范围。
+- **组织协作**　获委任的 Dot 协调需求，团队负责人在执行环境安排专业分工。
+- **限定转交**　一方只能递交材料时，由实际有权安排专业工作的负责人接手。
+
+这是可选协作安排，实际能力取决于产品、连接与授权。技术通道的结构不能证明谁已经承担整体责任。
+
+参阅　[团队组织与专业角色](../organization/team.md#team-duty)
+
+[上一页](#slide-13)　·　[宣讲目录](#talk-contents)　·　[PDF 第 20 页](/team-development.pdf#page=20)　·　[下一页](#slide-15)
+
+### 21　分派专业工作需要明确权限 {#slide-15}
+
+![第 21 页投影，分派专业工作需要明确权限](../public/lecture/21.webp)
+
+同一条消息可能在传递结果，也可能在安排下一步。接收人需要知道发送者依据什么作出安排。
+
+- **转交材料**　可以把设计依据交给工程人员，不因此取得更改工程计划的权限。
+- **安排工作**　在已有委托内分配资源、说明预期结果、处理依赖。
+- **形成判断**　承担专业责任的人给出结论与局限，负责人汇总不同意见。
+
+Delegate 可在委任范围内安排对接。若产品侧另获具体派工权限，应讲明适用条件。技术上能看到工作窗口，推不出这项权限。
+
+参阅　[团队组织与专业角色](../organization/team.md#team-duty)
+
+[上一页](#slide-14)　·　[宣讲目录](#talk-contents)　·　[PDF 第 21 页](/team-development.pdf#page=21)　·　[下一页](#slide-16)
+
+### 22　同一项产品承诺需要多个专业共同维护 {#slide-16}
+
+![第 22 页投影，同一项产品承诺需要多个专业共同维护](../public/lecture/22.webp)
+
+质量人员在需求形成时就能指出歧义。等到交付前才加入，可能已经无法从现有设计恢复关键事实。
+
+- **定义**　业务分析与测试人员一起指出哪些结果能够辨认，哪些仍然说不清。
+- **设计**　工程人员保留确认事实所需的业务身份、状态和时间。
+- **运行**　支持与运行人员核对真实影响，把漏掉的条件带回设计。
+
+专业活动贯穿多个阶段。要让另一个产品也能采用这样的工作方式，还得把共同方法和本次具体安排分开。
+
+参阅　[跨阶段的职责与交接](../organization/responsibility.md#post-work)
+
+[上一页](#slide-15)　·　[宣讲目录](#talk-contents)　·　[PDF 第 22 页](/team-development.pdf#page=22)　·　[下一页](#slide-98)
+
+## 通用基础与产品实践 {#talk-methods}
+
+### 23　两项可复用的基础，在具体产品中汇合 {#slide-98}
+
+![第 23 页投影，两项可复用的基础，在具体产品中汇合](../public/lecture/23.webp)
+
+通用工程体系提供专业方法。团队组织与能力说明如何安排适任成员。产品开发实践让两者接受使用结果的检验。
+
+读图　通用产品研发工程体系和组织能力建设共同支撑具体产品实际研发；产品采用后形成工程基线、团队实际任职、工作环境并开展PDLC专业活动，形成真实结果及反馈。
+
+同一套工程方法可供不同团队采用。真正开发一个产品时，仍要作出采用决定、落实具体人员和工作条件。产品中的经验也会改变共用方法。
+
+参阅　[产品定义与开发体系](../development/basis.md#research-relations)
+
+[上一页](#slide-16)　·　[宣讲目录](#talk-contents)　·　[PDF 第 23 页](/team-development.pdf#page=23)　·　[下一页](#slide-27)
+
+### 24　产品、项目和版本承担不同的时间责任 {#slide-27}
+
+![第 24 页投影，产品、项目和版本承担不同的时间责任](../public/lecture/24.webp)
+
+一次改造项目可以结束。仍在使用旧版本的人，可能继续享有原来约定的服务。
+
+- **产品**　保护持续有效的用户权利，明确旧约定何时结束。
+- **项目**　为一次改变投入时间和资源，结束时移交版本和未完事项。
+- **版本**　说明某份实现包含什么变化，结合配置才能判断谁实际用到。
+
+旧渠道与新渠道共用队列，新功能即使没有改动旧页面，也可能拖慢原有服务。判断影响范围，要沿实际依赖追下去。
+
+参阅　[产品定义与开发体系](../development/basis.md#basis-project)
+
+[上一页](#slide-98)　·　[宣讲目录](#talk-contents)　·　[PDF 第 24 页](/team-development.pdf#page=24)　·　[下一页](#slide-28)
+
+### 25　共用方法要经过项目选择 {#slide-28}
+
+![第 25 页投影，共用方法要经过项目选择](../public/lecture/25.webp)
+
+遇到无回音的请求，一种通用做法是重试。能否照用，取决于重复执行会造成什么后果。
+
+读图　通用体系维护规范方法资产，产品按适用条件采用，专业成员在有效条件下开展实践；实践反馈改善产品采用和共用体系。
+
+查询一次状态和再次扣款，表面上都是重发请求。项目要根据外部系统识别重复操作的能力，决定可以自动重试、先查结果，还是改由人处理。
+
+参阅　[通用工程体系与项目采用](../development/engineering.md#engineering-layers)
+
+[上一页](#slide-27)　·　[宣讲目录](#talk-contents)　·　[PDF 第 25 页](/team-development.pdf#page=25)　·　[下一页](#slide-29)
+
+### 26　一次成功交付能说明哪些条件 {#slide-29}
+
+![第 26 页投影，一次成功交付能说明哪些条件](../public/lecture/26.webp)
+
+方法有效、成员胜任、换人后仍能履责，需要不同的观察。
+
+- **方法**　换一位适任者，仍能照同样的规则发现关键差异。
+- **能力**　面对未预先指出的变化，成员能独立判断后果，并说明局限。
+- **接续**　原经办人离开后，接任者依据现有记录在期限内处理了未完事项。
+
+如果原负责人临时回来救场，服务确实可能恢复。这次经历还能暴露接替条件的缺口，不能单凭服务恢复认定已能独立接手。
+
+参阅　[团队组织与专业角色](../organization/team.md#evidence)
+
+[上一页](#slide-28)　·　[宣讲目录](#talk-contents)　·　[PDF 第 26 页](/team-development.pdf#page=26)　·　[下一页](#slide-30)
+
+### 27　让专业实践围绕同一个结果配合 {#slide-30}
+
+![第 27 页投影，让专业实践围绕同一个结果配合](../public/lecture/27.webp)
+
+书中把三十项实践按用途分成八组。一项产品改变通常要组合使用其中多组。
+
+读图　PDLC 的九阶段组织专业活动，八组实践解决反复出现的专业问题。A到G覆盖产品价值、需求、技术、实现、开放、运行、采用；H贯穿各组做委托、能力、依赖与持续改进。实际工程体系按产品承诺、风险和工作条件采用合适实践，并在使用后反馈。
+
+例如修改预约撤销规则，业务人员确定生效条件，设计人员处理反馈和权限，工程人员保护新预约，支持人员处理旧结果。选择工作的依据是使用风险。
+
+参阅　[专业实践](../development/practices.md#practice-composition)
+
+[上一页](#slide-29)　·　[宣讲目录](#talk-contents)　·　[PDF 第 27 页](/team-development.pdf#page=27)　·　[下一页](#slide-31)
+
+### 28　五类模型共同说明一项产品承诺 {#slide-31}
+
+![第 28 页投影，五类模型共同说明一项产品承诺](../public/lecture/28.webp)
+
+业务领域说明谁有权作决定，产品说明服务谁，需求规定应满足的条件，设计与数据说明如何做到并留下依据。
+
+读图　业务目标关联产品模型，业务领域模型约束需求模型，设计和数据模型支持实现。真实用户结果反馈产品和业务目标。
+
+以紧急申请为例，先问谁能替换已确认的预约。若只对新申请施行，原预约需要继续受保护。数据要能找回当时的规则和决定。
+
+参阅　[产品定义与开发体系](../development/basis.md#basis-models)
+
+[上一页](#slide-30)　·　[宣讲目录](#talk-contents)　·　[PDF 第 28 页](/team-development.pdf#page=28)　·　[下一页](#slide-32)
+
+### 29　工作产物在下游怎样使用 {#slide-32}
+
+![第 29 页投影，工作产物在下游怎样使用](../public/lecture/29.webp)
+
+活动是实际开展的工作。产物可以保存和移交。结果则是已形成的选择或已确认的变化。
+
+读图　专业活动使用多个依据并产生有明确版本的产物。下游活动在可用产物、专业结论与授权以及人员环境条件都成立时开展。真实产品结果需从实际使用获取。
+
+一份研究报告可能同时支持两种方案的比较。有权者决定暂缓；运行人员还要确认功能确实没有向这批用户开放。报告、决定和现场事实各有用途。
+
+参阅　[产品定义与开发体系](../development/basis.md#basis-outcomes)
+
+[上一页](#slide-31)　·　[宣讲目录](#talk-contents)　·　[PDF 第 29 页](/team-development.pdf#page=29)　·　[下一页](#slide-53)
+
+### 30　研发信息要能在不同环境里继续使用 {#slide-53}
+
+![第 30 页投影，研发信息要能在不同环境里继续使用](../public/lecture/30.webp)
+
+先确定哪一份记录对当前工作有效，再看接手人能否取得原件并开展工作。
+
+- **正式依据**　按项目约定在代码库维护规格和实现。提案只有生效后才能改变开发目标。
+- **协作知识**　独立 Wiki 可保存推演、过程和复用经验。较新的草案仍可能只供讨论。
+- **工作环境**　接手人用自己的身份找到原件，取得所需工具和有权使用的服务。
+
+打开同一个 Workspace 工作区，不一定具备完整的 Work Environment 工作环境。让新任实际完成一次有意义的操作，往往能发现遗漏。
+
+参阅　[产品定义与开发体系](../development/basis.md#information-authority)
+
+[上一页](#slide-32)　·　[宣讲目录](#talk-contents)　·　[PDF 第 30 页](/team-development.pdf#page=30)　·　[下一页](#slide-54)
+
+### 31　从一项工作找到实际交付的版本 {#slide-54}
+
+![第 31 页投影，从一项工作找到实际交付的版本](../public/lecture/31.webp)
+
+以 GitHub 为例。工作项的进度、变更的内容、执行过的检查、已发出的版本分别由不同记录说明。
+
+- **组织工作**　Issues 记录范围、责任和讨论。Projects 汇集工作项和变更，展示依赖。
+- **形成变更**　Code 保留版本。Pull Request 用于讨论拟合入的变更，Actions 留下运行记录。
+- **对外交付**　Releases 标明发行内容。还要查部署与业务记录，才知道谁实际用了什么。
+
+项目也可以采用其他载体。重要的是沿一项变更找回采用决定、对应版本和实际影响，避免在几套工具间复制出互相冲突的状态。
+
+参阅　[产品定义与开发体系](../development/basis.md#information-services)
+
+[上一页](#slide-53)　·　[宣讲目录](#talk-contents)　·　[PDF 第 31 页](/team-development.pdf#page=31)　·　[下一页](#slide-17)
+
+## 从机会到实施准备 {#talk-map}
+
+### 32　沿完整生命周期追踪用户结果 {#slide-17}
+
+![第 32 页投影，沿完整生命周期追踪用户结果](../public/lecture/32.webp)
+
+产品开发生命周期（PDLC）从机会研究延伸到投入使用后的改进。本书选用 AWS 样例的九个阶段组织专业工作。
+
+读图　三行蛇形排列，蓝线为典型成果接续。橙虚线连回机会研究，只示意运行反馈之一。
+
+实线表示前后工作所需的依据。出现新事实时，应回到需要改变的判断。接下来的会议室预订是教学推演，时间、事件和具体安排均用来解释专业选择。
+
+参阅　[产品开发生命周期](../development/index.md#development-cycle)
+
+[上一页](#slide-54)　·　[宣讲目录](#talk-contents)　·　[PDF 第 32 页](/team-development.pdf#page=32)　·　[下一页](#slide-18)
 
 <span id="talk-discover"></span>
 
-### 18　昨天写到一半，今天该打开哪一份？ {#slide-18}
+### 33　Discover　出发前为什么还要打电话 {#slide-18}
 
-假设你写了两份同名作品。你记得最后一句是“潮水退到了灯塔下”，却记不清保存时间。
+![第 33 页投影，Discover　出发前为什么还要打电话](../public/lecture/33.webp)
 
-![第 18 页投影，昨天写到一半，今天该打开哪一份？](../public/lecture/18.webp)
+14:00 在 A 会议室开会，大家 13:30 就要出发。日历里已有地点，组织者却仍打电话询问。
 
-**先分清创作者遇到了哪种困难。若上次根本没保存成功，改列表也找不回来。**
+- **已知**　日历有地点，组织者仍需确认。
+- **可能一**　设施方已经分配，组织者从惯用入口查不到。
+- **可能二**　设施方还没有决定。再做一个查询页面也给不出确定答复。
 
-两份同名作品都列出来，能证明的是工作台显示了两个条目。暂时不能判定目标作品是否在里面，也不知道最后一次编辑是否已经写入。
+先把当时的日历显示、设施记录和电话答复放在同一时序里。观察到一次求助，可以说明存在困难，尚不足以证明值得建设新产品。
 
-参阅　[本书 · Discover](../development/discover.md#phase-discover)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Discover 判断机会价值](../development/discover.md#booking-discover)
 
-[上一页](#slide-17)　·　[宣讲目录](#talk-contents)　·　[PDF 第 18 页](/team-development.pdf#page=18)　·　[下一页](#slide-19)
+[上一页](#slide-17)　·　[宣讲目录](#talk-contents)　·　[PDF 第 33 页](/team-development.pdf#page=33)　·　[下一页](#slide-19)
 
-### 19　什么值得问人，什么该由团队查清？ {#slide-19}
+### 34　先调查能查到的事实，留下真正的取舍 {#slide-19}
 
-假设获准查询的记录证实，两份作品都已保存。创作者仍认不出想接着写的那一份。
+![第 34 页投影，先调查能查到的事实，留下真正的取舍](../public/lecture/34.webp)
 
-![第 19 页投影，什么值得问人，什么该由团队查清？](../public/lecture/19.webp)
+若已有渠道能解决大部分困难，修改指引也许比开发新入口更合适。
 
-**人可直接组织团队，也可委任个人智能体担任代理人（Delegate），按授权分工。**
+读图　输入来自用户需求、业务目标和迭代结果。调查现有过程、替代方案和可信证据，形成机会研究与投入建议；有权主体决定继续、补查或不投入。
 
-前页已经给出人能认出的线索，所以无需让人重述需求。个人智能体可以仅给建议，担任产品一侧的 Delegate 岗位才按约定承担组织责任。实际读取记录也需授权。
+先了解用户在什么地方放弃、现在怎样绕过困难。产品负责人需要比较改善现有渠道和开发新服务的成本、影响与机会，决定是否继续。
 
-参阅　[本书 · Discover](../development/discover.md#phase-discover)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Discover 判断机会价值](../development/discover.md#basis-work-discover)
 
-[上一页](#slide-18)　·　[宣讲目录](#talk-contents)　·　[PDF 第 19 页](/team-development.pdf#page=19)　·　[下一页](#slide-20)
+[上一页](#slide-18)　·　[宣讲目录](#talk-contents)　·　[PDF 第 34 页](/team-development.pdf#page=34)　·　[下一页](#slide-20)
 
-### 20　只看打开作品的人，会漏掉谁？ {#slide-20}
+### 35　研究投入价值时，分母要包括未办成的人 {#slide-20}
 
-一组教学数据。20 人回来续写，每人只看首次尝试，观察到当天结束。
+![第 35 页投影，研究投入价值时，分母要包括未办成的人](../public/lecture/35.webp)
 
-![第 20 页投影，只看打开作品的人，会漏掉谁？](../public/lecture/20.webp)
+只访谈进入查询页面的人，会遗漏没有找到入口、改打电话和已经放弃的人。
 
-**若只回访已打开的人，最需要改进的入口可能永远不在调查里。**
+- **观察范围**　先界定、再找人。要研究全部符合条件的申请，就从申请记录追踪去向。
+- **收益**　判断少跑多少趟、多少人能及时改计划。一次重复刷新不能算作新增受益人。
+- **成本**　计入设施方维护状态和处理异常的工作，保留尚未查明的部分。
 
-先明确入组条件、观察期限和完成标准。五个人没打开可能是找不到、无权读取，或主动放弃。不能由这组数字推出统一的原因，更不能把一次观察当作市场规模。
+同一场会议可能有多条消息、多次查询和许多参会者。比较前先说清按会议、按人还是按请求计数。
 
-参阅　[本书 · 投入判断](../development/discover.md#investment-choice)　·　[统计范围与未知](../development/operate.md#service-evidence)
+参阅　[Discover 判断机会价值](../development/discover.md#investment-choice)
 
-[上一页](#slide-19)　·　[宣讲目录](#talk-contents)　·　[PDF 第 20 页](/team-development.pdf#page=20)　·　[下一页](#slide-21)
-
-### 21　现在值得做什么，哪些事先不做？ {#slide-21}
-
-假设调查发现，有人找不到上次那份，也有人点对了却拿到旧版。重排列表能解决多少？
-
-![第 21 页投影，现在值得做什么，哪些事先不做？](../public/lecture/21.webp)
-
-**决定先投入调查或修复，还要明确长期承诺。改造项目结束后，旧作品由谁继续照管？**
-
-调查推荐会改变投入范围。Discover 可以决定是否继续投入，Define 形成具体范围与决定权，Plan 还要落实人员和资源。一个有限的改造项目交出制品时，持续服务的责任仍需有人承接。
-
-参阅　[投入与开工](../development/lifecycle.md#commitments)　·　[AWS · Discover](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/outcomes/discover-exit-decision.md)
-
-[上一页](#slide-20)　·　[宣讲目录](#talk-contents)　·　[PDF 第 21 页](/team-development.pdf#page=21)　·　[下一页](#slide-22)
+[上一页](#slide-19)　·　[宣讲目录](#talk-contents)　·　[PDF 第 35 页](/team-development.pdf#page=35)　·　[下一页](#slide-21)
 
 <span id="talk-define"></span>
 
-### 22　打开一份同名作品，就算找回了吗？ {#slide-22}
+### 36　Define　把期待分成三种不同的承诺 {#slide-21}
 
-创作者从常用入口打开同一份未完成的作品，取回读取时服务端已确认的当前版本，接着写。
+![第 36 页投影，Define　把期待分成三种不同的承诺](../public/lecture/36.webp)
 
-![第 22 页投影，打开一份同名作品，就算找回了吗？](../public/lecture/22.webp)
+组织者希望出发前有准信。答应查到进展、答应按时给出决定、答应有房，所需能力逐级变化。
 
-**主动查历史版除外。提示并保留本机未存改动，不擅自覆盖或合并。**
+- **查询进展**　转达设施方已有答复，未分配时明确显示待定。
+- **按时答复**　还要设施方承诺时限，并能在超时前给出可靠处置。
+- **保证有房**　需要可支配的房源或替代安排。入口本身没有这种能力。
 
-手机已存第 8 版，电脑重新打开仍见第 7 版，即使第 7 版是电脑上次收到回执的版本，也没有履行承诺。回执只说明那次保存的结果。没有回执要先查写入结果。这里限本人单独创作，主动打开历史版本不算默认接续。电脑上未保存的改动要提示并保留，不能悄悄合并或覆盖。
+教学例只采用第一种。这个选择让团队能继续做设计，同时也留下一个要在使用中追问的问题。知道尚未分配，够不够大家决定出发？
 
-参阅　[本书 · Define](../development/define.md#phase-define)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Define 明确产品承诺](../development/define.md#booking-define)
 
-[上一页](#slide-21)　·　[宣讲目录](#talk-contents)　·　[PDF 第 22 页](/team-development.pdf#page=22)　·　[下一页](#slide-23)
+[上一页](#slide-20)　·　[宣讲目录](#talk-contents)　·　[PDF 第 36 页](/team-development.pdf#page=36)　·　[下一页](#slide-22)
 
-### 23　为了让人认出作品，可以显示最后一句吗？ {#slide-23}
+### 37　有效预约由有权分配的一方确认 {#slide-22}
 
-末句可能暴露私人内容。先分清给本人辨认、分析成功率和交给其他服务处理这三种用途。
+![第 37 页投影，有效预约由有权分配的一方确认](../public/lecture/37.webp)
 
-![第 23 页投影，为了让人认出作品，可以显示最后一句吗？](../public/lecture/23.webp)
+产品承担代交、查询和转达的责任。设施方保留分配权。申请已收、分配生效、用户获知是三个不同事实。
 
-**先定可展示的范围，再拿允许使用的内容试设计。用途或接收者改变时，重看风险。**
+读图　已研究的机会与投入建议，进入产品定义和专业分析。形成目标与范围、需求与接受依据、专业限制和授权。设计和计划依据有效结果开展。
 
-这里的高风险是对自然人权利和自由的风险。数据控制者需确保在处理前开展数据保护影响评估。仅凭某人拥有作品，不能判断所有后续用途均有合法依据。
+用户需要知道当前结果来自哪里、最后一次确认是什么时候。若无法确定最新分配，应如实说明不确定的部分，不能从日历地点推断已经订妥。
 
-参阅　[AWS · 隐私影响评估](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/privacy-impact-assessment.md)　·　[爱尔兰数据保护委员会 · DPIA](https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-impact-assessments)　·　[本书 · 适用范围](../development/define.md#privacy-scope)
+参阅　[Define 明确产品承诺](../development/define.md#basis-work-define)
 
-[上一页](#slide-22)　·　[宣讲目录](#talk-contents)　·　[PDF 第 23 页](/team-development.pdf#page=23)　·　[下一页](#slide-24)
+[上一页](#slide-21)　·　[宣讲目录](#talk-contents)　·　[PDF 第 37 页](/team-development.pdf#page=37)　·　[下一页](#slide-23)
+
+### 38　能看到预约，不代表能看到所有资料 {#slide-23}
+
+![第 38 页投影，能看到预约，不代表能看到所有资料](../public/lecture/38.webp)
+
+先明确使用目的。确认房间是否可用，通常用不到全部参会者姓名和会议内容。
+
+- **用途**　为组织者核实预约状态，限定显示内容和访问对象。
+- **条件**　按适用地区、业务规定及合同查明处理依据、保留期限和例外。
+- **执行**　界面、通知、日志和导出分别限制。更换用途时重新判断。
+
+这是一种设计分析方法。具体法律义务需要按适用条件确定。对个人信息作了遮挡，也要考虑组合后仍可辨认个人的风险。
+
+参阅　[Define 明确产品承诺](../development/define.md#requirements-signoff)
+
+[上一页](#slide-22)　·　[宣讲目录](#talk-contents)　·　[PDF 第 38 页](/team-development.pdf#page=38)　·　[下一页](#slide-24)
 
 <span id="web-evidence"></span>
 
-### 24　多显示一句话，能帮人选对吗？ {#slide-24}
+### 39　Design　原型要帮助团队作出选择 {#slide-24}
 
-假设两份作品都允许本人查看。让创作者找出昨天写到灯塔的那一份，先不要提示选哪一行。
+![第 39 页投影，Design　原型要帮助团队作出选择](../public/lecture/39.webp)
 
-![第 24 页投影，多显示一句话，能帮人选对吗？](../public/lecture/24.webp)
+把待定和已确认两种状态给目标使用者试。观察到什么差异，会让团队改变方案？
 
-**原型能帮我们选提示方式。点开后拿到的是哪一版，还要查实际读取的内容。**
+- **试什么**　看到“已收到”时，组织者会不会以为已有房间，马上通知大家出发？
+- **怎样试**　比较两种表达，保留真实的时间压力、核心路径与少数异常。
+- **留下什么**　说明采用的交互、仍不明确的地方、如何实现和如何检验。
 
-这是教学图，不是原产品截图或已经完成的用户试验。正式比较可以轮换顺序与样本，以免记住答案。先查访问资格再提供预览。
+原型的投入取决于要消除的不确定性。技术探索可用于辨明接口是否可行。正式增量还需处理权限、故障和运行责任。
 
-参阅　[本书 · Design](../development/design.md#phase-design)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Design 形成可实施的方案](../development/design.md#prototype-purpose)　·　[AWS · 交互原型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md)　·　[GOV.UK](https://www.gov.uk/service-manual/design/making-prototypes)
 
-[上一页](#slide-23)　·　[宣讲目录](#talk-contents)　·　[PDF 第 24 页](/team-development.pdf#page=24)　·　[下一页](#slide-25)
+[上一页](#slide-23)　·　[宣讲目录](#talk-contents)　·　[PDF 第 39 页](/team-development.pdf#page=39)　·　[下一页](#slide-25)
 
-### 25　选对了作品，为什么还不能直接保存？ {#slide-25}
+### 40　撤销旧预约，不能误伤同一时段的新预约 {#slide-25}
 
-你在电脑上打开末句写到灯塔的那份《潮汐》。它的标识是 A，当前是第 7 版。
+![第 40 页投影，撤销旧预约，不能误伤同一时段的新预约](../public/lecture/40.webp)
 
-![第 25 页投影，选对了作品，为什么还不能直接保存？](../public/lecture/25.webp)
+设施方已撤销 R1，随后又确认 R2。两笔预约的房间和时段相同。此时 R1 的取消通知才到。
 
-**箭头表示时间先后。每次读写都要核对权限，保存时还要核对作品和起始版本。**
+读图　状态区分旧预约与新预约，时序记录消息延迟，接口传递预约编号，测试核对实际新预约状态。
 
-这里假设是本人通过不同设备先后操作。标题不能当作作品标识。更新时核对起始版本与写入必须受同一并发条件保护，避免检查后又发生新写入。
+房间加时段只能定位一段使用时间，不能辨认是哪次预约。以设施方记录确定哪笔仍有效，保留原事件与生效顺序。
 
-参阅　[本书 · Design](../development/design.md#phase-design)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Design 形成可实施的方案](../development/design.md#booking-design)
 
-[上一页](#slide-24)　·　[宣讲目录](#talk-contents)　·　[PDF 第 25 页](/team-development.pdf#page=25)　·　[下一页](#slide-26)
+[上一页](#slide-24)　·　[宣讲目录](#talk-contents)　·　[PDF 第 40 页](/team-development.pdf#page=40)　·　[下一页](#slide-35)
+
+### 41　把同一条规则写进设计、实现和测试 {#slide-35}
+
+![第 41 页投影，把同一条规则写进设计、实现和测试](../public/lecture/41.webp)
+
+从原型进入开发时，团队需要共同保护的结果是“R1 的消息只能改变 R1”。
+
+- **交互**　明确显示当前有效的是 R2，保留查阅原预约的途径。
+- **接口和数据**　传递预约身份，区分生效先后与送达先后。无法判断时向设施方核对。
+- **测试**　让旧取消通知在 R2 生效后到达，核对设施记录、页面结果和下游使用。
+
+分别看每个画面都很合理，仍可能把两笔预约混为一笔。要让需求、接口和测试描述同一个可观察结果。
+
+参阅　[Design 形成可实施的方案](../development/design.md#design-model-coordination)
+
+[上一页](#slide-25)　·　[宣讲目录](#talk-contents)　·　[PDF 第 41 页](/team-development.pdf#page=41)　·　[下一页](#slide-26)
 
 <span id="talk-plan"></span>
 
-### 26　联调之前，各专业需要共同准备什么？ {#slide-26}
+### 42　Plan　联调取决于接手人能做什么 {#slide-26}
 
-先让各专业拿到同一组可复现的条件。否则，设计试的是两份作品，开发测的却只有一份。
+![第 42 页投影，Plan　联调取决于接手人能做什么](../public/lecture/42.webp)
 
-![第 26 页投影，联调之前，各专业需要共同准备什么？](../public/lecture/26.webp)
+管理员看得到两笔原始记录，下一班成员却只能看到房间已被占用。这会改变能开始的工作。
 
-**进入 Build 以前，先挑一种常见做法。保存没有回音时，可以直接重试吗？**
+读图　区分模拟界面、独立测试数据、真实联调和需要返回设计的条件。
 
-Chief 负责把专业工作组织成可接续的一项交付，不能替各专业作出测试结论。进入 Build 后还要对相同的版本、身份和真实入口确认实际行为。如果大家拿到了相同的样本，能不能直接按过去的办法重试？下面只改一个条件，看看查列表和写入正文有何区别。
+设计与开发可在接口约定下先使用模拟数据。要证明旧消息不会破坏真实预约，需要获准核对 R1 和 R2 的实际记录。等待这项权限期间，其余独立工作可以继续。
 
-参阅　[本书 · Plan](../development/plan.md#phase-plan)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Plan 落实执行与服务条件](../development/plan.md#booking-plan)
 
-[上一页](#slide-25)　·　[宣讲目录](#talk-contents)　·　[PDF 第 26 页](/team-development.pdf#page=26)　·　[下一页](#slide-27)
+[上一页](#slide-35)　·　[宣讲目录](#talk-contents)　·　[PDF 第 42 页](/team-development.pdf#page=42)　·　[下一页](#slide-55)
 
-## 方法怎样进入这次保存 {#talk-methods}
+### 43　计划要反映资源冲突和等待 {#slide-55}
 
-[27　换了产品，“超时就重试”还可靠吗？](#slide-27)　·　[28　从共用办法到这次保存，谁要做什么？](#slide-28)　·　[29　缺少一种证明，另一种能补上吗？](#slide-29)　·　[30　有了测试人员，还要明确什么？](#slide-30)　·　[31　同一份作品，三种专业怎样互相纠正？](#slide-31)　·　[32　做过冲突演练，等于已经能恢复吗？](#slide-32)　·　[33　手机已经保存，电脑上的几行字怎么办？](#slide-33)　·　[34　两份改动都在，谁来决定下一版？](#slide-34)　·　[35　刚才的两份改动，靠哪条要求保住？](#slide-35)　·　[36　提议自动合并后，谁还可以覆盖原文？](#slide-36)　·　[37　谁知道第 8 版已经存在？](#slide-37)　·　[38　“没有回音”发生在写入前，还是写入后？](#slide-38)　·　[39　这条评议针对哪次修改？](#slide-39)　·　[40　同一份制品 F17，为什么还能写错？](#slide-40)　·　[41　多个成员都通过，为什么还得回到规格？](#slide-41)
+![第 43 页投影，计划要反映资源冲突和等待](../public/lecture/43.webp)
 
-### 27　换了产品，“超时就重试”还可靠吗？ {#slide-27}
+让两个人并行工作，首先要确认他们可以独立使用所需的环境和数据。
 
-《潮汐》保存时突然断线。团队有一套重试办法，但在采用之前，得先弄清重做一次会改变什么。
+- **可并行**　两组使用隔离数据，一组实现页面，另一组构造迟到通知。
+- **需排先后**　若两组都会覆盖唯一一份现场记录，就先排定写入与恢复的次序。
+- **条件未到**　记录仍待确认的专业结论，安排谁在何时解除依赖或决定调整范围。
 
-![第 27 页投影，换了产品，“超时就重试”还可靠吗？](../public/lecture/27.webp)
+先后次序决定最早何时可以交付。人力总投入与经过时间不同，等待外部配合也不能靠重复派工消除。
 
-**跨产品能沿用的，是识别同一次操作、查清实际后果的办法。重试条件要因地制宜。**
+参阅　[Plan 落实执行与服务条件](../development/plan.md#ready-work)
 
-在另一款产品里，服务可能只提供最近一次写入，无法找到原操作。原方法的前提就失效了。不得把一次新的保存伪装成上次重试，也不能把查询成功当成写入成功。
+[上一页](#slide-26)　·　[宣讲目录](#talk-contents)　·　[PDF 第 43 页](/team-development.pdf#page=43)　·　[下一页](#slide-33)
 
-参阅　[本书 · 通用能力、采用与实践](../development/engineering.md#engineering-layers)　·　[兼容条件](../development/delivery.md#compatibility-window)
+## 实现、集成与证据 {#talk-build}
 
-[上一页](#slide-26)　·　[宣讲目录](#talk-contents)　·　[PDF 第 27 页](/team-development.pdf#page=27)　·　[下一页](#slide-28)
+### 44　Build　从一次申请做出可运行的增量 {#slide-33}
 
-### 28　从共用办法到这次保存，谁要做什么？ {#slide-28}
+![第 44 页投影，Build　从一次申请做出可运行的增量](../public/lecture/44.webp)
 
-共用工程体系把方法、反例、环境和维护责任放在一起。项目采用后，还要有人能用在当前版本上。
+设施方已经收件，答复在途中丢失。组织者再次点击时，页面上只有一条记录，设施方究竟收到几笔？
 
-![第 28 页投影，从共用办法到这次保存，谁要做什么？](../public/lecture/28.webp)
+读图　同一承诺经过规格、实现、制品组合和成效证据，四者可相互追溯而不能互相替代。
 
-**一份脚本能重放故障，还要看团队能否解释后果、这一次到底查到了什么。**
+把界面、授权、预约身份和外部服务接在一起。截住第一次回复，从原入口重试，保留两次请求与设施方收件记录的对应关系。
 
-建设者可服务多支团队。若方法已明确回执丢失但执行时遗漏，应补执行或能力。若依方法仍然漏查，要改共用方法并通知采用方。通用方法本身不授予查看私人创作或改写历史的权限。
+参阅　[Build 交付可用增量](../development/build.md#booking-build)
 
-参阅　[本书 · 采用与修订](../development/engineering.md#transfer)　·　[团队胜任与履行](../organization/team.md#evidence)
+[上一页](#slide-55)　·　[宣讲目录](#talk-contents)　·　[PDF 第 44 页](/team-development.pdf#page=44)　·　[下一页](#slide-34)
 
-[上一页](#slide-27)　·　[宣讲目录](#talk-contents)　·　[PDF 第 28 页](/team-development.pdf#page=28)　·　[下一页](#slide-29)
+### 45　一次重试与另一次新申请 {#slide-34}
 
-### 29　缺少一种证明，另一种能补上吗？ {#slide-29}
+![第 45 页投影，一次重试与另一次新申请](../public/lecture/45.webp)
 
-假设工作台只能查到作品的最新版。它可以证明现在有什么，却未必能回答刚才那次保存是否成功。
+同一操作的重试应找回原结果。用户撤销后又主动申请，即使房间和时段相同，也要保留新申请。
 
-![第 29 页投影，缺少一种证明，另一种能补上吗？](../public/lecture/29.webp)
+- **同一次**　保留操作身份，向有权一方确认原操作的结果。
+- **新一次**　建立新申请，按当时资格和有效分配重新处理。
+- **不确定**　若设施方无法辨认重复请求，先查清外部事实，别再无条件提交。
 
-**换产品要重查数据保留、访问权限和可接受损失。换工具不能补回从未产生的记录。**
+只按房间和时段去重，第二次合法申请会被吞掉。只看每次网络请求的编号，第一次重试又可能形成重复业务。
 
-若隐私义务不允许保存全文，可评估受限的操作标识与结果映射。若不能合法取得所需证据，应改变设计或限定承诺。
+参阅　[Build 交付可用增量](../development/build.md#booking-build)
 
-参阅　[本书 · 按风险采用](../development/engineering.md#tailoring)　·　[共同方法的局部替代](../development/engineering.md#adoption)
+[上一页](#slide-33)　·　[宣讲目录](#talk-contents)　·　[PDF 第 45 页](/team-development.pdf#page=45)　·　[下一页](#slide-37)
 
-[上一页](#slide-28)　·　[宣讲目录](#talk-contents)　·　[PDF 第 29 页](/team-development.pdf#page=29)　·　[下一页](#slide-30)
+### 46　消息到达的次序不能代替业务生效的次序 {#slide-37}
 
-### 30　有了测试人员，还要明确什么？ {#slide-30}
+![第 46 页投影，消息到达的次序不能代替业务生效的次序](../public/lecture/46.webp)
 
-同一个问题可以从三个方向查。人在组织里担任何职、哪项成果由谁承担、谁有权决定开放。
+最晚收到的是 R1 的撤销消息。此刻仍然有效的却是早已确认的 R2。
 
-![第 30 页投影，有了测试人员，还要明确什么？](../public/lecture/30.webp)
+- **先查对象**　识别这条消息具体属于哪笔预约。
+- **再查效力**　向设施方核对撤销时间和当前分配，不凭接收时间推断。
+- **最后核对**　查看 R2 的查询结果和下游记录，查明是否已受旧消息影响。
 
-**先沿职责找到承担者，再查对这项工作的任职、能力和授权。十四种贡献可以按需分担。**
+如果来源暂不可用，保留未知状态。把接收最晚的值写进当前预约，可能把原本正确的分配结果改错。
 
-第一项是 W3C 的组织词表。第二项是 AWS 固定样例的专业工作安排。第三项是本书设计，本例不宣称两个外部来源规定了 Chief 或 Worker。
+参阅　[跨阶段的专业判断](../development/fields.md#review-promise)
 
-参阅　[W3C ORG §2.2](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)　·　[AWS AI-PDLC · QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)　·　[本书 · 组织关系](../organization/team.md#posts)
+[上一页](#slide-34)　·　[宣讲目录](#talk-contents)　·　[PDF 第 46 页](/team-development.pdf#page=46)　·　[下一页](#slide-38)
 
-[上一页](#slide-29)　·　[宣讲目录](#talk-contents)　·　[PDF 第 30 页](/team-development.pdf#page=30)　·　[下一页](#slide-31)
+### 47　付款没有回音，先查资金动作是否生效 {#slide-38}
 
-### 31　同一份作品，三种专业怎样互相纠正？ {#slide-31}
+![第 47 页投影，付款没有回音，先查资金动作是否生效](../public/lecture/47.webp)
 
-横读一行，看同一责任怎样延续。竖读一列，看同一阶段的不同判断怎样相互制约。
+换成付款场景，可以看清盲目重试的代价。对方已扣款和请求根本未到，页面都可能显示超时。
 
-![第 31 页投影，同一份作品，三种专业怎样互相纠正？](../public/lecture/31.webp)
+- **已经扣款**　核对外部交易，补齐本地记录和用户回执。
+- **确定未执行**　查明原授权是否仍有效，依协议决定能否再次发起。
+- **结果未知**　保留未决身份，向办理方查证，防止第二次扣款。
 
-**团队可以提前暴露风险，也要允许现场发现推翻早先的选择。**
+回到预约，资金动作换成了设施方的实际收件。两者都需要辨认同一操作，外部协议和可采用的补救办法却各不相同。
 
-表内问题为本书对《潮汐》的教学应用，阶段按阅读需要合并展示，没有更改九阶段，也没有要求每种角色始终主责。
+参阅　[跨阶段的专业判断](../development/fields.md#configuration)
 
-参阅　[AWS · 九阶段样例 55797ac](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)　·　[本书 · 专业路径](../development/fields.md#discipline-routes)
+[上一页](#slide-37)　·　[宣讲目录](#talk-contents)　·　[PDF 第 47 页](/team-development.pdf#page=47)　·　[下一页](#slide-39)
 
-[上一页](#slide-30)　·　[宣讲目录](#talk-contents)　·　[PDF 第 31 页](/team-development.pdf#page=31)　·　[下一页](#slide-32)
+### 48　变更评议只覆盖实际看过的内容 {#slide-39}
 
-### 32　做过冲突演练，等于已经能恢复吗？ {#slide-32}
+![第 48 页投影，变更评议只覆盖实际看过的内容](../public/lecture/48.webp)
 
-借用 OMG Essence 1.2 的三个视角，分别看要改变的状态、要做的工作、需要的能力。
+Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史中的一次提交。同一 PR 先有 A，后来又推入 B。
 
-![第 32 页投影，做过冲突演练，等于已经能恢复吗？](../public/lecture/32.webp)
+读图　从上往下依次看同一合入请求的源代码变化、实际构建、试验与开放范围。横向箭头只表示 A 后又提交了 B。A 的评议不覆盖 B 的新增改动，F17 在 E1 通过仍须核对生产路由和上线授权。
 
-**据此改演练，要求本人能继续编辑。实践如何组合，仍由项目按风险选择。**
+旧意见是否仍适用，要看差异及仓库规则。评议者看过 A，不能据此声称看过 B 新增的改动。由 B 构建的制品还需另取运行证据。
 
-Essence 是补充参照。这里把三个视角用于一个失败条件，没有把三列当成 OMG 规定的流程，也没有以它替换 AWS 的研发阶段。现在回到那两台设备。假如手机已经保存，拦住电脑的旧请求只是第一步，还要保住没有交出去的几行字。
+参阅　[跨阶段的专业判断](../development/fields.md#change-evidence)　·　[GitHub](https://docs.github.com/en/pull-requests/reference/pull-request-reviews)
 
-参阅　[OMG Essence 1.2 · §8.1.4–8.1.6](https://www.omg.org/spec/Essence/1.2/PDF)　·　[本书 · 能力与实际表现](../organization/team.md#performance)
+[上一页](#slide-38)　·　[宣讲目录](#talk-contents)　·　[PDF 第 48 页](/team-development.pdf#page=48)　·　[下一页](#slide-40)
 
-[上一页](#slide-31)　·　[宣讲目录](#talk-contents)　·　[PDF 第 32 页](/team-development.pdf#page=32)　·　[下一页](#slide-33)
+### 49　F17 通过测试，生产环境仍有旧路由 {#slide-40}
 
-<span id="talk-build"></span>
+![第 49 页投影，F17 通过测试，生产环境仍有旧路由](../public/lecture/49.webp)
 
-### 33　手机已经保存，电脑上的几行字怎么办？ {#slide-33}
+候选制品 F17 在测试环境 E1 能保护 R2。若生产仍有一条旧路径写入相同数据，新入口也会受到影响。
 
-同一位创作者在两台设备上改了作品 A《潮汐》。手机先存好了，电脑还在第 7 版上续写。
+- **受检范围**　制品、配置、接口、数据和路由共同限定结论。
+- **共用风险**　旧端一次误写，就可能改变新端随后读取的预约状态。
+- **处置选择**　先隔离写入风险，或补足迁移与回退能力，再建议开放范围。
 
-![第 33 页投影，手机已经保存，电脑上的几行字怎么办？](../public/lecture/33.webp)
+配置人员确认测的是什么，测试人员判断差异对旧结论的影响。即便文件没有变化，授权规则也可能改变结果。
 
-**如果只弹出“保存失败”就清空编辑框，服务守住了新版，创作者却丢了草稿。**
+参阅　[跨阶段的专业判断](../development/fields.md#configuration)
 
-作品 A 用唯一标识定位，标题同为《潮汐》的另一份作品不应被读取或改动。多人共同编辑不在范围内。服务须把版本比较与条件写入连在一起，客户端在冲突时保住可恢复的本地改动，并如实说明草稿的存放位置。
+[上一页](#slide-39)　·　[宣讲目录](#talk-contents)　·　[PDF 第 49 页](/team-development.pdf#page=49)　·　[下一页](#slide-41)
 
-参阅　[本书 · Build](../development/build.md#phase-build)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+### 50　客户端与服务要按组合判断 {#slide-41}
 
-[上一页](#slide-32)　·　[宣讲目录](#talk-contents)　·　[PDF 第 33 页](/team-development.pdf#page=33)　·　[下一页](#slide-34)
+![第 50 页投影，客户端与服务要按组合判断](../public/lecture/50.webp)
 
-### 34　两份改动都在，谁来决定下一版？ {#slide-34}
+新版客户端和旧服务分别通过测试，不能据此推断新版客户端连到旧服务时会怎样。
 
-假设创作者想保留两句话。编辑器把第 8 版和电脑草稿并排给本人看，由本人决定如何续写。
+- **支持约定**　列清新旧端在过渡期间允许搭配的范围。
+- **实际联调**　开发人员解释接口差异，质量人员主责汇总所测组合及结果。
+- **遗留风险**　把未测组合列为未知。取消既有支持要另有决定和过渡安排。
 
-![第 34 页投影，两份改动都在，谁来决定下一版？](../public/lecture/34.webp)
+同一报告可以汇集多个专业的贡献。把每项活动承担到哪一步记清，后面才能判断到底交给了 Agent 什么。
 
-**测试人员拿到能实际续写的工作台，还要知道客户端和服务各用哪一版、怎样配置。**
+参阅　[Build 交付可用增量](../development/build.md#integration-coverage)
 
-这是一条正常实现路径，合并内容由本人选择。这里只说本次写入的结果，不承诺第 9 版永远最新。实际交接保留样本、授权条件、请求及结果对应关系，避免仅靠开发人员的截图判断。若保存结果尚不明确，先保护草稿，再按原操作查结果。刚才从创作者的角度看到了第九版。下面倒着追一次，看需求、架构、实现和测试各要守住什么。
+[上一页](#slide-40)　·　[宣讲目录](#talk-contents)　·　[PDF 第 50 页](/team-development.pdf#page=50)　·　[下一页](#slide-36)
 
-参阅　[本书 · Build](../development/build.md#phase-build)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+### 51　工具可以同步规格，不能替产品作决定 {#slide-36}
 
-[上一页](#slide-33)　·　[宣讲目录](#talk-contents)　·　[PDF 第 34 页](/team-development.pdf#page=34)　·　[下一页](#slide-35)
+![第 51 页投影，工具可以同步规格，不能替产品作决定](../public/lecture/51.webp)
 
-### 35　刚才的两份改动，靠哪条要求保住？ {#slide-35}
+想把“旧通知不得改变新预约”写入工程依据，先分清谁决定规则、谁维护规格、谁按规格工作。
 
-原型能比较时间和末句哪种更容易辨认。正式实现还得保住本人上次确认保存的内容。
+- **OpenSpec**　可以同步规格差异。提案、合入和业务生效各有条件。
+- **DeepSeek Harness**　工作笔记帮助接手人找回推演与替代关系，仍须找到有效原件。
+- **项目采用**　指定适用的规则、过渡范围和实施依据，让设计、测试和支持拿到同一决定。
 
-![第 35 页投影，刚才的两份改动，靠哪条要求保住？](../public/lecture/35.webp)
+两个工具解决的工作不同。团队要知道哪一项原来有效的要求仍需保留，才能判断这次修改有没有误删内容。
 
-**把“要保护什么”写到每个分支，才能从实际失败反查哪项条件没有成立。**
+参阅　[来源与取舍](../lookup/sources.md#engineering-methods)　·　[OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)　·　[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/commit/ba452cf919061c5869deb6ab7e8816928e9dace5)
 
-承接作品 A 的第 7、8 版。原型验证的识别线索仍有价值，但它不能回答写入如何防止覆盖。测试预期依据已生效的要求，不能从待测代码反推。
+[上一页](#slide-41)　·　[宣讲目录](#talk-contents)　·　[PDF 第 51 页](/team-development.pdf#page=51)　·　[下一页](#slide-42)
 
-参阅　[本书 · 从规则到可核验的行为](../development/requirements.md#requirements-handoff)　·　[产品定义与规格](../development/requirements.md#specification-views)
+### 52　从专业方法到可采用的证据 {#slide-42}
 
-[上一页](#slide-34)　·　[宣讲目录](#talk-contents)　·　[PDF 第 35 页](/team-development.pdf#page=35)　·　[下一页](#slide-36)
+![第 52 页投影，从专业方法到可采用的证据](../public/lecture/52.webp)
 
-### 36　提议自动合并后，谁还可以覆盖原文？ {#slide-36}
+团队说修复已经完成，专业人员要能说明预期从哪里来，检查的是什么，实际看到了什么。
 
-假设团队提议对两端的改动自动合并。先拿出当前有效的约定，看看拟议变化动了谁的选择权。
+- **PSTACK**　检查真实交付制品。把演示环境中的结果与使用者取得的制品分开。
+- **Superpowers**　主张在宣称完成前取得本次执行证据，旧日志不能代替新结果。
+- **专业判断**　判断预期能否代表用户任务，找出方法遗漏的路径和仍未覆盖的风险。
 
-![第 36 页投影，提议自动合并后，谁还可以覆盖原文？](../public/lecture/36.webp)
+如果团队从错误的共同假设出发，所有检查都通过也可能出错。先把权威业务规则和现场事实接进来。
 
-**OpenSpec 能把差异合入主规格，归档可另做。同步本身没有决定旧草稿适用哪条规则。**
+参阅　[通用工程体系与项目采用](../development/engineering.md#practice-proof)　·　[PSTACK](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)　·　[Superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)
 
-OpenSpec 是规格变更工具。既要识别旧的基准版本，也要能识别哪些内容被替换。技术上两段可拼在一起，人物和时间却可能冲突。本例没有采纳自动合并。
+[上一页](#slide-36)　·　[宣讲目录](#talk-contents)　·　[PDF 第 52 页](/team-development.pdf#page=52)　·　[下一页](#slide-43)
 
-参阅　[OpenSpec · sync  2881824](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)　·　[本书 · 差异与现行约定](../development/requirements.md#spec-delta)
+## Web 体验与专业判断 {#talk-web-practice}
 
-[上一页](#slide-35)　·　[宣讲目录](#talk-contents)　·　[PDF 第 36 页](/team-development.pdf#page=36)　·　[下一页](#slide-37)
+### 53　上游指南如何进入项目 {#slide-43}
 
-### 37　谁知道第 8 版已经存在？ {#slide-37}
+![第 53 页投影，上游指南如何进入项目](../public/lecture/53.webp)
 
-借 arc42 的运行视图追一次保存。把业务上要保护的作品，同传递消息的接口分开画。
+以 Google Modern Web Guidance 为例。作者可以用演示和预期结果评估一条指南；Agent 取回的 guide.md 并不包含整套评估环境。
 
-![第 37 页投影，谁知道第 8 版已经存在？](../public/lecture/37.webp)
+- **上游**　作者明确要解决的浏览器行为，准备样例和判断依据。
+- **使用**　Agent 取回相关指导，按项目的交互和浏览器范围设计实现。
+- **取证**　团队在产品实际入口复现，核对任务能否完成及例外如何处理。
 
-**版本比对和写入要一起生效。若先查再无条件写，中间一次保存仍可能被抹掉。**
+指南支持一种做法，用户是否受益还取决于这项产品如何处理输入、反馈与焦点。下面改用消息输入来观察一次具体按键。
 
-arc42 提供架构表达方式。本图是假定的项目实现，不要求使用某一种存储。需记录为何采用条件写入、冲突恢复的代价，以及可使方案失效的条件。
+参阅　[来源与取舍](../lookup/sources.md#web-guidance)　·　[Google Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)
 
-参阅　[arc42 §3 · 上下文](https://docs.arc42.org/section-3/)　·　[§6 · 运行视图](https://docs.arc42.org/section-6/)　·　[§9 · 架构决定](https://docs.arc42.org/section-9/)　·　[§10 · 质量场景](https://docs.arc42.org/section-10/)
+[上一页](#slide-42)　·　[宣讲目录](#talk-contents)　·　[PDF 第 53 页](/team-development.pdf#page=53)　·　[下一页](#slide-44)
 
-[上一页](#slide-36)　·　[宣讲目录](#talk-contents)　·　[PDF 第 37 页](/team-development.pdf#page=37)　·　[下一页](#slide-38)
+### 54　输入法选字时，回车只确认候选字 {#slide-44}
 
-### 38　“没有回音”发生在写入前，还是写入后？ {#slide-38}
+![第 54 页投影，输入法选字时，回车只确认候选字](../public/lecture/54.webp)
 
-接着推演本人合并后的保存。服务已经写入第 9 版，电脑却没有收到回执。
+同一个回车键有两种含义。用户正在选字时触发发送，会把尚未写完的消息交出去。
 
-![第 38 页投影，“没有回音”发生在写入前，还是写入后？](../public/lecture/38.webp)
+- **选字中**　用户按下回车确认候选字，保留输入内容。
+- **输入完成**　只有后续符合产品发送规则的操作才可发送。
+- **实际验证**　在支持的设备、浏览器和输入法组合中，核对内容与发送次数。
 
-**测试要让回执在写入后丢失。若只在发出前断网，正好漏掉重复写入的风险。**
+键盘事件顺序因平台而异。单次脚本调用成功不代表组合输入经过真实路径，也不能证明支持范围以外的环境。
 
-用 PSTACK 中的领域建模和验证原则选择反例。区分三种状态并设计这次故障是本例的判断。它不代表某款工具已验证系统。
+参阅　[来源与取舍](../lookup/sources.md#web-guidance)　·　[Google Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)
 
-参阅　[本书 · 业务事实、所知与行动](../development/fields.md#state)　·　[PSTACK · 原始技能](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)
+[上一页](#slide-43)　·　[宣讲目录](#talk-contents)　·　[PDF 第 54 页](/team-development.pdf#page=54)　·　[下一页](#slide-45)
 
-[上一页](#slide-37)　·　[宣讲目录](#talk-contents)　·　[PDF 第 38 页](/team-development.pdf#page=38)　·　[下一页](#slide-39)
+### 55　键盘用户需要找到错误并回到输入处 {#slide-45}
 
-### 39　这条评议针对哪次修改？ {#slide-39}
+![第 55 页投影，键盘用户需要找到错误并回到输入处](../public/lecture/55.webp)
 
-开发人员用 Pull Request（PR）请求合入变更。一个 PR 可以包含多次源代码提交（commit）。
+回到预约表单。提交失败时，用户需要知道哪个字段出错，以及怎样继续。
 
-![第 39 页投影，这条评议针对哪次修改？](../public/lecture/39.webp)
+- **可操作**　只用键盘能到达、修改并提交，焦点位置看得见。
+- **能辨认**　清楚指明错误字段和原因，不能只改变边框颜色。
+- **能继续**　修好第一项后仍能找到下一项，保留已经正确的输入。
 
-**看过 A 的人尚未评议 B 的新增逻辑。即使允许合入，还要查测试真正运行了什么。**
+WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任务路径只涉及部分要求，不能据此宣称整个产品符合标准。
 
-GitHub 可配置差异变化后取消过时批准，或要求最近一次可评议推送由推送者以外的有权者批准。这里把正文预约例的辨别方法移到《潮汐》，两例中的示意编号不代表同一真实构建。
+参阅　[跨阶段的专业判断](../development/fields.md#web-work)　·　[WCAG 2.2](https://www.w3.org/TR/WCAG22/#cc3)
 
-参阅　[GitHub · Pull request reviews](https://docs.github.com/en/pull-requests/reference/pull-request-reviews)　·　[受保护分支的评议设置](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-pull-request-reviews-before-merging)　·　[本书 · 代码与制品](../development/fields.md#change-evidence)
+[上一页](#slide-44)　·　[宣讲目录](#talk-contents)　·　[PDF 第 55 页](/team-development.pdf#page=55)　·　[下一页](#slide-46)
 
-[上一页](#slide-38)　·　[宣讲目录](#talk-contents)　·　[PDF 第 39 页](/team-development.pdf#page=39)　·　[下一页](#slide-40)
+### 56　对话框消失后，操作仍要能接续 {#slide-46}
 
-### 40　同一份制品 F17，为什么还能写错？ {#slide-40}
+![第 56 页投影，对话框消失后，操作仍要能接续](../public/lecture/56.webp)
 
-假设测试环境 E1 把两个入口都接到新服务，正式环境却把旧客户端的请求发给旧服务。
+用户取消一个操作后，如果键盘焦点回到整页开头，就得重新寻找刚才的预约。
 
-![第 40 页投影，同一份制品 F17，为什么还能写错？](../public/lecture/40.webp)
+- **打开**　焦点进入对话框，读者知道正在处理哪一笔。
+- **决定**　确认和退出都可操作，取消操作保留原状态。
+- **返回**　回到触发项或任务中合理的后继位置，说明发生了什么。
 
-**借 PSTACK 的做法查实际交付物。正式范围还要看当时的配置、真实入口与有效许可。**
+若原来那一行因成功撤销而消失，就要选择仍然存在的合理位置。不能机械地要求回到一个已不存在的按钮。
 
-正式入口的事实只在获准环境和范围内核对。尚未开放时，预发布测试不能证明实际人群已经采用。若发现旧端不在受检路径，先保护改动，再按权限处理。
+参阅　[跨阶段的专业判断](../development/fields.md#web-work)　·　[WCAG 2.2](https://www.w3.org/TR/WCAG22/#cc3)
 
-参阅　[Cursor · PSTACK d457567](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)　·　[本书 · 配置与质量](../development/fields.md#configuration)　·　[兼容窗口](../development/delivery.md#compatibility-window)
-
-[上一页](#slide-39)　·　[宣讲目录](#talk-contents)　·　[PDF 第 40 页](/team-development.pdf#page=40)　·　[下一页](#slide-41)
-
-### 41　多个成员都通过，为什么还得回到规格？ {#slide-41}
-
-Superpowers 的一种实践适用于能独立分解的任务。用它组织工作，仍需有人判断证据能否合用。
-
-![第 41 页投影，多个成员都通过，为什么还得回到规格？](../public/lecture/41.webp)
-
-**新的运行记录可以准确地证明旧要求。先确认要求仍有效，再解释测试说明了什么。**
-
-方法中的开发、符合规格、代码质量和整体复核各有用途。两个会话的数量不构成独立判断的证据。首轮完成声明须有本次证据，项目另行明确独立意见和独立来源的要求。接口通过不能说明按键和读写顺序符合创作者的需要。接下来把手放回键盘，看看哪些专业依据会改变设计。
-
-参阅　[Superpowers · 任务与整体复核](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md)　·　[完成前验证](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)　·　[本书 · 证据独立性](../organization/team.md#evidence)
-
-[上一页](#slide-40)　·　[宣讲目录](#talk-contents)　·　[PDF 第 41 页](/team-development.pdf#page=41)　·　[下一页](#slide-42)
-
-## 让创作者真正用得上 {#talk-web-practice}
-
-[42　接口写对了，创作者就能保存吗？](#slide-42)　·　[43　编程助手拿到的指南，包含上游的验证吗？](#slide-43)　·　[44　同一个回车，为什么有时只该选字？](#slide-44)　·　[45　改好第一处，第二处还能找到吗？](#slide-45)　·　[46　关闭冲突对话框以后，人还在原来的位置吗？](#slide-46)　·　[47　保存按钮亮了，服务就写进去了吗？](#slide-47)　·　[48　摘要能帮助辨认作品，能替代原文吗？](#slide-48)　·　[49　收到两次保存请求，应该写入几次？](#slide-49)　·　[50　保存规则都符合约定，创作者就能接着写吗？](#slide-50)　·　[51　两份报告都写“成功”，各自看到了什么？](#slide-51)　·　[52　旧端不能安全保存，还能只开放给部分人吗？](#slide-52)
-
-### 42　接口写对了，创作者就能保存吗？ {#slide-42}
-
-用键盘进入《潮汐》，输入一句话，处理冲突，再打开结果。三类资料各能回答什么？
-
-![第 42 页投影，接口写对了，创作者就能保存吗？](../public/lecture/42.webp)
-
-**用规范确定必须守住的条件，用指南选择实现办法，最后看创作者能否自己完成。**
-
-本例只选择部分要求，不能据此宣称符合整个 WCAG。键盘要求允许确实依赖运动路径的功能例外。这里的保存和选择都可用按键表达。
-
-参阅　[WCAG 2.2 · 键盘](https://www.w3.org/TR/WCAG22/#keyboard)　·　[完整流程](https://www.w3.org/TR/WCAG22/#cc3)　·　[WebDX Baseline](https://web-platform-dx.github.io/baseline/)　·　[Google 指南目录](https://github.com/GoogleChrome/modern-web-guidance-src/tree/473cb7037e079edfb101076a6e30c33c9d4050cd/guides)
-
-[上一页](#slide-41)　·　[宣讲目录](#talk-contents)　·　[PDF 第 42 页](/team-development.pdf#page=42)　·　[下一页](#slide-43)
-
-### 43　编程助手拿到的指南，包含上游的验证吗？ {#slide-43}
-
-用 Google Modern Web Guidance 的固定修订，比较作者怎样评估、团队能取到什么。
-
-![第 43 页投影，编程助手拿到的指南，包含上游的验证吗？](../public/lecture/43.webp)
-
-**上游评估能否识别样例差异，与《潮汐》能否正确保存，是两个要分别回答的问题。**
-
-上游 demo.html、expectations.md 和目标工程帮助评价一条指导的效果。即使能让示例中的校验通过，也要先确认适用目的与实现环境。
-
-参阅　[Google 作者库 · 473cb70](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/AGENTS.md#L1-L5)　·　[评估环境和材料](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/docs/CONTEXT.md#L63-L111)　·　[项目取舍](../lookup/sources.md#web-guidance)
-
-[上一页](#slide-42)　·　[宣讲目录](#talk-contents)　·　[PDF 第 43 页](/team-development.pdf#page=43)　·　[下一页](#slide-44)
-
-### 44　同一个回车，为什么有时只该选字？ {#slide-44}
-
-创作者打出“灯塔”。如果编辑器把确认选字的按键当成提交，留下的版本就可能少几个字。
-
-![第 44 页投影，同一个回车，为什么有时只该选字？](../public/lecture/44.webp)
-
-**箭头表示一次实际输入。用目标输入法核对文字、焦点和保存次数，单发按键事件不够。**
-
-本例假设用户主动选择保存，不讨论自动保存。需要从实际输入法选词、修订、换行、移到按钮并激活，检查只产生预期的操作。不能把确认选字和提交当作同一步。
-
-参阅　[Google · 输入法与回车](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/forms/ime-safe-enter-submit/guide.md)　·　[原场景的预期](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/forms/ime-safe-enter-submit/expectations.md)　·　[WCAG 2.2 · 键盘](https://www.w3.org/TR/WCAG22/#keyboard)
-
-[上一页](#slide-43)　·　[宣讲目录](#talk-contents)　·　[PDF 第 44 页](/team-development.pdf#page=44)　·　[下一页](#slide-45)
-
-### 45　改好第一处，第二处还能找到吗？ {#slide-45}
-
-教学变式。假设另存副本时，标题为空，目标文件夹名也不合规则。系统已经识别两处输入错误。
-
-![第 45 页投影，改好第一处，第二处还能找到吗？](../public/lecture/45.webp)
-
-**只改标题，检查另一条错误是否还在，再仅用键盘改完并确认副本可以重新打开。**
-
-两个字段和另存副本只是用来暴露错误处理缺口的教学条件，未加入基础产品承诺。规范不指定唯一提示组件。对照 Google 的字段错误建议，再用读屏软件核实描述、焦点和用户操作，不能据静态文字宣称已经实测。
-
-参阅　[WCAG 2.2 · 3.3.1](https://www.w3.org/TR/WCAG22/#error-identification)　·　[4.1.3](https://www.w3.org/TR/WCAG22/#status-messages)　·　[Google · 错误提示预期](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/accessibility/accessible-error-announcement/expectations.md)
-
-[上一页](#slide-44)　·　[宣讲目录](#talk-contents)　·　[PDF 第 45 页](/team-development.pdf#page=45)　·　[下一页](#slide-46)
-
-### 46　关闭冲突对话框以后，人还在原来的位置吗？ {#slide-46}
-
-假设《潮汐》列表很长。创作者打开版本比较框，在遮罩处滚动，关掉时却找不到刚才那一行。
-
-![第 46 页投影，关闭冲突对话框以后，人还在原来的位置吗？](../public/lecture/46.webp)
-
-**即便指南不要求某项检查，项目仍须保护草稿、归还焦点，让本人能继续处理同一作品。**
-
-新版限定 overscroll-behavior 在没有滚动空间的滚动容器上的支持。比较前后入口、列表位置、关闭后的键盘焦点和未保存内容。恢复到触发者与保留业务状态是本例选择，不能把具体组件做法冒充规范原句。
-
-参阅　[Google · 早期对话框预期](https://github.com/GoogleChrome/modern-web-guidance-src/blob/2dec81681c6730166f45a76ed27c0b202c148cf1/guides/ui-components/dialog/expectations.md)　·　[修订后的预期](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/ui-components/dialog/expectations.md)　·　[WCAG · 焦点顺序](https://www.w3.org/TR/WCAG22/#focus-order)
-
-[上一页](#slide-45)　·　[宣讲目录](#talk-contents)　·　[PDF 第 46 页](/team-development.pdf#page=46)　·　[下一页](#slide-47)
-
-### 47　保存按钮亮了，服务就写进去了吗？ {#slide-47}
-
-把一次操作沿时间展开。浏览器能更快显示反馈，服务可能仍在等待写入。
-
-![第 47 页投影，保存按钮亮了，服务就写进去了吗？](../public/lecture/47.webp)
-
-**把结果写回原来的作品和操作。不能让一条迟到的成功消息替另一份作品报喜。**
-
-输入、事件处理、绘制、外部结果的顺序并不固定。长任务分段后，界面可能已指向另一份作品，更新时按对象和操作定位。
-
-参阅　[交互反馈](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/user-experience/natural-interactions/guide.md)　·　[布局](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/css/css-layout/guide.md)　·　[拆分长任务](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/performance/break-up-long-tasks/guide.md)　·　[本书 · 响应与结果](../development/fields.md#web-response)
-
-[上一页](#slide-46)　·　[宣讲目录](#talk-contents)　·　[PDF 第 47 页](/team-development.pdf#page=47)　·　[下一页](#slide-48)
-
-### 48　摘要能帮助辨认作品，能替代原文吗？ {#slide-48}
-
-假设团队想在支持的浏览器里提供本地摘要，帮人辨认同名作品。先看哪种错误会让人选错。
-
-![第 48 页投影，摘要能帮助辨认作品，能替代原文吗？](../public/lecture/48.webp)
-
-**这是一种待比较的办法。选择它的理由应是创作者更容易认回作品，且不会失去控制。**
-
-本页是可选的技术方案，不声称《潮汐》已经采用摘要。交互反馈、布局、长任务、输入法、错误提示、本地摘要六类指导和对话框反例分别只支撑一项判断。下面暂且放下摘要方案，回到第九版保存后的断线。怎样证明再次点击没有多写一版？
-
-参阅　[Google · 浏览器摘要能力](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/guides/built-in-ai/summarizer/guide.md)　·　[本书 · 内容适用条件](../development/fields.md#web-response)
-
-[上一页](#slide-47)　·　[宣讲目录](#talk-contents)　·　[PDF 第 48 页](/team-development.pdf#page=48)　·　[下一页](#slide-49)
+[上一页](#slide-45)　·　[宣讲目录](#talk-contents)　·　[PDF 第 56 页](/team-development.pdf#page=56)　·　[下一页](#slide-47)
 
 <span id="web-proof"></span>
 
-### 49　收到两次保存请求，应该写入几次？ {#slide-49}
+### 57　Verify　先分开三个独立判断 {#slide-47}
 
-假设第 9 版已写入，回执却在途中丢失。测试人员要区分重试上次操作和发起一次新保存。
+![第 57 页投影，Verify　先分开三个独立判断](../public/lecture/57.webp)
 
-![第 49 页投影，收到两次保存请求，应该写入几次？](../public/lecture/49.webp)
+模拟设施方点了同意，页面能显示已订妥。用户能否据此行动，运行人员能否接手，还要分别判断。
 
-**测试人员还要核对实际写入的版本和内容。两次都提示“成功”，仍可能重复写入。**
+- **技术表现**　用设施方的实际分配记录核实页面状态，排除重试导致的重复预约。
+- **用户任务**　组织者能从日常入口辨明哪间房已订妥，在出发前据此安排行程。
+- **运行接手**　值守人员能查清误订的范围，及时处理并通知受影响的人。
 
-两种情况都接着同一次第 9 版写入讲。左边只重试，不新增版本。右边是取回后的另一次编辑。识别重试时，服务限定本人、作品和操作，并核对原请求内容。即使当前版本已前进，原回执只证明那一次的结果。撤权后不能凭操作标识取得内容。
+这三类证据可以并行取得。用户任务通过但运行方无法查出误订时，应缩小试用范围或暂缓开放。建议由专业人员提出，决定按有效授权作出。
 
-参阅　[本书 · Verify](../development/verify.md#phase-verify)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Verify 核实开放条件](../development/verify.md#basis-work-verify)
 
-[上一页](#slide-48)　·　[宣讲目录](#talk-contents)　·　[PDF 第 49 页](/team-development.pdf#page=49)　·　[下一页](#slide-50)
+[上一页](#slide-46)　·　[宣讲目录](#talk-contents)　·　[PDF 第 57 页](/team-development.pdf#page=57)　·　[下一页](#slide-48)
 
-### 50　保存规则都符合约定，创作者就能接着写吗？ {#slide-50}
+### 58　用独立的业务记录确定预期结果 {#slide-48}
 
-请创作者关掉编辑器，按平常的方式回到工作台。别给直达链接，也别指出该点哪一行。
+![第 58 页投影，用独立的业务记录确定预期结果](../public/lecture/58.webp)
 
-![第 50 页投影，保存规则都符合约定，创作者就能接着写吗？](../public/lecture/50.webp)
+若页面与测试脚本都读取同一份错误缓存，两个结果完全一致，仍可能一起错。
 
-**箭头表示创作者的操作顺序。团队还要演练如何救回草稿，才有依据建议开放。**
+- **预期**　在授权范围内，从设施方同一申请的原始记录得知当前分配。
+- **观察**　让符合条件的组织者从日常入口操作，记录看到的状态和准备采取的行动。
+- **解释**　只有收件却显示已订妥，是明确错误。查不到决定时，分配结果保持未知。
 
-分别保留规则符合性、本人能否从真实入口完成、运行人员能否在权限内帮助恢复的证据。冲突分支另设同一人两台设备的样本，正常续写不必遇到冲突。测试人员与开发人员如果共用同一份转述，不能称为两份独立观察。哪类失败阻断开放取决于产品承诺和授权。
+意见独立和证据独立各有用途。两名测试人员共用错误来源，不能相互纠正。开发者可以协助重现，不能替使用者完成关键操作。
 
-参阅　[本书 · Verify](../development/verify.md#phase-verify)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Verify 核实开放条件](../development/verify.md#booking-verify)
 
-[上一页](#slide-49)　·　[宣讲目录](#talk-contents)　·　[PDF 第 50 页](/team-development.pdf#page=50)　·　[下一页](#slide-51)
+[上一页](#slide-47)　·　[宣讲目录](#talk-contents)　·　[PDF 第 58 页](/team-development.pdf#page=58)　·　[下一页](#slide-49)
 
-### 51　两份报告都写“成功”，各自看到了什么？ {#slide-51}
+### 59　修复确认和回归判断各有任务 {#slide-49}
 
-假设本轮须独立确认第 9 版能从常用入口取回。不能只凭报告的署名判断是否独立。
+![第 59 页投影，修复确认和回归判断各有任务](../public/lecture/59.webp)
 
-![第 51 页投影，两份报告都写“成功”，各自看到了什么？](../public/lecture/51.webp)
+为防止重复申请而新增的去重规则，也可能挡住一次合法的新申请。
 
-**把“作品确实还在”和“独立核对确已履行”分开。两句话需要不同的证据。**
+- **确认修复**　重放首次回复丢失和同次重试，查设施方只收下一笔。
+- **寻找回归**　撤销旧申请后重新申请同一时段，查新申请仍能独立成立。
+- **报告边界**　说明已测组合、没有覆盖的并发情况和下游仍需防范的影响。
 
-判断实际取回要查同一作品、同一版和使用条件。判断独立性还要看是否亲自取证、有能力提出不同意见，以及规则是否要求不同判断者。
+重复运行原来的失败脚本，只能说明那个输入的表现。质量人员要从变化的规则和共用部件推断还会影响哪里。
 
-参阅　[本书 · 履职与结果](../evolution/service.md#outcome-and-duty)　·　[接受的限度](../development/lifecycle.md#acceptance)
+参阅　[Verify 核实开放条件](../development/verify.md#verify-risk-backed-design)
 
-[上一页](#slide-50)　·　[宣讲目录](#talk-contents)　·　[PDF 第 51 页](/team-development.pdf#page=51)　·　[下一页](#slide-52)
+[上一页](#slide-48)　·　[宣讲目录](#talk-contents)　·　[PDF 第 59 页](/team-development.pdf#page=59)　·　[下一页](#slide-50)
 
-### 52　旧端不能安全保存，还能只开放给部分人吗？ {#slide-52}
+### 60　规格符合性和真实可用性要分别确认 {#slide-50}
 
-同一个人会在手机和电脑上切换。只挑新端用户参加试用，未必能隔离旧端写入。
+![第 60 页投影，规格符合性和真实可用性要分别确认](../public/lecture/60.webp)
 
-![第 52 页投影，旧端不能安全保存，还能只开放给部分人吗？](../public/lecture/52.webp)
+产品如实显示“待分配”，可能符合要求。但到 13:30 仍没有答复，组织者依然无法安排出发。
 
-**如果下一班拿不到适用的决定和受测配置，就不能沿用这份意见。要把它们留在哪里？**
+- **按要求核验**　页面如实反映设施方当前记录，状态和权限均正确。
+- **按任务确认**　组织者能否据此决定出发或改计划，还取决于什么时候得到答复。
 
-若选择只读会改变已承诺的用户结果，还须回到产品负责一侧作取舍，并保留合法的补救。技术可行不能替代风险接受，风险接受也不能自动授权具体部署。
+第一项成立，第二项仍可能失败。此时要重议产品承诺与设施方能力，继续修饰状态文字未必值得。
 
-参阅　[本书 · 放行权源](../development/lifecycle.md#decision)　·　[AWS · 首批用户](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-launch-cohort.md)
+参阅　[Verify 核实开放条件](../development/verify.md#booking-verify)
 
-[上一页](#slide-51)　·　[宣讲目录](#talk-contents)　·　[PDF 第 52 页](/team-development.pdf#page=52)　·　[下一页](#slide-53)
+[上一页](#slide-49)　·　[宣讲目录](#talk-contents)　·　[PDF 第 60 页](/team-development.pdf#page=60)　·　[下一页](#slide-51)
 
-## 把依据留给接手的人 {#talk-continuity}
+### 61　未通过的事项怎样影响放行 {#slide-51}
 
-[53　换人后，如何查回这次开放的依据？](#slide-53)　·　[54　看板上写着“完成”，该信到哪一步？](#slide-54)　·　[55　从代码合入到本人续写，中间还有哪些事实？](#slide-55)　·　[56　不能公开作品内容，还能追查错版吗？](#slide-56)　·　[57　换了实现位置，原决定也变了吗？](#slide-57)　·　[58　同一个人换回旧客户端，会不会把新版盖掉？](#slide-58)　·　[59　获准试用的人，真的用上了吗？](#slide-59)　·　[60　前任联系不上，下一位能从哪里接着做？](#slide-60)
+![第 61 页投影，未通过的事项怎样影响放行](../public/lecture/61.webp)
 
-### 53　换人后，如何查回这次开放的依据？ {#slide-53}
+先说明偏差会影响谁、可能造成什么后果，哪些保护能真正限制影响。
 
-假设工作项 W42 追踪《潮汐》的错读。以下编号仅作教学示意，私人作品内容留在获准的环境里。
+- **可隔离**　有证据证明受影响路径不会被使用，且无法改变其他人的记录。
+- **不可隔离**　旧端仍能误写共用数据，限制界面入口不足以保护首批人。
+- **允许例外**　只在有权者可接受的风险范围内，明确期限、监测、退出及接手人。
 
-![第 53 页投影，换人后，如何查回这次开放的依据？](../public/lecture/53.webp)
+法律、合同或安全规则禁止的行为不能由团队自行豁免。任何例外都应能说明到期后由谁恢复原要求。
 
-**从 F17 还要追到实际入口。换到另一台电脑后，仅凭一份同名下载文件无法确定在用版本。**
+参阅　[Verify 核实开放条件](../development/verify.md#release-boundary)
 
-沿产品决定查到实施证据，或者从实际受阻的入口回到规则和责任人。编号均为教学假设。链接需要范围、当前有效性和维护责任。没有必要把所有原件复制到同一个公开位置。
+[上一页](#slide-50)　·　[宣讲目录](#talk-contents)　·　[PDF 第 61 页](/team-development.pdf#page=61)　·　[下一页](#slide-52)
 
-参阅　[本书 · 持久工作空间](../development/engineering.md#workspace)　·　[配置管理](../development/fields.md#configuration)
-
-[上一页](#slide-52)　·　[宣讲目录](#talk-contents)　·　[PDF 第 53 页](/team-development.pdf#page=53)　·　[下一页](#slide-54)
-
-### 54　看板上写着“完成”，该信到哪一步？ {#slide-54}
-
-在这个项目里，团队约定每类事实由相应的人维护。GitHub 展示关联，具体效力取决于项目约定。
-
-![第 54 页投影，看板上写着“完成”，该信到哪一步？](../public/lecture/54.webp)
-
-**看板字段可以与工作项同步。要知道能否开放，仍要找到适用决定、部署与现场证据。**
-
-Projects 与 Issues、PR 的部分信息可双向同步。一个视图可以隐藏仍待处理的项，不能默认看板只读或其中每次变动都构成业务决定。
-
-参阅　[GitHub · Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)　·　[PR 评议](https://docs.github.com/en/pull-requests/reference/pull-request-reviews)　·　[本书 · 记录效力](../development/engineering.md#records)
-
-[上一页](#slide-53)　·　[宣讲目录](#talk-contents)　·　[PDF 第 54 页](/team-development.pdf#page=54)　·　[下一页](#slide-55)
-
-### 55　从代码合入到本人续写，中间还有哪些事实？ {#slide-55}
-
-假设 W42 已关闭。接手人要先核对这次构建，再追到服务实际提供的版本。
-
-![第 55 页投影，从代码合入到本人续写，中间还有哪些事实？](../public/lecture/55.webp)
-
-**发布记录说明提供了什么。创作者能否从常用入口取得正确内容，还得回到实际使用。**
-
-按实际环境取得能指认制品的记录，不从标签名猜测。合入、自动作业、发行、生产部署、获准范围和用户取得分别记录。
-
-参阅　[GitHub · Actions](https://docs.github.com/en/actions/get-started/understand-github-actions)　·　[Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)　·　[交付条件](../development/delivery.md#release-combination)
-
-[上一页](#slide-54)　·　[宣讲目录](#talk-contents)　·　[PDF 第 55 页](/team-development.pdf#page=55)　·　[下一页](#slide-56)
-
-### 56　不能公开作品内容，还能追查错版吗？ {#slide-56}
-
-开发人员用合法样本复现 W42，获准核对者在受控环境里查那一次真实保存。
-
-![第 56 页投影，不能公开作品内容，还能追查错版吗？](../public/lecture/56.webp)
-
-**没有合法的对应方式，就收窄结论或调整取证设计。不能靠个人私存明细来补缺。**
-
-资料库可由产品负责侧维护，保留原始依据与后来的纠正。具体访问和保留义务由本项目决定。NIST 的安全开发框架只支持把保护纳入现有生命周期，并不规定本图的资料授权。
-
-参阅　[本书 · 工程方法的交接](../development/engineering.md#method-interface)　·　[独立记录的用途](../organization/owner.md#review)　·　[NIST · SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)
-
-[上一页](#slide-55)　·　[宣讲目录](#talk-contents)　·　[PDF 第 56 页](/team-development.pdf#page=56)　·　[下一页](#slide-57)
-
-### 57　换了实现位置，原决定也变了吗？ {#slide-57}
-
-借 DeepSeek Harness（DSH）的 Agent Notes 区分实现更新和产品决定的改变。
-
-![第 57 页投影，换了实现位置，原决定也变了吗？](../public/lecture/57.webp)
-
-**把新旧决定相互关联。记录一项提议，不会让提议生效，也不会改变已发生的事实。**
-
-维护实现事实可以在现行说明中修正位置。若反转决定则保留原有来由，新决定写明替代范围。部分替代时两份仍有用。具体保存期限和生效权限不能从 DSH 工具本身推出。换任能接续以后，我们再回到实际开放的决定。旧客户端发来的写入还能按同一条规则处理吗？
-
-参阅　[DSH · 活跃记录 9e7a095](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/AGENTS.md)　·　[已实现记录](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/AGENTS.md)　·　[本书 · 维护与替代](../development/engineering.md#decision-maintenance)
-
-[上一页](#slide-56)　·　[宣讲目录](#talk-contents)　·　[PDF 第 57 页](/team-development.pdf#page=57)　·　[下一页](#slide-58)
+## 开放服务与持续履责 {#talk-continuity}
 
 <span id="talk-launch"></span>
 
-### 58　同一个人换回旧客户端，会不会把新版盖掉？ {#slide-58}
+### 62　Launch　许可、部署与用户访问 {#slide-52}
 
-准备开放时，团队发现旧客户端还能写入，却不会说明它打开的是哪一版。
+![第 62 页投影，Launch　许可、部署与用户访问](../public/lecture/62.webp)
 
-![第 58 页投影，同一个人换回旧客户端，会不会把新版盖掉？](../public/lecture/58.webp)
+开放许可确定执行方有权在什么条件下向哪些用户开放服务。用户能否实际访问，还取决于资格及入口条件。
 
-**不能只关掉新入口。只要旧端还能绕过版本判断，已保存的创作就有风险。**
+读图　发布条件包括专业就绪和有效开放许可，实际部署、入口和用户结果分别对应不同的业务事实。初期保障后落实常态运行责任。
 
-这是本例的发布取舍。旧端若有可核验的等效保护，可以另作判断。先证明旧入口能保住尚未上传的内容，才有条件让同一人切换设备。服务端要覆盖所有写入路径，必要时限制受影响的客户端，无法保护时先不开放。
+上线前说清哪些条件允许继续扩大、哪些条件必须停止，以及谁能执行回退。开放之后还要观察真正的首批用户。
 
-参阅　[本书 · Launch](../development/launch.md#phase-launch)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Launch 开放服务与初期稳定](../development/launch.md#phase-launch)
 
-[上一页](#slide-57)　·　[宣讲目录](#talk-contents)　·　[PDF 第 58 页](/team-development.pdf#page=58)　·　[下一页](#slide-59)
+[上一页](#slide-51)　·　[宣讲目录](#talk-contents)　·　[PDF 第 62 页](/team-development.pdf#page=62)　·　[下一页](#slide-56)
 
-### 59　获准试用的人，真的用上了吗？ {#slide-59}
+### 63　追查一次失败，不必公开全部内容 {#slide-56}
 
-假设有权者允许一小组创作者试用。团队还得查清哪些人进得去、哪些人仍在原地打转。
+![第 63 页投影，追查一次失败，不必公开全部内容](../public/lecture/63.webp)
 
-![第 59 页投影，获准试用的人，真的用上了吗？](../public/lecture/59.webp)
+要查清一笔预约走了哪条路，可先核对获准使用的业务编号、时间、入口和服务版本。
 
-**前一项不能替后一项作证。团队据实建议继续、收窄或回退，由有权者决定。**
+- **限定用途**　按实际排障需要取证，避免复制会议内容和无关身份资料。
+- **限制访问**　让有权人员从原记录核对敏感事实，协作者只取得所需结论。
+- **期限届满**　根据适用的保存与删除要求处理记录，未决争议另按规定保护证据。
 
-这里的序号说明四个不同判断，不增加四次审批。开放前确认超出许可的写入会被阻止。开放初期检查实际账号与入口组合，同时看失败情况。未采用也可能是这次没有续写需要。实施人员按已经取得的权限处理异常，超出权限及时交还决定。
+关联编号也可能识别个人。排障资料、服务承诺和长期经验各有用途，不应默认永久保存所有原始日志。
 
-参阅　[本书 · Launch](../development/launch.md#phase-launch)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[产品定义与开发体系](../development/basis.md#information-authority)
 
-[上一页](#slide-58)　·　[宣讲目录](#talk-contents)　·　[PDF 第 59 页](/team-development.pdf#page=59)　·　[下一页](#slide-60)
+[上一页](#slide-52)　·　[宣讲目录](#talk-contents)　·　[PDF 第 63 页](/team-development.pdf#page=63)　·　[下一页](#slide-57)
 
-### 60　前任联系不上，下一位能从哪里接着做？ {#slide-60}
+### 64　部署记录只能证明制品到了哪里 {#slide-57}
 
-单独推演换班。第二批已获准，前任发出切换请求便失联。看板仍显示第一批在用。
+![第 64 页投影，部署记录只能证明制品到了哪里](../public/lecture/64.webp)
 
-![第 60 页投影，前任联系不上，下一位能从哪里接着做？](../public/lecture/60.webp)
+组织者从日历进入时，请求可能仍经过旧路由。管理员在新入口看到 R2，无法解释普通用户的经历。
 
-**接手的价值在于能安全做出下一步。读过记录、拿到权限和完成接续要分开说。**
+- **计划**　批准首批组织者使用新查询能力。
+- **实际**　管理员查到 R2，日历入口只显示申请已收到。
+- **调查**　按同一笔预约追查身份、资格、路由、服务版本和缓存，定位差异。
 
-查明第一批生效仍不排除第二批在途。只有在确认无未决切换、保护有效且授权适用后才允许启动下一批。刚才只推演了切换时的职责。下面另设一个读到旧版的故障，不预设它与换班有因果关系。
+两边不同是现场事实。未经追查，不能断言根因是缓存或权限。先向受影响者说明哪些结果仍待核实。
 
-参阅　[本书 · 前任暂时联系不上](../organization/team.md#interrupted-handoff)　·　[开放与实际接手](../development/delivery.md#operational-transfer)
+参阅　[Launch 开放服务与初期稳定](../development/launch.md#basis-work-launch)
 
-[上一页](#slide-59)　·　[宣讲目录](#talk-contents)　·　[PDF 第 60 页](/team-development.pdf#page=60)　·　[下一页](#slide-61)
+[上一页](#slide-56)　·　[宣讲目录](#talk-contents)　·　[PDF 第 64 页](/team-development.pdf#page=64)　·　[下一页](#slide-58)
 
-## 恢复到哪一步才算数 {#talk-operate}
+### 65　回退程序以前，先确认旧端能读新数据 {#slide-58}
 
-[61　保存看板一片正常，为什么又少了一句？](#slide-61)　·　[62　怎样让人接着写，又不丢掉刚补的内容？](#slide-62)　·　[63　读错版本的建议已经撤回，谁还在照它做？](#slide-63)　·　[64　还有两人联系不上，能说全部恢复了吗？](#slide-64)　·　[65　完成续写的人多了，为什么还要追问？](#slide-65)　·　[66　同样要人帮忙，下一步该改哪里？](#slide-66)　·　[67　多支团队都漏了旧端，应该改哪里？](#slide-67)　·　[68　换个产品、换个人，哪些工作还能接着做？](#slide-68)
+![第 65 页投影，回退程序以前，先确认旧端能读新数据](../public/lecture/65.webp)
 
-### 61　保存看板一片正常，为什么又少了一句？ {#slide-61}
+新旧端并存期间，要保护已经按新规则写入的记录。旧程序能启动，仍可能误读这些记录。
 
-沿用第 9 版的情境，单独推演一次故障。创作者从常用入口回来，只看见“海面亮了。”
+- **新写入**　识别哪些字段、状态和约束依赖新版。
+- **旧读取**　试验旧端如何解释未知状态，查清是否会覆盖新预约。
+- **回退安排**　若旧端无法安全处理，先限制写入或采用兼容方案，保留恢复依据。
 
-![第 61 页投影，保存看板一片正常，为什么又少了一句？](../public/lecture/61.webp)
+回退会改变接下来怎样处理请求。此前已经发生的预约、扣款或通知，要按各自的实际结果处理。
 
-**先找出写入结果和实际读取从哪里开始不同。此时还不能断定内容已经丢失。**
+参阅　[交付与运行](../development/delivery.md#compatibility-window)
 
-本页回到第 9 版，另设没有后续保存的情境。假定授权查询已证实常用入口返回第 8 版，创作者本人无需知道内部版本号。只见到少一句时，先排除同名作品、其他写入和显示差异。没有回执不能直接认定写入失败。只查必要信息，不扩大作品内容的可见范围。
+[上一页](#slide-57)　·　[宣讲目录](#talk-contents)　·　[PDF 第 65 页](/team-development.pdf#page=65)　·　[下一页](#slide-59)
 
-参阅　[本书 · Operate](../development/operate.md#phase-operate)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+### 66　首批使用者取得的结果决定下一步 {#slide-59}
 
-[上一页](#slide-60)　·　[宣讲目录](#talk-contents)　·　[PDF 第 61 页](/team-development.pdf#page=61)　·　[下一页](#slide-62)
+![第 66 页投影，首批使用者取得的结果决定下一步](../public/lecture/66.webp)
 
-### 62　怎样让人接着写，又不丢掉刚补的内容？ {#slide-62}
+把同一批获准人员、实际到达新入口的人和成功取得正确结果的人分开观察。
 
-假设已核实第 9 版仍在，旧入口读到了过时副本。创作者恰好又在这个副本上写了几行。
+- **继续**　普通用户从日常入口取得正确状态，支持人员可查清异常。
+- **限制**　只有部分路径得到证明，且可以隔离风险，就把使用范围限制在那里。
+- **回退**　风险已扩散时，由有权者启动处置，并查明实际生效的范围。
 
-![第 62 页投影，怎样让人接着写，又不丢掉刚补的内容？](../public/lecture/62.webp)
+由团队依据现场信息提出建议，按现有授权执行或提交有权者。收集反馈的职责本身不包含批准扩围。
 
-**若常用入口返回的版本早于已确认保存的版本，要让运行人员及时知道。**
+参阅　[Launch 开放服务与初期稳定](../development/launch.md#booking-launch)
 
-若权威记录也缺失，以上处置的前提不成立。先保护现有副本，交给有恢复权限的人员查找可恢复版本、核对范围和损失，不能照此刷新后报修复。恢复服务、本人完成续写、同类问题避免再发分别需要证据。新的承诺或额外投入回到产品负责侧。
+[上一页](#slide-58)　·　[宣讲目录](#talk-contents)　·　[PDF 第 66 页](/team-development.pdf#page=66)　·　[下一页](#slide-60)
 
-参阅　[本书 · Operate](../development/operate.md#phase-operate)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+### 67　从发布值守转入日常服务 {#slide-60}
 
-[上一页](#slide-61)　·　[宣讲目录](#talk-contents)　·　[PDF 第 62 页](/team-development.pdf#page=62)　·　[下一页](#slide-63)
+![第 67 页投影，从发布值守转入日常服务](../public/lecture/67.webp)
 
-### 63　读错版本的建议已经撤回，谁还在照它做？ {#slide-63}
+首批开放后，更换值班成员也是一次实际交接。新的责任人要知道哪些事仍会影响用户。
 
-假设先前有人建议“直接保存当前内容”。后来发现旧入口可能读到过期副本。
+- **接收**　查清现行版本、实际人群、在途事项和未完补救。
+- **处置**　谁收到信号，谁有权限制影响，谁能在截止前采取行动。
+- **持续**　确认新班次已经接下工作。原班次仍需完成未交出的责任。
 
-![第 63 页投影，读错版本的建议已经撤回，谁还在照它做？](../public/lecture/63.webp)
+若成员只能看见告警，不能控制风险或及时找到能采取行动的人，接手条件仍然不足。
 
-**更正发出、对方收到、停用旧建议和完成补救，分别查到哪一步就说到哪一步。**
+参阅　[跨阶段的职责与交接](../organization/responsibility.md#continuing-responsibility)
 
-受影响的是各自编辑自己作品的创作者。Chief 组织专业纠错并追到实际入口。Delegate 在获准范围内把未兑现的承诺带回产品负责一侧。没有受影响的工作可继续，不能用新用户的成功覆盖旧损失。
+[上一页](#slide-59)　·　[宣讲目录](#talk-contents)　·　[PDF 第 67 页](/team-development.pdf#page=67)　·　[下一页](#slide-61)
 
-参阅　[本书 · 逐方补救](../evolution/service.md#recipient-effects)　·　[恢复与未结事项](../evolution/service.md#outstanding)
+## 运行、补救和下一轮选择 {#talk-operate}
 
-[上一页](#slide-62)　·　[宣讲目录](#talk-contents)　·　[PDF 第 63 页](/team-development.pdf#page=63)　·　[下一页](#slide-64)
+### 68　Operate　预约有效，组织者却进不了门 {#slide-61}
 
-### 64　还有两人联系不上，能说全部恢复了吗？ {#slide-64}
+![第 68 页投影，Operate　预约有效，组织者却进不了门](../public/lecture/68.webp)
 
-单独看一组教学数据。10 位受影响者各计一次。约定本人能续写、再打开确认才算恢复。
+14:00，组织者刷卡失败。支持人员向设施方确认 R2 有效。这解释了房间分给谁，仍未解释为什么进不去。
 
-![第 64 页投影，还有两人联系不上，能说全部恢复了吗？](../public/lecture/64.webp)
+读图　真实服务运行记录支持日常可靠性、用户支持、风险与专业改进、经营价值判断，反馈同时支持下一轮产品研究。
 
-**对个案保留未结责任。对产品改进，再问有多少人能不靠别人完成。**
+设施管理人员应比对门禁记录和新预约。若门禁仍认 R1，由有权人员更新。支持人员负责协助联系，不代改门禁记录。
 
-这里的上下界来自未知结果的两种极端情形，不是统计置信区间。无法联系不代表未恢复，更不等于已恢复。不能把这些人从服务责任范围里删去。
+参阅　[Operate 维持服务与价值](../development/operate.md#booking-operate)
 
-参阅　[本书 · 统计对象和未知](../development/operate.md#service-evidence)　·　[从实际取得到受益](../evolution/service.md#effects)
+[上一页](#slide-60)　·　[宣讲目录](#talk-contents)　·　[PDF 第 68 页](/team-development.pdf#page=68)　·　[下一页](#slide-62)
 
-[上一页](#slide-63)　·　[宣讲目录](#talk-contents)　·　[PDF 第 64 页](/team-development.pdf#page=64)　·　[下一页](#slide-65)
+### 69　新请求恢复处理，旧事项仍要逐笔追踪 {#slide-62}
+
+![第 69 页投影，新请求恢复处理，旧事项仍要逐笔追踪](../public/lecture/69.webp)
+
+门禁恢复时，会议可能已经改在别处。服务恢复、组织者进门、会议如期举行各有自己的事实。
+
+读图　从同一异常和止损措施出发，服务恢复、既有义务补救、产品价值重议为三个并行结果。工作环境、预案、责任和权限支持三个分支的持续接续。
+
+先从应受理的范围找出受影响的人。通过预约、门禁和实际联系核对结果，给仍受阻者安排补救；结果未知的不能算作成功。
+
+参阅　[现场判断、纠偏与恢复](../evolution/service.md#outstanding)
+
+[上一页](#slide-61)　·　[宣讲目录](#talk-contents)　·　[PDF 第 69 页](/team-development.pdf#page=69)　·　[下一页](#slide-63)
+
+### 70　更正价格以后，谁还在依赖旧结论 {#slide-63}
+
+![第 70 页投影，更正价格以后，谁还在依赖旧结论](../public/lecture/70.webp)
+
+切换到计费例子。错误价格表已经流入多个渠道，撤回文件并不会自动改变已生成的订单。
+
+- **发出和到达**　发送更正，确认具体接收人。共享邮箱回执不能证明当班人员已知。
+- **停止使用**　核实客服答复、计费规则和待发批次不再沿用旧价。
+- **完成补救**　按有效合同重新核定受影响订单，查明应退差额是否到账。
+
+Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响人实际得到的结果。需要改变承诺或超出原授权时，交还有权者。
+
+参阅　[现场判断、纠偏与恢复](../evolution/service.md#recipient-effects)
+
+[上一页](#slide-62)　·　[宣讲目录](#talk-contents)　·　[PDF 第 70 页](/team-development.pdf#page=70)　·　[下一页](#slide-64)
+
+### 71　渠道失联后，补救责任仍在 {#slide-64}
+
+![第 71 页投影，渠道失联后，补救责任仍在](../public/lecture/71.webp)
+
+合作渠道取过旧表，却不能说明用于哪些订单。现有证据表明存在接触，误用范围仍然未知。
+
+- **已知受影响**　按订单追回错误决定的后果，保留冲正或无需退款的依据。
+- **尚未核清**　指定下一位追查者、可采取的保护措施和需要升级的条件。
+- **未受影响**　继续履行有效的新签约和独立折扣，避免一律改价造成新的错误。
+
+回到会议室服务，同一个道理适用于已获分配却未查到实际入场结果的人。修好未来的入口，不会自动弥补此前的耽误。
+
+参阅　[现场判断、纠偏与恢复](../evolution/service.md#recovery)
+
+[上一页](#slide-63)　·　[宣讲目录](#talk-contents)　·　[PDF 第 71 页](/team-development.pdf#page=71)　·　[下一页](#slide-65)
 
 <span id="talk-iterate"></span>
 
-### 65　完成续写的人多了，为什么还要追问？ {#slide-65}
+### 72　Iterate　咨询减少后，组织者能否按时出发 {#slide-65}
 
-教学假设。两组各有 20 人尝试找回作品，每人只计一次。续写后能再打开确认，才算完成。
+![第 72 页投影，Iterate　咨询减少后，组织者能否按时出发](../public/lecture/72.webp)
 
-![第 65 页投影，完成续写的人多了，为什么还要追问？](../public/lecture/65.webp)
+电话少了，也可能是组织者改去线下询问或已经放弃。要看 13:30 之前哪些人能够决定行程。
 
-**完成者多了两人，仍不能说入口更好用。先查两组的使用条件和受阻原因。**
+读图　根据目标与运行差异分析成因，分别进入实现修复、需求重议、设计改进、重新发现及专业能力改进。
 
-两组数字仅为说明统计口径，并非产品实测。人工帮助指需要别人介入方能完成。未完成者也可能得到过帮助，计算总成本必须把他们和重复求助都算在内。检查两组设备、权限、同名作品比例与任务难度是否可比，避免将差异直接归因于入口改版。
+纳入同一时期所有符合条件的申请，包括拒绝、撤销、未及时答复和结果不明的情况。按会议观察能否及时改计划，按人分析谁仍然受阻。
 
-参阅　[本书 · Iterate](../development/iterate.md#phase-iterate)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Iterate 依据成效重议方向](../development/iterate.md#booking-iterate)
 
-[上一页](#slide-64)　·　[宣讲目录](#talk-contents)　·　[PDF 第 65 页](/team-development.pdf#page=65)　·　[下一页](#slide-66)
+[上一页](#slide-64)　·　[宣讲目录](#talk-contents)　·　[PDF 第 72 页](/team-development.pdf#page=72)　·　[下一页](#slide-66)
 
-### 66　同样要人帮忙，下一步该改哪里？ {#slide-66}
+### 73　同样的用户困难，需要回到不同决定 {#slide-66}
 
-先回到创作者停下来的那一步。相同的求助记录，可能要求团队作出完全不同的选择。
+![第 73 页投影，同样的用户困难，需要回到不同决定](../public/lecture/73.webp)
 
-![第 66 页投影，同样要人帮忙，下一步该改哪里？](../public/lecture/66.webp)
+知道房间还没有分配，有时能让人早点改计划。有时，使用者需要的其实是按时作出决定。
 
-**具体故障由专业团队处置。要改变产品承诺或投入，就把证据带回产品负责侧。**
+- **有决定但看不到**　追查状态更新和入口，修正设计或配置。
+- **看得到却太迟**　重新商议设施方答复时限、资源和备选场地。
+- **收益不足**　比较改进成本与实际受益，必要时停止新增投入。
 
-这是四种可能的调查结果，并非同一次事故。离线写作超出此前只讨论服务已确认保存的约定，先查需求和可行性。若问题在权限或资源未就绪，还要回到 Plan。局部保护工作不必跟着暂停。如果不同产品都遇到旧端问题，只修眼前的入口够吗？先查各自怎样选用和执行同一方法。
+一项产品可以符合原来的约定，却没有带来预期价值。停止新投入也要安排好原有用户可以继续依赖的服务。
 
-参阅　[本书 · Iterate](../development/iterate.md#phase-iterate)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[Iterate 依据成效重议方向](../development/iterate.md#example-iterate)
 
-[上一页](#slide-65)　·　[宣讲目录](#talk-contents)　·　[PDF 第 66 页](/team-development.pdf#page=66)　·　[下一页](#slide-67)
+[上一页](#slide-65)　·　[宣讲目录](#talk-contents)　·　[PDF 第 73 页](/team-development.pdf#page=73)　·　[下一页](#slide-67)
 
-### 67　多支团队都漏了旧端，应该改哪里？ {#slide-67}
+### 74　把现场教训带回适当的地方 {#slide-67}
 
-同一个错版结果可能来自三个不同的断点。先对照实际使用的方法版本、采用条件和执行记录。
+![第 74 页投影，把现场教训带回适当的地方](../public/lecture/74.webp)
 
-![第 67 页投影，多支团队都漏了旧端，应该改哪里？](../public/lecture/67.webp)
+多支团队都漏测了旧客户端，不宜把每次失误都归给当班人员。先看他们用的是哪份依据。
 
-**同一次保存，向上能追到采用的条件，向下能追到本人重新打开，才知道哪里还缺工作。**
+- **共用方法**　若测试方法本身漏掉跨版本组合，修订做法并说明适用条件。
+- **团队能力**　若已有正确方法，却没有人能辨认兼容风险，需要训练或调整分工。
+- **具体产品**　若组合已识别，实际入口仍走错路径，就修正当前配置和受影响事项。
 
-若发来的是过时副本，还要追使用者拿到哪个版本、为何未取得现行版本。工程方法纠正、成员能力和当次用户补救应分别有结果。
+三方面可以同时有缺口。共用方法修好以后，各产品还要逐一决定如何采用，已受影响的人仍需获得补救。
 
-参阅　[本书 · 方法交付、采用与修订](../development/engineering.md#transfer)　·　[运行反馈](../development/delivery.md#engineering-feedback)
+参阅　[现场判断、纠偏与恢复](../evolution/service.md#learning)
 
-[上一页](#slide-66)　·　[宣讲目录](#talk-contents)　·　[PDF 第 67 页](/team-development.pdf#page=67)　·　[下一页](#slide-68)
+[上一页](#slide-66)　·　[宣讲目录](#talk-contents)　·　[PDF 第 74 页](/team-development.pdf#page=74)　·　[下一页](#slide-68)
 
-### 68　换个产品、换个人，哪些工作还能接着做？ {#slide-68}
+### 75　同一产品要接续，换产品要重新选择 {#slide-68}
 
-回到开场的三个问题。如果每次都靠创作者自己找工程师、拼两份草稿，交出去的工作就很有限。
+![第 75 页投影，同一产品要接续，换产品要重新选择](../public/lecture/75.webp)
 
-![第 68 页投影，换个产品、换个人，哪些工作还能接着做？](../public/lecture/68.webp)
+新成员接手同一产品，需要找回仍然有效的决定。另一个产品借用方法，要先判断原先的前提是否成立。
 
-**团队可以把哪些判断交给 Agent？先分清谁能看出风险，谁有权行动，谁接管。**
+读图　产品负责侧维持产品目标承诺；专业团队在完整生命周期内形成专业成果。发布后真实服务持续，例外出现时先控制影响，再区分新请求恢复、未结义务补救与价值改变。结果反馈给产品负责侧及专业团队。
 
-即使同样由人批准，收集保存记录、提出能否开放的专业意见、执行已批准的范围，也可能由不同的人或 Agent 承担。接着以同一份风险判断为例，看看什么叫自主承担。
+从预约转到支付，辨认同一次操作仍有价值，但扣款、冲正、回执和期限必须重新设计。接下来讨论同一产品中，哪些专业工作可以逐步交给 Agent。
 
-参阅　[本书 · Iterate](../development/iterate.md#phase-iterate)　·　[AWS · 阶段参照](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)
+参阅　[持续履行与自主性](../evolution/index.md#evolution)
 
-[上一页](#slide-67)　·　[宣讲目录](#talk-contents)　·　[PDF 第 68 页](/team-development.pdf#page=68)　·　[下一页](#slide-69)
+[上一页](#slide-67)　·　[宣讲目录](#talk-contents)　·　[PDF 第 75 页](/team-development.pdf#page=75)　·　[下一页](#slide-69)
 
-## 可以放心交出去多少 {#web-autonomy}
+## 渐进自主与接管 {#web-autonomy}
 
-[69　同样由人批准上线，Agent 接走了什么？](#slide-69)　·　[70　先固定一项工作，再看还需要谁](#slide-70)　·　[71　常规判断与例外处置，分别由谁承担？](#slide-71)　·　[72　人每次都得补哪一步？](#slide-72)　·　[73　让 Agent 先独立判断，但不影响现场](#slide-73)　·　[74　100 份报告中，哪两份最容易漏掉？](#slide-74)　·　[75　想让人只处理例外，谁先发现例外？](#slide-75)　·　[76　外方锁定结果以前，来得及阻止误用吗？](#slide-76)　·　[77　值班人失联，已经送出的意见怎么办？](#slide-77)　·　[78　服务恢复以后，可以照旧自动提交吗？](#slide-78)　·　[79　八项都有 Agent 起草，能撤掉监督吗？](#slide-79)　·　[80　如果又有人读到旧版，先收回哪一项工作？](#slide-80)
+### 76　批准方式相同，专业判断可以不同 {#slide-69}
 
-### 69　同样由人批准上线，Agent 接走了什么？ {#slide-69}
+![第 76 页投影，批准方式相同，专业判断可以不同](../public/lecture/76.webp)
 
-回到《潮汐》。新入口已经通过测试，旧客户端却可能覆盖新版。现在要判断首批能否开放。
+两组都由有权人逐次批准，Agent 按指令执行。比较的工作是形成发布建议。
 
-![第 69 页投影，同样由人批准上线，Agent 接走了什么？](../public/lecture/69.webp)
+- **第一组**　人查受检版本与生产组合，判断旧端写入风险。Agent 整理报告。
+- **第二组**　Agent 独立发现回退后旧服务读不了新记录，提出暂缓建议和补证办法。
 
-**两组都保留人工批准。若只看谁按下切换按钮，就看不见专业判断已经转移。**
+两组的切换权限一样。要判断责任实际转移了多少，还要看人是否每次都要从头补做关键分析。
 
-研究模型分开获取、分析、选择与执行。这里谈的是形成技术建议这项活动，权限仍以实际决定为准。批准若只针对某一组合，换配置后原批准不能自动支持新组合。
+参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#release-advice)
 
-参阅　[判断与执行 · Parasuraman 等（2000）](https://pubmed.ncbi.nlm.nih.gov/11760769/)　·　[本书 · 两种发布建议](../evolution/professional-autonomy.md#release-advice)
+[上一页](#slide-68)　·　[宣讲目录](#talk-contents)　·　[PDF 第 76 页](/team-development.pdf#page=76)　·　[下一页](#slide-70)
 
-[上一页](#slide-68)　·　[宣讲目录](#talk-contents)　·　[PDF 第 69 页](/team-development.pdf#page=69)　·　[下一页](#slide-70)
+### 77　把自主程度落到一项完整活动 {#slide-70}
 
-### 70　先固定一项工作，再看还需要谁 {#slide-70}
+![第 77 页投影，把自主程度落到一项完整活动](../public/lecture/77.webp)
 
-这里比较回归判断，即查明一项改动是否破坏原有行为。起点是指定的候选版本与适用要求。
+选择回归判断作为比较对象。目标是查明旧客户端重试会不会把新预约错标为已撤销。
 
-![第 70 页投影，先固定一项工作，再看还需要谁](../public/lecture/70.webp)
+- **起点**　拿到适用规格和候选组合，识别受影响的入口。
+- **专业工作**　选择反例，复现迟到通知，核对设施方事实，解释差异。
+- **交付**　说明哪些组合能用、哪些仍未知、下游何时应停止依赖。
 
-**箭头表示判断依赖。再问谁完成常规工作、谁发现失效、谁来得及控制后果。**
+如果人已经挑完所有反例，Agent 只执行脚本，迁移的是执行环节。比较时必须保持活动用途、影响范围和风险条件一致。
 
-以上为同一项专业活动的边界。要注明版本、配置、数据范围和允许造成的影响。比较的是使用哪份记录和谁能选择方法，并非谁最终写报告。判断回归不自动获得接受残余风险的权力。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#activity-scope)
 
-参阅　[本书 · 回归判断](../evolution/professional-autonomy.md#regression-duty)　·　[本书 · 一项活动的起点与终点](../evolution/autonomy.md#activity-scope)
+[上一页](#slide-69)　·　[宣讲目录](#talk-contents)　·　[PDF 第 77 页](/team-development.pdf#page=77)　·　[下一页](#slide-71)
 
-[上一页](#slide-69)　·　[宣讲目录](#talk-contents)　·　[PDF 第 70 页](/team-development.pdf#page=70)　·　[下一页](#slide-71)
+### 78　L0 到 L4 比较人仍需承担的工作 {#slide-71}
 
-### 71　常规判断与例外处置，分别由谁承担？ {#slide-71}
+![第 78 页投影，L0 到 L4 比较人仍需承担的工作](../public/lecture/78.webp)
 
-L0 至 L4 是本书提出的五种安排。在同一项工作中，比较哪些环节还需要人及时介入。
+本书用五种分工描述一项活动。要分别看常态工作、例外发现和后果控制。
 
-![第 71 页投影，常规判断与例外处置，分别由谁承担？](../public/lecture/71.webp)
+读图　比较同一项活动的正常工作、异常识别、后果处置。L0人工作；L1 Agent局部辅助；L2 Agent完成而由人主动监督；L3 Agent识别边界而人接管例外；L4在声明范围内工程保护可在无人即时介入时限制后果。橙色表示由上一档变化的主要责任维度。等级不是授权或整体成熟度。
 
-**每项工作分别判断。即使已有自动保护，常规判断还靠人做，就不能称为 L4。**
+L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作，人仍须主动监督。L3 依赖例外识别和及时接管。L4 在声明范围内有工程保护，无需人即时接手。
 
-L2 至 L4 都要求能完成常规工作。普通程序也能承担失效保护。没有人值守又缺乏可靠保护属于缺口。第三方平台的执行权限、旧的六种授权安排以及职业能力级别都不能转换成这五档。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#activity-levels)
 
-参阅　[本书 · 五种分工](../evolution/autonomy.md#activity-levels)　·　[SAE J3016 公开摘要 · 仅借鉴后备分工，等级不换算](https://doi.org/10.4271/J3016_202609)
+[上一页](#slide-70)　·　[宣讲目录](#talk-contents)　·　[PDF 第 78 页](/team-development.pdf#page=78)　·　[下一页](#slide-72)
 
-[上一页](#slide-70)　·　[宣讲目录](#talk-contents)　·　[PDF 第 71 页](/team-development.pdf#page=71)　·　[下一页](#slide-72)
+### 79　从 L1 到 L2，先交出常态判断 {#slide-72}
 
-### 72　人每次都得补哪一步？ {#slide-72}
+![第 79 页投影，从 L1 到 L2，先交出常态判断](../public/lecture/79.webp)
 
-两位 Agent 都交了一份完整报告。如果人不再补做那一步，报告还值得采用吗？
+看人到底补做了哪一步，比看 Agent 生成了多少内容更有用。
 
-![第 72 页投影，人每次都得补哪一步？](../public/lecture/72.webp)
+- **L1 局部辅助**　人判断风险、挑选用例和解释结果，Agent 帮助取数。
+- **L2 主动监督**　Agent 能独立完成正常判断，人仍须主动寻找关键遗漏。
+- **退回的依据**　若人每次都要补做新旧组合分析，这项专业工作还需由人承担。
 
-**能自行作出选择、核实结果并说明局限，才谈得上 L2。人仍需主动查找关键偏差。**
+常态能力可以先在不改变现场的情况下观察。选取有代表性的真实输入，避免只看预先选好的成功例子。
 
-仅有排队回执还不能知道测试跑在何处。不要因报告篇幅或权限增加推定完整工作已转交。在同一范围里选择正确的对象、方法并得出能被质疑的结论，缺一项就保留相应人的工作。
+参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#regression-duty)
 
-参阅　[本书 · 补全判断与执行](../evolution/autonomy.md#complete-work)　·　[回归判断与实际环境](../evolution/professional-autonomy.md#regression-duty)
+[上一页](#slide-71)　·　[宣讲目录](#talk-contents)　·　[PDF 第 79 页](/team-development.pdf#page=79)　·　[下一页](#slide-73)
 
-[上一页](#slide-71)　·　[宣讲目录](#talk-contents)　·　[PDF 第 72 页](/team-development.pdf#page=72)　·　[下一页](#slide-73)
+### 80　先独立形成判断，再与实际结果对照 {#slide-73}
 
-### 73　让 Agent 先独立判断，但不影响现场 {#slide-73}
+![第 80 页投影，先独立形成判断，再与实际结果对照](../public/lecture/80.webp)
 
-这叫影子运行。正式工作照常进行，试验结果不触发对外通知、写入或放行。
+保留原有处置方式，让 Agent 独立提交建议及依据，暂不把建议用于真实行动。
 
-![第 73 页投影，让 Agent 先独立判断，但不影响现场](../public/lecture/73.webp)
+- **独立判断**　不提前给出正确答案，保留原始输入和当时可见信息。
+- **对照**　用独立复核和后来取得的结果，辨认误放、误拦与事后才知道的变化。
+- **限制**　没有覆盖的环境和罕见后果仍然未知，不能凭平均成绩放宽授权。
 
-**尤其要查没有上报的那一组。若只看交给人的报告，就看不见该交却漏掉的事。**
+如果只看转交给人的问题，最值得关注的漏报不会进入视野。下一页用一组教学数字说明这种差别。
 
-本页从判断旧端风险转到该判断所依靠的报告是否适用。试验隔离真实动作，这能支持判断质量，不能替代对接管速度和实际阻断效果的观察。争议、迟到和未完成也需要保留。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#complete-work)
 
-参阅　[本书 · 影子运行](../evolution/autonomy.md#complete-work)　·　[本书 · 没报上来的例外](../evolution/autonomy.md#missed-exceptions)
+[上一页](#slide-72)　·　[宣讲目录](#talk-contents)　·　[PDF 第 80 页](/team-development.pdf#page=80)　·　[下一页](#slide-74)
 
-[上一页](#slide-72)　·　[宣讲目录](#talk-contents)　·　[PDF 第 73 页](/team-development.pdf#page=73)　·　[下一页](#slide-74)
+### 81　判断一致的 94 份报告掩盖了两次漏报 {#slide-74}
 
-### 74　100 份报告中，哪两份最容易漏掉？ {#slide-74}
+![第 81 页投影，判断一致的 94 份报告掩盖了两次漏报](../public/lecture/81.webp)
 
-教学数据。独立核对构建与实际配置后，有 20 份必须复核。Agent 只把其中 18 份交给了人。
+教学数据共 100 份。应当转交的 20 份中识别了 18 份。可直接采用的 80 份中，76 份被正确放行。
 
-![第 74 页投影，100 份报告中，哪两份最容易漏掉？](../public/lecture/74.webp)
+- **10%**　从接管一方看，20 份应转交的报告中漏掉了 2 份。
+- **约 2.6%**　从下游看，78 份建议直接采用的报告里有 2 份仍需复核。
+- **另有 4 份**　本可直接采用，却被送去复核，增加了人的工作量。
 
-**即使人读完收到的 22 份，也发现不了这两份。若缺了配置判断，仍需人主动查。**
+前两个比例指向同样两份报告，分母却不同。要发现它们，必须从未上报的部分独立取证。是否可以承担这种风险，还取决于遗漏的具体后果。
 
-这组数字不能用来估计实际生产错误率。假如两份都换过配置，只核构建就不能放弃人的主动监督。查清配置来源、变化触发和交给人的时机后，在相同范围内重新比较。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#missed-exceptions)
 
-参阅　[本书 · 同两份漏报的两种算法](../evolution/autonomy.md#missed-exceptions)
+[上一页](#slide-73)　·　[宣讲目录](#talk-contents)　·　[PDF 第 81 页](/team-development.pdf#page=81)　·　[下一页](#slide-75)
 
-[上一页](#slide-73)　·　[宣讲目录](#talk-contents)　·　[PDF 第 74 页](/team-development.pdf#page=74)　·　[下一页](#slide-75)
+### 82　L3 的前提是例外能被发现并接住 {#slide-75}
 
-### 75　想让人只处理例外，谁先发现例外？ {#slide-75}
+![第 82 页投影，L3 的前提是例外能被发现并接住](../public/lecture/82.webp)
 
-能做更多回归判断，与能在判断失效时及早停下，是两项不同的改进。
+若需要人不断主动搜寻遗漏，例外发现仍然依赖人。把监督改成等待通知之前，需要证明确实能及时接手。
 
-![第 75 页投影，想让人只处理例外，谁先发现例外？](../public/lecture/75.webp)
+- **识别**　依据变动、权限冲突或环境超出范围时能被发现。
+- **暂停**　不再扩大影响，并能定位已经送出的结论。
+- **接管**　有权的人拿到足够依据，在后果锁定前实际改变处理结果。
 
-**若仍靠人先发现错版，就保留主动监督。下面换到有明确截止时间的外部办理场景。**
+一个及时发出的告警只完成了其中一段。时间应从依据发生变化算到风险真正得到控制。
 
-工作台例子没有设定外方不可撤销的时点。下面换一个教学情境，专门检验已经发出的结果能不能被阻止。仅有统计抽检不能保护每一项有硬时限的决定。
+参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#regression-autonomy)
 
-参阅　[本书 · L2 以后的选择](../evolution/autonomy.md#beyond-supervision)
+[上一页](#slide-74)　·　[宣讲目录](#talk-contents)　·　[PDF 第 82 页](/team-development.pdf#page=82)　·　[下一页](#slide-76)
 
-[上一页](#slide-74)　·　[宣讲目录](#talk-contents)　·　[PDF 第 75 页](/team-development.pdf#page=75)　·　[下一页](#slide-76)
+### 83　接管要算到阻断真正生效 {#slide-76}
 
-### 76　外方锁定结果以前，来得及阻止误用吗？ {#slide-76}
+![第 83 页投影，接管要算到阻断真正生效](../public/lecture/83.webp)
 
-教学假设。资格依据发生变化，已交给办理方的意见可能失效。必须赶在结果锁定前让阻断生效。
+另看有截止时间的资格办理。办理方将锁定结果，旧意见已经送出。以下均为教学假设。
 
-![第 76 页投影，外方锁定结果以前，来得及阻止误用吗？](../public/lecture/76.webp)
+读图　本例在资格依据改变时起算。依次识别、交接、判断、阻断最多耗时十分钟。十二分钟锁定时有两分钟余量，八分钟锁定时不能保证。L2 需要人主动监督，L3 依赖人及时接管，L4 在约定故障内须能独立控制后果。
 
-**12 分钟能留出 2 分钟余量。缩到 8 分钟，原来的接管安排就无法保证及时。**
+识别 2 分钟、交接 1 分钟、判断 4 分钟、阻断生效 3 分钟，按顺序最多用 10 分钟。第 12 分钟锁定还剩 2 分钟，第 8 分钟锁定就没有保证。每段上限都需要实际证据。
 
-教学条件假设各段上限有实际依据且顺次发生。故障识别、通知交接、值班人判断、办理方阻断均计入。8 分钟并非必然失败，而是无法按这些上限保证成功。只有人回复消息的时间没有回答阻断何时生效。
+参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#takeover-window)
 
-参阅　[本书 · 运行接管取决于剩余时间](../evolution/professional-autonomy.md#takeover-window)
+[上一页](#slide-75)　·　[宣讲目录](#talk-contents)　·　[PDF 第 83 页](/team-development.pdf#page=83)　·　[下一页](#slide-77)
 
-[上一页](#slide-75)　·　[宣讲目录](#talk-contents)　·　[PDF 第 76 页](/team-development.pdf#page=76)　·　[下一页](#slide-77)
+### 84　停止发送与阻止采用是两项能力 {#slide-77}
 
-### 77　值班人失联，已经送出的意见怎么办？ {#slide-77}
+![第 84 页投影，停止发送与阻止采用是两项能力](../public/lecture/84.webp)
 
-沿用外方办理例。先停止发出新意见，再追查已经到达办理方、仍有可能被采用的那一笔。
+值班人失联，Agent 可以停止继续发送。已经送到办理方手里的旧意见仍可能被使用。
 
-![第 77 页投影，值班人失联，已经送出的意见怎么办？](../public/lecture/77.webp)
+- **先限制影响**　暂停依赖该保护的操作，保留其他能独立安全开展的工作。
+- **处理在途事项**　找能阻止采用的人或系统，逐项确认旧意见是否仍会生效。
+- **超出时限**　无法阻止时，按实际后果升级处置并落实补救。
 
-**只有办理方确实阻断了误用，才算保护了在途事项。恢复办理仍可能需要人。**
+即使已经换人，新任也需要能在期限内行动。原接管条件失效，不能照旧维持原分工。
 
-假设正常适用性判断已经能由 Agent 完成。L4 只适用于已证实可保护的故障与环境。若保护和失效服务共用同一通道，还要验证断开时能否继续限制后果。人按时收到提醒、系统停止新提交，都不能单独证明旧意见未被使用。
+参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#incident-duty)
 
-参阅　[本书 · 失联时的保护](../evolution/autonomy.md#fallback)　·　[本书 · 接管与恢复](../evolution/professional-autonomy.md#takeover-window)
+[上一页](#slide-76)　·　[宣讲目录](#talk-contents)　·　[PDF 第 84 页](/team-development.pdf#page=84)　·　[下一页](#slide-78)
 
-[上一页](#slide-76)　·　[宣讲目录](#talk-contents)　·　[PDF 第 77 页](/team-development.pdf#page=77)　·　[下一页](#slide-78)
+### 85　L4 依靠范围内的工程保护 {#slide-78}
 
-### 78　服务恢复以后，可以照旧自动提交吗？ {#slide-78}
+![第 85 页投影，L4 依靠范围内的工程保护](../public/lecture/85.webp)
 
-回到原来的授权。如果只准观察，就不能提交。准许提交也要等约定条件真正成立。
+当人不能及时介入时，系统仍须在声明范围内控制后果。例如依据失效后，办理端能拒绝采用过期意见。
 
-![第 78 页投影，服务恢复以后，可以照旧自动提交吗？](../public/lecture/78.webp)
+- **约束范围**　明确适用规则、可操作对象、最大影响和必须停止的条件。
+- **保护生效**　确认旧结果无法继续产生禁止的后果，保护失效时能进入安全状态。
+- **保留责任**　团队持续维护保护、复查偏差，超出范围重新决定分工。
 
-**保护无从确认时先收窄范围。能安全进行的查证和用户支持仍要继续。**
+及时保护可以免去人的即时干预。它不会自动赋予新的业务权力，也不能消除长期维护和已受影响者的补救责任。
 
-到期或撤回也可能在暂停前发生。按有效决定核对谁能限制新增影响、谁能纠正已生效结果、谁改工程方法。已撤回的许可须另有新依据。若仍需扩大范围再作判断。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#beyond-supervision)
 
-参阅　[本书 · 授权生效与恢复](../evolution/autonomy.md#adjustment)　·　[本书 · 收回代表权](../organization/collaboration.md#return)
+[上一页](#slide-77)　·　[宣讲目录](#talk-contents)　·　[PDF 第 85 页](/team-development.pdf#page=85)　·　[下一页](#slide-79)
 
-[上一页](#slide-77)　·　[宣讲目录](#talk-contents)　·　[PDF 第 78 页](/team-development.pdf#page=78)　·　[下一页](#slide-79)
+### 86　八项有辅助，独立承担仍可能为零 {#slide-79}
 
-### 79　八项都有 Agent 起草，能撤掉监督吗？ {#slide-79}
+![第 86 页投影，八项有辅助，独立承担仍可能为零](../public/lecture/86.webp)
 
-假设十项工作都适用、都做完。八项有 Agent 辅助，人仍逐项形成判断。其余两项全由人做。
+十项适用活动都完成了。八项由 Agent 起草，人逐项作判断。另两项完全由人做。
 
-![第 79 页投影，八项都有 Agent 起草，能撤掉监督吗？](../public/lecture/79.webp)
+- **覆盖率 80%**　参与八项，独立承担零项。成果卡或角色列名不能代替活动数。
+- **不适用**　若另外两项确实不适用，说明理由后，适用范围才变成八项。
+- **应做未做**　若两项遗漏，仍有十项应做。只数完成件会把遗漏遮住。
 
-**覆盖率只说明参与范围。组织是否准备好，还得看治理、数据、工具、人员和文化。**
+AWS 样例在成熟一行还描述大量自主活动。仅有参与率不能推出成熟程度。另需考虑治理、数据、技术和工具、人员技能与文化。
 
-同一项评估可由多位成员共同完成，按活动只算一次。按角色另记实际参与。样例 Mature 行同时描述大量自主工作，不能只看数值区间。参与范围、自动化程度和组织准备都不能直接映射成本书 L0 至 L4。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#coverage-depth)　·　[AWS · 采用评估](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md)
 
-参阅　[AWS · Maturity assessment  55797ac](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md)　·　[本书 · 活动分母与参与深度](../evolution/autonomy.md#coverage-depth)
+[上一页](#slide-78)　·　[宣讲目录](#talk-contents)　·　[PDF 第 86 页](/team-development.pdf#page=86)　·　[下一页](#slide-99)
 
-[上一页](#slide-78)　·　[宣讲目录](#talk-contents)　·　[PDF 第 79 页](/team-development.pdf#page=79)　·　[下一页](#slide-80)
+### 87　外部参照各有比较对象 {#slide-99}
 
-### 80　如果又有人读到旧版，先收回哪一项工作？ {#slide-80}
+![第 87 页投影，外部参照各有比较对象](../public/lecture/87.webp)
 
-外方办理例让我们看清保护必须在哪儿生效。现在回到同一人跨设备续写的任务。
+AWS 工作流采用、SFIA 专业责任和本书的自主程度分别描述不同的工作关系。
 
-![第 80 页投影，如果又有人读到旧版，先收回哪一项工作？](../public/lecture/80.webp)
+读图　五种不同的工作观察视角以及SAE驾驶自动化分类的借鉴边界
 
-**人的关键取舍留得住，专业团队能发现并纠正偏差，才有理由把更多工作交出去。**
+AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业责任要求。SAE 的道路驾驶自动化分工启发我们追问适用条件和后备安排。不同编号不能换算。
 
-教学里的版本号和故障到此为止。回到最初那次登录，我们能确认的事远比推演中的条件少。
+参阅　[自主范围与能力保持](../evolution/autonomy.md#autonomy-references)　·　[SFIA](https://sfia-online.org/en/sfia-9/skills/functional-testing)　·　[SAE J3016](https://saemobilus.sae.org/standards/j3016_202609-taxonomy-definitions-terms-related-driving-automation-systems-road-motor-vehicles)
 
-参阅　[本书 · 调整代表范围](../evolution/autonomy.md#reduce)　·　[本书 · 谁能接续](../organization/team.md#succession)
+[上一页](#slide-79)　·　[宣讲目录](#talk-contents)　·　[PDF 第 87 页](/team-development.pdf#page=87)　·　[下一页](#slide-80)
 
-[上一页](#slide-79)　·　[宣讲目录](#talk-contents)　·　[PDF 第 80 页](/team-development.pdf#page=80)　·　[下一页](#slide-81)
+### 88　条件变化时，只收回受影响的工作 {#slide-80}
 
-## 两轮返工，从哪里改起 {#talk-return}
+![第 88 页投影，条件变化时，只收回受影响的工作](../public/lecture/88.webp)
 
-[81　试用版能登录，为什么我们还得回来解释？](#slide-81)　·　[82　另一轮越做越像系统，为什么仍然选不出来？](#slide-82)　·　[83　下一次，哪些事不必再由人接回来？](#slide-83)
+换用另一套设施服务后，同一编号可能不再代表同一笔预约。原来的自动判断随之失去依据。
 
-### 81　试用版能登录，为什么我们还得回来解释？ {#slide-81}
+读图　能力、工程、协作、授权和影响保护共同构成可靠自主工作的前提
 
-离开《潮汐》的教学推演。回到真实经历，分清我们看到的事和还需要查证的解释。
+保护尚未恢复时，暂由人判断受影响的部分。确认新接口能识别同一对象、监测有效、在途事项已处理之后，再决定恢复哪些职责。
 
-![第 81 页投影，试用版能登录，为什么我们还得回来解释？](../public/lecture/81.webp)
+参阅　[自主范围与能力保持](../evolution/autonomy.md#adjustment)
 
-**如果缺了共同要求，先补定义。若要求已成立，再沿当时的版本、入口和证据找偏差。**
+[上一页](#slide-99)　·　[宣讲目录](#talk-contents)　·　[PDF 第 88 页](/team-development.pdf#page=88)　·　[下一页](#slide-81)
 
-两边依据不同，不能改成两个系统截图的比较。事实是试用入口与期望有距离。具体在哪个环节失去条件仍需当时的记录。不要用教学推演的版本、原因或结果替代事实。
+## 回到产品价值 {#talk-return}
 
-参阅　[本书 · 要求怎样交给下一位](../development/requirements.md#requirements-handoff)　·　[实现与证据](../development/fields.md#configuration)
+### 89　四类失效要从不同条件着手 {#slide-81}
 
-[上一页](#slide-80)　·　[宣讲目录](#talk-contents)　·　[PDF 第 81 页](/team-development.pdf#page=81)　·　[下一页](#slide-82)
+![第 89 页投影，四类失效要从不同条件着手](../public/lecture/89.webp)
 
-### 82　另一轮越做越像系统，为什么仍然选不出来？ {#slide-82}
+过去，人反复回来纠偏。改进工作首先要分清，究竟是什么让下一位无法继续。
 
-另一次试做接近开发投入，原型却没有说清要支持哪项决定。两轮返工要从不同地方追起。
+读图　四类失败涉及不同专业问题及其建设条件。
 
-![第 82 页投影，另一轮越做越像系统，为什么仍然选不出来？](../public/lecture/82.webp)
+版本研发要有共同目标与实现依据，工作中断要有人能接替，日常环境要支持实际任务，规范维护要能保留已经成立的知识。不同原因不能用同一种检查解决。
 
-**做得逼真有时很必要。关键是它能帮助谁作出什么决定，决定之后谁来接。**
+参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#conditions-from-practice)
 
-右侧追问来自另一轮。两栏给出今后可采用的办法，不宣称历史上已被证明是同一原因，也没有虚构补救成功。
+[上一页](#slide-80)　·　[宣讲目录](#talk-contents)　·　[PDF 第 89 页](/team-development.pdf#page=89)　·　[下一页](#slide-82)
 
-参阅　[本书 · 原型的用途](../development/design.md#prototype-divergence)　·　[选择能暴露分歧的表达](../development/requirements.md#expressing-requirements)
+### 90　产品的实际结果会改变原来的选择 {#slide-82}
 
-[上一页](#slide-81)　·　[宣讲目录](#talk-contents)　·　[PDF 第 82 页](/team-development.pdf#page=82)　·　[下一页](#slide-83)
+![第 90 页投影，产品的实际结果会改变原来的选择](../public/lecture/90.webp)
 
-### 83　下一次，哪些事不必再由人接回来？ {#slide-83}
+会议组织者需要在出发前作决定。若设施方总在出发后答复，查询页面做得再准确，原目标仍可能落空。
 
-我们愿意交出去，是因为零散的想法很快变得可以试。更难的是让一项有根据的选择持续指导研发。
+读图　九阶段是完整专业主线，其他三个专业维度贯穿全程。
 
-![第 83 页投影，下一次，哪些事不必再由人接回来？](../public/lecture/83.webp)
+产品侧要重新判断投入，工程团队要解释时限与资源条件，运行人员还要接住今天未办完的预约。生命周期中的不同责任会同时存在。
 
-**把真正需要人决定的事带回来。已经说清的事，让下一位有依据、有能力接着做。**
+参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#responsibility-through-pdlc)
 
-接下来是按专业贡献查阅的附页。可以从任一对角色开始，核对谁需要谁的判断。
+[上一页](#slide-81)　·　[宣讲目录](#talk-contents)　·　[PDF 第 90 页](/team-development.pdf#page=90)　·　[下一页](#slide-83)
 
-参阅　[本书 · 共同履责与主动提问](../organization/owner.md#inquiry)　·　[三类证据](../organization/team.md#evidence)　·　[从结果到改进](../development/delivery.md#engineering-feedback)
+### 91　可靠的委托让人把精力用在真正的选择上 {#slide-83}
 
-[上一页](#slide-82)　·　[宣讲目录](#talk-contents)　·　[PDF 第 83 页](/team-development.pdf#page=83)　·　[下一页](#slide-84)
+![第 91 页投影，可靠的委托让人把精力用在真正的选择上](../public/lecture/91.webp)
 
-## 附页 · 十四种专业角色 {#talk-roles}
+有价值的产品值得继续，不值得的投入可以停止。原有承诺需要人接续，专业经验可以跨产品复用。
 
-[84　十四种专业角色，怎样用在自己的团队里？](#slide-84)　·　[85　谁决定投多少，谁决定先做什么？](#slide-85)　·　[86　用户需要什么，可以对外怎样说？](#slide-86)　·　[87　末句预览既要有用，也要给对人看](#slide-87)　·　[88　怎样保住两台设备上的改动？](#slide-88)　·　[89　计划能启动，质量结论能成立吗？](#slide-89)　·　[90　切换之后，谁知道用户实际走了哪条路？](#slide-90)　·　[91　说明更新了，原先受阻的人能继续吗？](#slide-91)
+读图　实际产品结果和工作履行证据反馈到产品负责人、专业岗位和通用工程体系。三方面知识有明确的维护对象，再由具体产品采用工作条件、明确岗位胜任及相应授权，形成能够接续的下一次工作。若条件失效则限制或收回相应自主安排。
 
-### 84　十四种专业角色，怎样用在自己的团队里？ {#slide-84}
+我们希望人能参与方向和重要取舍，减少重复解释和临时救场。这套协作能减少多少返工、带来多少实际收益，仍需长期实践说明。
 
-点选主题查看亚马逊云科技（AWS）样例中的角色分工。具体产品还要补齐适用的行业义务。
+参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#research-outlook)
 
-![第 84 页投影，十四种专业角色，怎样用在自己的团队里？](../public/lecture/84.webp)
+[上一页](#slide-82)　·　[宣讲目录](#talk-contents)　·　[PDF 第 91 页](/team-development.pdf#page=91)　·　[下一页](#slide-84)
 
-**Delegate 是本书在产品一侧设置的岗位，不列入 AWS 的十四种专业角色。**
+## 专业角色与专题查阅 {#talk-roles}
 
-后七页按实际交接成对讲解。每条阶段带来自固定角色卡的 A 与 R 标注。具体工作台的做法是教学应用。Delegate 属于本书产品负责一侧的岗位，不作为第十五种角色。
+### 92　十四种专业角色怎样支撑产品开发 {#slide-84}
 
-参阅　[AWS · 角色原件  55797ac](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)　·　[本书 · 角色与分工](../organization/team.md#aws-roles)
+![第 92 页投影，十四种专业角色怎样支撑产品开发](../public/lecture/92.webp)
 
-[上一页](#slide-83)　·　[宣讲目录](#talk-contents)　·　[PDF 第 84 页](/team-development.pdf#page=84)　·　[下一页](#slide-85)
+AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 张可归入十四种角色，另有一项跨角色共同签认。
 
-### 85　谁决定投多少，谁决定先做什么？ {#slide-85}
+读图　本书按贡献分组概览 AWS 十四个角色，不表示组织结构、签认权限或岗位数量。
 
-AWS 样例中的 Product Owner 是一种专业角色。本书另讨论人和 Personal Agent 怎样共同履责。
+角色责任表标为 A 的条目覆盖 284 项。另两项是共同签认与 Build 阶段最小可行产品。后者按卡片计入开发人员一次。角色数量不能用来决定岗位数、人数或授权。
 
-![第 85 页投影，谁决定投多少，谁决定先做什么？](../public/lecture/85.webp)
+参阅　[PDLC 专业角色](../topics/roles.md#role-counts)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-**Product Sponsor  ·  产品赞助人**　比较机会代价，给产品负责侧明确可投入的资源和停止条件。例如，只支持先查清多少人无法继续创作，再决定是否投入跨设备改造。
+[上一页](#slide-83)　·　[宣讲目录](#talk-contents)　·　[PDF 第 92 页](/team-development.pdf#page=92)　·　[下一页](#slide-85)
 
-Discover  A　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+### 93　Product Sponsor（产品赞助人） {#slide-85}
 
-**Product Owner  ·  产品负责人**　把受益预期变成工作优先顺序，交给团队明确范围和取舍。例如，先保住已保存的创作，暂不承诺多人同时编辑。
+![第 93 页投影，Product Sponsor（产品赞助人）](../public/lecture/93.webp)
 
-Discover  A　·　Define  A　·　Design  R　·　Plan  A　·　Build  A　·　Verify  R　·　Launch  A　·　Operate  R　·　Iterate  A
+把产品投入放回组织战略和资源选择中，判断哪些机会值得支持、哪些需要收窄或停止。样例中，产品赞助人在九个阶段均有主责成果：早期确认投资依据，设计阶段按授权审批架构治理事项，决定自研或采购以及如何应对重大风险，计划阶段确认资源与投入承诺，发布后再根据实际表现调整投入。架构的技术判断由相应专业人员承担。
 
-**经费支持、产品选择和批准开放各有依据。赞助一项投入，不能豁免适用的义务。**
+主责成果　[Discover（3）](../topics/roles/discover.md#p1-r1)　·　[Define（4）](../topics/roles/define.md#p2-r1)　·　[Design（7）](../topics/roles/design.md#p3-r1)　·　[Plan（6）](../topics/roles/plan.md#p4-r1)　·　[Build（6）](../topics/roles/build.md#p5-r1)　·　[Verify（5）](../topics/roles/verify.md#p6-r1)　·　[Launch（6）](../topics/roles/launch.md#p7-r1)　·　[Operate（5）](../topics/roles/operate.md#p8-r1)　·　[Iterate（4）](../topics/roles/iterate.md#p9-r1)
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-参阅　[AWS 55797ac · Product Sponsor](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)　·　[Product Owner](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-1)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-84)　·　[宣讲目录](#talk-contents)　·　[PDF 第 85 页](/team-development.pdf#page=85)　·　[下一页](#slide-86)
+[上一页](#slide-84)　·　[宣讲目录](#talk-contents)　·　[PDF 第 93 页](/team-development.pdf#page=93)　·　[下一页](#slide-86)
 
-### 86　用户需要什么，可以对外怎样说？ {#slide-86}
+### 94　Product Owner（产品负责人） {#slide-86}
 
-团队打算宣传“随时回来接着写”。先查清这句话涵盖哪些人、哪些保存条件。
+![第 94 页投影，Product Owner（产品负责人）](../public/lecture/94.webp)
 
-![第 86 页投影，用户需要什么，可以对外怎样说？](../public/lecture/86.webp)
+把用户价值变成可选的产品方向、范围和优先级，并让交付结果回到最初的价值假设。主责集中于机会研究和后续迭代，中间用最小范围和指标指导计划、接收增量；某些阶段没有主责卡，仍可参与设计取舍或用户验收。
 
-**Business Analyst  ·  业务分析师**　厘清现行流程、需求与例外，给产品负责侧和测试人员可核实的规则。例如，服务受理请求和确已写入不同。追踪受益时，还要找出没有完成的人。
+主责成果　[Discover（6）](../topics/roles/discover.md#p1-r2)　·　[Define（3）](../topics/roles/define.md#p2-r2)　·　[Plan（2）](../topics/roles/plan.md#p4-r2)　·　[Build（1）](../topics/roles/build.md#p5-r2)　·　[Launch（1）](../topics/roles/launch.md#p7-r2)　·　[Iterate（6）](../topics/roles/iterate.md#p9-r2)
 
-Discover  A　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-**Sales & Marketing  ·  销售与市场**　研究用户为什么选择或放弃，向产品负责侧提出定位，并向销售团队说明范围。例如，首批只支持指定入口，宣传中要写清适用对象和限制。
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-2)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-Discover  A　·　Define  A　·　Design  —　·　Plan  —　·　Build  R　·　Verify  R　·　Launch  A　·　Operate  A　·　Iterate  R
+[上一页](#slide-85)　·　[宣讲目录](#talk-contents)　·　[PDF 第 94 页](/team-development.pdf#page=94)　·　[下一页](#slide-87)
 
-**如果承诺比实际支持的范围更宽，先纠正说法，再追查哪些人已经据此行动。**
+### 95　Business Analyst（业务分析师） {#slide-87}
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+![第 95 页投影，Business Analyst（业务分析师）](../public/lecture/95.webp)
 
-参阅　[AWS 55797ac · Business Analyst](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)　·　[Sales & Marketing](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+把问题、流程、规则和预期收益整理成各专业可共同使用的依据。九阶段皆有主责，以需求定义最密集；随后维持需求与设计、测试和变更的对应，运行后用实际结果检视收益。它为产品取舍提供证据，也帮助开发和测试对同一行为得出一致判断。
 
-[上一页](#slide-85)　·　[宣讲目录](#talk-contents)　·　[PDF 第 86 页](/team-development.pdf#page=86)　·　[下一页](#slide-87)
+主责成果　[Discover（4）](../topics/roles/discover.md#p1-r3)　·　[Define（9）](../topics/roles/define.md#p2-r3)　·　[Design（5）](../topics/roles/design.md#p3-r3)　·　[Plan（2）](../topics/roles/plan.md#p4-r3)　·　[Build（3）](../topics/roles/build.md#p5-r3)　·　[Verify（2）](../topics/roles/verify.md#p6-r3)　·　[Launch（3）](../topics/roles/launch.md#p7-r3)　·　[Operate（3）](../topics/roles/operate.md#p8-r3)　·　[Iterate（5）](../topics/roles/iterate.md#p9-r3)
 
-### 87　末句预览既要有用，也要给对人看 {#slide-87}
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-一条提示可能帮人辨认作品，也可能让权限已变的人看到内容。两种判断都要保留。
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-3)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-![第 87 页投影，末句预览既要有用，也要给对人看](../public/lecture/87.webp)
+[上一页](#slide-86)　·　[宣讲目录](#talk-contents)　·　[PDF 第 95 页](/team-development.pdf#page=95)　·　[下一页](#slide-88)
 
-**UI/UX Designer  ·  界面与体验设计师**　研究辨认、选择和出错后的恢复，把可用性发现交给开发与验证人员。例如，观察两份同名作品的末句也相同时，人会怎样找到目标。
+### 96　UI/UX Designer（界面与用户体验设计师） {#slide-88}
 
-Discover  A　·　Define  —　·　Design  A　·　Plan  —　·　Build  —　·　Verify  A　·　Launch  —　·　Operate  —　·　Iterate  R
+![第 96 页投影，UI/UX Designer（界面与用户体验设计师）](../public/lecture/96.webp)
 
-**Security & Compliance  ·  安全与合规**　根据数据用途与适用义务定出访问条件，交给架构和实现人员落实。例如，撤权后检查旧预览和缓存的处理。能读全文的服务不一定可以展示预览。
+弄清人如何理解信息、完成任务以及遇错后怎样恢复，并将发现变成交互与体验规格。主责任务由早期用户画像引入，集中在设计，在 Verify 核对实际界面与视觉设计的一致性；原型只是其中一种用来辨别方案的工具。
 
-Discover  A　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+主责成果　[Discover（1）](../topics/roles/discover.md#p1-r4)　·　[Design（9）](../topics/roles/design.md#p3-r4)　·　[Verify（1）](../topics/roles/verify.md#p6-r4)
 
-**若连预览内容都无权展示，就换辨认线索。不能让识别更容易的同时泄露内容。**
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-4)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-参阅　[AWS 55797ac · UI/UX Designer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/ui-ux-designer.md)　·　[Security & Compliance](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/security-compliance.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+[上一页](#slide-87)　·　[宣讲目录](#talk-contents)　·　[PDF 第 96 页](/team-development.pdf#page=96)　·　[下一页](#slide-89)
 
-[上一页](#slide-86)　·　[宣讲目录](#talk-contents)　·　[PDF 第 87 页](/team-development.pdf#page=87)　·　[下一页](#slide-88)
+### 97　Architect（架构师） {#slide-89}
 
-### 88　怎样保住两台设备上的改动？ {#slide-88}
+![第 97 页投影，Architect（架构师）](../public/lecture/97.webp)
 
-从同一人用电脑和手机续写出发，分清必须满足的系统条件和具体实现。
+决定系统如何分工、交换信息并在明确约束下达到质量目标，使各部件合起来仍能兑现产品承诺。九阶段都有主责，设计、规划与实现尤为集中；前期提供可行性和依赖依据，后期用实际运行发现更新架构选择。
 
-![第 88 页投影，怎样保住两台设备上的改动？](../public/lecture/88.webp)
+主责成果　[Discover（1）](../topics/roles/discover.md#p1-r5)　·　[Define（4）](../topics/roles/define.md#p2-r5)　·　[Design（6）](../topics/roles/design.md#p3-r5)　·　[Plan（5）](../topics/roles/plan.md#p4-r5)　·　[Build（6）](../topics/roles/build.md#p5-r5)　·　[Verify（2）](../topics/roles/verify.md#p6-r5)　·　[Launch（2）](../topics/roles/launch.md#p7-r5)　·　[Operate（3）](../topics/roles/operate.md#p8-r5)　·　[Iterate（3）](../topics/roles/iterate.md#p9-r5)
 
-**Architect  ·  架构师**　说明跨组件依赖与代价，向产品负责侧和开发人员说明哪些保证可成立。例如，旧端不提供起始版本，就要设计等效保护，或收窄可写范围。
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-Discover  A　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-5)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-**Developer  ·  开发人员**　把权限、版本比较和写入连成可运行的行为，给测试人员可复查的配置和结果。例如，重发同一请求应查回原结果，新保存另用标识。冲突时保留本地草稿。
+[上一页](#slide-88)　·　[宣讲目录](#talk-contents)　·　[PDF 第 97 页](/team-development.pdf#page=97)　·　[下一页](#slide-90)
 
-Discover  —　·　Define  A　·　Design  R　·　Plan  R　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  R　·　Iterate  A
+### 98　Security & Compliance（安全与合规专业） {#slide-90}
 
-**旧端即使没改代码，共用的写入服务也可能改变它的行为。把这条依赖交给测试人员。**
+![第 98 页投影，Security & Compliance（安全与合规专业）](../public/lecture/98.webp)
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+把数据保护、适用约束和防护要求变成可实施的控制及证据。九阶段皆有主责，定义和运行较集中：先辨认规则及受影响数据，中段安排保护与验证，上线后继续检查权限、监测事件并保留审计依据。
 
-参阅　[AWS 55797ac · Architect](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/architect.md)　·　[Developer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/developer.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+主责成果　[Discover（2）](../topics/roles/discover.md#p1-r6)　·　[Define（5）](../topics/roles/define.md#p2-r6)　·　[Design（4）](../topics/roles/design.md#p3-r6)　·　[Plan（4）](../topics/roles/plan.md#p4-r6)　·　[Build（2）](../topics/roles/build.md#p5-r6)　·　[Verify（2）](../topics/roles/verify.md#p6-r6)　·　[Launch（1）](../topics/roles/launch.md#p7-r6)　·　[Operate（6）](../topics/roles/operate.md#p8-r6)　·　[Iterate（2）](../topics/roles/iterate.md#p9-r6)
 
-[上一页](#slide-87)　·　[宣讲目录](#talk-contents)　·　[PDF 第 88 页](/team-development.pdf#page=88)　·　[下一页](#slide-89)
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-### 89　计划能启动，质量结论能成立吗？ {#slide-89}
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-6)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-团队需要能复现旧版写入的条件。资源何时可用和验证能支持什么结论，由不同专业负责。
+[上一页](#slide-89)　·　[宣讲目录](#talk-contents)　·　[PDF 第 98 页](/team-development.pdf#page=98)　·　[下一页](#slide-91)
 
-![第 89 页投影，计划能启动，质量结论能成立吗？](../public/lecture/89.webp)
+### 99　Site Reliability Engineer（站点可靠性工程师） {#slide-91}
 
-**Project Manager (Delivery)  ·  项目经理**　管理资源、交付依赖、进度与风险。把能开工和仍受阻的部分交给 Chief 安排。例如，旧端环境尚未就绪，先试作品辨认，保留尚未联调的范围。
+![第 99 页投影，Site Reliability Engineer（站点可靠性工程师）](../public/lecture/99.webp)
 
-Discover  A　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+让服务在可控条件下运行，并使故障可观察、可处置。主要责任从计划中的环境、交付通路和服务目标开始，经过生产就绪核查与发布支持，集中到运行时的观测、恢复与容量管理。
 
-**QA / Tester  ·  质量与测试**　按业务风险选样本和预期，向团队及发布负责人交代结论、失败与未知。例如，用同名作品和过时副本暴露串版风险，另按保存依据核对真实结果。
+主责成果　[Plan（4）](../topics/roles/plan.md#p4-r7)　·　[Build（1）](../topics/roles/build.md#p5-r7)　·　[Verify（3）](../topics/roles/verify.md#p6-r7)　·　[Launch（1）](../topics/roles/launch.md#p7-r7)　·　[Operate（7）](../topics/roles/operate.md#p8-r7)
 
-Discover  —　·　Define  A　·　Design  A　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  —　·　Iterate  A
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-**环境未到位，旧端行为仍然未知。排进计划不代表已有结果，验收决定也另有权源。**
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-7)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+[上一页](#slide-90)　·　[宣讲目录](#talk-contents)　·　[PDF 第 99 页](/team-development.pdf#page=99)　·　[下一页](#slide-100)
 
-参阅　[AWS 55797ac · Project Manager (Delivery)](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)　·　[QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+### 100　Project Manager（项目经理） {#slide-100}
 
-[上一页](#slide-88)　·　[宣讲目录](#talk-contents)　·　[PDF 第 89 页](/team-development.pdf#page=89)　·　[下一页](#slide-90)
+![第 100 页投影，Project Manager（项目经理）](../public/lecture/100.webp)
 
-### 90　切换之后，谁知道用户实际走了哪条路？ {#slide-90}
+把相互依赖的专业工作组织到实际可用的人员、时间和资源上，并跟进阻塞与变更。九阶段都有主责，计划和实现最密集；协调检验、发布与后续复盘时，不以日程或状态汇总替代各专业判断。
 
-首批开放要能停止，旧端要能安全处理已有内容，现场还得有人接得住。
+主责成果　[Discover（2）](../topics/roles/discover.md#p1-r8)　·　[Define（4）](../topics/roles/define.md#p2-r8)　·　[Design（3）](../topics/roles/design.md#p3-r8)　·　[Plan（9）](../topics/roles/plan.md#p4-r8)　·　[Build（7）](../topics/roles/build.md#p5-r8)　·　[Verify（3）](../topics/roles/verify.md#p6-r8)　·　[Launch（3）](../topics/roles/launch.md#p7-r8)　·　[Operate（2）](../topics/roles/operate.md#p8-r8)　·　[Iterate（4）](../topics/roles/iterate.md#p9-r8)
 
-![第 90 页投影，切换之后，谁知道用户实际走了哪条路？](../public/lecture/90.webp)
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-**Release Manager  ·  发布负责人**　协调候选、环境、切换与回退，把开放批次、暂停条件交给执行和运行人员。例如，先查退回旧程序后能否读懂第 9 版，再判断回退能否保护创作。
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-8)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-Discover  —　·　Define  —　·　Design  —　·　Plan  A　·　Build  —　·　Verify  A　·　Launch  A　·　Operate  —　·　Iterate  —
+[上一页](#slide-91)　·　[宣讲目录](#talk-contents)　·　[PDF 第 100 页](/team-development.pdf#page=100)　·　[下一页](#slide-101)
 
-**Site Reliability Engineer  ·  站点可靠性工程师**　准备容量、监测、值守和恢复，向发布及支持人员说明影响与处置进展。例如，把实际入口返回的版本与保存回执对照，找出看板没有显示的错读。
+### 101　Developer（开发人员） {#slide-101}
 
-Discover  —　·　Define  —　·　Design  R　·　Plan  A　·　Build  A　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  —
+![第 101 页投影，Developer（开发人员）](../public/lecture/101.webp)
 
-**发布人员核对切换范围，运行人员确认服务表现。扩大开放范围仍需授权。**
+把有效的产品规格和设计落实为可运行、可维护的实现。主责集中在 Build，包括代码、集成与最小可行产品；前期贡献投入估算，后期核实迁移预案、准备发布演示，并交付修复版本，帮助下游辨认某种行为究竟出自哪一版实现。
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+主责成果　[Define（1）](../topics/roles/define.md#p2-r9)　·　[Build（9）](../topics/roles/build.md#p5-r9)　·　[Verify（1）](../topics/roles/verify.md#p6-r9)　·　[Launch（1）](../topics/roles/launch.md#p7-r9)　·　[Iterate（1）](../topics/roles/iterate.md#p9-r9)
 
-参阅　[AWS 55797ac · Release Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md)　·　[Site Reliability Engineer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-[上一页](#slide-89)　·　[宣讲目录](#talk-contents)　·　[PDF 第 90 页](/team-development.pdf#page=90)　·　[下一页](#slide-91)
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-9)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-### 91　说明更新了，原先受阻的人能继续吗？ {#slide-91}
+[上一页](#slide-100)　·　[宣讲目录](#talk-contents)　·　[PDF 第 101 页](/team-development.pdf#page=101)　·　[下一页](#slide-102)
 
-有人仍用旧入口，也有人已获得新能力。两类用户需要的说明和帮助可能不同。
+### 102　QA / Tester（质量与测试专业） {#slide-102}
 
-![第 91 页投影，说明更新了，原先受阻的人能继续吗？](../public/lecture/91.webp)
+![第 102 页投影，QA / Tester（质量与测试专业）](../public/lecture/102.webp)
 
-**Technical Writer  ·  技术写作者**　把实际行为、适用版本和例外写给使用者及支持人员，随变化修订。例如，明确哪一步只保留了电脑草稿，哪一步已经收到服务保存回执。
+把产品要求和风险变成可以判定的预期与证据。定义时核对需求与测试覆盖，设计和计划时准备检验办法，实现时观察集成表现，主责在 Verify 最集中；发布时在正式环境核对可用性，迭代时留下可复查的缺陷报告。
 
-Discover  —　·　Define  —　·　Design  —　·　Plan  —　·　Build  —　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  —
+主责成果　[Define（1）](../topics/roles/define.md#p2-r10)　·　[Design（1）](../topics/roles/design.md#p3-r10)　·　[Plan（1）](../topics/roles/plan.md#p4-r10)　·　[Build（2）](../topics/roles/build.md#p5-r10)　·　[Verify（6）](../topics/roles/verify.md#p6-r10)　·　[Launch（1）](../topics/roles/launch.md#p7-r10)　·　[Iterate（1）](../topics/roles/iterate.md#p9-r10)
 
-**Customer Support / Success  ·  客户支持与客户成功**　帮助用户启用、跟进个案和持续使用，把仍受阻的情形交回产品与运行人员。例如，跟到本人能重新打开并续写。未获回应时，保留尚未确认的结果。
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
 
-Discover  —　·　Define  A　·　Design  —　·　Plan  —　·　Build  —　·　Verify  A　·　Launch  A　·　Operate  A　·　Iterate  A
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-10)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-**用户收到说明、解决这次问题和以后能够独立完成，是三种需要分别核实的结果。**
+[上一页](#slide-101)　·　[宣讲目录](#talk-contents)　·　[PDF 第 102 页](/team-development.pdf#page=102)　·　[下一页](#slide-103)
 
-阶段符号取自 AWS 固定版角色卡。A 在本阶段对至少一项成果答责，仍可参与其他成果。R 在本阶段列有执行而未列答责。未列不排除提供意见。两例由本书设计，不代表 AWS 强制指定的人员和批准流程。
+### 103　Release Manager（发布经理） {#slide-103}
 
-参阅　[AWS 55797ac · Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)　·　[Customer Support / Success](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/customer-support.md)　·　[A 有主责  /  R 仅协作  /  — 未列](../organization/team.md#aws-roles)
+![第 103 页投影，Release Manager（发布经理）](../public/lecture/103.webp)
 
-[上一页](#slide-90)　·　[宣讲目录](#talk-contents)　·　[PDF 第 91 页](/team-development.pdf#page=91)
+把一个已准备好的版本可靠地交到指定环境和人群，并在异常时能够回退。样例的主责从部署预案开始，在检验阶段关注流水线和就绪状态，集中于正式发布、判定材料与上线观察；组织发布和决定是否放行是不同责任。
+
+主责成果　[Plan（1）](../topics/roles/plan.md#p4-r11)　·　[Verify（2）](../topics/roles/verify.md#p6-r11)　·　[Launch（3）](../topics/roles/launch.md#p7-r11)
+
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
+
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-11)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
+
+[上一页](#slide-102)　·　[宣讲目录](#talk-contents)　·　[PDF 第 103 页](/team-development.pdf#page=103)　·　[下一页](#slide-104)
+
+### 104　Technical Writer（技术写作者） {#slide-104}
+
+![第 104 页投影，Technical Writer（技术写作者）](../public/lecture/104.webp)
+
+把版本所提供的能力、使用条件和限制写成受众能用的资料。主责见于检验、发布和运行：核对文档与实际行为，交出功能说明或用户指南，并持续维护面向客户的知识；写作不只是最后润色。
+
+主责成果　[Verify（1）](../topics/roles/verify.md#p6-r12)　·　[Launch（2）](../topics/roles/launch.md#p7-r12)　·　[Operate（1）](../topics/roles/operate.md#p8-r12)
+
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
+
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-12)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
+
+[上一页](#slide-103)　·　[宣讲目录](#talk-contents)　·　[PDF 第 104 页](/team-development.pdf#page=104)　·　[下一页](#slide-105)
+
+### 105　Sales & Marketing（销售与市场专业） {#slide-105}
+
+![第 105 页投影，Sales & Marketing（销售与市场专业）](../public/lecture/105.webp)
+
+把竞争、市场和价格证据带入产品判断，再将实际可交付价值准确传给适用受众。主责见于机会研究和市场进入规划，以 Launch 的定位传播、营销材料和销售准备最集中；在 Operate 分析客户选择或放弃产品的原因，供团队调整产品方向。
+
+主责成果　[Discover（2）](../topics/roles/discover.md#p1-r13)　·　[Define（1）](../topics/roles/define.md#p2-r13)　·　[Launch（6）](../topics/roles/launch.md#p7-r13)　·　[Operate（1）](../topics/roles/operate.md#p8-r13)
+
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
+
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-13)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
+
+[上一页](#slide-104)　·　[宣讲目录](#talk-contents)　·　[PDF 第 105 页](/team-development.pdf#page=105)　·　[下一页](#slide-106)
+
+### 106　Customer Support / Success（客户支持与客户成功专业） {#slide-106}
+
+![第 106 页投影，Customer Support / Success（客户支持与客户成功专业）](../public/lecture/106.webp)
+
+让客户知道怎样开始、遇事得到帮助，并把使用困难带回团队。在 Define 设计支持流程，在 Verify 招募试用者，在 Launch 确认支持流程可以实际使用。运行期间处理请求，跟踪客户的使用状况与续约意向，向产品团队提供后续改进的依据。
+
+主责成果　[Define（1）](../topics/roles/define.md#p2-r14)　·　[Verify（1）](../topics/roles/verify.md#p6-r14)　·　[Launch（1）](../topics/roles/launch.md#p7-r14)　·　[Operate（9）](../topics/roles/operate.md#p8-r14)　·　[Iterate（2）](../topics/roles/iterate.md#p9-r14)
+
+本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。
+
+参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-14)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
+
+[上一页](#slide-105)　·　[宣讲目录](#talk-contents)　·　[PDF 第 106 页](/team-development.pdf#page=106)　·　[下一页](#slide-107)
+
+### 107　从专题地图查回具体问题 {#slide-107}
+
+![第 107 页投影，从专题地图查回具体问题](../public/lecture/107.webp)
+
+人机协作与产品责任是共同前提。其余专题按通用工程体系、团队组织与能力、产品开发实践归入相关入口。
+
+读图　十二个专题按专业问题分组。共同前提两项作为独立入口；其余三个研究方向各有主要专题。关联并非真实活动顺序。
+
+当前可从专业角色专题查到十四种角色的中文导读、九阶段矩阵和八十六个有主责成果的交叉格。其余十一项保留研究范围，正文已有相关知识可以独立使用。
+
+参阅　[专题集](../topics/index.md#specials)
+
+[上一页](#slide-106)　·　[宣讲目录](#talk-contents)　·　[PDF 第 107 页](/team-development.pdf#page=107)

@@ -157,6 +157,6 @@ AWS 的[初期稳定示例](https://github.com/aws-samples/sample-claude-code-ag
 
 前一阶段　[Verify　核实开放条件](./verify.md#phase-verify)　·　接着读　[Operate　维持服务与价值](./operate.md#phase-operate)
 
-[宣讲 59 · 获准试用的人，真的用上了吗？](../talks/web.md#slide-59)
+[宣讲 66 · 首批使用者取得的结果决定下一步](../talks/web.md#slide-59)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

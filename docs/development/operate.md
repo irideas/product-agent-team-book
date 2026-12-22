@@ -160,9 +160,9 @@ AWS 的[事件复盘示例](https://github.com/aws-samples/sample-claude-code-ag
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 61 · 保存看板一片正常，为什么又少了一句？](../talks/web.md#slide-61)
+[宣讲 68 · Operate　预约有效，组织者却进不了门](../talks/web.md#slide-61)
 
-[宣讲 63 · 读错版本的建议已经撤回，谁还在照它做？](../talks/web.md#slide-63)
+[宣讲 70 · 更正价格以后，谁还在依赖旧结论](../talks/web.md#slide-63)
 
 </details>
 

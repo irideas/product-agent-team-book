@@ -87,9 +87,9 @@ Personal Agent 越了解人的习惯，越需要把**记得、建议和获准**�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 09 · 哪部分由人亲自承担，哪部分可以托付？](../talks/web.md#slide-09)
+[宣讲 15 · 产品负责人可以直接组织，也可以委任](../talks/web.md#slide-09)
 
-[宣讲 81 · 试用版能登录，为什么我们还得回来解释？](../talks/web.md#slide-81)
+[宣讲 08 · 版本研发中，原型与实现有两种偏差](../talks/web.md#slide-04)
 
 </details>
 

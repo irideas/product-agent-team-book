@@ -162,9 +162,9 @@ Product Owner 汇总这些结果，标明哪些决定已经生效，Chief 明确
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 18 · 昨天写到一半，今天该打开哪一份？](../talks/web.md#slide-18)
+[宣讲 33 · Discover　出发前为什么还要打电话](../talks/web.md#slide-18)
 
-[宣讲 20 · 只看打开作品的人，会漏掉谁？](../talks/web.md#slide-20)
+[宣讲 35 · 研究投入价值时，分母要包括未办成的人](../talks/web.md#slide-20)
 
 </details>
 

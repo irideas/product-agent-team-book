@@ -92,6 +92,6 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。第三篇从[产品模型与有效约定](../development/product.md#product)接着看，一项承诺怎样落实到规格、设计和运行。
 
-[宣讲 11 · 有人说“加个预览就好”，谁可以提出反对？](../talks/web.md#slide-11)　·　[宣讲 15 · 看得见任务窗口，就能派工吗？](../talks/web.md#slide-15)
+[宣讲 17 · 专业团队应当能提出异议](../talks/web.md#slide-11)　·　[宣讲 21 · 分派专业工作需要明确权限](../talks/web.md#slide-15)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

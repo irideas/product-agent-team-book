@@ -158,6 +158,6 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 新机会值得调查时，团队可回到 [Discover](./discover.md#phase-discover)。已经受阻的用户仍需得到帮助。下一章[持续履行与自主性](../evolution/index.md#evolution)说明原有承诺如何约束后续分工，再由[现场判断、纠偏与恢复](../evolution/service.md#service)展开具体处置与补救。
 
-[宣讲 66 · 同样要人帮忙，下一步该改哪里？](../talks/web.md#slide-66)
+[宣讲 73 · 同样的用户困难，需要回到不同决定](../talks/web.md#slide-66)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

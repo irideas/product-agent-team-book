@@ -146,6 +146,6 @@ Chief（团队负责人）安排[胜任且能履职的人](../organization/team.
 
 前一阶段　[Design　形成可实施的方案](./design.md#phase-design)　·　接着读　[Build　交付可用增量](./build.md#phase-build)
 
-[宣讲 26 · 联调之前，各专业需要共同准备什么？](../talks/web.md#slide-26)
+[宣讲 42 · Plan　联调取决于接手人能做什么](../talks/web.md#slide-26)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

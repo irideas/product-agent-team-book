@@ -19,6 +19,6 @@
 
 书站附录可直接打开 PDF，或从逐页 Markdown 进入章节。离线阅读时将章节 HTML 与同一制品内的 `site/` 目录并放，或单独取阅 PDF。页面片段定位由阅读器支持，PDF 的分节书签也可以直接导航。
 
-[可编辑投影与备注](production/lecture.pptx)是宣讲内容源，网页与 PDF 共用这一份。每页的标题、引导语、图示、结论和来源取自投影，备注首段用作讲解。改动页序时一并调整 `scripts/talk.py` 的分节、页内跳转及书中指向宣讲的链接。
+[宣讲文字源](production/talk.txt)与书中 SVG、十四种角色的[中文导读](docs/topics/roles/overview.md)共同生成[可编辑投影与备注](production/lecture.pptx)、网页逐页稿和带书签的 PDF。编修请回到文字源和相应图源。源稿按出场顺序排列，首列标识用于保留既有网页定位，与投影中的当前页码分开。调序时按主题同步调整正文中所引页码。
 
-从仓库根目录运行 `python scripts/talk.py`，再运行 `npm run build`。生成环境使用 LibreOffice Impress（soffice，26.8 开发版）、Noto Sans CJK SC、Python 3、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。不同排版版本可能改变换行，更新后要检查图文与链接。生成文件包括 `docs/talks/web.md`、`docs/public/lecture/NN.webp` 与 `docs/public/team-development.pdf`。请将它们随源稿一起提交。构建核对源稿、讲稿、逐页图与 PDF 的对应关系。站点按需加载图片，离线版请保留同目录的 site 文件夹。
+从仓库根目录运行 `python scripts/talk.py`，再运行 `npm run build`。生成环境使用 Linux、Noto Sans CJK SC、librsvg 2、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。更新后检查字体换行、图文和链接。将生成的投影、`docs/talks/web.md`、`docs/public/lecture/NN.webp` 与 `docs/public/team-development.pdf` 随源稿一并提交。构建核对投影、讲稿、逐页图与 PDF 的对应关系。站点按需加载图片，离线版请保留同目录的 site 文件夹。
