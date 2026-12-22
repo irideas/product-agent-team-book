@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 315" width="780" height="315" role="img" aria-labelledby="t d">
+  <title id="t">识别旧编号这项要求的三种观察角度</title>
+  <desc id="d">查询软件要识别旧编号。切换期结束后如果还要支持长期查询，用途从过渡需求变为解决方案需求，软件规格和功能性质不变。</desc>
+  <rect width="780" height="315" rx="15" fill="#f9fbff"/>
+  <g stroke="#5b80a4" stroke-width="2.5" fill="none"><path d="M390 63v43m-260 0V84h520v22"/></g>
+  <rect x="167" y="10" width="446" height="53" rx="12" fill="#193f68"/>
+  <g fill="#e6f1fc"><rect x="12" y="106" width="236" height="101" rx="10"/><rect x="532" y="106" width="236" height="101" rx="10"/></g>
+  <g fill="#fff0df"><rect x="264" y="106" width="252" height="101" rx="10"/><rect x="264" y="253" width="252" height="51" rx="10"/></g>
+  <path d="M390 207v37m-7-7 7 9 7-9" stroke="#b54c15" stroke-width="3" fill="none"/>
+  <g text-anchor="middle" font-family="Arial,Microsoft YaHei,PingFang SC,sans-serif" font-size="21" fill="#244365">
+    <text x="390" y="45" font-size="24" fill="white" font-weight="bold">查询软件须识别旧请求编号</text>
+    <text x="130" y="143">规格对象</text><text x="390" y="143">用途 · 仅限切换期</text><text x="650" y="143">系统要求的性质</text>
+    <g font-size="23" font-weight="bold">
+      <text x="130" y="182">软件需求规格 SRS</text><text x="650" y="182">功能需求</text>
+      <g fill="#923706"><text x="390" y="182">过渡需求</text><text x="390" y="287">解决方案需求</text></g>
+    </g>
+    <text x="411" y="237" text-anchor="start" fill="#923706" font-size="20">若须长期保留查询权</text>
+  </g>
+</svg>

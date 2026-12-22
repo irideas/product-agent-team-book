@@ -5,6 +5,10 @@
 ## 提交变更
 
 
+### 2026-12-23
+
+- 01:10:59 · [`930fdde`](https://github.com/irideas/product-agent-team-book/commit/930fdde580ebc90b59cb611e17e59e6478a54041)　首页增补全书简介与可放大的协作总图，区分需求批准和各专业的承接条件。
+
 ### 2026-12-22
 
 - 23:37:01 · [`3c23f8a`](https://github.com/irideas/product-agent-team-book/commit/3c23f8a9255d3c8457dfec4444a948f67c981c4d)　厘清产品与团队分工、资源前提和主责卡计数，更新宣讲三页，修复后段深链接错位。

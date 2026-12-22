@@ -67,6 +67,10 @@
 
 五处可以共用“有效”的定义，但若两个地区的决定机关和适用条件不同，即使今天规则内容相同，也应各自保留能维护其效力的依据。更换一个外方接口可能完全不改变业务义务，却会让旧证据失去效力。相反，制度改变而接口字段未变，原解释和测试预期仍可能全部过时。
 
+**跨业务边界要说明同一标识在两边各指什么。** 外方可能给整笔预约编修订号，本产品的确认凭据却指向某次安排。仅凭修订号变化，不能认定安排发生改变。双方要明确身份、时间、单位和权限的对应条件。无法对应时，保留未知状态并交负责方澄清。这种做法借鉴了 [Evans 的领域驱动设计参考手册](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)中的上下文映射原则。各方只需在实际共享的范围内协调语义。
+
+**同一张图可以同时表达要求和设计选择。** 状态图中“缺少权威依据时不得显示已成功”表达有效要求，设置回查入口则是满足要求的一种设计。如果选用回查方案，外部记录的保留期限可能成为派生要求。改换方案时应重新判断该期限的依据，保留仍然有效的业务义务。可参阅 [IIBA 的需求与设计](https://www.iiba.org/knowledgehub/the-business-analysis-standard/4-implementing-business-analysis/4-4-understanding-requirements-and-designs/)与 [IREB 需求建模手册第 3 章](https://cockpit.ireb.org/media/pages/downloads/cpre-requirements-modeling-handbook/708067decb-1730296769/ireb_cpre_handbook_requirements-modeling_advanced_level_en_v2.2.pdf#page=31)。
+
 ### 从业务变化追到实现范围 {#model-impact}
 
 [五种模型](./basis.md#basis-models)共同约束一次改动，影响范围取决于哪些事实发生了变化。只修正标题中的错字，若业务含义、交互、权限和可访问名称的用途均保持不变，团队可以把检查集中在显示、朗读及相关文案。若把“已受理”改成“已确认”，字数变化很小，业务含义却变了。

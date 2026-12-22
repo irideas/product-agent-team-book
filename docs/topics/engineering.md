@@ -33,6 +33,18 @@
 
 [NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)区分专业实践、任务及实施示例。这里借用这种区分来说明，共同保护要求可以长期有效，达成它的技术和工具则可以更换。具体产品仍须研究适用的风险和责任。
 
+### 同一项要求的五种工程保障 {#engineering-assurance}
+
+假设产品承诺批量导入即使中断，也不会留下半批已生效的数据。团队可以从[工程规范的五个作用角度](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/00-overview.md#L19-L35)判断这项承诺靠什么成立。
+
+- **过程要求**明确设计、开发与测试各要解决的问题。先定义整批生效的时点和异常恢复责任，再选择实现办法。
+- **产物约束**说明接口契约、方案和测试资料必须表达哪些性质，例如批次标识、状态以及失败后可见的记录。
+- **执行机制**提供可控的中断方式、可恢复的样本，以及能取得权威结果的身份和环境。
+- **控制机制**保护受控对象及其变化。例如以原子提交避免半批生效，并在实际交付入口观察失败后的数据。
+- **改进机制**根据真实错误修正工作方法。如果测试以往只查失败提示，漏掉已写入的数据，就应补查业务记录、查明影响范围并补救。拦住下一版发布无法消除已发生的业务后果。
+
+五个角度可以同时用于一项承诺，采用者据此查找缺失的条件，无须另设五次验收。
+
 ## 产品采用决定怎样形成 {#local-fit}
 
 团队先把共用规则与产品承诺逐项对照。法律、合同和已生效的强制要求限定了可选范围。允许裁剪的做法，按风险和条件调整。确实没有对应业务的要求，应说明不适用的原因。共用方法没有覆盖的本地责任，要由项目补上。
@@ -57,6 +69,19 @@
 | 受控基线 | 一份固定清单或既有配置标识，列出至少一个确定的组成版本，并注明控制用途、适用范围和生效依据。 |
 
 以 [OSCAL 选编示例](https://pages.nist.gov/OSCAL/learn/tutorials/control/basic-profile/)为例，选择条目并调整参数可以表达一项本地约定。接下来仍需知道该约定何时适用，以及[这次工作实际用了什么](./workspace.md#book-release-evidence)。上游更新后，先看原决定是否已经规定更新条件。超出原范围时重新决定。强制义务也不会因项目标了“不适用”而解除。
+
+### 专业手册在执行工具中的用法 {#aws-host-example}
+
+AWS Samples 的 [Claude Code 插件 0.1.0](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/.claude-plugin/plugin.json)把专业手册、导航技能和十四个角色的代理配置一同分发。手册可以独立阅读，以下两条命令则利用特定宿主的执行能力组织工作。
+
+- [`product-ideation-to-planning`](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/commands/product-ideation-to-planning.md) 从已有材料或口述构想出发，准备从 Discover 到 Plan 的成果。它预设不中途提问，采用默认值并把未知项标为待定。遇到足以改变产品方向的歧义，本书的代理人应及时澄清，以免团队沿错误假设继续投入。
+- [`drive-product-phase`](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/commands/drive-product-phase.md) 从现有产品、仓库或材料出发，由产品负责人和项目经理的代理配置协调工作。先辨认哪些成果已经具备、哪些只完成了一部分、哪些仍缺，再向指定阶段或成果推进。
+
+命令中的角色配置描述执行分工。实际成员能否胜任，谁有权采用方案、签认成果，仍取决于具体团队和产品的安排。代理可以准备决定材料，不能据此代替有权者决定。
+
+[看板状态脚本](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/templates/dashboard/update_status.py)按阶段、类别和文件名更新状态，方便读者定位成果。要判断某次交付有无得到接受，须回到实际版本和接受依据。若到期仍无结果，团队还需要可靠的触发和处理安排，不能指望下一次有人打开看板才发现遗漏。
+
+以上依据固定版本的源码说明宿主如何使用专业知识，未据此判断插件的运行效果。
 
 ## 工程依据如何随产品进入实际使用 {#engineering-cycle}
 

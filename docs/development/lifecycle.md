@@ -108,6 +108,17 @@ AWS AI-PDLC 样例的[成果卡与专业主责](../topics/roles.md#role-matrix)�
 
 同样，约定要求双方共同确认而只收到一方签认，接受尚未成立。若有权者已经完成接受、只欠补登记，欠缺的是记录工作。若接受限定在试用范围，即使手续齐全也不能推及正式开放。验收记录应能回到[生效条件](./product.md#agreement)，实际服务则要查[运行结果](../evolution/service.md#service)。
 
+### 产品增量与接受记录各有完成条件 {#completion-and-acceptance}
+
+AWS 的 [Accepted increments 成果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md#L11-L38)同时写了两种完成定义（Definition of Done）。
+
+- **增量的完成定义**规定产品改变必须达到的质量条件。原卡将增量满足完成定义、接受条件可测试且已满足，列为进入评议的前提。
+- **接受决定及其记录的完成定义**规定本批评议要留下什么。接受项列明日期和评议人，退回项写明原因和回到待办列表的路径，并附上向相关方演示的记录或链接。
+
+例如，一批改动同时增加预约查询、修复取消功能。评议时发现，重放旧取消请求仍可能误取消新预约。若产品约定允许分开接受，团队可以记录查询获接受、取消功能退回修复。**本批评议有了完整结论，取消功能仍未达到交付要求。** 若两项必须合起来才能兑现承诺，就应按整体判断。这里的处理方式取决于产品约定，原卡没有规定统一的退回程序。
+
+同一原则也适用于阶段决定。按 [Define exit decision 原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/define-exit-decision.md#L19-L40)，产品赞助人和架构师共同参与判断。继续、暂缓、否决都可以是有效结论，需记录理由、设计启动条件、风险和依赖。暂缓决定可以记录完整，团队仍未获准据此开始设计。即使决定继续，也要看所列前提和实际授权。
+
 ### 一次发布中的两项承诺 {#parallel-changes}
 
 公交出行服务答应乘客，查询末班车时会计入临时停运通知。开放前却发现查询只按平日时刻表返回。把差错登记成下一轮的改进事项，不能让当前交付符合约定。若已经提供了服务，还要查哪些线路、乘客和渠道可能受影响，及时纠正错误信息并安排补救。

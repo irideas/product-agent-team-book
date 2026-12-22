@@ -135,6 +135,10 @@ Agent 产品中的 **Skill package（技能包）** 是可供智能体实际使�
 
 这些等级用来分析工作要求。给成员分派工作时，还要结合实际表现、业务知识与环境条件。授予访问权、委任产品代表和决定某项活动的自主程度各有依据，不能从技能等级直接推出。
 
+**各项技能的深度与岗位整体责任需要分别判断。** 英国政府的[业务分析师能力框架](https://ddat-capability-framework.service.gov.uk/role/business-analyst)按角色级别分别列明各项技能的要求。[技能目录](https://ddat-capability-framework.service.gov.uk/skills)用 Awareness、Working、Practitioner、Expert 表示从了解、应用到熟练实践和专家水平。不同技能的要求可以分别变化，不能把单项深度直接换算为 SFIA 的整体责任级别、自主程度和影响范围。
+
+若岗位承担跨团队改进方法的职责，除了看成员能否独立处理复杂个案，还要看其他团队能否理解方法的适用条件并据此解决问题。缺少这类证据时，结论是尚无法判断，给成员评定最低等级同样缺乏依据。
+
 ### Chief 如何组织跨专业工作 {#staffing}
 
 Chief 根据下游工作需要的有效判断，确定持续负责的岗位及工作关系。[批量导出](../development/engineering.md#first-adoption)上线后，支持人员需要分清任务尚未完成、系统交付了错误的文件、用户的取用权限已经失效。Chief 需要安排不同专业的 Worker 分别查明业务规则、实际交付和处置条件，让他们的结论指向同一次请求。
