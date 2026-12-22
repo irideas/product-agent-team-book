@@ -14,7 +14,7 @@
 
 VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，但仓库本身公开。私人材料、未公开的研究和过程记录只在获准的资料空间维护。隐藏导航、禁止搜索引擎索引和 npm 的 private 标志都不能保护私人信息。
 
-[模型对象清单](../docs/lookup/models.md)沿用[术语表](../docs/lookup/terms.md)条目的中英文名称及首句。首句应能独立解释词义。分类、约束和正文落点在 [production/models.txt](../production/models.txt) 中维护。更新后运行 `node scripts/contents.mjs --write`，一并提交生成的清单和目录。稳定锚由英文名派生，更名须保留旧入口。
+[模型对象清单](../docs/lookup/models.md)沿用[术语表](../docs/lookup/terms.md)条目的中英文名称及首句。首句应能独立解释词义。分类、约束和正文落点在 [production/models.txt](../production/models.txt) 中维护。清单中的字段和记录范围直接取自团队组织与任职、需求与规格、交付及运行专题的正文表格，由 [scripts/models.mjs](../scripts/models.mjs) 按行名引用。修改字段时先改原表，变更行名时同步更新映射。更新后运行 `node scripts/contents.mjs --write`，一并提交生成的清单和目录。稳定锚由英文名派生，更名须保留旧入口。
 
 ## 信息服务和工作环境
 

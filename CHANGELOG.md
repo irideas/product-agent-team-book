@@ -7,6 +7,8 @@
 
 ### 2026-12-23
 
+- 02:31:55 · [`92f1df4`](https://github.com/irideas/product-agent-team-book/commit/92f1df40904c8e1ab54aecd5fdc0d15140b6ef09)　新增需求批准与专业承接图，重绘专业分工、岗位任职、预约状态和组合评价四图，同步宣讲及 PDF。
+
 - 02:22:41 · [`fdb495c`](https://github.com/irideas/product-agent-team-book/commit/fdb495c6278112cbe38605b987ce29ae2d7c3df9)　顶栏提供四个频道、全书搜索和 GitHub 入口，简化标题装饰，修正窄窗横向滚动。
 
 - 02:11:18 · [`2ff0fcf`](https://github.com/irideas/product-agent-team-book/commit/2ff0fcf53c684399712e66171556bab4734cfb6b)　补充零漏报估计的适用条件、会话格式的兼容与发布依据、配置管理技能组合及规格维护边界。

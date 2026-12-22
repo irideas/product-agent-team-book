@@ -11,6 +11,8 @@
 
 专业方法、能力、预期结果等概念只在需要独立维护时才赋予身份。查看[活动及成果](../development/basis.md#basis-outcomes)，可了解专业知识怎样用于具体工作。
 
+**字段读法**　`Ref<T>` 指向一个已有的 T 类型对象。`ContentLocation` 指向固定内容及必要条款。`[1]` 表示恰好一个，`[0..1]` 表示可无或一个，`[0..*]` 表示数量不限，`[1..*]` 表示至少一个。字段沿用各章的示例范围。示例未限定数量时，按具体业务关系判断。
+
 <!-- models:start -->
 
 - **[有独立身份的对象](#models-object)**　[产品与工作](#object-product) · [组织与授权](#object-organization) · [工程信息与环境](#object-engineering) · [交付、运行与自主](#object-service)
@@ -24,33 +26,65 @@
 
 #### 产品 · Product {#model-product}
 
-产品为特定使用者持续提供满足需要的能力或服务。以持续的产品身份关联各期项目和实际使用结果。首期项目结束，产品仍可继续运营。　[产品详述](../development/product.md#initiation)
+产品为特定使用者持续提供满足需要的能力或服务。以持续的产品身份关联各期项目和实际使用结果。首期项目结束，产品仍可继续运营。
+
+**本例字段**　name: String [1]
+
+[产品详述](../development/product.md#initiation)
 
 #### 项目 · Project {#model-project}
 
-项目是为取得特定成果而组织的临时工作，有明确的结束条件。本例的研发项目归属一款产品。独立的前期调查不必先设项目。　[项目详述](../topics/team.md#team-scope)
+项目是为取得特定成果而组织的临时工作，有明确的结束条件。本例的研发项目归属一款产品。独立的前期调查不必先设项目。
+
+**本例字段**　name: String [1]；product: `Ref<Product>` [1]
+
+[项目详述](../topics/team.md#team-scope)
 
 #### 需求或要求 · Requirement {#model-requirement}
 
-需求或要求说明业务、产品、系统或软件应满足的结果、行为、质量或限制。需要跨版本追踪时才设独立标识，归属一款产品。要求的内容和当前效力分别查规格与决定。　[需求或要求详述](../development/requirements.md#effective-expression)
+需求或要求说明业务、产品、系统或软件应满足的结果、行为、质量或限制。需要跨版本追踪时才设独立标识，归属一款产品。要求的内容和当前效力分别查规格与决定。
+
+**约束对象**　至少一个受约束的业务、产品、系统或软件对象。可关联多个目标，也可直接源于合同。拟议阶段允许缺少正式表达，生效后至少能定位一处。　[需求或要求详述](../development/requirements.md#effective-expression)
 
 #### 决定 · Decision {#model-decision}
 
-决定是有权一方作出的选择。跨期引用时记录决定者、权源和作出时间。生效期间和适用范围要看具体决定条款。　[决定详述](../topics/prototype.md#requirement-supersession)
+决定是有权一方作出的选择。跨期引用时记录实际决定者、权源条款（ContentLocation）和作出时间（DateTime）。生效期间和适用范围要看具体决定条款。　[决定详述](../topics/prototype.md#requirement-supersession)
 
 #### 工作项 · Work Issue {#model-work-issue}
 
-工作项记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。正式承接时，产品、项目或固定调查依据三选一，至少一项明确结果条件。主责方与实际执行者可以不同。　[工作项详述](../topics/team.md#team-activity)
+工作项记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。正式承接时，产品、项目或固定调查依据三选一，至少一项明确结果条件。主责方与实际执行者可以不同。
+
+**本例字段**
+
+- **名称**　name: String [1]
+- **适用范围**　scope: `Ref<Product|Project>` 或固定调查依据 ContentLocation [0..1]，三者择一；正式承接后 scope [1]
+- **适用条件**　conditions: ContentLocation [1..*]（需求表达、调查问题或处置条件）
+
+[工作项详述](../topics/team.md#team-activity)
 
 #### 专业活动 · Activity {#model-activity}
 
-专业活动指研究、设计、实现或评价等有明确专业目的的工作。这里追踪一次实际工作，已知时记录执行主体、时段、输入输出和环境。可关联零至多个工作项。　[专业活动详述](../topics/team.md#team-activity)
+专业活动指研究、设计、实现或评价等有明确专业目的的工作。这里记录一次实际发生的活动。中断后接手者另行开展的活动可以继续关联原工作项。
+
+**本例字段**
+
+- **执行者**　performer: `Ref<Person|Agent>` [1..*]
+- **专业依据**　definition: ContentLocation [0..1]
+- **工作项**　work: `Ref<Work Issue>` [0..*]
+- **开始时间**　started: DateTime [1]
+- **结束时间**　ended: DateTime [0..1]
+- **取用内容**　used: ContentLocation [0..*]
+- **产出内容**　generated: ContentLocation [0..*]
+- **工作环境**　environment: 实际环境标识或原生定位 [0..*]
+- **执行记录**　executions: 原生执行记录定位 [0..*]
+
+[专业活动详述](../topics/team.md#team-activity)
 
 ### 组织与授权 {#object-organization}
 
 #### 个人 · Person {#model-person}
 
-个人是实际参与工作或作出决定的自然人。用可辨认的本人身份。账号只是判断实际行动者的一项依据。　[个人详述](../topics/team.md#team-mandate)
+个人是实际参与工作或作出决定的自然人。沿用本人身份。一个人可以使用多个账号，仅凭账号不足以判定实际行动者。　[个人详述](../topics/team.md#team-mandate)
 
 #### 智能体 · Agent {#model-agent}
 
@@ -62,21 +96,47 @@
 
 #### 团队 · Team {#model-team}
 
-团队是围绕共同成果持续协作的组织。本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。　[团队详述](../topics/team.md#team-scope)
+团队是围绕共同成果持续协作的组织。本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。
+
+**本例字段**　name: String [1]；product: `Ref<Product>` [1]
+
+**团队承担的范围**
+
+- **承担团队**　team: `Ref<Team>` [1]
+- **适用范围**　scope: `Ref<Product|Project>` [1]
+- **职责条款**　responsibility: ContentLocation [1]
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[团队详述](../topics/team.md#team-scope)
 
 #### 角色 · Role {#model-role}
 
-角色描述一类专业工作的职责、活动和预期成果。引用专业目录中的确定版本。架构师的同一项专业定义可供不同团队和岗位采用。　[角色详述](../topics/team.md#team-posts)
+角色描述一类专业工作的职责、活动和预期成果。引用专业目录中的确定版本。架构师的同一项专业定义可供不同团队和岗位采用。
+
+**本例字段**　name: String [1]、definition: ContentLocation [1]
+
+[角色详述](../topics/team.md#team-posts)
 
 #### 岗位 · Post {#model-post}
 
-岗位是负责人一侧或团队为持续承担职责设置的位置。一个岗位有一个类别和一个归属主体，可引用零至多个专业角色。更换任职者，岗位标识不变。　[岗位详述](../topics/team.md#team-posts)
+岗位是负责人一侧或团队为持续承担职责设置的位置。更换任职者，岗位标识不变。类别与[岗位归属](#model-postcategory)相互制约。
+
+**本例字段**
+
+- **名称**　name: String [1]
+- **类别**　category: `Delegate | Chief | Worker` [1]
+- **归属主体**　belongsTo: `Ref<Person|Organization>` [1]
+- **专业角色**　role: `Ref<Role>` [0..*]
+
+[岗位详述](../topics/team.md#team-posts)
 
 ### 工程信息与环境 {#object-engineering}
 
 #### 工程体系 · Engineering System {#model-engineering-system}
 
-工程体系规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。以确定的组成与版本供产品选用。产品实际采用的子集、补充和例外单独说明。　[工程体系详述](../topics/engineering.md#local-fit)
+工程体系规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。产品选用确定的版本，分别记录所采用的组成、补充规则和例外。仅有通用版本号无法还原产品的实际选择。　[工程体系详述](../topics/engineering.md#local-fit)
 
 #### 配置项 · Configuration Item {#model-configuration-item}
 
@@ -98,15 +158,19 @@
 
 #### 构建制品 · Build Artifact {#model-build-artifact}
 
-构建制品是由指定输入生成的文件或文件集合。用来源系统及制品标识定位，关联具体构建、输入版本与参数。能追到记录，未必还能取到文件。　[构建制品详述](../topics/workspace.md#build-retention)
+构建制品是由指定输入生成的文件或文件集合。在来源系统中按制品标识定位。一次构建尝试可以生成多个制品，需分别核对所选制品及其来源、输入版本和参数。能追到记录，未必还能取到文件。　[构建制品详述](../topics/workspace.md#build-retention)
 
 #### 发布 · Release {#model-release}
 
-发布使确定的版本或制品可供获取。发布记录关联确定内容及可取得的资产。一次发布可以支持多次部署。　[发布详述](../development/delivery.md#deployment-evidence)
+发布使确定的版本或制品可供获取。同一次发布可以支持多次部署。
+
+**记录范围**　一次发布归属一个产品。若有独立的发行记录，从原件可定位至少一项固定内容及其发布范围与依据。连续部署的产品可沿用制品记录。　[发布详述](../development/delivery.md#deployment-evidence)
 
 #### 部署 · Deployment {#model-deployment}
 
-部署将制品和配置安装到指定环境。按一次部署记录追查环境、制品、配置及结果。具体实例读入的配置仍须观察。　[部署详述](../topics/workspace.md#governance-runtime)
+部署将制品和配置安装到指定环境。要知道具体实例实际读入了哪份配置，还要查[运行时的观察记录](../topics/workspace.md#governance-runtime)。
+
+**记录范围**　每次执行保留一个活动标识，至少一份制品或固定配置、一个目标环境，以及实际时间和结果。相同制品可以多次部署。　[部署详述](../development/delivery.md#deployment-evidence)
 
 #### 服务 · Service {#model-service}
 
@@ -114,7 +178,9 @@
 
 #### 预约 · Reservation {#model-reservation}
 
-预约在本书示例中指用户就特定时段申请使用一项资源的业务事项。原预约与新预约即使占用相同时段也有不同标识。其他业务用自己的事项类型。　[预约详述](../topics/operations.md#reservation-remedy)
+预约在本书示例中指用户就特定时段申请使用一项资源的业务事项。原预约与新预约即使占用相同时段也有不同标识。其他业务用自己的事项类型。
+
+**业务标识**　每笔有独立标识，关联一项请求、一个房间和一对起止时刻，开始早于结束。确认或取消以有权设施方的决定为准。　[预约详述](../topics/operations.md#reservation-remedy)
 
 #### 服务事件 · Incident {#model-incident}
 
@@ -126,41 +192,101 @@
 
 #### 需求表达 · Requirement Expression {#model-requirement-expression}
 
-需求表达把一项可追踪的要求定位到特定规格修订中的条款。一项要求可以有多个表达。追到其中一条，仍须查明它对哪批用户有效。　[需求表达详述](../development/requirements.md#requirement-records-scope)
+需求表达把一项可追踪的要求定位到特定规格修订中的条款。同一要求可以有多处表达，生效范围可能不同。
+
+**表达与效力**　一项要求 `Ref<Requirement>` [1]、一版规格 `Ref<Revision>` [1]、该版内的条款定位 ContentLocation [1]。只需在一份规格内指出条件时，可以直接引用条款。一项要求、一处表达、一份生效依据，适用于一个或多个对象、人群或场景。以时刻或明确事件标出生效点，终止点可暂缺。　[需求表达详述](../development/requirements.md#requirement-records-scope)
 
 #### 采用 · Adoption {#model-adoption}
 
-采用指有权方明确选定哪些内容在约定范围内适用。关联决定、选定条款、产品或项目、生效期间和适用条件。采用一个方案不使同一文件的备选方案生效。　[采用详述](../topics/prototype.md#design-use)
+采用指有权方明确选定哪些内容在约定范围内适用。关联决定、选定条款、产品或项目、生效期间和适用条件。采用一个方案不使同一文件的备选方案生效。
+
+**用于实施时**　指明具体设计、采用依据及作用范围。用于实现时，至少关联一项生效的需求表达或一条能固定定位的适用要求。可陆续关联多个候选和多次评价。探索方案可以先围绕待查明的需要开展，选中研究方案不使其成为实施依据。　[采用详述](../topics/prototype.md#design-use)
 
 #### 替代 · Supersession {#model-supersession}
 
-替代指新决定在指定范围内改变原有约定的效力。指明新旧决定各自的条款及变更范围。处置在途事项还要查原业务事件及时间。　[替代详述](../topics/prototype.md#requirement-supersession)
+替代指新决定在指定范围内改变原有约定的效力。逐条追溯时，分别定位新旧决定各一条适用规定（ContentLocation），给出两者重合的范围与生效条件。范围以外的旧约定继续有效。处置在途事项还要查原业务事件及时间。　[替代详述](../topics/prototype.md#requirement-supersession)
 
 #### 工作主责 · Responsibility for Work {#model-responsibility-for-work}
 
-工作主责标明谁对一项已承接工作及其结果负责。已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。　[工作主责详述](../topics/team.md#team-activity)
+工作主责标明谁对一项已承接工作及其结果负责。已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。工作项的主责不代替[团队对产品或项目的持续责任](#model-team)。
+
+**本例字段**
+
+- **直接主责方**　responsible: `Ref<Team|Person|Agent>` [0..1]；正式承接后相对于有效范围 [1]
+- **主责岗位**　mainPost: `Ref<Post>` [0..1]，仅在团队承担时使用，须为该团队的 Chief 或 Worker 岗位
+- **支持团队**　supportedBy: `Ref<Team>` [0..*]
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[工作主责详述](../topics/team.md#team-activity)
 
 ### 组织与授权 {#relation-organization}
 
 #### 产品负责人 · Product Owner {#model-product-owner}
 
-产品负责人指持续判断产品价值、推动实现并对结果负责的职责，也指承担这些职责的个人或组织安排。实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。　[产品负责人详述](../topics/team.md#team-mandate)
+产品负责人指持续判断产品价值、推动实现并对结果负责的职责，也指承担这些职责的个人或组织安排。实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。
+
+**本例的个人负责关系**
+
+- **负责人**　principal: `Ref<Person>` [1]
+- **产品**　product: `Ref<Product>` [1]
+- **职责条款**　responsibility: ContentLocation [1]
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[产品负责人详述](../topics/team.md#team-mandate)
 
 #### 成员关系 · Membership {#model-membership}
 
-成员关系说明成员以何种身份参与哪个组织。人或智能体参加实际组织时沿用原身份。Member（成员）描述该身份在组织中的地位。　[成员关系详述](../topics/team.md#team-posts)
+成员关系说明成员以何种身份参与哪个组织。在 ORG 语境中，把成员与实际组织及相应角色关联。Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。　[成员关系详述](../topics/team.md#team-posts)
 
 #### 任职关系 · Post Holding {#model-post-holding}
 
-任职关系说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可先后换任或按规则共同任职。　[任职关系详述](../topics/team.md#team-posts)
+任职关系说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可先后换任或按规则共同任职。
+
+**本例字段**
+
+- **任职者**　holder: `Ref<Person|Agent>` [1]
+- **岗位**　post: `Ref<Post>` [1]
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[任职关系详述](../topics/team.md#team-posts)
 
 #### 持续委任 · Mandate {#model-mandate}
 
-持续委任规定代理人岗位为谁、就哪一产品承担哪些持续职责。每项委任有自己的期限与依据。同一岗位可分别接受多项委任。　[持续委任详述](../topics/team.md#team-mandate)
+持续委任规定代理人岗位为谁、就哪一产品承担哪些持续职责。每项委任有自己的期限与依据。同一岗位可分别接受多项委任。下列委任人沿用本例的个人身份。
+
+**本例字段**
+
+- **负责人**　principal: `Ref<Person>` [1]
+- **代理人岗位**　delegatePost: `Ref<Post>` [1]，类别限 Delegate
+- **产品**　product: `Ref<Product>` [1]
+- **职责条款**　responsibility: ContentLocation [1]
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[持续委任详述](../topics/team.md#team-mandate)
 
 #### 授权 · Authorization {#model-authorization}
 
-授权规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。指明授权方、获授权的主体或岗位、允许的行为、适用范围、期间与依据。个人获授权不使同岗者自动获权。　[授权详述](../topics/team.md#team-mandate)
+授权规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。个人授权只适用于获授权者。三类岗位都可按有效依据获得业务授权，任职者须符合分工和其他行权条件。
+
+**本例字段**
+
+- **授权方**　grantor: `Ref<Person|Agent>` [1]
+- **获授权者**　grantee: `Ref<Person|Agent|Post>` [1]
+- **适用范围**　scope: `Ref<Product|Project|Work Issue>` [1]
+- **适用条件**　conditions: ContentLocation [1]（允许的行为及适用约束）
+- **生效时间**　effectiveFrom: DateTime [1]
+- **终止时间**　effectiveUntil: DateTime [0..1]
+- **依据**　basis: ContentLocation [1]
+
+[授权详述](../topics/team.md#team-mandate)
 
 #### 代表行为 · actedOnBehalfOf {#model-actedonbehalfof}
 
@@ -170,7 +296,7 @@
 
 #### 取用 · Usage {#model-usage}
 
-取用在这里指一次具体活动实际利用了某项输入。需解释偏差时，追到活动中实际取用的固定条款、具体用途及证据。获得文件不能证明采用了其中哪条规则。　[取用详述](../topics/workspace.md#governance-use)
+取用在这里指一次具体活动实际利用了某项输入。逐条追溯时，把一次实际活动与一处固定条款（ContentLocation）关联，指出用途和证据。实现与独立检验可以分别用到同一条款。　[取用详述](../topics/workspace.md#governance-use)
 
 ### 交付、运行与自主 {#relation-service}
 
@@ -180,7 +306,9 @@
 
 #### 开放许可 · Release Authorization {#model-release-authorization}
 
-开放许可确定执行方有权在什么条件下向哪些用户开放服务。许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。　[开放许可详述](../development/delivery.md#operational-transfer)
+开放许可确定执行方有权在什么条件下向哪些用户开放服务。许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。
+
+**记录范围**　按具体服务确定入口、人群、条件和生效时点。获准的范围至少有一项授权依据，实际可访问范围要另查。已有部署可只改开关；同一入口也可能关联多次部署。　[开放许可详述](../development/delivery.md#operational-transfer)
 
 ## 定位值与组合值 {#models-value}
 
@@ -194,7 +322,7 @@
 
 #### 行动主体 · Actor {#model-actor}
 
-行动主体在本书的工作记录中指实际行事的人或智能体。沿用现有身份。机构名称不能代替实际行权者。　[行动主体详述](../topics/team.md#team-activity)
+行动主体指实际行事的人或智能体，记录时引用 Person 或 Agent 原有的身份。每次指认取 `Ref<Person>` 或 `Ref<Agent>`。机构名称不能代替实际行权者。　[行动主体详述](../topics/team.md#team-activity)
 
 ### 工程信息与环境 {#value-engineering}
 

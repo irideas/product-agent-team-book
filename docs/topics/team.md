@@ -30,7 +30,23 @@
 | Project（产品研发项目） | name: String [1]；product: `Ref<Product>` [1] |
 | Team（本节的产品团队） | name: String [1]；product: `Ref<Product>` [1] |
 
-名称用于显示，同名对象仍可分别指认。下文 `Ref<T>` 表示对 T 类型对象的引用。`URI` 标明可定位的依据。需要固定内容时，引用须能确定版本和有关条款。`DateTime` 表示日期与时间。`[1]` 表示恰好一个，`[0..1]` 表示至多一个，`[0..*]` 表示零个或多个，`[1..*]` 表示至少一个。Product 可先没有 Team 或 Project。本例不规定一款产品应由几支团队承担，也不规定跨产品项目和独立研究项目的归属。这里的 `Team.product` 仅适用于围绕一项产品设立的团队。归属关系不自动授予开发或发布权。实际承担应依据已经明确的范围、生效条件及决定，并在其期间持续成立。已承接工作的直接范围在 Product、Project、固定调查依据三者中择一。直接归属 J 的工作通过 J 得到 P，无需另存一个可能相互矛盾的产品引用。
+名称用于显示，同名对象仍可分别指认。下文 `Ref<T>` 表示对 T 类型对象的引用。`Actor` 引用实际行事的人或智能体，沿用其原有身份。
+
+`URI` 标识资源。表中 `ContentLocation` 表示[固定内容的位置](./workspace.md#governance-use)，须能定位确定版本，必要时还要指明条款。会随修订变化的网址只能提供导航。
+
+`DateTime` 表示日期与时间。`[1]` 表示恰好一个，`[0..1]` 表示至多一个，`[0..*]` 表示零个或多个，`[1..*]` 表示至少一个。
+
+Product 可先没有 Team 或 Project。本例不规定一款产品应由几支团队承担，也不规定跨产品项目和独立研究项目的归属。这里的 `Team.product` 仅适用于围绕一项产品设立的团队。归属关系不自动授予开发或发布权。实际承担应依据已经明确的范围、生效条件及决定，并在其期间持续成立。
+
+**团队承担的范围。** 在上面的例子中，T 与首期项目 J 的承担关系到期后，团队能否接手月报变更，要查 T 对产品 P 的持续责任是否仍然有效、是否涵盖月报。仅凭团队归属或旧工作项的负责人都无法判断。
+
+| 关系 | 范围与效力 |
+| --- | --- |
+| 团队承担 | team: `Ref<Team>` [1]、scope: `Ref<Product\|Project>` [1]、responsibility: ContentLocation [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] |
+
+每次承担都要能查到职责条款和生效依据。围绕单一产品设立的团队承担项目工作时，项目所属产品须与团队所属产品一致。同一范围内可以有不同团队分工，各自按实际职责和期间承担。
+
+具体工作项的直接范围在 Product、Project、固定调查依据三者中择一。直接归属 J 的工作通过 J 得到 P，无需另存一个可能相互矛盾的产品引用。
 
 **一款产品可以由多支团队开发。** 在会议预约服务中，预约业务团队对用户取消预约的完整结果负责，房间资源团队提供房间状态和接口支持。两队都可以跨越多个项目持续工作。双方要约定释放房间的时点、接口异常时保留的状态及谁负责恢复。影响产品目标的分歧交有权者决定。提供接口支持的一方只承接已约定的责任。
 
@@ -51,8 +67,8 @@
 | --- | --- | --- |
 | Team | name: String [1]；product: `Ref<Product>` [1] | 当前单 Chief 模式有 1 个 Chief Post、0..* Worker Post |
 | Post | name: String [1]、category: `Delegate \| Chief \| Worker` [1]、belongsTo: `Ref<Person\|Organization>` [1]、role: `Ref<Role>` [0..*] | Chief 和 Worker 归属实际团队 T（Team 是一种 Organization）。Delegate 归属负责人侧的个人或实际组织，如本例的 H |
-| Role | name: String [1]、definition: URI [1] | 专业目录独立维护。岗位引用确切的角色定义版本，采用范围由项目或产品确定 |
-| Post Holding | holder: `Ref<Person\|Agent>` [1]、post: `Ref<Post>` [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: URI [1] | 沿用人或智能体的已有身份。一个主体可兼岗，一个岗位可先后换任或按适用规则由多人共同担任 |
+| Role | name: String [1]、definition: ContentLocation [1] | 专业目录独立维护。岗位引用确切的角色定义版本，采用范围由项目或产品确定 |
+| Post Holding | holder: `Ref<Person\|Agent>` [1]、post: `Ref<Post>` [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] | 沿用人或智能体的已有身份。一个主体可兼岗，一个岗位可先后换任或按适用规则由多人共同担任 |
 
 这里的 `belongsTo` 只说明岗位设在哪一侧、由谁保留。例如 H 可以长期保留代理人岗位 D，分别确定 D 承担哪款产品的哪些工作。个人协作中直接记 D 归属 H，无需为此虚设组织。有实际组织时，团队或机构的岗位归属可以对应 W3C ORG 的 `postIn`。个人保留岗位是本书的扩展。参见[模型对象清单中的岗位与任职](../lookup/models.md#model-post)。
 
@@ -95,14 +111,18 @@ Chief 岗位可以配置 QA / Tester，Worker 岗位也可以配置 Architect，
 
 | 业务关系 | 必需表示的类型及信息 |
 | --- | --- |
-| 产品负责关系（本例） | principal: `Ref<Person>` [1]、product: `Ref<Product>` [1]、responsibility: URI [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: URI [1] |
-| Mandate | principal: `Ref<Person>` [1]、delegatePost: `Ref<Post>` [1]，类别限 Delegate、product: `Ref<Product>` [1]、responsibility: URI [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: URI [1] |
-| Post Holding | 沿用[任职关系](#team-posts)的定义。D1 和 D2 各有一条实际任职关系，均指向 D |
-| Authorization | grantor: `Ref<Person\|Agent>` [1]、grantee: `Ref<Person\|Agent\|Post>` [1]，此处的岗位授权仅讨论 Delegate、scope: `Ref<Product\|Project\|Work Issue>` [1]、允许行为与适用约束的固定依据 URI [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: URI [1] |
+| 产品负责关系（本例） | principal: `Ref<Person>` [1]、product: `Ref<Product>` [1]、responsibility: ContentLocation [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] |
+| Mandate | principal: `Ref<Person>` [1]、delegatePost: `Ref<Post>` [1]，类别限 Delegate、product: `Ref<Product>` [1]、responsibility: ContentLocation [1]、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] |
+| Post Holding（D1 与 D2） | 沿用[任职关系](#team-posts)的定义。D1 和 D2 各有一条实际任职关系，均指向 D |
+| Authorization | grantor: `Ref<Person\|Agent>` [1]、grantee: `Ref<Person\|Agent\|Post>` [1]、scope: `Ref<Product\|Project\|Work Issue>` [1]、conditions: ContentLocation [1]（允许的行为及适用约束）、effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] |
 
 `basis` 指向作出安排的有效决定或适用制度的具体条款。`responsibility` 则指出承担哪些职责。委任、任职与授权可以写在同一份决定中，分别指明范围、保留事项和生效期间。能否行权，取决于当时的有效条件。若需分别追踪变更、撤销或接续，可以直接引用其中相应的条款。
 
 本例以 H 为委任人。若岗位设在实际机构中，还须辨明谁有权代表该机构作出委任或授权，以及权力从何而来。机构名称无法代替实际行动者。本例未规定智能体可独立成为产品责任主体或委任人。
+
+**授权给谁。** H 在本例中授权给 D1 本人。同一人换岗后能否继续行权，取决于该项授权是否限定了任职条件。授权也可以指向一个具体岗位。Delegate、Chief 和 Worker 岗位都可以在权源允许的范围内获得业务授权。行权时须核对岗位的类别与归属、当时的任职及分工、授权范围与期限。
+
+例如，A 在 C 岗位上安排 T 已承接的工作，行使的是团队采用的 Chief 类别规则赋予任职者的常态职权。若 A 还要改变产品承诺或对外开放服务，须另有适用的授权。能否执行相应操作，还取决于环境许可。
 
 **换任与共同履责。** D1 离任后，授予 D1 本人的权力不会转给 D2。若 H 原先明确授权给稳定的岗位 D，继任者符合原授权规定的任职、分工和适用条件时，可以按该项仍然有效的授权接续。需要共同决定时，按已有规则辨认哪些人的意见必须同时具备。未规定共同决定方式时，不能由参与人数推断表决规则。已生效的决定在其适用范围内继续有效，未决事项仍须由有权者处理。
 
@@ -128,9 +148,9 @@ Chief 岗位可以配置 QA / Tester，Worker 岗位也可以配置 Architect，
 
 | 本节对象 | 核心表示 |
 | --- | --- |
-| Work Issue | name: String [1]；scope: `Ref<Product\|Project>` 或固定调查依据 URI [0..1]，三者择一；正式承接后 scope [1]，conditions: 适用的需求表达、固定调查问题或处置条件的具体条款定位 [1..*] |
-| 当前责任承担 | responsible: `Ref<Team\|Person\|Agent>` [0..1]；正式承接后相对于有效范围 [1]；Team 分支 mainPost: `Ref<Post>` [0..1]，须为该团队的 Chief 或 Worker 岗位、supportedBy: `Ref<Team>` [0..*]；由人或智能体直接承担时不设置 mainPost；实际承接关系 effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: URI [1] |
-| 实际 Activity（事实已知时） | performer: `Ref<Person\|Agent>` [1..*]；definition: URI [0..1]；work: `Ref<Work Issue>` [0..*]；started: DateTime [1]、ended: DateTime [0..1]；used、generated: 固定内容引用，各 [0..*]；environment: 实际环境标识或原生定位 [0..*]；executions: 原生执行记录定位 [0..*] |
+| Work Issue | name: String [1]；scope: `Ref<Product\|Project>` 或固定调查依据 ContentLocation [0..1]，三者择一；正式承接后 scope [1]，conditions: ContentLocation [1..*]（需求表达、调查问题或处置条件） |
+| 当前责任承担 | responsible: `Ref<Team\|Person\|Agent>` [0..1]；正式承接后相对于有效范围 [1]；mainPost: `Ref<Post>` [0..1]，仅在团队承担时使用，须为该团队的 Chief 或 Worker 岗位、supportedBy: `Ref<Team>` [0..*]；effectiveFrom: DateTime [1]、effectiveUntil: DateTime [0..1]、basis: ContentLocation [1] |
+| 实际 Activity（事实已知时） | performer: `Ref<Person\|Agent>` [1..*]；definition: ContentLocation [0..1]；work: `Ref<Work Issue>` [0..*]；started: DateTime [1]、ended: DateTime [0..1]；used: ContentLocation [0..*]、generated: ContentLocation [0..*]；environment: 实际环境标识或原生定位 [0..*]；executions: 原生执行记录定位 [0..*] |
 
 尚未整理成具体工作的问题或建议，先留在来源记录或候选讨论中。形成可独立追踪的工作项时，至少要有一项明确的结果条件。调查任务可以把要回答的问题写成结果条件。工作项可以暂未承接，范围、负责者和开工条件仍待落实。正式承接后，必须明确适用范围及实际承担者。工作环境或依赖未就绪时，已承接的工作仍可能无法开始。
 
