@@ -43,6 +43,18 @@
 - **把想法变成可判断的选择**　把已有证据和各个办法的代价摆在一起，你就能看清还要决定什么。
 - **组织专业团队承接**　受托的 Personal Agent 可以协调不同专业的成员，让他们带着依据提出建议和异议。
 
+## 这些产品接走了什么工作 {#intro-products}
+
+假如你把改签的事交给助手，临走前只说了一句：“有变化再告诉我。”到了下午，办理进度没变，免费改签却只剩半小时。它现在该不该打扰你？
+
+**什么变化值得提醒你？** 从几款产品的公开说明里，可以看到几种做法。[Meta Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) 可以围绕你的目标在后台继续工作，情况有变时再来找你。[Claude Duet](https://claude.com/resources/articles/claude-duet) 会筛选需要你关注的事项，在代表你行动前先确认。[ChatGPT Dots](https://openai.com/index/introducing-dots/) 可以接着先前的对话跟进一件事。这里有个容易忽略的限制。按 OpenAI 的[安全说明](https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/)，dot 主动在后台查找线索时只能读取获准的信息。发现期限将至，和替你改签，是两件权限不同的事。
+
+**哪段工作可以反复交出去？** 你也许想让助手每天查一次办理进度。2026 年 8 月推出的 [Grok Bot](https://grok.com/news/introducing-grok-bot)，在[9 月的指南](https://grok.com/guides/bot/grok-bot-101)中介绍了如何让任务按时间或事件触发（Routines）。但如果今天的截止时间提前了，按原计划明早再查就晚了。定时执行解决了何时再查的问题。谁负责发现安排已经不合适，谁有权改动它，还要另行约定。
+
+**换了接手的人，工作怎样继续？** 假如你想为许多旅客做一项提醒服务，就得有人研究旅客什么时候需要消息，也得有人查办理系统能多早给出可靠结果。[Manus Cue](https://help.manus.im/en/articles/17190150-what-is-new-in-manus-2-0) 允许各有独立身份和工作环境的 Agent 接力。在软件开发中，另一个例子是 [Claude Code 的 Projects](https://claude.com/resources/articles/projects-redesigned#context-builds-over-time)。这项在 2026 年 9 月介绍的编程功能让多个工作线程并行开展任务，共享项目记忆和资料。前面提到的 Claude Duet 则是同年 10 月推出的个人助手。
+
+一个助手能记得你为什么着急，接手开发的团队却未必知道该保护哪项选择。**本书建议把决定及其依据、适用规则和未完工作留在项目里。** 接手的人要能看出，大家答应的是及时提醒，还是代办改签，谁在核实消息来源，哪些问题仍需你决定。能否共用工具和自动执行的做法，也要看项目授权。产品说明展示了几种协作方式。要知道这些安排有没有帮到人，还得看用户实际拿到了什么。
+
 ## 用户真正拿到的结果 {#intro-foundation}
 
 在我们的一次实践中，开发人员已经在自己的环境里试过一项功能，需要它的人却在发布版里找不到。人只好回头追问交付了哪一版、从哪里进入。原本想交出去的协调工作，又落回自己身上。
