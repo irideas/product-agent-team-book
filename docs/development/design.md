@@ -1,6 +1,6 @@
 # Design　形成可实施的方案 {#phase-design}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Design
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从机会到方案](../index.md#opportunity)　/　Design
 
 > **本章要点**　两种方案都能完成正常流程时，比较外部依赖失效后谁仍能保护用户、谁能恢复服务。做不到的保证要带回产品取舍。
 

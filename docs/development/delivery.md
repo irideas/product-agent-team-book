@@ -1,8 +1,8 @@
 # 交付与运行 {#delivery}
 
-[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　[通用工程体系](./engineering.md#engineering-paths)　/　交付与运行
+[全书总纲](../index.md#overview)　/　[产品定义与开发体系](../index.md#part-engineering)　/　[从需求到运行](../index.md#engineering-practice)　/　交付与运行
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web) · [通用工程体系](./engineering.md#engineering-paths)
 
 > **本章要点**　发布看实际运行的组合，恢复看业务能否按期办完。即使处理速度回升，积压和新请求也可能继续争用同一份容量。
 

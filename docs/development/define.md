@@ -1,6 +1,6 @@
 # Define　明确产品承诺 {#phase-define}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Define
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从机会到方案](../index.md#opportunity)　/　Define
 
 > **本章要点**　把承诺写到能够分辨成功、失败和证据不足的程度。人群、用途或例外一变，原定的接受条件可能也要重议。
 

@@ -1,6 +1,6 @@
 # 来源与取舍 {#scope}
 
-[全书总纲](../index.md#overview)　/　术语与出处　/　来源与取舍
+[全书总纲](../index.md#overview)　/　[结语与查阅](../index.md#reading-aids)　/　[术语与出处](../index.md#references-guide)　/　来源与取舍
 
 [全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
 

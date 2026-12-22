@@ -1,6 +1,6 @@
 # 现场判断、纠偏与恢复 {#service}
 
-[全书总纲](../index.md#overview)　/　[第四篇　持续履行与自主性](../index.md#part-service)　/　现场判断、纠偏与恢复
+[全书总纲](../index.md#overview)　/　[持续履行与自主性](../index.md#part-service)　/　[运行中的责任](../index.md#service-obligations)　/　现场判断、纠偏与恢复
 
 [全书目录](../index.md#contents) · [查术语 · 回退与恢复](../lookup/terms.md#terms-revision) · [随书宣讲](../talks/web.md#talk-web)
 

@@ -1,3 +1,4 @@
+import './contents.mjs'
 import { labelTables } from '../docs/.vitepress/table-labels.mjs'
 import {readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync, cpSync} from 'node:fs'
 import {createHash} from 'node:crypto'
@@ -5,7 +6,7 @@ import {createMarkdownRenderer} from 'vitepress'
 
 const file = path => readFileSync(path,'utf8')
 const root = 'docs/.vitepress/dist/'
-const chapters = JSON.parse(file('docs/.vitepress/chapters.json')).flatMap(group=>group.items)
+const chapters = JSON.parse(file('docs/.vitepress/chapters.json')).flatMap(topic=>topic.items.flatMap(group=>group.items))
 const reader = await createMarkdownRenderer(process.cwd()+'/docs')
 labelTables(reader)
 const source = ch => 'docs/'+(ch.link.slice(1)||'index')+'.md'

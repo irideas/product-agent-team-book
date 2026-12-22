@@ -1,6 +1,6 @@
 # Verify　核实开放条件 {#phase-verify}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Verify
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从计划到可交付结果](../index.md#implementation)　/　Verify
 
 > **用户试用通过，运行方仍可能接不住。** 对同一版本、同一人群和同一用途，分别查明软件表现、用户所得和运行条件。团队只能在证据支持的范围内建议开放。
 

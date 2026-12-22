@@ -1,6 +1,6 @@
 # 引言：从想法到可靠协作 {#introduction}
 
-[总纲与全书地图](./index.md#overview)　/　导读　/　引言
+[总纲与全书地图](./index.md#overview)　/　[导读](./index.md#part-opening)　/　[全书结构与协作起点](./index.md#opening)　/　引言
 
 过去一个月，我们反复向 Agent（智能体）讲自己的想法，想开发新产品，也想改进已有产品。Agent 回应得很快。可在这段实践里，光靠一遍遍说出愿望，我们始终没能拿到真正可用的交付。
 

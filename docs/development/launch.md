@@ -1,6 +1,6 @@
 # Launch　开放服务与初期稳定 {#phase-launch}
 
-[全书总纲](../index.md#overview)　/　[第一篇　产品开发九阶段](../index.md#part-development)　/　Launch
+[全书总纲](../index.md#overview)　/　[产品开发生命周期](../index.md#part-development)　/　[从开放到持续改进](../index.md#improvement)　/　Launch
 
 > **本章要点**　把获准开放、实际可达、用户能办成事和服务有人接手分开查证。发现其中一步落空，就要决定是否暂停扩大范围。
 

@@ -1,8 +1,8 @@
 # 需求与规格 {#requirements}
 
-[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　[通用工程体系](./engineering.md#engineering-paths)　/　需求与规格
+[全书总纲](../index.md#overview)　/　[产品定义与开发体系](../index.md#part-engineering)　/　[从需求到运行](../index.md#engineering-practice)　/　需求与规格
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web) · [通用工程体系](./engineering.md#engineering-paths)
 
 > **本章要点**　从需要追到规格，再从一次观察追回应满足的条件。若成功条件含糊，就澄清判据。若判据已经明确，却看不到本次处理的结果，就保留未知并补查事实。
 

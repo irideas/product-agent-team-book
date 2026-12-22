@@ -1,6 +1,6 @@
 # 产品模型与有效约定 {#product}
 
-[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　产品模型与有效约定
+[全书总纲](../index.md#overview)　/　[产品定义与开发体系](../index.md#part-engineering)　/　[产品约定与工程基础](../index.md#toc-engineering-basis)　/　产品模型与有效约定
 
 [全书目录](../index.md#contents) · [查术语 · 产品与约定](../lookup/terms.md#terms-product) · [随书宣讲](../talks/web.md#talk-web)
 

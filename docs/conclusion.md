@@ -1,6 +1,6 @@
 # 结语　把工作托付出去以后 {#conclusion}
 
-[总纲与全书地图](./index.md#overview)　/　结语　·　[查术语](./lookup/terms.md#terms)
+[总纲与全书地图](./index.md#overview)　/　[结语与查阅](./index.md#reading-aids)　/　[协作成效回顾](./index.md#closing)　/　结语　·　[查术语](./lookup/terms.md#terms)
 
 回到[引言](./introduction.md#introduction)里那个让人疲惫的时刻。你已经把想法讲了好几遍，也听说工作有了进展。可一到要用的时候，还是得自己查清到底做了什么，再把不同的人叫到一起解释一遍。
 

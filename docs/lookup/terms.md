@@ -1,6 +1,6 @@
 # 按领域查术语 {#terms}
 
-[全书总纲](../index.md#overview)　/　术语与出处　/　按领域查术语
+[全书总纲](../index.md#overview)　/　[结语与查阅](../index.md#reading-aids)　/　[术语与出处](../index.md#references-guide)　/　按领域查术语
 
 [全书目录](../index.md#contents) · [专业出处](./sources.md#scope) · [随书宣讲](../talks/web.md#talk-web)
 

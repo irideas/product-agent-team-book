@@ -1,6 +1,6 @@
 # 团队组织与专业角色 {#team}
 
-[全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　团队组织与独立判断
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[团队分工与职责交接](../index.md#team-roles)　/　团队组织与专业角色
 
 > **本章要点**　职务名称只能指出要承担的工作。还要查当前由谁履行、能否胜任、获准决定什么，以及复核依据是否真正独立。
 

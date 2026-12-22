@@ -1,6 +1,6 @@
 # 共同履责与主动提问 {#owner}
 
-[全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　共同履责与主动提问
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　共同履责与主动提问
 
 > **本章要点**　把能查明的事实带回来，把专业疑点交给能解释的人。只有当人掌握的背景或取舍会改变产品选择时，才值得打断他。
 

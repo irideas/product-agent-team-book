@@ -64,3 +64,13 @@ details summary { cursor: pointer; color: #164c85; font-weight: 600; padding: .5
   }
   main blockquote { margin-inline: 0; }
 }
+
+/* Topic, related work, and linked chapters. Keep all three visible by default. */
+.VPSidebar .level-0 > .item > .text { font-size: 15px; color: #17243a; }
+.VPSidebar .level-1 > .item > .text { font-weight: 650; color: #194cca; }
+.VPSidebar .level-1 > .items { margin: 2px 0 8px 3px; padding-inline-start: 10px; border-inline-start: 2px solid #d8e4ff; }
+.VPSidebar .level-2.is-active > .item { background: #ecf3ff; border-radius: 4px; }
+.vp-doc #contents ~ h4 {
+  color: #194cca;
+  margin-top: 1.2em;
+}

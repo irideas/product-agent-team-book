@@ -1,6 +1,6 @@
 # 跨阶段的职责与交接 {#responsibility}
 
-[全书总纲](../index.md#overview)　/　[第二篇　产品责任与专业组织](../index.md#part-organization)　/　跨阶段的职责与交接
+[全书总纲](../index.md#overview)　/　[产品责任与专业组织](../index.md#part-organization)　/　[团队分工与职责交接](../index.md#team-roles)　/　跨阶段的职责与交接
 
 > **本章要点**　一项产品选择要交代保护谁、可改什么。专业团队带回能推翻方案的事实，改变承诺的决定再交给有相应权限的人。
 

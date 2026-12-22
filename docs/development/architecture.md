@@ -1,8 +1,8 @@
 # 架构与设计 {#architecture}
 
-[全书总纲](../index.md#overview)　/　[第三篇　产品定义与开发体系](../index.md#part-engineering)　/　[通用工程体系](./engineering.md#engineering-paths)　/　架构与设计
+[全书总纲](../index.md#overview)　/　[产品定义与开发体系](../index.md#part-engineering)　/　[从需求到运行](../index.md#engineering-practice)　/　架构与设计
 
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
+[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web) · [通用工程体系](./engineering.md#engineering-paths)
 
 > **本章要点**　沿一项关键保证找到有权改变状态的系统。它失联时，其他部件能看到什么、还允许做什么，决定方案能否成立。
 
