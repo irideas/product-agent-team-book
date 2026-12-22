@@ -32,9 +32,13 @@ export default defineConfig({
       }
     }
   },
-  head: [['meta', {name: 'robots', content:'noindex,nofollow'}]],
+  head: [
+    ['meta', {name: 'robots', content:'noindex,nofollow'}],
+    ['link', {rel: 'icon', type: 'image/svg+xml', href: '/mark.svg'}]
+  ],
   themeConfig: {
     aside: false, sidebarMenuLabel: '全书目录', outlineTitle: '本章导航',
+    logo: {src: '/mark.svg', alt: ''},
     siteTitle: '自主产品开发',
     sidebar: chapters.map(topic => ({
       text: topic.text, collapsed: false,
