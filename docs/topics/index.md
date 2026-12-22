@@ -1,6 +1,6 @@
 # 专题集 {#specials}
 
-这些专题将在后续版本中展开。每个入口介绍研究范围，已成文的基础内容可从[正文目录](../read/index.md#contents)查找。
+[专业角色主责分布](./roles.md#role-matrix)已开放查阅，可按角色和阶段找到具体成果。其余七项预告后续研究范围，已有的基础内容收在[正文目录](../read/index.md#contents)。
 
 <!-- chapters:start -->
 
@@ -13,7 +13,7 @@
 
 - [Product Owner 与 Delegate](../topics/owner.md#topic-owner)　说明怎样从模糊意图形成产品判断，明确主动提问、代理责任和授权边界。
 - [Product Agent Team 的组织与能力建设](../topics/team.md#topic-team)　说明怎样设置 Chief、Worker 等岗位，配置专业能力并保护独立判断。
-- [PDLC 流程覆盖的 14 个专业角色](../topics/roles.md#topic-roles)　逐一解释专业角色的活动、成果及跨阶段交接，说明为何不必设置十四个岗位。
+- [PDLC 流程覆盖的 14 个专业角色](../topics/roles.md#topic-roles)　从主责分布表查阅各阶段由谁负责哪些成果，追溯到 AWS 样例的 286 张原卡。
 
 ## 开发实践 {#special-practice}
 

@@ -158,6 +158,8 @@ Chief 还要检验整个团队。业务人员已修订例外，开发按新语�
 
 ## AWS 十四种专业角色与阶段分工 {#aws-roles}
 
+本节说明各专业的职责和协作关系。查某个阶段由谁对具体成果负主要责任，可直接打开[专业角色与阶段主责分布](../topics/roles.md#role-matrix)。同一专业在一项工作中承担主责，在另一项工作中可能只提供意见。
+
 - **价值、规则与对外承诺**　[Product Sponsor](#role-product-sponsor) · [Product Owner](#role-product-owner) · [Business Analyst](#role-business-analyst) · [Sales & Marketing](#role-sales-marketing)
 - **设计决策与实现约束**　[UI/UX Designer](#role-ui-ux-designer) · [Architect](#role-architect) · [Security & Compliance](#role-security-compliance) · [Developer](#role-developer)
 - **交付条件与专业核验**　[Project Manager (Delivery)](#role-project-manager) · [QA / Tester](#role-qa-tester) · [Release Manager](#role-release-manager)

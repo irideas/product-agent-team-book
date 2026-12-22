@@ -1,0 +1,2772 @@
+{
+  "revision": "55797ac5ec31797af12d50e199377c4d7e00d060",
+  "roles": [
+    "Product Sponsor",
+    "Product Owner",
+    "Business Analyst",
+    "UI/UX Designer",
+    "Architect",
+    "Security & Compliance",
+    "Site Reliability Engineer",
+    "Project Manager",
+    "Developer",
+    "QA / Tester",
+    "Release Manager",
+    "Technical Writer",
+    "Sales & Marketing",
+    "Customer Support / Success"
+  ],
+  "phases": [
+    "Discover",
+    "Define",
+    "Design",
+    "Plan",
+    "Build",
+    "Verify",
+    "Launch",
+    "Operate",
+    "Iterate"
+  ],
+  "columns": [
+    "phase",
+    "cardKind",
+    "sourcePrimaryOwner",
+    "readmeRoleName",
+    "sourceCardName",
+    "purposeZh",
+    "sourcePath"
+  ],
+  "sourceBase": "https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/",
+  "matrix": {
+    "Product Sponsor": [
+      3,
+      4,
+      7,
+      6,
+      6,
+      5,
+      6,
+      5,
+      4
+    ],
+    "Product Owner": [
+      6,
+      3,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      6
+    ],
+    "Business Analyst": [
+      4,
+      9,
+      5,
+      2,
+      3,
+      2,
+      3,
+      3,
+      5
+    ],
+    "UI/UX Designer": [
+      1,
+      0,
+      9,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "Architect": [
+      1,
+      4,
+      6,
+      5,
+      6,
+      2,
+      2,
+      3,
+      3
+    ],
+    "Security & Compliance": [
+      2,
+      5,
+      4,
+      4,
+      2,
+      2,
+      1,
+      6,
+      2
+    ],
+    "Site Reliability Engineer": [
+      0,
+      0,
+      0,
+      4,
+      1,
+      3,
+      1,
+      7,
+      0
+    ],
+    "Project Manager": [
+      2,
+      4,
+      3,
+      9,
+      7,
+      3,
+      3,
+      2,
+      4
+    ],
+    "Developer": [
+      0,
+      1,
+      0,
+      0,
+      9,
+      1,
+      1,
+      0,
+      1
+    ],
+    "QA / Tester": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      6,
+      1,
+      0,
+      1
+    ],
+    "Release Manager": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      3,
+      0,
+      0
+    ],
+    "Technical Writer": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0
+    ],
+    "Sales & Marketing": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      6,
+      1,
+      0
+    ],
+    "Customer Support / Success": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      9,
+      2
+    ]
+  },
+  "rows": [
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "business case",
+      "说明投资的成本、回报、假设和战略理由",
+      "phases/1-discover/artifacts/business-case.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "competitive landscape report",
+      "识别竞品特点与空白",
+      "phases/1-discover/artifacts/competitive-landscape-report.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "data-sensitivity flag",
+      "标记数据敏感性以启动数据保护判断",
+      "phases/1-discover/artifacts/data-sensitivity-flag.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "feasibility memo",
+      "及早判断技术方案可行性与主要风险",
+      "phases/1-discover/artifacts/feasibility-memo.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "initial project brief",
+      "概述机会、边界与项目启动所需共识",
+      "phases/1-discover/artifacts/initial-project-brief.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "market analysis report",
+      "估计市场结构、受众与机会",
+      "phases/1-discover/artifacts/market-analysis-report.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "opportunity brief",
+      "把机会证据、价值和下一决定交给决策方",
+      "phases/1-discover/artifacts/opportunity-brief.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "opportunity sizing",
+      "估算机会规模与投入价值",
+      "phases/1-discover/artifacts/opportunity-sizing.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "outcome hypothesis",
+      "提出可检验的结果假设",
+      "phases/1-discover/artifacts/outcome-hypothesis.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "pricing benchmark report",
+      "以可比价格支持定价判断",
+      "phases/1-discover/artifacts/pricing-benchmark-report.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "regulatory risk flag",
+      "提前暴露监管风险与待核事项",
+      "phases/1-discover/artifacts/regulatory-risk-flag.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "ROI model",
+      "用假设和情景估算投资回报",
+      "phases/1-discover/artifacts/roi-model.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "ROI technical inputs",
+      "为回报估算提供工程成本等技术输入",
+      "phases/1-discover/artifacts/roi-technical-inputs.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "stakeholder map",
+      "识别利益相关方及各自关切",
+      "phases/1-discover/artifacts/stakeholder-map.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "strategic alignment statement",
+      "说明机会怎样服务组织战略",
+      "phases/1-discover/artifacts/strategic-alignment-statement.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "user personas",
+      "描述代表性用户的目标、情境与障碍",
+      "phases/1-discover/artifacts/user-personas.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "validated problem statement",
+      "用证据确认要解决的用户问题",
+      "phases/1-discover/artifacts/validated-problem-statement.md"
+    ],
+    [
+      1,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "vision statement",
+      "说明想实现的产品方向与变化",
+      "phases/1-discover/artifacts/vision-statement.md"
+    ],
+    [
+      1,
+      "Outcome",
+      "Project Manager",
+      "Project Manager",
+      "aligned leadership team",
+      "形成领导团队对方向和投入的共同立场",
+      "phases/1-discover/outcomes/aligned-leadership-team.md"
+    ],
+    [
+      1,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved budget & investment commitment",
+      "确认资金及投资资源承诺",
+      "phases/1-discover/outcomes/approved-budget-investment-commitment.md"
+    ],
+    [
+      1,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "Discover exit decision",
+      "判断是否结束机会研究并进入定义",
+      "phases/1-discover/outcomes/discover-exit-decision.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "affected-audiences list",
+      "识别受变更影响的受众",
+      "phases/2-define/artifacts/affected-audiences-list.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "applicable-regulations list",
+      "列出适用的法规及义务",
+      "phases/2-define/artifacts/applicable-regulations-list.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "capability gap report",
+      "比较现状能力与目标能力的差距",
+      "phases/2-define/artifacts/capability-gap-report.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "change impact assessment",
+      "识别变更影响的流程、人员和系统",
+      "phases/2-define/artifacts/change-impact-assessment.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "charter draft",
+      "拟定项目目标、边界和治理约定",
+      "phases/2-define/artifacts/charter-draft.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "control-to-test coverage map",
+      "把安全控制逐项链接到检验",
+      "phases/2-define/artifacts/control-to-test-coverage-map.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "data inventory & classification",
+      "盘点数据及其分类",
+      "phases/2-define/artifacts/data-inventory-classification.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "dependency list",
+      "记录上下游依赖及约束",
+      "phases/2-define/artifacts/dependency-list.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "draft GTM plan",
+      "初拟市场进入路径",
+      "phases/2-define/artifacts/draft-gtm-plan.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "draft project schedule",
+      "估算主要里程碑与排期",
+      "phases/2-define/artifacts/draft-project-schedule.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "effort estimates",
+      "估计交付所需工程投入",
+      "phases/2-define/artifacts/effort-estimates.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "KPI definitions",
+      "定义指标、口径与目标",
+      "phases/2-define/artifacts/kpi-definitions.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "MVP scope statement",
+      "界定最小可行范围及排除项",
+      "phases/2-define/artifacts/mvp-scope-statement.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "NFR document",
+      "规定质量属性及约束",
+      "phases/2-define/artifacts/nfr-document.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "privacy impact assessment",
+      "评估个人数据处理对隐私的影响",
+      "phases/2-define/artifacts/privacy-impact-assessment.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "process models",
+      "描述现行及目标业务流程",
+      "phases/2-define/artifacts/process-models.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "product roadmap",
+      "组织产品方向及阶段优先安排",
+      "phases/2-define/artifacts/product-roadmap.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "requirements document",
+      "固定可追踪且可检验的需求",
+      "phases/2-define/artifacts/requirements-document.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security control requirements",
+      "把适用安全控制转成工程必须满足的要求",
+      "phases/2-define/artifacts/security-control-requirements.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "signed product charter",
+      "形成经签认的产品章程，明确范围和决定权",
+      "phases/2-define/artifacts/signed-product-charter.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "solution recommendation",
+      "比较可选方案并给出建议",
+      "phases/2-define/artifacts/solution-recommendation.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "stakeholder workshop outcomes",
+      "记录研讨中的决定和未决事项",
+      "phases/2-define/artifacts/stakeholder-workshop-outcomes.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "support process model",
+      "描述客服工作流与支持条件",
+      "phases/2-define/artifacts/support-process-model.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "system-to-process map",
+      "将业务流程映射到系统能力",
+      "phases/2-define/artifacts/system-to-process-map.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "technical feasibility findings",
+      "记录技术可行性发现、证据和风险",
+      "phases/2-define/artifacts/technical-feasibility-findings.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "test-to-requirement coverage map",
+      "核对测试是否覆盖每项需求",
+      "phases/2-define/artifacts/test-to-requirement-coverage-map.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "testable acceptance criteria",
+      "写出可判定通过与否的条件",
+      "phases/2-define/artifacts/testable-acceptance-criteria.md"
+    ],
+    [
+      2,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "traceability matrix",
+      "将需求链接到设计、测试及证据",
+      "phases/2-define/artifacts/traceability-matrix.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved business case",
+      "确认价值与投入依据可采纳",
+      "phases/2-define/outcomes/approved-business-case.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "Business Analyst",
+      "Business Analyst",
+      "approved requirements",
+      "建立获准供下游使用的需求基线",
+      "phases/2-define/outcomes/approved-requirements.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "commercial model decision",
+      "决定收费或其他商业运行模式",
+      "phases/2-define/outcomes/commercial-model-decision.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "Security & Compliance",
+      "Security & Compliance",
+      "confirmed data classification",
+      "确认数据分级结论",
+      "phases/2-define/outcomes/confirmed-data-classification.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "All roles",
+      "All roles",
+      "cross-role requirements sign-off",
+      "各执行角色确认自己承担的需求及范围",
+      "phases/2-define/outcomes/cross-role-requirements-sign-off.md"
+    ],
+    [
+      2,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "Define exit decision",
+      "判断定义成果是否足以转入设计",
+      "phases/2-define/outcomes/define-exit-decision.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "accessibility design report",
+      "记录无障碍设计判据与问题",
+      "phases/3-design/artifacts/accessibility-design-report.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "API specification",
+      "明确接口请求、响应与行为",
+      "phases/3-design/artifacts/api-specification.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architecture document",
+      "记录体系结构及关键技术决定",
+      "phases/3-design/artifacts/architecture-document.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "build-ready package",
+      "汇总代码实现所需的可用设计输入",
+      "phases/3-design/artifacts/build-ready-package.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "business-rules catalog",
+      "把业务规则集中为可追踪条目",
+      "phases/3-design/artifacts/business-rules-catalog.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "data model",
+      "定义数据实体、关系和约束",
+      "phases/3-design/artifacts/data-model.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "design-aligned test designs",
+      "将设计判据转为可执行的测试设计",
+      "phases/3-design/artifacts/design-aligned-test-designs.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "design-phase plan",
+      "组织设计工作、参与者及时间",
+      "phases/3-design/artifacts/design-phase-plan.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "design-requirements validation",
+      "核对设计是否满足需求",
+      "phases/3-design/artifacts/design-requirements-validation.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "design specification",
+      "记录可实施的设计细节与约束",
+      "phases/3-design/artifacts/design-specification.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "IA spec",
+      "定义导航和内容组织",
+      "phases/3-design/artifacts/ia-spec.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "integration map",
+      "明确各系统之间集成的边界、方向和接口",
+      "phases/3-design/artifacts/integration-map.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "interactive prototype",
+      "让目标用户试用原型，检验关键交互假设",
+      "phases/3-design/artifacts/interactive-prototype.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "journey map / service blueprint",
+      "展示用户旅程以及前台与后台衔接",
+      "phases/3-design/artifacts/journey-map-service-blueprint.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "technical options assessment",
+      "比较技术选项及权衡",
+      "phases/3-design/artifacts/technical-options-assessment.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "threat model",
+      "识别威胁与相应防护",
+      "phases/3-design/artifacts/threat-model.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "updated ROI model",
+      "以设计发现更新回报预测",
+      "phases/3-design/artifacts/updated-roi-model.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "updated traceability matrix",
+      "同步需求、设计和验证之间的追踪",
+      "phases/3-design/artifacts/updated-traceability-matrix.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "usability findings",
+      "记录用户试用暴露的可用性问题及证据",
+      "phases/3-design/artifacts/usability-findings.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "validated business-value alignment",
+      "确认设计仍支持预期业务价值",
+      "phases/3-design/artifacts/validated-business-value-alignment.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "vendor evaluation scorecard",
+      "按同一判据比较供应商",
+      "phases/3-design/artifacts/vendor-evaluation-scorecard.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "vendor risk assessment",
+      "评估供应商带来的风险",
+      "phases/3-design/artifacts/vendor-risk-assessment.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "vendor selection process outputs",
+      "留存供应商遴选过程与依据",
+      "phases/3-design/artifacts/vendor-selection-process-outputs.md"
+    ],
+    [
+      3,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "visual design mockups",
+      "呈现可评审的界面视觉方案",
+      "phases/3-design/artifacts/visual-design-mockups.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "approved design package",
+      "确立可交给实施的设计包",
+      "phases/3-design/outcomes/approved-design-package.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Security & Compliance",
+      "Security & Compliance",
+      "approved security patterns",
+      "认可适用的安全设计模式",
+      "phases/3-design/outcomes/approved-security-patterns.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "architecture executive approval",
+      "取得架构层面的高管决定",
+      "phases/3-design/outcomes/architecture-executive-approval.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "build-vs-buy decision",
+      "确定自研还是采购",
+      "phases/3-design/outcomes/build-vs-buy-decision.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "confirmed scope/budget or change request",
+      "确认范围与预算或发起变更",
+      "phases/3-design/outcomes/confirmed-scope-budget-or-change-request.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Project Manager",
+      "Project Manager",
+      "decision log from design reviews",
+      "记录各项设计评审的结论和依据",
+      "phases/3-design/outcomes/decision-log-from-design-reviews.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Architect",
+      "Architect",
+      "decision log",
+      "记录决策及其理由、状态",
+      "phases/3-design/outcomes/decision-log.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "ratified risk decisions",
+      "确认接受、缓解或转移风险的决定",
+      "phases/3-design/outcomes/ratified-risk-decisions.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security/compliance approval",
+      "形成安全与合规准备判断",
+      "phases/3-design/outcomes/security-compliance-approval.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "steering checkpoint",
+      "向项目治理方报告决策及需升级事项",
+      "phases/3-design/outcomes/steering-checkpoint.md"
+    ],
+    [
+      3,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "vendor partnership agreement",
+      "形成供应关系的明确约定",
+      "phases/3-design/outcomes/vendor-partnership-agreement.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "assigned workitems & daily status",
+      "让任务分工和每日状态可追踪",
+      "phases/4-plan/artifacts/assigned-workitems-daily-status.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "benefits plan",
+      "说明预期收益由谁、通过哪些行动实现，如何衡量",
+      "phases/4-plan/artifacts/benefits-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "changelog review process",
+      "规定如何审查变更日志",
+      "phases/4-plan/artifacts/changelog-review-process.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "delivery-ready work items",
+      "把工作项细化至可执行、可验收",
+      "phases/4-plan/artifacts/delivery-ready-work-items.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Release Manager",
+      "Release Manager",
+      "deployment runbook",
+      "说明上线步骤、检查和回退",
+      "phases/4-plan/artifacts/deployment-runbook.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "enabler backlog",
+      "按依赖关系安排后续交付所需的准备工作",
+      "phases/4-plan/artifacts/enabler-backlog.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "evidence collection plan",
+      "规划采集哪些验收或合规证据",
+      "phases/4-plan/artifacts/evidence-collection-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "executed comms per cadence",
+      "按节奏执行约定沟通",
+      "phases/4-plan/artifacts/executed-comms-per-cadence.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "feature/epic status report",
+      "报告功能或大型工作项（Epic）的交付进度",
+      "phases/4-plan/artifacts/feature-epic-status-report.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "feature flag plan",
+      "规划功能开关与启停策略",
+      "phases/4-plan/artifacts/feature-flag-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "governance calendar",
+      "安排治理活动与关键会议",
+      "phases/4-plan/artifacts/governance-calendar.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "IR plan & runbook",
+      "准备事件响应计划和操作步骤",
+      "phases/4-plan/artifacts/ir-plan-runbook.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "iteration plan",
+      "编排当前迭代范围、依赖与责任",
+      "phases/4-plan/artifacts/iteration-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "onboarded team",
+      "使团队具备按当前约定开工的条件",
+      "phases/4-plan/artifacts/onboarded-team.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "pipeline security controls",
+      "在流水线中布置安全控制",
+      "phases/4-plan/artifacts/pipeline-security-controls.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "prioritized backlog",
+      "形成按价值、依赖和风险排序的待办",
+      "phases/4-plan/artifacts/prioritized-backlog.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "provisioned environments",
+      "提供可以使用的相应工作环境",
+      "phases/4-plan/artifacts/provisioned-environments.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "RAID log",
+      "维护风险、假设、问题及依赖",
+      "phases/4-plan/artifacts/raid-log.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "resource schedule",
+      "排定资源和可用时段",
+      "phases/4-plan/artifacts/resource-schedule.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "risk register",
+      "登记风险、影响、责任和应对",
+      "phases/4-plan/artifacts/risk-register.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security test plan",
+      "设计安全验证范围与方法",
+      "phases/4-plan/artifacts/security-test-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "service-level objectives",
+      "建立服务可靠性的量化目标",
+      "phases/4-plan/artifacts/service-level-objectives.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "skills requirement input",
+      "明确所需能力和缺口",
+      "phases/4-plan/artifacts/skills-requirement-input.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "stakeholder comms plan",
+      "规划利益相关方沟通对象和节奏",
+      "phases/4-plan/artifacts/stakeholder-comms-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "technical milestone plan",
+      "列清技术里程碑及判断条件",
+      "phases/4-plan/artifacts/technical-milestone-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "telemetry plan",
+      "定义埋点与观测如何支持预期指标",
+      "phases/4-plan/artifacts/telemetry-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "test plan",
+      "规划验证范围、环境、数据与判据",
+      "phases/4-plan/artifacts/test-plan.md"
+    ],
+    [
+      4,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "working CI/CD pipeline",
+      "建立可工作的持续集成和交付流水线",
+      "phases/4-plan/artifacts/working-ci-cd-pipeline.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved benefits plan",
+      "确认收益计划可作为后续跟踪依据",
+      "phases/4-plan/outcomes/approved-benefits-plan.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved resource commitment",
+      "确认所需资源获得承诺",
+      "phases/4-plan/outcomes/approved-resource-commitment.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "baselined schedule & budget commitment",
+      "确认进度与预算基线",
+      "phases/4-plan/outcomes/baselined-schedule-budget-commitment.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "escalation policy",
+      "约定问题何时以及向谁升级",
+      "phases/4-plan/outcomes/escalation-policy.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "internal kickoff announcement",
+      "将开工、目标及安排同步给内部团队",
+      "phases/4-plan/outcomes/internal-kickoff-announcement.md"
+    ],
+    [
+      4,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "portfolio priority decision",
+      "确定产品在组合中的优先级",
+      "phases/4-plan/outcomes/portfolio-priority-decision.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architecture status report",
+      "报告架构实现状态及偏离",
+      "phases/5-build/artifacts/architecture-status-report.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "assumptions & benefits-tracking log",
+      "跟踪实现过程的假设及已观察收益",
+      "phases/5-build/artifacts/assumptions-benefits-tracking-log.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "automated test suite",
+      "形成可重复运行的自动化测试",
+      "phases/5-build/artifacts/automated-test-suite.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "budget burn report",
+      "报告实际消耗与预算偏差",
+      "phases/5-build/artifacts/budget-burn-report.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "change control package",
+      "把范围变更的依据和影响整理供决策",
+      "phases/5-build/artifacts/change-control-package.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "change impact report",
+      "记录变更对工作和受众的影响",
+      "phases/5-build/artifacts/change-impact-report.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "clarified requirements",
+      "将澄清后需求交给设计、实现和验证",
+      "phases/5-build/artifacts/clarified-requirements.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "conformance findings",
+      "记录实现对相关规范的符合与偏差",
+      "phases/5-build/artifacts/conformance-findings.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "cross-team sync notes",
+      "记录跨团队依赖及协调事项",
+      "phases/5-build/artifacts/cross-team-sync-notes.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "design guidance sessions",
+      "就设计实施中的疑问提供指导",
+      "phases/5-build/artifacts/design-guidance-sessions.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "executive status update",
+      "向管理层同步决定和风险",
+      "phases/5-build/artifacts/executive-status-update.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "feature code",
+      "形成符合约定的功能实现",
+      "phases/5-build/artifacts/feature-code.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "generated API docs",
+      "随接口实现生成相应文档",
+      "phases/5-build/artifacts/generated-api-docs.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "governance briefing",
+      "将需治理的情况及决定整理成简报",
+      "phases/5-build/artifacts/governance-briefing.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "implemented workitems",
+      "实现并交验已承诺的工作项",
+      "phases/5-build/artifacts/implemented-workitems.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "instrumented code",
+      "在实现中加入可观察的度量或日志",
+      "phases/5-build/artifacts/instrumented-code.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "integration test results",
+      "记录实际集成组合、测试结果与失败证据",
+      "phases/5-build/artifacts/integration-test-results.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "lint/static-analysis report",
+      "记录静态检查及偏差",
+      "phases/5-build/artifacts/lint-static-analysis-report.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "managed vendor deliverables",
+      "跟踪供应商交件及接收条件",
+      "phases/5-build/artifacts/managed-vendor-deliverables.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "merged code in main branch",
+      "在参照示例的主干上集成已审代码",
+      "phases/5-build/artifacts/merged-code-in-main-branch.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "MVP",
+      "形成可验证价值的最小产品",
+      "phases/5-build/artifacts/mvp.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "process improvement actions",
+      "将反馈落实为流程改进动作",
+      "phases/5-build/artifacts/process-improvement-actions.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "requirements questions log",
+      "跟踪待澄清的需求问题及其结论",
+      "phases/5-build/artifacts/requirements-questions-log.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "reviewed change log",
+      "复核本次变更日志及范围",
+      "phases/5-build/artifacts/reviewed-change-log.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "reviewed code",
+      "完成代码审查并记录处置",
+      "phases/5-build/artifacts/reviewed-code.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "technical impact analysis",
+      "分析变更的技术影响和受影响边界",
+      "phases/5-build/artifacts/technical-impact-analysis.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "triaged vulnerabilities",
+      "按风险分流并安排漏洞处置",
+      "phases/5-build/artifacts/triaged-vulnerabilities.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "updated ADRs",
+      "更新已作出的架构决策记录",
+      "phases/5-build/artifacts/updated-adrs.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "updated RAID log",
+      "更新风险、假设、问题及依赖",
+      "phases/5-build/artifacts/updated-raid-log.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "vulnerability scan report",
+      "记录漏洞扫描发现及关联版本",
+      "phases/5-build/artifacts/vulnerability-scan-report.md"
+    ],
+    [
+      5,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "weekly/biweekly status report",
+      "按周或双周报告进展和卡点",
+      "phases/5-build/artifacts/weekly-biweekly-status-report.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Product Owner",
+      "Product Owner",
+      "accepted increments",
+      "记录哪些增量被接收及适用范围",
+      "phases/5-build/outcomes/accepted-increments.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "business-case reconfirmation or reset",
+      "复核原商业依据或重置投资假设",
+      "phases/5-build/outcomes/business-case-reconfirmation-or-reset.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "committed design partners",
+      "确认设计合作方承诺",
+      "phases/5-build/outcomes/committed-design-partners.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Architect",
+      "Architect",
+      "resolved technical blockers",
+      "记录技术阻塞如何解除",
+      "phases/5-build/outcomes/resolved-technical-blockers.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "scope-change decisions",
+      "确定范围变更是否批准",
+      "phases/5-build/outcomes/scope-change-decisions.md"
+    ],
+    [
+      5,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "unblocked dependencies",
+      "提供下游继续工作所缺的条件",
+      "phases/5-build/outcomes/unblocked-dependencies.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "accessibility audit report",
+      "记录无障碍审计覆盖和发现",
+      "phases/6-verify/artifacts/accessibility-audit-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architectural risk report",
+      "说明架构未决风险与影响",
+      "phases/6-verify/artifacts/architectural-risk-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architecture validation report",
+      "以证据评估实现是否满足架构约定",
+      "phases/6-verify/artifacts/architecture-validation-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "benefits-readiness report",
+      "评估是否具备实现可衡量收益的条件",
+      "phases/6-verify/artifacts/benefits-readiness-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "defect status & triage cadence",
+      "维持缺陷状态与分流节奏",
+      "phases/6-verify/artifacts/defect-status-triage-cadence.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "launch-readiness assessment",
+      "判断发布前的总体准备程度",
+      "phases/6-verify/artifacts/launch-readiness-assessment.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "launch-readiness status pack",
+      "汇总发布准备证据、风险及未决事项",
+      "phases/6-verify/artifacts/launch-readiness-status-pack.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "migration runbook validation",
+      "验证迁移步骤与恢复安排是否可用",
+      "phases/6-verify/artifacts/migration-runbook-validation.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "performance test report",
+      "报告性能测试目标及实测结果",
+      "phases/6-verify/artifacts/performance-test-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "readiness assessment",
+      "形成跨专业准备度判断",
+      "phases/6-verify/artifacts/readiness-assessment.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "recruited UAT cohort",
+      "招募适合用户验收的参与群体",
+      "phases/6-verify/artifacts/recruited-uat-cohort.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "regression test results",
+      "记录回归检验结果与未覆盖范围",
+      "phases/6-verify/artifacts/regression-test-results.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "resilience test results",
+      "记录系统面对故障时的试验结果",
+      "phases/6-verify/artifacts/resilience-test-results.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security test report",
+      "记录安全验证结果和剩余风险",
+      "phases/6-verify/artifacts/security-test-report.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Release Manager",
+      "Release Manager",
+      "stable build/deploy pipeline",
+      "确认构建及部署流水线达到稳定要求",
+      "phases/6-verify/artifacts/stable-build-deploy-pipeline.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "triaged UAT defects",
+      "分流用户验收发现的缺陷",
+      "phases/6-verify/artifacts/triaged-uat-defects.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "UAT coordination & results",
+      "组织用户验收并留下检验结论",
+      "phases/6-verify/artifacts/uat-coordination-results.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Release Manager",
+      "Release Manager",
+      "validated staging environment",
+      "确认预发布环境与检验需要相符",
+      "phases/6-verify/artifacts/validated-staging-environment.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Technical Writer",
+      "Technical Writer",
+      "verified docs",
+      "核实产品文档准确、齐备且同版",
+      "phases/6-verify/artifacts/verified-docs.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "verified KPI telemetry",
+      "核实指标观测能反映预期行为",
+      "phases/6-verify/artifacts/verified-kpi-telemetry.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "verify execution plan",
+      "组织验证顺序、责任和进入条件",
+      "phases/6-verify/artifacts/verify-execution-plan.md"
+    ],
+    [
+      6,
+      "Artifact",
+      "UI/UX Designer",
+      "UI/UX Designer",
+      "visual QA report",
+      "核对实现画面与视觉要求",
+      "phases/6-verify/artifacts/visual-qa-report.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved known-issues & risk acceptance",
+      "确认已知问题和剩余风险可接受",
+      "phases/6-verify/outcomes/approved-known-issues-risk-acceptance.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved launch cohort",
+      "确认发布目标群体",
+      "phases/6-verify/outcomes/approved-launch-cohort.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "committed launch date",
+      "确认本次正式发布日期",
+      "phases/6-verify/outcomes/committed-launch-date.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Security & Compliance",
+      "Security & Compliance",
+      "compliance go/no-go",
+      "裁定合规条件是否允许发布",
+      "phases/6-verify/outcomes/compliance-go-no-go.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "PRR sign-off",
+      "确认生产准备评审结果",
+      "phases/6-verify/outcomes/prr-sign-off.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "QA/Tester",
+      "QA / Tester",
+      "UAT/beta sign-off",
+      "确认用户验收或测试发布的结论",
+      "phases/6-verify/outcomes/uat-beta-sign-off.md"
+    ],
+    [
+      6,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "warmed market & analyst briefings",
+      "提前向市场与分析师说明发布方向",
+      "phases/6-verify/outcomes/warmed-market-analyst-briefings.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "analyst/press coverage",
+      "记录分析师与媒体的对应报道",
+      "phases/7-launch/artifacts/analyst-press-coverage.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architectural launch signals",
+      "记录发布时与架构相关的异常信号",
+      "phases/7-launch/artifacts/architectural-launch-signals.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "board/investor launch narrative",
+      "为董事会或投资者说明发布价值",
+      "phases/7-launch/artifacts/board-investor-launch-narrative.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "connected KPI data pipeline",
+      "接通上线指标的数据采集链路",
+      "phases/7-launch/artifacts/connected-kpi-data-pipeline.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "demo assets",
+      "准备受众可以理解的产品演示资料",
+      "phases/7-launch/artifacts/demo-assets.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "executed launch comms",
+      "落实已约定的发布沟通",
+      "phases/7-launch/artifacts/executed-launch-comms.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Technical Writer",
+      "Technical Writer",
+      "feature documentation",
+      "形成可用的功能文档",
+      "phases/7-launch/artifacts/feature-documentation.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "internal launch announcement",
+      "向内部团队同步发布决定和影响",
+      "phases/7-launch/artifacts/internal-launch-announcement.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "launch announcement emails/notices",
+      "向目标对象发送发布邮件或通知",
+      "phases/7-launch/artifacts/launch-announcement-emails-notices.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "launch announcement",
+      "向目标受众发布正式公告",
+      "phases/7-launch/artifacts/launch-announcement.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "launch run-of-show",
+      "安排发布当天的顺序、责任与窗口",
+      "phases/7-launch/artifacts/launch-run-of-show.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "live sales processes",
+      "确认销售流程已具备实际运行条件",
+      "phases/7-launch/artifacts/live-sales-processes.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "live support processes",
+      "确认支持流程可实际使用",
+      "phases/7-launch/artifacts/live-support-processes.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "marketing collateral",
+      "准备与实际产品一致的营销资料",
+      "phases/7-launch/artifacts/marketing-collateral.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "pre-launch metrics baseline",
+      "记录发布前指标基线",
+      "phases/7-launch/artifacts/pre-launch-metrics-baseline.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "pricing & packaging plan",
+      "确定价格和产品套餐",
+      "phases/7-launch/artifacts/pricing-packaging-plan.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "production validation",
+      "检查正式环境中的版本和可用性",
+      "phases/7-launch/artifacts/production-validation.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Release Manager",
+      "Release Manager",
+      "release notes",
+      "说明本次交付变化、已知问题及影响",
+      "phases/7-launch/artifacts/release-notes.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Release Manager",
+      "Release Manager",
+      "released product in production",
+      "确认制品已实际投入正式运行",
+      "phases/7-launch/artifacts/released-product-in-production.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "rolled-out process changes",
+      "使相关人员开始使用调整后的业务流程",
+      "phases/7-launch/artifacts/rolled-out-process-changes.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "trained sales & support teams",
+      "使销售和支持团队具备交付所需知识",
+      "phases/7-launch/artifacts/trained-sales-support-teams.md"
+    ],
+    [
+      7,
+      "Artifact",
+      "Technical Writer",
+      "Technical Writer",
+      "user guides",
+      "提供面向用户的操作指引",
+      "phases/7-launch/artifacts/user-guides.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "continue/rollback decision",
+      "依据运行信号决定保持或回退",
+      "phases/7-launch/outcomes/continue-rollback-decision.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Project Manager",
+      "Project Manager",
+      "go/no-go decision package",
+      "汇集是否可以发布的证据与风险",
+      "phases/7-launch/outcomes/go-no-go-decision-package.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Product Owner",
+      "Product Owner",
+      "go/no-go decision",
+      "记录有权方是否允许发布的决定",
+      "phases/7-launch/outcomes/go-no-go-decision.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Security & Compliance",
+      "Security & Compliance",
+      "legal approval",
+      "取得适用的法律审查决定",
+      "phases/7-launch/outcomes/legal-approval.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "live launch-day status",
+      "跟踪发布当天实际进展",
+      "phases/7-launch/outcomes/live-launch-day-status.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Business Analyst",
+      "Business Analyst",
+      "live launch KPI dashboard",
+      "用实时仪表板观察上线指标",
+      "phases/7-launch/outcomes/live-launch-kpi-dashboard.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "recognized team & captured wins",
+      "确认团队贡献并记录本次可复用成果",
+      "phases/7-launch/outcomes/recognized-team-captured-wins.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Architect",
+      "Architect",
+      "rollback safety sign-off",
+      "确认回退在既定条件下是安全的",
+      "phases/7-launch/outcomes/rollback-safety-sign-off.md"
+    ],
+    [
+      7,
+      "Outcome",
+      "Release Manager",
+      "Release Manager",
+      "stabilized launch window",
+      "确认上线观察期稳定结束",
+      "phases/7-launch/outcomes/stabilized-launch-window.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "access review results",
+      "记录访问权限复查结果",
+      "phases/8-operate/artifacts/access-review-results.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "activated customers",
+      "确认客户开始使用并进入服务",
+      "phases/8-operate/artifacts/activated-customers.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architectural health report",
+      "评估架构运行健康与风险",
+      "phases/8-operate/artifacts/architectural-health-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "architecture updates",
+      "记录运行后应调整的架构内容",
+      "phases/8-operate/artifacts/architecture-updates.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "audit evidence",
+      "收集可供审查的审计证据",
+      "phases/8-operate/artifacts/audit-evidence.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "audit report / attestation",
+      "形成审计结论或证明",
+      "phases/8-operate/artifacts/audit-report-attestation.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "business performance report",
+      "汇总产品运行的业务表现",
+      "phases/8-operate/artifacts/business-performance-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "cost & capacity report",
+      "把资源成本和容量计划联系起来",
+      "phases/8-operate/artifacts/cost-capacity-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Technical Writer",
+      "Technical Writer",
+      "customer-facing knowledge base",
+      "维护可供客户直接使用的知识",
+      "phases/8-operate/artifacts/customer-facing-knowledge-base.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "customer resolution",
+      "解决客户问题并确认处理结果",
+      "phases/8-operate/artifacts/customer-resolution.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "DR test results",
+      "记录灾难恢复测试能力及缺口",
+      "phases/8-operate/artifacts/dr-test-results.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "escalated issue ticket",
+      "将需进一步处理的问题交给责任方",
+      "phases/8-operate/artifacts/escalated-issue-ticket.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "health scores & at-risk list",
+      "识别客户健康度和流失风险",
+      "phases/8-operate/artifacts/health-scores-at-risk-list.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "incident investigation report",
+      "查明服务事件的影响及经过",
+      "phases/8-operate/artifacts/incident-investigation-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "incident postmortem",
+      "复盘服务事件成因和纠正措施",
+      "phases/8-operate/artifacts/incident-postmortem.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "known-issues list",
+      "维护准确可查的已知问题",
+      "phases/8-operate/artifacts/known-issues-list.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "margin & CAC/LTV report",
+      "衡量利润和获客成本/客户价值",
+      "phases/8-operate/artifacts/margin-cac-ltv-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "monitoring dashboards & alerts",
+      "维护观测仪表和告警",
+      "phases/8-operate/artifacts/monitoring-dashboards-alerts.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "ongoing benefits tracking",
+      "持续观察收益是否兑现",
+      "phases/8-operate/artifacts/ongoing-benefits-tracking.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "operating review meetings",
+      "组织运行状态与问题评审",
+      "phases/8-operate/artifacts/operating-review-meetings.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "operational performance review",
+      "评价运行表现并提出改进方向",
+      "phases/8-operate/artifacts/operational-performance-review.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "patched dependencies",
+      "维护已修补的依赖及其影响",
+      "phases/8-operate/artifacts/patched-dependencies.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "prioritized prod issue log",
+      "按严重性与影响排序正式环境问题",
+      "phases/8-operate/artifacts/prioritized-prod-issue-log.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "renewal & expansion bookings",
+      "记录已签下的续约与扩展",
+      "phases/8-operate/artifacts/renewal-expansion-bookings.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "renewal & expansion pipeline",
+      "跟踪续约及扩展机会",
+      "phases/8-operate/artifacts/renewal-expansion-pipeline.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "revenue report",
+      "报告已发生的经营收入",
+      "phases/8-operate/artifacts/revenue-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Site Reliability Engineer",
+      "Site Reliability Engineer",
+      "root cause analysis report",
+      "分析问题根因并衔接行动",
+      "phases/8-operate/artifacts/root-cause-analysis-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "scale-readiness report",
+      "判断容量与系统能否承受增长",
+      "phases/8-operate/artifacts/scale-readiness-report.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security incident postmortems",
+      "记录安全事件的原因和纠正措施",
+      "phases/8-operate/artifacts/security-incident-postmortems.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security monitoring alerts",
+      "记录安全观察触发的告警",
+      "phases/8-operate/artifacts/security-monitoring-alerts.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "support/VoC trend analysis",
+      "从支持和客户声音中识别趋势",
+      "phases/8-operate/artifacts/support-voc-trend-analysis.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "tagged support-ticket dataset",
+      "把支持记录标注为可分析资料",
+      "phases/8-operate/artifacts/tagged-support-ticket-dataset.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "triaged ticket queue",
+      "分类与分派支持请求",
+      "phases/8-operate/artifacts/triaged-ticket-queue.md"
+    ],
+    [
+      8,
+      "Artifact",
+      "Sales & Marketing",
+      "Sales & Marketing",
+      "win-loss insights",
+      "分析获得或失去客户的原因",
+      "phases/8-operate/artifacts/win-loss-insights.md"
+    ],
+    [
+      8,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "approved incident comms",
+      "确认事件沟通内容与范围",
+      "phases/8-operate/outcomes/approved-incident-comms.md"
+    ],
+    [
+      8,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "business review decisions",
+      "记录经营评审后形成的决定",
+      "phases/8-operate/outcomes/business-review-decisions.md"
+    ],
+    [
+      8,
+      "Outcome",
+      "Project Manager",
+      "Project Manager",
+      "steady-state operating handoff",
+      "将稳定运行责任与资料正式交给运营方",
+      "phases/8-operate/outcomes/steady-state-operating-handoff.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "adoption metrics",
+      "衡量用户采用情况",
+      "phases/9-iterate/artifacts/adoption-metrics.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "benefits-realization report",
+      "比较实际兑现的收益与计划",
+      "phases/9-iterate/artifacts/benefits-realization-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "benefits-shortfall report",
+      "指出未兑现的收益及原因",
+      "phases/9-iterate/artifacts/benefits-shortfall-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "QA/Tester",
+      "QA / Tester",
+      "bug reports",
+      "记录可复查的缺陷及重现条件",
+      "phases/9-iterate/artifacts/bug-reports.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "closed project & archive",
+      "结束项目并保存必要资料",
+      "phases/9-iterate/artifacts/closed-project-archive.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "deprecation plan",
+      "安排淘汰或退出产品能力",
+      "phases/9-iterate/artifacts/deprecation-plan.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "experiment results",
+      "记录实验结果、证据和限制",
+      "phases/9-iterate/artifacts/experiment-results.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "feedback insights report",
+      "整理反馈中可用于决策的发现",
+      "phases/9-iterate/artifacts/feedback-insights-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "KPI performance report",
+      "报告指标表现及趋势",
+      "phases/9-iterate/artifacts/kpi-performance-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "lessons-learned repository",
+      "整理下一轮可以沿用的经验",
+      "phases/9-iterate/artifacts/lessons-learned-repository.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "modernization plan",
+      "规划系统现代化改进",
+      "phases/9-iterate/artifacts/modernization-plan.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "next-cycle opportunity backlog",
+      "把新机会整理供下周期选择",
+      "phases/9-iterate/artifacts/next-cycle-opportunity-backlog.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "NPS & health scores",
+      "衡量推荐倾向及客户健康",
+      "phases/9-iterate/artifacts/nps-health-scores.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "ongoing insights feed",
+      "持续把使用和反馈见解交给相关专业",
+      "phases/9-iterate/artifacts/ongoing-insights-feed.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Developer",
+      "Developer",
+      "patched application release",
+      "发布修复后的应用版本",
+      "phases/9-iterate/artifacts/patched-application-release.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "prioritized bug list",
+      "按影响与风险排序待修缺陷",
+      "phases/9-iterate/artifacts/prioritized-bug-list.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "prioritized tech-debt list",
+      "按价值与风险排序技术债",
+      "phases/9-iterate/artifacts/prioritized-tech-debt-list.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Sponsor",
+      "Product Sponsor",
+      "profitability assessment vs. business case",
+      "对照原商业依据检视利润",
+      "phases/9-iterate/artifacts/profitability-assessment-vs-business-case.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "regulatory change impact",
+      "衡量监管变化对产品的影响",
+      "phases/9-iterate/artifacts/regulatory-change-impact.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "retrospective report",
+      "做好复盘并形成改进结论",
+      "phases/9-iterate/artifacts/retrospective-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Project Manager",
+      "Project Manager",
+      "scheduled benefits reviews",
+      "排定收益检视活动及责任",
+      "phases/9-iterate/artifacts/scheduled-benefits-reviews.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Security & Compliance",
+      "Security & Compliance",
+      "security posture report",
+      "汇报安全状态及改进需要",
+      "phases/9-iterate/artifacts/security-posture-report.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Architect",
+      "Architect",
+      "updated architecture roadmap",
+      "据运行和产品变化调整架构演进",
+      "phases/9-iterate/artifacts/updated-architecture-roadmap.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Business Analyst",
+      "Business Analyst",
+      "updated business case",
+      "将最新结果纳入商业依据",
+      "phases/9-iterate/artifacts/updated-business-case.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Product Owner",
+      "Product Owner",
+      "updated roadmap",
+      "调整产品路线安排",
+      "phases/9-iterate/artifacts/updated-roadmap.md"
+    ],
+    [
+      9,
+      "Artifact",
+      "Customer Support",
+      "Customer Support / Success",
+      "user feedback log",
+      "集中记录用户反馈及来源",
+      "phases/9-iterate/artifacts/user-feedback-log.md"
+    ],
+    [
+      9,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "portfolio investment decision",
+      "决定是否继续或调整组合投资",
+      "phases/9-iterate/outcomes/portfolio-investment-decision.md"
+    ],
+    [
+      9,
+      "Outcome",
+      "Product Sponsor",
+      "Product Sponsor",
+      "reforecast decision",
+      "决定是否及如何更新原预测",
+      "phases/9-iterate/outcomes/reforecast-decision.md"
+    ]
+  ]
+}

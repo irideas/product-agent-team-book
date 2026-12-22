@@ -8,6 +8,37 @@ const file = path => readFileSync(path,'utf8')
 const root = 'docs/.vitepress/dist/'
 const catalogue = JSON.parse(file('docs/.vitepress/chapters.json'))
 const chapters = catalogue.flatMap(topic=>topic.items.flatMap(group=>group.items.map(ch=>({...ch,channel:topic.id}))))
+// The nine detail pages belong to the reference topic, outside the main reading order.
+const roleTopic = chapters.findIndex(ch=>ch.id==='topic-roles')
+if (roleTopic < 0) throw Error('Missing role topic')
+const cardData = JSON.parse(file('docs/topics/roles/data/primary-owners.json'))
+const details = cardData.phases.map(phase=>{
+  const slug = phase.toLowerCase()
+  return {text:phase, link:'/topics/roles/'+slug, id:'roles-'+slug, channel:'topic-channel'}
+})
+chapters.splice(roleTopic+1,0,...details)
+// Keep the authored matrix, role headings and links to the original cards in sync.
+const matrixText = file('docs/topics/roles.md')
+const {rows,roles,matrix,sourceBase} = cardData
+if (new Set(rows.map(r=>r[6])).size!==286 || rows.length!==286 ||
+    rows.filter(r=>r[1]==='Artifact').length!==233 || rows.filter(r=>r[1]==='Outcome').length!==53 ||
+    rows.filter(r=>r[3]==='All roles').length!==1) throw Error('Unexpected AWS sample scope')
+for (const [j,ch] of details.entries()) {
+  const parts = file('docs'+ch.link+'.md').split(/^## /m).slice(1)
+  for (const [i,name] of [...roles,'All roles'].entries()) {
+    const id = 'p'+(j+1)+'-r'+(i+1)
+    const cards = rows.filter(r=>r[0]===j+1 && r[3]===name)
+    const part = parts.find(p=>p.includes('{#'+id+'}'))
+    if (i<roles.length && cards.length!==matrix[name][j]) throw Error('Count: '+id)
+    if (!cards.length) {
+      if (part || matrixText.includes('#'+id+'"')) throw Error('Unexpected entry: '+id)
+      continue
+    }
+    if (!part?.startsWith(name) || !matrixText.includes('href=".'+ch.link.slice('/topics'.length)+'.html#'+id+'">'+cards.length+'</a>') ||
+        part.split(sourceBase).length!==cards.length+1) throw Error('Role link: '+id)
+    for (const row of cards) if (!part.includes(row[5]+'（'+row[1]+' · ['+row[4]+']('+sourceBase+row[6]+')')) throw Error(row[6])
+  }
+}
 const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
 const reader = await createMarkdownRenderer(process.cwd()+'/docs')
 labelTables(reader)

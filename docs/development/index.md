@@ -56,6 +56,10 @@
 
 ## 专业角色对产品成果的贡献 {#cycle-roles}
 
+在 Discover，Product Owner 准备商业论证。到 Define，Product Sponsor 对获批的商业论证负主要责任。
+
+[阶段主责分布表](../topics/roles.md#role-matrix)列出每项成果的主要负责者和原卡依据。
+
 [AWS 样例中的 14 种专业角色](../organization/team.md#aws-roles)共同支持产品开发。为便于理解产品成果由哪些专业共同支撑，本书按主要贡献归纳如下；各组并非 AWS 原分类，同一个 Role 也可服务多组成果。
 
 - **产品方向与责任**　Product Sponsor、Product Owner。前者关注投入和方向，后者关注产品价值、范围取舍与工作排序。
