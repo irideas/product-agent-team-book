@@ -94,6 +94,12 @@
   color: #775c37;
   background: #f7f1e7;
 }
+/* Native fragment navigation can bypass the router offset on the same page. */
+@media (max-width: 959px) {
+  .book-shell .vp-doc :is(h1, h2, h3, h4, h5, h6, details)[id] {
+    scroll-margin-block-start: calc(3.5rem + var(--vp-layout-top-height, 0px));
+  }
+}
 @media (min-width: 960px) {
   :root { --vp-sidebar-width: 248px; }
   .book-shell .VPLocalNav { display: none; }
