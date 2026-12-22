@@ -64,6 +64,6 @@ Build 原卡中将代码集成到主干的做法只适用于采用相应分支�
 
 [Technical Writer](./roles/overview.md#role-overview-12) 用相应版本的文件清单说明如何判断资料时点。[Sales & Marketing](./roles/overview.md#role-overview-13) 面向适用人群说明可以继续哪类工作，避免把阅读资料宣传为可复现构建的完整环境。[Customer Support / Success](./roles/overview.md#role-overview-14) 区分取件失败、看不懂清单和实际缺少内容的求助。Product Owner 由此判断下一步该改说明、改设计，还是重新评估产品范围。
 
-## 版本范围 {#role-scope}
+## 从角色职责到岗位安排 {#role-scope}
 
-1.0 包括十四种专业角色的全生命周期职责导读、九阶段主责分布、各项成果的具体用途和跨专业协作示例。2.0 拟分别研究 14 个 Role 的专业能力、胜任条件、跨阶段训练及如何组配岗位和任职者；本专题不提前定义那些内容。
+十四种角色和九阶段的主责分布说明各项成果由谁主导、供谁使用。安排实际工作还要结合产品风险，判断成员能否胜任、哪些判断须保持独立、岗位具备哪些职权。参见[团队组织与任职](./team.md#team-posts)中两位架构师的不同分工。

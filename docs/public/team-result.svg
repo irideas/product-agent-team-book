@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="696" viewBox="0 0 800 696" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">从工作承接到开放决定</title><desc id="dsp">两项实现分别留下候选 B 和 B2，评价人员依据适用规格对两者及其组合得出专业结论。有权者结合实际开放条件与风险作决定。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="696" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="33" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">从工作承接到开放决定</text>
+<rect x="25" y="67" width="195" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="122.5" y="97" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">预约规则 w1</text>
+<text x="122.5" y="125" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">团队 T 主责，C 统筹</text>
+<rect x="298" y="67" width="208" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="402" y="97" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">并发约束 w1a</text>
+<text x="402" y="125" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">团队内由 W 主责</text>
+<rect x="570" y="67" width="206" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="673" y="97" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">取消释放 w1b</text>
+<text x="673" y="125" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">独立的专业成果</text>
+<path d="M220 104 H296" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="259" y="94" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">分解</text>
+<path d="M124 67 V53 H673 V65" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<rect x="25" y="212" width="195" height="76" rx="10" fill="#FFF3E3" stroke="#924100" stroke-opacity=".26"/>
+<text x="122.5" y="242" text-anchor="middle" fill="#924100" font-size="20" font-weight="700">活动 A1 中断</text>
+<text x="122.5" y="270" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">保留已完成的改动</text>
+<rect x="298" y="212" width="208" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="402" y="242" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">活动 A2 接续</text>
+<text x="402" y="270" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">依据适用规格 S</text>
+<rect x="570" y="212" width="206" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="673" y="242" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">活动 A3 实现</text>
+<text x="673" y="270" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">取消后释放名额</text>
+<path d="M324 143 V184 H123 V210" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M402 143 V210" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M673 143 V210" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M220 250 H296" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="259" y="240" text-anchor="middle" fill="#924100" font-size="16" font-weight="400">接手</text>
+<rect x="298" y="350" width="208" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="402" y="380" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">候选 B</text>
+<text x="402" y="408" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">并发约束</text>
+<rect x="570" y="350" width="206" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="673" y="380" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">候选 B2</text>
+<text x="673" y="408" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">取消释放</text>
+<path d="M402 288 V348" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="414" y="326" text-anchor="start" fill="#075A8F" font-size="16" font-weight="500">产生</text>
+<path d="M673 288 V348" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="685" y="326" text-anchor="start" fill="#075A8F" font-size="16" font-weight="500">产生</text>
+<rect x="25" y="350" width="195" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="122.5" y="380" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">规格与设计 S</text>
+<text x="122.5" y="408" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">确定适用版本</text>
+<rect x="277" y="477" width="249" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="401.5" y="507" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">专业评价 Q</text>
+<text x="401.5" y="535" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">依据 S 检验两项及组合</text>
+<path d="M123 426 V515 H275" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M402 426 V475" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M673 426 V515 H528" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<rect x="277" y="599" width="249" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="401.5" y="629" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">专业结论 R</text>
+<text x="401.5" y="657" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">说明符合范围和缺口</text>
+<rect x="591" y="599" width="185" height="76" rx="10" fill="#FFF3E3" stroke="#924100" stroke-opacity=".26"/>
+<text x="683.5" y="629" text-anchor="middle" fill="#924100" font-size="20" font-weight="700">开放决定</text>
+<text x="683.5" y="657" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">由有权者作出</text>
+<path d="M402 553 V597" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="414" y="582" text-anchor="start" fill="#075A8F" font-size="16" font-weight="500">产生</text>
+<path d="M526 637 H589" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="558" y="626" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">参考</text>
+<text x="686" y="548" text-anchor="middle" fill="#924100" font-size="16" font-weight="600">风险、范围、现场条件</text>
+<path d="M685 556 V597" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/></g></svg>

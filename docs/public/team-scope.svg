@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="488" viewBox="0 0 800 488" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">产品归属与工作承担</title><desc id="dsp">首期项目 J 和团队 T 都围绕产品 P。团队承接首期建设，另行承担持续开发。预约规则属于项目，月报变更直接属于产品。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="488" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="39" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">产品归属与工作承担</text>
+<rect x="25" y="70" width="204" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="127" y="100" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">负责人 H</text>
+<text x="127" y="128" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">Human Owner</text>
+<rect x="300" y="70" width="200" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="400" y="100" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">产品 P</text>
+<text x="400" y="128" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">会议预约服务</text>
+<rect x="570" y="70" width="205" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="672.5" y="100" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">项目 J</text>
+<text x="672.5" y="128" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">首期建设</text>
+<path d="M229 108 H298" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="264" y="96" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">负责</text>
+<path d="M570 108 H502" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="535" y="96" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">归属</text>
+<rect x="290" y="260" width="220" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="400" y="290" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">团队 T</text>
+<text x="400" y="318" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">Product Agent Team</text>
+<rect x="570" y="260" width="205" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="672.5" y="290" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">工作项 w1</text>
+<text x="672.5" y="318" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">建设预约规则</text>
+<rect x="25" y="260" width="204" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="127" y="290" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">工作项 w2</text>
+<text x="127" y="318" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">兼容两种月报规则</text>
+<path d="M673 260 V148" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="684" y="205" text-anchor="start" fill="#075A8F" font-size="16" font-weight="500">归属项目</text>
+<path d="M127 260 V178 H312 V148" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="205" y="169" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">归属产品</text>
+<path d="M229 299 H288" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M570 299 H512" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="259" y="287" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">主责</text>
+<text x="540" y="287" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">主责</text>
+<path d="M370 260 V148" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="358" y="221" text-anchor="end" fill="#075A8F" font-size="16" font-weight="500">围绕产品设立</text>
+<path d="M430 260 V148" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="444" y="221" text-anchor="start" fill="#924100" font-size="16" font-weight="600">承担持续开发</text>
+<path d="M506 260 L561 236 V183 H604 V148" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="540" y="172" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">承接首期</text>
+<text x="400" y="386" text-anchor="middle" fill="#142D44" font-size="18" font-weight="400">实线标出归属、负责关系与首期工作安排。</text>
+<text x="400" y="421" text-anchor="middle" fill="#924100" font-size="19" font-weight="700">虚线标出另行生效的持续开发责任。</text>
+<text x="400" y="457" text-anchor="middle" fill="#142D44" font-size="18" font-weight="400">项目结束后，团队按有效范围继续改进产品，开放权限另定。</text></g></svg>

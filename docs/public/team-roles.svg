@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="499" viewBox="0 0 800 499" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">同一项架构职责，两种岗位安排</title><desc id="dsp">智能体 A 和 B 在团队 T 分别担任 Chief 岗 C 和 Worker 岗 W。两个岗位引用同一版 Architect 定义，承担不同的组织责任。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="499" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="39" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">同一项架构职责，两种岗位安排</text>
+<rect x="24" y="70" width="190" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="119" y="100" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">智能体 A</text>
+<text x="119" y="128" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">实际任职者</text>
+<rect x="24" y="212" width="190" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="119" y="242" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">智能体 B</text>
+<text x="119" y="270" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">实际任职者</text>
+<rect x="285" y="70" width="230" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="400" y="100" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">Chief 岗 C</text>
+<text x="400" y="128" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">协调团队整体成果</text>
+<rect x="285" y="212" width="230" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="400" y="242" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">Worker 岗 W</text>
+<text x="400" y="270" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">承担约定的专业成果</text>
+<rect x="585" y="138" width="192" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="681" y="168" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">团队 T</text>
+<text x="681" y="196" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">两岗所在组织</text>
+<path d="M214 108 H283" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="249" y="98" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">任职</text>
+<path d="M515 108 H681 V136" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="579" y="97" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">设在</text>
+<path d="M214 250 H283" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="249" y="240" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">任职</text>
+<path d="M515 250 H681 V216" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="579" y="239" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">设在</text>
+<rect x="266" y="360" width="268" height="76" rx="10" fill="#FFF3E3" stroke="#924100" stroke-opacity=".26"/>
+<text x="400" y="390" text-anchor="middle" fill="#924100" font-size="20" font-weight="700">架构师 Architect</text>
+<text x="400" y="418" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">同一角色、同一适用版本</text>
+<rect x="585" y="360" width="192" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="681" y="390" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">专业知识目录</text>
+<text x="681" y="418" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">活动、成果与方法</text>
+<path d="M304 146 V175 H12 V398 H264" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M400 288 V358" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M585 398 H536" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="557" y="387" text-anchor="middle" fill="#142D44" font-size="16" font-weight="400">定义</text>
+<text x="410" y="327" text-anchor="start" fill="#075A8F" font-size="17" font-weight="500">引用角色</text>
+<text x="180" y="389" text-anchor="end" fill="#075A8F" font-size="17" font-weight="500">引用角色</text>
+<text x="400" y="473" text-anchor="middle" fill="#142D44" font-size="18" font-weight="400">任职带来岗位已有的组织职权。具体技术决策另看能力、授权与独立性。</text></g></svg>

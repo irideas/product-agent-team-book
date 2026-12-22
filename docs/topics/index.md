@@ -1,6 +1,6 @@
 # 专题集 {#specials}
 
-专题集按专业问题查阅。《团队组织与任职》目前只介绍研究范围和相关正文，其余十一篇可独立阅读。
+十二个专题按专业问题编排。需要区分团队的长期责任和一次项目的工作范围，可先看[团队组织与任职](./team.md#team-scope)。
 
 查专业分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](./roles.md#role-matrix)。
 
@@ -25,7 +25,7 @@
 
 ## 团队组织与能力 {#special-team}
 
-- [团队组织与任职](../topics/team.md#topic-team)　**简述**　怎样设置岗位、分配专业职责，在成员更替时保持团队能力。
+- [团队组织与任职](../topics/team.md#topic-team)　从同一项预约服务的建设与改进，看团队怎样承责、成员怎样任职，以及换人后工作如何接续。
 - [PDLC 专业角色](../topics/roles.md#topic-roles)　查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。
 - [研发自主程度](../topics/autonomy.md#topic-autonomy)　一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。
 
