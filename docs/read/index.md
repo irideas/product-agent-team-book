@@ -183,7 +183,7 @@
 
 ### 持续履行与自主性 {#part-service}
 
-当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](../lookup/terms.md#terms-control)　[按具体活动判断自主程度](../evolution/autonomy.md#activity-levels)
+[持续履行与自主性 · 本组主文](../evolution/index.md#evolution)　当真实结果偏离预期，先看谁能保护用户，再看哪些工作可以继续委托，哪些需要人及时接管。　[查术语 · 自主与监督](../lookup/terms.md#terms-control)　[按具体活动判断自主程度](../evolution/autonomy.md#activity-levels)
 
 #### 运行中的责任 {#service-obligations}
 

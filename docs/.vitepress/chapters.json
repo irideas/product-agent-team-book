@@ -235,6 +235,13 @@
         "id": "service-obligations",
         "items": [
           {
+            "text": "持续履行与自主性",
+            "link": "/evolution/",
+            "id": "evolution",
+            "label": "持续履行与自主性 · 本组主文",
+            "lead": true
+          },
+          {
             "text": "现场判断、纠偏与恢复",
             "link": "/evolution/service",
             "id": "service"
