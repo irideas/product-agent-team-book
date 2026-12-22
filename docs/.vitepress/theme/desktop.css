@@ -187,7 +187,7 @@
     max-width: var(--book-measure);
     margin-inline: auto;
   }
-  .book-shell .vp-doc > div > :is(p:has(.book-figure), table) {
+  .book-shell .vp-doc > div > :is(p:has(.book-figure img[src*="/lecture/"]), table) {
     max-width: 100%;
     width: fit-content;
     margin-inline: auto;
@@ -238,8 +238,3 @@
 
 .book-shell a.book-legacy, .book-shell p:has(> a.book-legacy:only-child):not(:has(:target)) { display:none; }
 .book-shell a.book-legacy:target { display:inline-block; }
-@media (min-width:960px) {
-  .book-shell .vp-doc > div > p:has(img[src*="opening-"],img[src*="research-paths"],img[src*="recovery-choices"]) {
-    max-width:var(--book-measure);
-  }
-}

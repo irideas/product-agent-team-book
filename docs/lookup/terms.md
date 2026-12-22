@@ -70,6 +70,10 @@
 
 **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 
+**Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
+
+**Work Issue（工作项）** 指团队需要跟进的具体工作，例如处理一项缺陷或落实一项变更。GitHub Issues 是记录和跟踪工作项的一种服务。见[协作服务的用途与记录](../development/basis.md#information-services)。
+
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
 **Data Protection Impact Assessment（数据保护影响评估，DPIA）** 评估个人数据处理对人的权利和自由可能造成的影响，适用条件取决于法规与具体处理活动。**Web Content Accessibility Guidelines（Web 内容无障碍指南，WCAG）** 提供可检验的无障碍要求。两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。

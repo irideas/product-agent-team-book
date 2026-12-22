@@ -8,7 +8,7 @@
 
 ## 阶段划分与使用范围 {#cycle-scope}
 
-本书以 [AWS Samples 的 AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)为参照。样例把产品定义、方案设计和实施准备分开，并将运行和迭代纳入生命周期。目标用户能在原型中完成一项任务，可以帮助设计者选择交互方式。生产环境中的数据权限、服务容量及支持安排，仍要由相应专业人员另行落实。下图以 Web 软件产品为对象，说明本书对阶段依赖的理解。实际工作可以并行、回返或沿用已有成果，无须设置九道审批。
+本书以 [AWS Samples 的 AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases)为参照。样例把产品定义、方案设计和实施准备分开，并将运行和迭代纳入生命周期。下图以 Web 软件产品为对象，说明本书对阶段依赖的理解。实际工作可以并行、回返或沿用已有成果，无须设置九道审批。
 
 ![九个阶段与反馈](../public/r3-pdlc-stages.svg)
 
@@ -28,7 +28,7 @@
 
 ### Design　设计体验与解决方案 {#cycle-design}
 
-把已知需求变成可以实现并检查的方案。体验、架构、数据、接口、安全等专业分别交付关键决定和可核对的约束；复杂度或不确定性需要时，用原型回答一项事先说明的问题。Design 给 Plan 和 Build 的是边界明确、可解释取舍的方案，以及还须解决的风险。原型试验的结论仅适用于所验证的路径或假设。正式服务需要在实际运行条件下另行验证。 [详读 Design](./design.md#phase-design)
+把已知需求变成可以实现并检查的方案。体验、架构、数据、接口、安全等专业分别交付关键决定和可核对的约束；复杂度或不确定性需要时，用原型回答一项事先说明的问题。Design 给 Plan 和 Build 的是边界明确、可解释取舍的方案，以及还须解决的风险。例如，观察目标用户怎样在原型中完成任务，可以帮助设计者选择交互方式。结论只适用于试过的路径与条件。生产环境的数据权限、服务容量和支持安排仍由相应专业人员落实。 [详读 Design](./design.md#phase-design)
 
 ### Plan　把方案编排成可执行工作 {#cycle-plan}
 
@@ -71,7 +71,7 @@
 
 *图 2　专业角色如何共同支撑产品成果。箭头表示不同专业对同一成果的贡献。*
 
-Role 描述专业贡献，Post 明确组织持续承担的责任。Member 可以是人或智能体，具体任职另有期限与范围。批准、发布、风险接受等权力仍须有明确依据。以需求为例，Business Analyst 可以让需求可追踪，QA / Tester 可以判断检验是否覆盖，Product Owner 可以提出范围取舍；需求基线的批准权取决于组织的实际授权。*
+Role 描述专业贡献，Post 明确组织持续承担的责任。Member 可以是人或智能体，具体任职另有期限与范围。批准、发布、风险接受等权力仍须有明确依据。以需求为例，Business Analyst 可以让需求可追踪，QA / Tester 可以判断检验是否覆盖，Product Owner 可以提出范围取舍；需求基线的批准权取决于组织的实际授权。
 
 ## 并行、回返与裁剪的依据 {#cycle-dependencies}
 
