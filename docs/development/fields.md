@@ -1,9 +1,5 @@
 # 跨阶段的专业判断 {#disciplines}
 
-[全书总纲](../index.md#overview)　/　[产品定义与开发体系](./basis.md#development-basis)　/　[跨专业协同](../index.md#joint-work)　/　跨阶段的专业判断
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　代码评议、测试报告和上线决定各自回答不同的问题。把三者所指的版本、使用条件和授权范围对上，才能判断谁能用这项改动。
 
 同一项产品要求同时涉及实现、质量和运行。一个专业结论只有连同受检对象、判断条件和未覆盖范围交出去，另一个专业才能据此行动。可从下列领域进入，沿[阶段判断](./lifecycle.md#phases)回查哪项决定受影响。

@@ -1,10 +1,6 @@
 # 现场判断、纠偏与恢复 {#service}
 
-[全书总纲](../index.md#overview)　/　[持续履行与自主性](./index.md#evolution)　/　[运行中的责任](../index.md#service-obligations)　/　现场判断、纠偏与恢复
-
-[全书目录](../index.md#contents) · [查术语 · 回退与恢复](../lookup/terms.md#terms-revision) · [随书宣讲](../talks/web.md#talk-web)
-
-> **本章要点**　先控制继续造成的影响，再分清哪些人已恢复、哪些仍待补救。重开服务要同时有保护生效的证据和恢复权限。
+> **本章要点**　先控制继续造成的影响，再分清哪些人已恢复、哪些仍待补救。重开服务要同时有保护生效的证据和恢复权限。 [查术语 · 回退与恢复](../lookup/terms.md#terms-revision)。
 
 从产品开发开始到持续服务，Product Agent Team（产品智能体团队）需要说明实际工作及用户得到的服务是否符合[有效约定](../development/product.md#agreement)，Product Owner（产品负责人）还要判断原先保护的利益是否实现。这两项判断都要从受影响的人和真实服务开始。
 

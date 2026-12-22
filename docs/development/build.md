@@ -1,7 +1,5 @@
 # Build　交付可用增量 {#phase-build}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从计划到可交付结果](../index.md#implementation)　/　Build
-
 > **本章要点**　Build 将设计落实为能与现有产品共同运行的增量。接手人员能找到对应的版本和配置，重现关键行为。
 
 Build 交付的是实现及其实际组合：相互兼容的组件、构建制品、配置与依赖，以及表明实际行为的证据。开发人员依照已确认的需求、设计和工作条件实现；质量、可靠性与安全人员分别说明变更带来的影响和判断依据。进入 [Verify](./verify.md#verify-risk-backed-design) 后，团队据此检验拟开放的同一版本。产品增量被接收，与候选获准正式开放，是两个决定。

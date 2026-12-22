@@ -1,10 +1,6 @@
 # 产品模型与有效约定 {#product}
 
-[全书总纲](../index.md#overview)　/　[产品定义与开发体系](./basis.md#development-basis)　/　[产品约定与工程基础](../index.md#toc-engineering-basis)　/　产品模型与有效约定
-
-[全书目录](../index.md#contents) · [查术语 · 产品与约定](../lookup/terms.md#terms-product) · [随书宣讲](../talks/web.md#talk-web)
-
-> **本章要点**　直接操作产品的人、得到好处的人和承担代价的人可能不同。先认清各方，再查哪项约定对这次使用有效。
+> **本章要点**　直接操作产品的人、得到好处的人和承担代价的人可能不同。先认清各方，再查哪项约定对这次使用有效。 [查术语 · 产品与约定](../lookup/terms.md#terms-product)。
 
 一项产品选择要使不同专业在同样条件下能够辨认成功和失败。本章先界定产品和受益人，再展开从调查到有效约定的变化。调查中遇到只有发起人知道的背景，可回看[主动提问](../organization/owner.md#inquiry)。
 

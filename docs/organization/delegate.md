@@ -1,7 +1,5 @@
 # Delegate 岗位职责与工作要求 {#delegate}
 
-[正文目录](../read/index.md#contents)　/　[产品责任与专业组织](./index.md#organization)　/　[个人协作与产品决策](../read/index.md#product-decisions)
-
 [产品发现与方向](#delegate-group-1)　·　[产品定义及设计准备](#delegate-group-2)　·　[决策与授权](#delegate-group-3)　·　[知识与工作基础](#delegate-group-4)　·　[团队组织与协作](#delegate-group-5)　·　[持续价值治理与经营](#delegate-group-6)
 
 涉及记录、纠正、权限和接续的共同要求，见 [Personal Agent 通用工作规范](./working-agreements.md#working-agreements)。本章进一步说明受任后承担的产品工作。

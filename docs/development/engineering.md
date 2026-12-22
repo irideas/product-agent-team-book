@@ -1,9 +1,5 @@
 # 通用工程体系与项目采用 {#system}
 
-[全书总纲](../index.md#overview)　/　[产品定义与开发体系](./basis.md#development-basis)　/　[产品约定与工程基础](../index.md#toc-engineering-basis)　/　通用工程体系与项目采用
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　通用做法解决反复出现的问题。项目要说明为何采用、哪里需要调整，并用本产品的工作结果判断调整是否可靠。
 
 一支团队找到有效办法，另一支团队需要知道在何种条件下也可以依赖它。要回答这个问题，既要查[方法是否能迁移](../organization/team.md#evidence)，又要查眼下[适用的产品约定](./product.md#agreement)究竟要求什么。
@@ -152,6 +148,8 @@
 ### 决定的来历与执行结果 {#records-in-use}
 
 沿用旧客户端的例子。团队拟停用旧接口，先用 **RFC（Request for Comments，征求意见稿）** 比较维持双接口、转换旧请求和分批迁移的代价。**ADR（Architecture Decision Record，架构决定记录）** 说明选用转换层的理由、局限和替代条件。负责产品承诺的人另在 **Decision Log（决定记录）** 中标明继续支持哪些版本、适用期限及例外。**Agent Notes（智能体工作笔记）** 可以保留调查过的异常和未解决的疑点，便于接班者继续核查。组织可把几种内容合并保存，逐项标出谁有权改变哪项结论。
+
+团队先确定[哪份记录对本次变更生效](./basis.md#information-authority)。例如，协作资料中建议缩短旧接口的支持期，运行人员仍按现行决定提供服务，直到有权者作出新决定并明确生效时间。
 
 采用 [GitHub 的多项服务](./basis.md#information-services)时，维护人员可以从 Issue 找到受影响的版本，从 Pull Request 找到具体提交，再沿 Actions 运行记录追到测试制品和环境。Projects 显示事项进度，Release 说明发布了什么。要确认哪些旧客户端仍在使用，运行人员还要查实际路由、访问记录和失败的预约。受限的用户记录留在获准的资料库，公共工作项只保留适合公开的结论。若接班者无权查原件，应由具备权限的人提供可依赖的核查结果。
 

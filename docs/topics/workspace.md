@@ -1,5 +1,7 @@
-# 产品研发信息与工作环境 {#topic-workspace}
+# 研发信息治理 {#topic-workspace}
 
-本专题研究长期产品与临时项目的资料边界、岗位维护责任，以及版本库、工作项系统、知识资料、制品和运行环境之间的关系。
+团队根据研发信息的用途、来源和适用版本确定权威原件，明确谁维护、谁据此行动，以及更换成员后怎样继续使用这些依据。
+
+正文见[研发信息的效力与保存](../development/basis.md#information-authority)。相关专题见[工作环境与工程设施](./work-environment.md#topic-work-environment)。
 
 敬请期待

@@ -1,7 +1,5 @@
 # Verify　核实开放条件 {#phase-verify}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从计划到可交付结果](../index.md#implementation)　/　Verify
-
 > **本章要点**　Verify 让团队有依据地建议哪些人可以使用哪一版产品，说明已查明的风险、仍缺的证据和开放条件。
 
 验证的依据来自早先的需求与设计、计划中安排的风险覆盖，以及 Build 交来的实际制品、配置和环境。质量人员检查实现，使用者确认能否完成任务，运行人员评估能否接手，合规人员判断适用要求是否得到满足。团队把这些意见、对应版本和剩余风险交给 [Launch](./launch.md#basis-work-launch)。有权者据此决定开放范围，发布人员再核对实际开放情况。

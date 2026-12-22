@@ -1,6 +1,6 @@
 # Design 的专业主责 {#roles-design}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Design 阶段正文](../../development/design.md#phase-design)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Design 阶段正文](../../development/design.md#phase-design)
 
 由有效需求发展专业方案，形成体验、架构、数据和接口等工作成果。本阶段共 35 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

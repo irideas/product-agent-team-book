@@ -1,5 +1,7 @@
-# 从产品约定、原型到实现 {#topic-prototype}
+# 产品定义、设计与实现 {#topic-prototype}
 
-原型让团队决定什么，又该留下什么给实现与测试？本专题用不同类型的原型说明如何把产品约定落实到规格和开发，避免演示正确、实现走样。
+研究产品需求与设计、原型探索、专业规格和实际实现如何保持一致，使各阶段的工作得到正确承接。
+
+正文见[原型的用途](../development/design.md#prototype-purpose)。相关专题见[通用工程体系](./engineering.md#topic-engineering)。
 
 敬请期待

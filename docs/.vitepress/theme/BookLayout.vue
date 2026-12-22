@@ -48,6 +48,11 @@ function closeOutline(event) {
         </button>
       </template>
       <template #doc-before>
+        <nav v-if="frontmatter.parents?.length" aria-label="页面位置" class="book-path">
+          <ol>
+            <li v-for="p in frontmatter.parents" :key="p.link"><a :href="p.link">{{ p.text }}</a></li>
+          </ol>
+        </nav>
         <details v-if="page.headers.length && frontmatter.outline !== false"
                  :key="page.relativePath" class="chapter-jump" @keydown.esc="closeOutline">
           <summary>本章导航<span aria-hidden="true">{{ page.headers.length }} 节</span></summary>

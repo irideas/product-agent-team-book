@@ -13,10 +13,7 @@ const short: Record<string,string> = {
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-engineering':'工程采用（预留）', 'topic-workspace':'研发信息与环境',
-  'topic-owner':'产品责任与委任', 'topic-team':'团队与能力建设',
-  'topic-roles':'PDLC 14 种专业角色', 'topic-prototype':'约定、原型与实现',
-  'topic-web':'Web 产品实践', 'topic-operations':'持续研发与接管',
+  'topic-engineering':'通用工程体系', 'topic-roles':'PDLC 专业角色',
   collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'共同履责与提问', team:'团队与专业角色',
   responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
   outcomes:'生命周期与成果', disciplines:'跨阶段专业判断',
@@ -40,12 +37,34 @@ function sidebar(tree: typeof chapters) {
 }
 const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
 
+// A section's lead is its real parent page. Logical groups have no route.
+type Crumb = {text:string, link:string}
+const parents = new Map<string,Crumb[]>()
+const directory = sequence.find(ch=>ch.id==='overview')!
+const rootCrumb = {text:'正文目录',link:directory.link+'#contents'}
+const crumb = ({text,link}:Crumb) => ({text,link:link.endsWith('/') ? link : link+'.html'})
+for (const topic of chapters) {
+  const entries = topic.items.flatMap(group=>group.items)
+  const main = !auxiliary.has(topic.id)
+  const parent = main ? entries.find(ch=>'lead' in ch && ch.lead) : entries[0]
+  for (const ch of entries) {
+    const ancestors:Crumb[] = main && ch!==directory ? [rootCrumb] : []
+    if (parent && parent!==ch) ancestors.push(crumb(main ? parent : {link:parent.link,text:topic.text}))
+    parents.set(ch.link, ancestors)
+    if ('pages' in ch) for (const detail of ch.pages ?? []) {
+      parents.set(detail.link, [...ancestors,crumb(ch)])
+    }
+  }
+}
+
 export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   description: '产品责任、专业团队与用户实际所得之间的关系',
   base: '/', lastUpdated: false, appearance: false,
   srcExclude: ['talks/booking.md'],
   transformPageData(page) {
+    const route = '/' + page.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    page.frontmatter.parents = parents.get(route) ?? []
     const i = sequence.findIndex(ch => ch.link.slice(1) + (ch.link.endsWith('/') ? 'index' : '') + '.md' === page.relativePath)
     const adjacent = (n: number) => i>=0 && sequence[n] ? {text: sequence[n].text, link:sequence[n].link} : false
     page.frontmatter.prev = adjacent(i-1)

@@ -1,24 +1,35 @@
 # 专题集 {#specials}
 
-[专业角色主责分布](./roles.md#role-matrix)已开放查阅，可按角色和阶段找到具体成果。其余七项预告后续研究范围，已有的基础内容收在[正文目录](../read/index.md#contents)。
+专题集按专业问题组织。[PDLC 专业角色](./roles.md#topic-roles)已开放[十四角色中文导读](./roles/overview.md#role-overviews)和[九阶段主责分布表](./roles.md#role-matrix)。其余专题先提供简述与现有正文的阅读入口。
+
+![人机协作与产品责任是共同前提，十二个专题按读者关心的问题归类。各组可以交叉查阅。](../public/topics-knowledge-map.svg)
+
+图中上方两项说明人与 Personal Agent 怎样协作，以及谁能代表产品负责人。Delegate 属于产品负责侧，团队内部的岗位另有分工。下方三组按[主要研究方向](../development/basis.md#research-relations)查阅，位置只表示知识归属，阅读顺序可按需要选择。
 
 <!-- chapters:start -->
 
-## 工程基础 {#special-engineering}
+## 人机协作与产品责任 {#special-common}
 
-- [通用工程体系与项目采用](../topics/engineering.md#topic-engineering)　区分通用方法、项目裁剪和业务授权，让团队知道什么可以沿用，什么要重新决定。
-- [产品研发信息与工作环境](../topics/workspace.md#topic-workspace)　区分产品、项目、岗位与成员的信息责任，说明换任后如何取得原件、恢复工作条件。
+- [Personal Agent 协作](../topics/personal-agent.md#topic-personal-agent)　人在连续协作中怎样澄清意图、纠正误解，保留可继续使用的依据。
+- [产品责任与委任](../topics/owner.md#topic-owner)　Product Owner 怎样组织产品工作，如何区分日常协助与代理人岗位的代表权。
 
-## 团队建设 {#special-team}
+## 通用工程体系 {#special-engineering}
 
-- [Product Owner 与 Delegate](../topics/owner.md#topic-owner)　说明怎样从模糊意图形成产品判断，明确主动提问、代理责任和授权边界。
-- [Product Agent Team 的组织与能力建设](../topics/team.md#topic-team)　说明怎样设置 Chief、Worker 等岗位，配置专业能力并保护独立判断。
-- [PDLC 流程覆盖的 14 个专业角色](../topics/roles.md#topic-roles)　从主责分布表查阅各阶段由谁负责哪些成果，追溯到 AWS 样例的 286 张原卡。
+- [通用工程体系](../topics/engineering.md#topic-engineering)　哪些规范、方法与资产可供不同产品采用，具体项目怎样调整与补足。
+- [研发信息治理](../topics/workspace.md#topic-workspace)　怎样识别权威原件、适用版本和维护者，使接任者取得有效依据。
+- [工作环境与工程设施](../topics/work-environment.md#topic-work-environment)　怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。
 
-## 开发实践 {#special-practice}
+## 团队组织与能力 {#special-team}
 
-- [从产品约定、原型到实现](../topics/prototype.md#topic-prototype)　说明原型如何支持取舍、规格如何指导建设，避免体验选对却实现走样。
-- [Web 软件产品的专业实践](../topics/web.md#topic-web)　从用户任务出发，说明交互、可访问性、兼容性、性能和运行条件如何影响产品承诺。
-- [持续研发、运行接管与渐进自主](../topics/operations.md#topic-operations)　从服务表现决定改进方向，说明何时扩大委托、接管或收回责任。
+- [团队组织与任职](../topics/team.md#topic-team)　怎样设置岗位、分配专业职责，在成员更替时保持团队能力。
+- [PDLC 专业角色](../topics/roles.md#topic-roles)　查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。
+- [研发自主程度](../topics/autonomy.md#topic-autonomy)　一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。
+
+## 产品开发实践 {#special-practice}
+
+- [产品定义、设计与实现](../topics/prototype.md#topic-prototype)　如何用原型澄清取舍，再把选定的体验落实到规格、实现与测试。
+- [Web 软件开发实践](../topics/web.md#topic-web)　从用户任务理解交互、访问、兼容、性能与持续运行条件。
+- [研发活动与工作管理](../topics/work-management.md#topic-work-management)　哪些决定和成果能让下一项工作开始，条件变化时如何调整和交接。
+- [产品运行与服务接管](../topics/operations.md#topic-operations)　怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。
 
 <!-- chapters:end -->

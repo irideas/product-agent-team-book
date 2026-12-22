@@ -301,68 +301,150 @@
         ]
       },
       {
-        "text": "工程基础",
+        "id": "special-common",
+        "text": "人机协作与产品责任",
+        "items": [
+          {
+            "link": "/topics/personal-agent",
+            "id": "topic-personal-agent",
+            "text": "Personal Agent 协作",
+            "note": "人在连续协作中怎样澄清意图、纠正误解，保留可继续使用的依据。"
+          },
+          {
+            "text": "产品责任与委任",
+            "link": "/topics/owner",
+            "id": "topic-owner",
+            "note": "Product Owner 怎样组织产品工作，如何区分日常协助与代理人岗位的代表权。"
+          }
+        ]
+      },
+      {
+        "text": "通用工程体系",
         "id": "special-engineering",
         "items": [
           {
-            "text": "通用工程体系与项目采用",
+            "text": "通用工程体系",
             "link": "/topics/engineering",
             "id": "topic-engineering",
-            "note": "区分通用方法、项目裁剪和业务授权，让团队知道什么可以沿用，什么要重新决定。"
+            "note": "哪些规范、方法与资产可供不同产品采用，具体项目怎样调整与补足。"
           },
           {
-            "text": "产品研发信息与工作环境",
+            "text": "研发信息治理",
             "link": "/topics/workspace",
             "id": "topic-workspace",
-            "note": "区分产品、项目、岗位与成员的信息责任，说明换任后如何取得原件、恢复工作条件。"
+            "note": "怎样识别权威原件、适用版本和维护者，使接任者取得有效依据。"
+          },
+          {
+            "link": "/topics/work-environment",
+            "id": "topic-work-environment",
+            "text": "工作环境与工程设施",
+            "note": "怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。"
           }
         ]
       },
       {
-        "text": "团队建设",
+        "text": "团队组织与能力",
         "id": "special-team",
         "items": [
           {
-            "text": "Product Owner 与 Delegate",
-            "link": "/topics/owner",
-            "id": "topic-owner",
-            "note": "说明怎样从模糊意图形成产品判断，明确主动提问、代理责任和授权边界。"
-          },
-          {
-            "text": "Product Agent Team 的组织与能力建设",
+            "text": "团队组织与任职",
             "link": "/topics/team",
             "id": "topic-team",
-            "note": "说明怎样设置 Chief、Worker 等岗位，配置专业能力并保护独立判断。"
+            "note": "怎样设置岗位、分配专业职责，在成员更替时保持团队能力。"
           },
           {
-            "text": "PDLC 流程覆盖的 14 个专业角色",
+            "text": "PDLC 专业角色",
             "link": "/topics/roles",
             "id": "topic-roles",
-            "note": "从主责分布表查阅各阶段由谁负责哪些成果，追溯到 AWS 样例的 286 张原卡。"
+            "note": "查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。",
+            "pages": [
+              {
+                "text": "十四个专业角色的全生命周期职责",
+                "link": "/topics/roles/overview",
+                "id": "role-overviews"
+              },
+              {
+                "text": "Discover 的专业主责",
+                "link": "/topics/roles/discover",
+                "id": "roles-discover"
+              },
+              {
+                "text": "Define 的专业主责",
+                "link": "/topics/roles/define",
+                "id": "roles-define"
+              },
+              {
+                "text": "Design 的专业主责",
+                "link": "/topics/roles/design",
+                "id": "roles-design"
+              },
+              {
+                "text": "Plan 的专业主责",
+                "link": "/topics/roles/plan",
+                "id": "roles-plan"
+              },
+              {
+                "text": "Build 的专业主责",
+                "link": "/topics/roles/build",
+                "id": "roles-build"
+              },
+              {
+                "text": "Verify 的专业主责",
+                "link": "/topics/roles/verify",
+                "id": "roles-verify"
+              },
+              {
+                "text": "Launch 的专业主责",
+                "link": "/topics/roles/launch",
+                "id": "roles-launch"
+              },
+              {
+                "text": "Operate 的专业主责",
+                "link": "/topics/roles/operate",
+                "id": "roles-operate"
+              },
+              {
+                "text": "Iterate 的专业主责",
+                "link": "/topics/roles/iterate",
+                "id": "roles-iterate"
+              }
+            ]
+          },
+          {
+            "link": "/topics/autonomy",
+            "id": "topic-autonomy",
+            "text": "研发自主程度",
+            "note": "一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。"
           }
         ]
       },
       {
-        "text": "开发实践",
+        "text": "产品开发实践",
         "id": "special-practice",
         "items": [
           {
-            "text": "从产品约定、原型到实现",
+            "text": "产品定义、设计与实现",
             "link": "/topics/prototype",
             "id": "topic-prototype",
-            "note": "说明原型如何支持取舍、规格如何指导建设，避免体验选对却实现走样。"
+            "note": "如何用原型澄清取舍，再把选定的体验落实到规格、实现与测试。"
           },
           {
-            "text": "Web 软件产品的专业实践",
+            "text": "Web 软件开发实践",
             "link": "/topics/web",
             "id": "topic-web",
-            "note": "从用户任务出发，说明交互、可访问性、兼容性、性能和运行条件如何影响产品承诺。"
+            "note": "从用户任务理解交互、访问、兼容、性能与持续运行条件。"
           },
           {
-            "text": "持续研发、运行接管与渐进自主",
+            "link": "/topics/work-management",
+            "id": "topic-work-management",
+            "text": "研发活动与工作管理",
+            "note": "哪些决定和成果能让下一项工作开始，条件变化时如何调整和交接。"
+          },
+          {
+            "text": "产品运行与服务接管",
             "link": "/topics/operations",
             "id": "topic-operations",
-            "note": "从服务表现决定改进方向，说明何时扩大委托、接管或收回责任。"
+            "note": "怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。"
           }
         ]
       }
@@ -392,6 +474,12 @@
             "link": "/lookup/terms",
             "id": "terms",
             "note": "查英文名称、书中含义和容易混淆的概念。"
+          },
+          {
+            "text": "专业参照目录",
+            "link": "/lookup/references",
+            "id": "professional-references",
+            "note": "按资料类型查原始出处、适用范围和相应正文。"
           },
           {
             "text": "来源与取舍",

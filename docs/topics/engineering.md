@@ -1,5 +1,7 @@
-# 通用工程体系与项目采用 {#topic-engineering}
+# 通用工程体系 {#topic-engineering}
 
-一套工程方法怎样被不同项目采用，而不变成照抄模板？本专题区分通用方法、项目适配与业务授权，讲清选择、裁剪和反馈怎样发生。
+研究如何构建可复用的工程要求、方法与资产，并按产品实际需要采用、配置、补足和持续改进。
+
+正文见[工程体系与项目采用](../development/engineering.md#system)。相关专题见[研发活动与工作管理](./work-management.md#topic-work-management)。
 
 敬请期待

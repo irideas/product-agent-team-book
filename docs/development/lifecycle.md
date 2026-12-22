@@ -1,9 +1,5 @@
 # 生命周期与联合成果 {#outcomes}
 
-[全书总纲](../index.md#overview)　/　[产品定义与开发体系](./basis.md#development-basis)　/　[跨专业协同](../index.md#joint-work)　/　生命周期与联合成果
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　多个专业可以共用一件成果，但依赖的条件不同。更改或撤回一项依据时，要找出哪些下游判断必须重做。
 
 **Product Development Life Cycle（产品开发生命周期，PDLC）** 组织一款产品从发现机会到持续改进的专业工作。沿阶段看，团队从现场发现与定义问题，形成设计与投入安排，构建并验证可用的改变，再查实际开放、持续服务和迭代后的结果。每次决定能否继续，都要说明哪些依据已成立、哪些不确定性仍会改变决定。

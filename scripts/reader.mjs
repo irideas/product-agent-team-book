@@ -12,11 +12,9 @@ const chapters = catalogue.flatMap(topic=>topic.items.flatMap(group=>group.items
 const roleTopic = chapters.findIndex(ch=>ch.id==='topic-roles')
 if (roleTopic < 0) throw Error('Missing role topic')
 const cardData = JSON.parse(file('docs/topics/roles/data/primary-owners.json'))
-const details = cardData.phases.map(phase=>{
-  const slug = phase.toLowerCase()
-  return {text:phase, link:'/topics/roles/'+slug, id:'roles-'+slug, channel:'topic-channel'}
-})
-chapters.splice(roleTopic+1,0,{text:'十四个专业角色的全生命周期职责', link:'/topics/roles/overview', id:'role-overviews', channel:'topic-channel'},...details)
+const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'topic-channel'}))
+if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
+chapters.splice(roleTopic+1,0,guide,...details)
 // Keep the authored matrix, role headings and links to the original cards in sync.
 const matrixText = file('docs/topics/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData

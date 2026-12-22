@@ -1,6 +1,6 @@
 # Operate 的专业主责 {#roles-operate}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Operate 阶段正文](../../development/operate.md#phase-operate)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Operate 阶段正文](../../development/operate.md#phase-operate)
 
 维持服务，处理真实使用与运行问题，收集使用效果、风险和反馈。本阶段共 37 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

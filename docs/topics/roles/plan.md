@@ -1,6 +1,6 @@
 # Plan 的专业主责 {#roles-plan}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Plan 阶段正文](../../development/plan.md#phase-plan)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Plan 阶段正文](../../development/plan.md#phase-plan)
 
 确定资源、人员、工作依赖与实施条件，支持团队可靠开展开发活动。本阶段共 34 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

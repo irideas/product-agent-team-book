@@ -1,10 +1,6 @@
 # 交付与运行 {#delivery}
 
-[全书总纲](../index.md#overview)　/　[产品定义与开发体系](./basis.md#development-basis)　/　[从需求到运行](../index.md#engineering-practice)　/　交付与运行
-
-[全书目录](../index.md#contents) · [按领域查术语](../lookup/terms.md#terms) · [随书宣讲](../talks/web.md#talk-web) · [通用工程体系](./engineering.md#engineering-paths)
-
-> **本章要点**　发布看实际运行的组合，恢复看业务能否按期办完。即使处理速度回升，积压和新请求也可能继续争用同一份容量。
+> **本章要点**　发布看实际运行的组合，恢复看业务能否按期办完。即使处理速度回升，积压和新请求也可能继续争用同一份容量。 三条路径的关系见[通用工程体系](./engineering.md#engineering-paths)。
 
 交付要把改变带到预定使用者那里，也要让接手的一方有能力继续提供服务。运行会暴露交付前难以看见的差异。两者共享一项基础工作，**能把一次实际使用追到当时生效的要求、提供服务的组合和仍由谁承担的责任**。否则，用户报告失败时，团队可能只能重做一次通过的演示。
 

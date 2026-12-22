@@ -46,7 +46,8 @@
   border-radius: 4px;
   background: var(--vp-c-brand-1);
 }
-.book-shell .vp-doc h1 + p:has(a:first-child) {
+.book-shell .vp-doc h1 + p:has(> a[href^="#"]:first-child),
+.book-shell .vp-doc h1 + p:has(> a[href*="roles.html#role-matrix"]:first-child) {
   font-size: .875rem;
   line-height: 1.7;
   color: var(--vp-c-text-2);
@@ -238,3 +239,26 @@
 
 .book-shell a.book-legacy, .book-shell p:has(> a.book-legacy:only-child):not(:has(:target)) { display:none; }
 .book-shell a.book-legacy:target { display:inline-block; }
+
+/* Only real parent pages. The chapter heading names the current page. */
+.book-path {
+  max-width: var(--book-measure);
+  margin: 0 auto 1rem;
+  font-size: .9rem;
+  line-height: 1.7;
+}
+.book-path ol { display:flex; flex-wrap:wrap; gap:.25rem .8rem; list-style:none; padding:0; margin:0; }
+.book-path li { display:flex; align-items:center; gap:.8rem; max-width:100%; text-wrap:pretty; }
+.book-path li + li::before {
+  content:''; width:.42em; height:.42em; flex:none;
+  border:solid #8394a4; border-width:1.5px 1.5px 0 0; transform:rotate(45deg);
+}
+.book-path a { color:#265b85; text-decoration:underline; text-underline-offset:.22em; }
+.book-path a:hover { color:#103d68; text-decoration-thickness:2px; }
+.book-path a:focus-visible { outline:2px solid #245888; outline-offset:3px; }
+@media print { .book-path { display:none; } }
+
+/* Keep labels legible within the existing scrollable figure, including narrow windows. */
+@media (max-width: 820px) {
+  .book-shell .book-figure img[src$="/topics-knowledge-map.svg"] { min-width: 49rem; }
+}

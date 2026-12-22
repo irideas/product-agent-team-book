@@ -1,7 +1,5 @@
 # Personal Agent 的协作设计 {#collaboration}
 
-[全书总纲](../index.md#overview)　/　[产品责任与专业组织](./index.md#organization)　/　[个人协作与产品决策](../index.md#product-decisions)　/　Personal Agent 的协作设计
-
 > **本章要点**　从人缺少的判断或精力出发，选择直接组织、让 Personal Agent 提供资料，或交出一部分持续责任。若人还得重做关键工作，就要调整分工。
 
 一个人可以很清楚自己为什么不满意，却说不清值得开发什么产品。有时他已经想好一个功能，真正想改善的处境反而没有说出来。要求他先写好需求、排定优先级、挑出所需专业，再交给智能体，等于把最需要帮助的工作留给了他。

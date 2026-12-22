@@ -1,6 +1,6 @@
 # Build 的专业主责 {#roles-build}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Build 阶段正文](../../development/build.md#phase-build)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Build 阶段正文](../../development/build.md#phase-build)
 
 落实方案、形成可运行增量及其工程证据，供后续专业判断。本阶段共 37 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

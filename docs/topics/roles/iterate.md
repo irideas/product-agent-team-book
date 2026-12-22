@@ -1,6 +1,6 @@
 # Iterate 的专业主责 {#roles-iterate}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Iterate 阶段正文](../../development/iterate.md#phase-iterate)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Iterate 阶段正文](../../development/iterate.md#phase-iterate)
 
 依据用户和运行结果形成下一轮取舍，调整方向与专业工作。本阶段共 28 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

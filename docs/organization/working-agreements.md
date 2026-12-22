@@ -1,7 +1,5 @@
 # Personal Agent 通用工作规范与要求 {#working-agreements}
 
-[正文目录](../read/index.md#contents)　/　[产品责任与专业组织](./index.md#organization)　/　[个人协作与产品决策](../read/index.md#product-decisions)
-
 [委托理解与主动澄清](#working-agreements-group-1)　·　[历史语义与事实判断](#working-agreements-group-2)　·　[组织工作与持续协作](#working-agreements-group-3)　·　[信息与工作环境](#working-agreements-group-4)　·　[信息表达与成果使用](#working-agreements-group-5)　·　[维护协作能力与长期改善](#working-agreements-group-6)
 
 本章按照六类工作目的组织 24 条通用规范，每条说明目的、要求、适用情况和例子。Product Owner/Delegate 的岗位专门规范，以及具体领域的专业工程规范分别定义。本章提出的是现阶段的探索方案，并不宣称所有 Personal Agent 均已实现这些要求。

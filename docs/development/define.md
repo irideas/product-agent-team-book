@@ -1,7 +1,5 @@
 # Define　明确产品承诺 {#phase-define}
 
-[全书总纲](../index.md#overview)　/　[产品开发生命周期](./index.md#development-cycle)　/　[从机会到方案](../index.md#opportunity)　/　Define
-
 > **本章要点**　把已研究的产品机会转化为明确的产品目标、范围、有效需求和投入责任。团队取得可开展后续设计和计划的共同专业依据；Product Owner 与有权方分别确定产品承诺和实际授权。
 
 Define 是产品定义阶段。它以上一阶段取得的机会研究、目标人群、结果假设与当前投资决定为基础，明确产品目标、服务边界、首期范围、专业需求和开展工作所需的条件。商业安排、质量要求、外部规则和专业可行性共同约束产品选择。
@@ -77,7 +75,7 @@ IIBA 将要求从业务、利益相关方、解决方案和过渡四个方面组
 
 AWS 流程表把[跨专业确认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/cross-role-requirements-sign-off.md)的参与方写作 All roles。按原卡，凡要据此执行的角色，都应由具体承担者确认自己能否交付所负责的部分，注明日期、所需条件、异议及处理结果。
 
-**这项确认只说明各方在什么条件下能承接工作。** 不必要求[十四种角色](../organization/team.md#aws-roles)一律签字。即使所有执行方都已确认，也不能据此断定要求已经实现或产品获准开放。即使采用原卡允许的精简评议，也要知道谁有权接受剩余风险。
+**这项确认只说明各方在什么条件下能承接工作。** 不必要求[十四种角色](../organization/team.md#aws-roles)一律签字。确认承接后，团队仍须用实际结果说明要求已经实现，开放服务另需相应许可。采用原卡允许的精简评议时，仍要明确谁有权接受剩余风险。
 
 <details id="booking-define">
 <summary>应用示例　会议室预订（选读） · 出发前，产品能答应组织者什么？</summary>

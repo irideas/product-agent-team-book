@@ -1,6 +1,6 @@
 # Discover 的专业主责 {#roles-discover}
 
-[返回主责分布](../roles.md#role-matrix)　·　[Discover 阶段正文](../../development/discover.md#phase-discover)
+[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Discover 阶段正文](../../development/discover.md#phase-discover)
 
 识别值得投入的产品机会，形成问题与价值证据，并为后续产品定义提供依据。本阶段共 21 项成果。每项先说明专业用途，英文名称链接至 AWS 固定版原卡。
 

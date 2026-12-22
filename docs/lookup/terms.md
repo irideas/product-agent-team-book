@@ -1,9 +1,5 @@
 # 按领域查术语 {#terms}
 
-[全书总纲](../read/index.md#overview)　/　[查阅](./index.md#reading-aids)　/　[术语与出处](./index.md#references-guide)　/　按领域查术语
-
-[全书目录](../read/index.md#contents) · [专业出处](./sources.md#scope) · [随书宣讲](../talks/web.md#talk-web)
-
 > **本章要点**　先按用途找到相邻概念，再沿段内链接回到做决定的地方。查岗位时要区分职责、任职与权限，查结果时要区分受理、完成和取得。
 
 同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
@@ -42,11 +38,19 @@
 
 **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
 
-**任职** 说明某个成员在什么时期、什么范围内担任某个岗位。
+**任职（Post holding）** 说明某个成员在什么时期、什么范围内担任某个岗位。W3C ORG 用 holds 和 heldBy 表示成员与岗位的关联。任职的生效条件和具体权限由组织确定。
 
 **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。
 
 本书所说的 **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
+
+**Responsibility（责任）** 说明应当承担哪些工作及结果。**Accountability（答责）** 说明谁有义务解释结果、推动改进。AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组织另行确定决定权。
+
+**Role Profile（角色说明）** 记录专业职责、目标、所需技能、成果与依赖。**Skills Profile（技能要求）** 列明一组技能及其适用要求。任职者需要用实际工作表现说明自己具备相应能力。
+
+**Knowledge（知识）** 包括专业原理、事实和领域规则。**Skill（技能）** 是完成一类工作的技巧。**Capability（能力）** 指在一定条件下取得所需结果的能力。**Competence（胜任）** 强调在具体职责和质量要求下可靠地履责。见[专业胜任](../organization/team.md#competence)。
+
+**Product Sponsor（产品赞助人）** 是 AWS 样例中判断战略适配、投入和投资价值的专业角色。具体授权取决于组织安排。见[专业角色主责分布](../topics/roles.md#role-matrix)。
 
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 
@@ -56,17 +60,25 @@
 
 ## 产品、工程与交付 {#terms-product}
 
+**Product（产品）** 为特定使用者持续提供满足需要的能力或服务。**Business Goal（业务目标）** 指组织期望取得的变化。同一业务目标可以通过不同产品或服务改进来实现。
+
+**Domain（业务领域）** 包含产品所服务的现实业务、对象及其规则。本书的[五种模型](../development/basis.md#basis-models)分别说明业务事实与规则（Business Domain Model）、产品价值与承诺（Product Model）、必须满足的条件（Requirements Model）、实现选择（Design Model）及数据的身份、关系与有效时间（Data Model）。
+
 **Prototype（原型）** 帮助团队理解、比较或试验方案。能在模拟条件下排除一种设计，不代表能对用户提供真实服务。见 [Design 中原型与产品增量的区别](../development/design.md#prototype-purpose)。
 
 **Need（需要）** 是要处理的问题或可以把握的机会。**Solution（解决办法）** 是在一定情境下满足需要的具体方式。**Initiative（改变举措）** 说明为推动改变而采取的行动。**Project（项目）** 临时组织一段有明确结果和结束条件的工作。**Mandate（委托）** 说明交给谁、为谁负责、可在什么范围行动。见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
 **Business Case（投入论证）** 解释为什么值得付出代价。Amazon Web Services（AWS）样例中的 **Product Charter（产品章程）** 明确产品范围、决策权和经费使用权。项目管理协会（PMI）所说的 **Project Charter（项目章程）** 由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
-**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。**Requirement（要求）** 表达必须满足的条件。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+**Product Goal（产品目标）** 指将要达到的产品状态或使用结果。**Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。**Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。**Requirement（需求）** 表达产品、系统或工作必须满足的要求。**Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
-**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Artifact（工作产物）** 指可以检查的交件，**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
+**Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。**Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。**Activity（专业活动）** 指为专业目的开展的实际工作。**Artifact（工作产物）** 是其中可识别、保存和使用的交件。**Outcome（结果）** 通常说明哪些变化或决定已经发生。**Increment（产品增量）** 是能与原有能力一起使用的改变。见[阶段与交件](../development/lifecycle.md#phases)。
 
 ## 工程实践与运行证据 {#terms-practice}
+
+**Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。**Release（发布）** 使确定的版本或制品可供获取。**Deployment（部署）** 将制品和配置装到指定环境。**Launch（开放服务与初期稳定）** 还包括实际向用户开放、支持使用、稳定初期运行。见[开放条件](../development/launch.md#phase-launch)。
+
+**Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。**Decision（决定）** 是有权一方作出的选择。**Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
 **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 
@@ -80,7 +92,21 @@
 
 **Specification（规格）** 围绕一个确定对象组织要求与适用条件。**Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
 
-**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。**配置项**是需要辨认和控制变化的对象。**Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现，**Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+**Architecture Decision Record（架构决定记录）** 说明选择、理由与后果。**质量场景**用具体条件、响应及尺度判断某项性质能否成立。见[方案比较](../development/architecture.md#quality-scenario)。
+
+**Configuration Item（配置项）** 是需要辨认和控制变化的对象。**Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
+
+**Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。**Decision Log（决策记录）** 保存已经作出的选择、依据和适用范围。**Agent Notes（智能体工作笔记）** 供成员找回背景与进展。决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
+
+**Verification（验证）** 判断实现符合哪些规定要求。**Validation（确认）** 判断预期用户在实际情境中能否满足需要。**Confirmation Testing（确认测试）** 专指核实某个缺陷已修复。见[Verify 的专业任务](../development/verify.md#phase-verify)。
+
+**Service Level Indicator（服务水平指标，SLI）** 描述实际服务表现，**Service Level Objective（服务水平目标，SLO）** 说明希望达到的水平。**Error Budget（错误预算）** 是按服务目标和统计周期计算的可容许偏差，用于权衡可靠性和变更投入，不能豁免安全或业务义务。见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
+
+**通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。**项目采用** 指团队就本次工作选用、裁剪和补充这些内容，明确生效版本及适用范围。**工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+
+**Principle（原则）** 说明作取舍时应保护的价值。**Policy（政策）** 规定组织的治理边界。**Standard（标准）** 为同类对象提供共同遵循的规定。**Norm（规范）** 明确适用主体应遵守的行为要求。
+
+**Method（方法）** 组织多项实践以达到特定目标。**Technique（技术）** 提供解决具体问题的手段。**Procedure（规程）** 规定适用条件下的操作与例外处理。**Guideline（指南）** 说明可以选用的做法及条件。见[工程体系](../development/basis.md#basis-system)。
 
 **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。**Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。**Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。三者分别见[方法的适用条件](../development/engineering.md#practice)、[判断依据](../development/lifecycle.md#decision)和[先行组与对照组](../development/fields.md#canary)。
 
@@ -105,6 +131,10 @@
 ## 自主与监督 {#terms-control}
 
 **Autonomy（自主性）** 在一项有起点、终点与适用条件的活动上，看谁完成正常判断、谁发现越界、谁控制后果。[L0 至 L4](../evolution/autonomy.md#activity-levels)是本书提出的分工简写。**Coverage（覆盖范围）** 说明涉及哪些工作。**Authority（权限）** 决定哪些动作可由谁使其生效。同一岗位可独立报告不合格，却无权豁免缺陷。三者都不能直接折算为长期成熟度。
+
+**Participation（参与）** 说明成员实际在哪些活动中作了什么贡献。**Readiness（准备度）** 说明能力、资料、工具、规则和组织条件的具备程度。**Human-in-the-loop（人参与工作过程）** 可以指人作专业判断、批准、监督或处理例外。授权前要明确人的具体工作及干预条件。
+
+**自主程度** 按具体活动划分。L0 由人承担，L1 由 Agent 局部辅助，L2 由 Agent 完成正常工作、人主动监督，L3 还要求能发现例外并及时交给人接管，L4 则要求在界定的失效范围内，即使人不能立即介入也能控制后果。SAE 的驾驶自动化等级、AWS 的工作自动化分类、SFIA 的专业责任等级各有用途，不能按数字换算。见[自主范围与能力保持](../evolution/autonomy.md#activity-levels)。
 
 **Supervision（监督）** 包括主动寻找关键偏差，或在约定触发条件出现后介入。与一般的 [Handoff](#terms-team) 相比，**Takeover（接管）** 还要求接替者实际取得处置所需的信息、权力与控制手段，来得及行动。收到告警还不足以证明这一点。
 
