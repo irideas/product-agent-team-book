@@ -1,8 +1,17 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-**[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/read/)**
+**[从引言开始阅读](https://product-agent-team.irideas.pro/introduction.html)**　·　[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/read/)
 
-在仓库中阅读 Markdown 源文件，可从[总纲与目录](docs/read/index.md)进入，先读[引言](docs/introduction.md)，再沿 [Discover](docs/development/discover.md) 至 [Iterate](docs/development/iterate.md) 九阶段顺读。读完四篇，可从[结语](docs/conclusion.md)回看协作中的具体困难。专业专题可查[Personal Agent 的协作设计](docs/organization/collaboration.md)、[专业团队](docs/organization/team.md)、[跨阶段的职责与交接](docs/organization/responsibility.md)、[产品模型](docs/development/product.md)、[现场恢复](docs/evolution/service.md)。另有[术语](docs/lookup/terms.md)、[来源](docs/lookup/sources.md)。[随书宣讲](docs/talks/web.md)沿九阶段串读全书。[完整宣讲 PDF](docs/public/team-development.pdf) 含可检索文字和分节书签。
+个人怎样借助 Personal Agent 组织专业团队，把初步想法做成用户能持续使用的产品？本书以 Web 软件产品为例，讨论产品负责人怎样委托工作、团队怎样组织研发，以及使用结果怎样改变下一轮投入。
+
+### 顺读与查阅
+
+- **正文**　从[引言](docs/introduction.md)进入[总纲与全书地图](docs/read/index.md)，依次阅读[产品责任与专业组织](docs/organization/index.md)、[产品定义与开发体系](docs/development/basis.md)、[产品开发生命周期](docs/development/index.md)、[持续履行与自主性](docs/evolution/index.md)，最后读[结语](docs/conclusion.md)。
+- **专题集**　[十二篇专题](docs/topics/index.md)可以独立阅读。例如，查[任职和授权](docs/topics/team.md)、[专业角色与阶段成果](docs/topics/roles.md)、[研发信息治理](docs/topics/workspace.md)或[产品运行与服务接管](docs/topics/operations.md)。
+- **查阅**　[术语](docs/lookup/terms.md)解释概念与边界，[专业参照](docs/lookup/references.md)和[来源与取舍](docs/lookup/sources.md)说明原始材料的用途。
+- **随书宣讲**　[网页逐页讲稿](docs/talks/web.md)含图示说明和正文链接。[投影版 PDF](docs/public/team-development.pdf)含可检索文字和分节书签。
+
+### 按专业问题选读
 
 阅读[研发九阶段](https://product-agent-team.irideas.pro/read/#routes)，各章先讲通用工作和交付，再以局部应用说明边界。章末可展开查看固定样例中本阶段的工作产物与结果。横读[通用工程体系与项目采用](docs/development/engineering.md)，可接着读[需求与规格](docs/development/requirements.md)、[架构与设计](docs/development/architecture.md)及[交付与运行](docs/development/delivery.md)，从服务恢复反查接续条件与方法修订。
 
@@ -21,8 +30,8 @@
 
 ### 宣讲源与阅读
 
-书站附录可直接打开 PDF，或从逐页 Markdown 进入章节。离线阅读时将章节 HTML 与同一制品内的 `site/` 目录并放，或单独取阅 PDF。页面片段定位由阅读器支持，PDF 的分节书签也可以直接导航。
+正式站的[随书宣讲](https://product-agent-team.irideas.pro/talks/web.html)提供网页逐页讲稿和 PDF。离线阅读时将章节 HTML 与同一制品内的 `site/` 目录并放，或单独取阅 PDF。页面片段定位由阅读器支持，PDF 的分节书签也可以直接导航。
 
 [宣讲文字源](production/talk.txt)与书中 SVG、十四种角色的[中文导读](docs/topics/roles/overview.md)共同生成[可编辑投影与备注](production/lecture.pptx)、网页逐页稿和带书签的 PDF。编修请回到文字源和相应图源。源稿按出场顺序排列，首列标识用于保留既有网页定位，与投影中的当前页码分开。调序时按主题同步调整正文中所引页码。
 
-从仓库根目录运行 `python scripts/talk.py`，再运行 `npm run build`。生成环境使用 Linux、Noto Sans CJK SC、librsvg 2、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。更新后检查字体换行、图文和链接。将生成的投影、`docs/talks/web.md`、`docs/public/lecture/NN.webp` 与 `docs/public/team-development.pdf` 随源稿一并提交。构建核对投影、讲稿、逐页图与 PDF 的对应关系。站点按需加载图片，离线版请保留同目录的 site 文件夹。
+按[宣讲的编辑源与生成物](specs/engineering.md#lecture-source)判断改动影响。宣讲采用的文字、图、角色资料或章节引用发生变化时，在仓库根目录运行 `python scripts/talk.py`，再运行 `npm run build`。普通正文修订未影响这些输入时，直接构建书站。生成环境使用 Linux、Noto Sans CJK SC、librsvg 2、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。更新后检查字体换行、图文和链接。将生成的投影、`docs/talks/web.md`、`docs/public/lecture/NN.webp` 与 `docs/public/team-development.pdf` 随源稿一并提交。构建核对投影、讲稿、逐页图与 PDF 的对应关系。站点按需加载图片，离线版请保留同目录的 site 文件夹。
