@@ -134,9 +134,9 @@ AWS 的[事件复盘示例](https://github.com/aws-samples/sample-claude-code-ag
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 46 · 提交、通知和实际所得分开查](../talks/web.md#slide-46)
+[宣讲 61 · 保存看板一片正常，为什么又少了一句？](../talks/web.md#slide-61)
 
-[宣讲 47 · 更正已经发出，错收的款退了吗](../talks/web.md#slide-47)
+[宣讲 63 · 读错版本的建议已经撤回，谁还在照它做？](../talks/web.md#slide-63)
 
 </details>
 

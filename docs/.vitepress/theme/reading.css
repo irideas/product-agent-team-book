@@ -78,3 +78,5 @@ details summary { cursor: pointer; color: #405848; font-weight: 600; padding: .5
   color: #51564d;
   margin-top: 1.2em;
 }
+
+.book-figure img[src*="/lecture/"] { height: auto; aspect-ratio: 16 / 9; }

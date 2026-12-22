@@ -145,9 +145,9 @@ Product Owner 提出成功指标、基线、目标人群和观察期间，说明
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 16 · 清点个人资料以后，还要判断用途和影响](../talks/web.md#slide-16)
+[宣讲 23 · 为了让人认出作品，可以显示最后一句吗？](../talks/web.md#slide-23)
 
-[宣讲 17 · 风险判断会改变能否开始处理](../talks/web.md#slide-17)
+[宣讲 56 · 不能公开作品内容，还能追查错版吗？](../talks/web.md#slide-56)
 
 </details>
 

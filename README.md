@@ -19,4 +19,6 @@
 
 书站附录可直接打开 PDF，或从逐页 Markdown 进入章节。离线阅读时将章节 HTML 与同一制品内的 `site/` 目录并放，或单独取阅 PDF。页面片段定位由阅读器支持，PDF 的分节书签也可以直接导航。
 
-改动 `docs/talks/web.md` 后，先从仓库根目录用 Python 3.12 和 reportlab 4.4.10、fonttools 4.60.1 运行 `python scripts/talk.py <NotoSansSC.ttf>`，再运行站点构建。使用 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 2.004 可变字体（SIL OFL 1.1），只在 PDF 内嵌所用字形。脚本校验字体 SHA-256，按页面布局标注生成矢量图和文字。附录按节、页题、图示、结论、讲解和正文链接组织。讲解供讲者展开，投影保留图示与结论。构建会核对该讲稿摘要和 PDF 页码入口。
+[可编辑投影与备注](production/lecture.pptx)是宣讲内容源，网页与 PDF 共用这一份。每页的标题、引导语、图示、结论和来源取自投影，备注首段用作讲解。改动页序时一并调整 `scripts/talk.py` 的分节、页内跳转及书中指向宣讲的链接。
+
+从仓库根目录运行 `python scripts/talk.py`，再运行 `npm run build`。生成环境使用 LibreOffice Impress（soffice，26.8 开发版）、Noto Sans CJK SC、Python 3、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。不同排版版本可能改变换行，更新后要检查图文与链接。生成文件包括 `docs/talks/web.md`、`docs/public/lecture/NN.webp` 与 `docs/public/team-development.pdf`。请将它们随源稿一起提交。构建核对源稿、讲稿、逐页图与 PDF 的对应关系。站点按需加载图片，离线版请保留同目录的 site 文件夹。

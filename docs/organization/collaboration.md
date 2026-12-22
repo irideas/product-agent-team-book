@@ -87,9 +87,9 @@ Personal Agent 越了解人的习惯，越需要把**记得、建议和获准**�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 10 · 直接组织、限定辅助与委任 Delegate](../talks/web.md#slide-10)
+[宣讲 09 · 哪部分由人亲自承担，哪部分可以托付？](../talks/web.md#slide-09)
 
-[宣讲 61 · 讲了好几遍，为什么还得重讲？](../talks/web.md#slide-61)
+[宣讲 81 · 试用版能登录，为什么我们还得回来解释？](../talks/web.md#slide-81)
 
 </details>
 

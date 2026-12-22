@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1152 512" width="1152" height="512" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="title">两轮返工，追查的起点不同</title>
+<desc id="desc">一轮中，人想用对话起稿，试用版入口呈现表单，需查如何理解和落实要求。另一轮，试做越来越像裁剪版系统，却说不清要作的选择，需先明确试验目的。两行彼此独立，虚线表示待查问题。</desc>
+<rect x="0" y="0" width="1152" height="512" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="6" width="1152" height="194" rx="18" fill="#F3F8FC" stroke="none" stroke-width="1"/>
+<text x="27" y="52" font-size="24" font-weight="700" fill="#175A91" text-anchor="start">第一轮</text>
+<text x="27" y="105" font-size="27" font-weight="700" fill="#172D40" text-anchor="start">说清了期望</text>
+<text x="27" y="147" font-size="27" font-weight="700" fill="#172D40" text-anchor="start">入口仍有落差</text>
+<polyline points="280,29 280,176" fill="none" stroke="#B3D7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="339" cy="68" r="21" fill="#D1E9FB"/>
+<polyline points="329,67 336,75 350,59" fill="none" stroke="#175A91" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="377" y="78" font-size="26" font-weight="700" fill="#172D40" text-anchor="start">期望能边聊边写</text>
+<circle cx="339" cy="136" r="21" fill="#FFF0DF"/>
+<text x="339" y="145" font-size="25" font-weight="700" fill="#AA460D" text-anchor="middle">!</text>
+<text x="377" y="145" font-size="24" font-weight="700" fill="#AA460D" text-anchor="start">点进后先看到表单</text>
+<polyline points="698,104 762,104" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<polyline points="753,94 763,104 753,114" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="782" y="22" width="350" height="162" rx="13" fill="#FFFFFF" stroke="#CFDFEA" stroke-width="2"/>
+<text x="802" y="66" font-size="22" font-weight="700" fill="#175A91" text-anchor="start">要追问的事</text>
+<text x="802" y="111" font-size="25" font-weight="700" fill="#172D40" text-anchor="start">期望怎样落到操作上？</text>
+<text x="802" y="149" font-size="23" font-weight="400" fill="#405B70" text-anchor="start">查规格、实现与测试。</text>
+<rect x="0" y="219" width="1152" height="194" rx="18" fill="#F3F8FC" stroke="none" stroke-width="1"/>
+<text x="27" y="265" font-size="24" font-weight="700" fill="#175A91" text-anchor="start">另一轮</text>
+<text x="27" y="318" font-size="27" font-weight="700" fill="#172D40" text-anchor="start">试做范围扩大</text>
+<text x="27" y="360" font-size="27" font-weight="700" fill="#172D40" text-anchor="start">选择仍不清楚</text>
+<polyline points="280,242 280,389" fill="none" stroke="#B3D7F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="320" y="289" width="8" height="11" rx="2" fill="#175A91" stroke="none" stroke-width="1"/>
+<rect x="331" y="277" width="8" height="23" rx="2" fill="#175A91" stroke="none" stroke-width="1"/>
+<rect x="342" y="265" width="8" height="35" rx="2" fill="#175A91" stroke="none" stroke-width="1"/>
+<text x="377" y="291" font-size="26" font-weight="700" fill="#172D40" text-anchor="start">原型越做越像系统</text>
+<circle cx="339" cy="349" r="21" fill="#FFF0DF"/>
+<text x="339" y="358" font-size="25" font-weight="700" fill="#AA460D" text-anchor="middle">!</text>
+<text x="377" y="358" font-size="24" font-weight="700" fill="#AA460D" text-anchor="start">试完仍说不清要决定什么</text>
+<polyline points="698,317 762,317" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<polyline points="753,307 763,317 753,327" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="782" y="235" width="350" height="162" rx="13" fill="#FFFFFF" stroke="#CFDFEA" stroke-width="2"/>
+<text x="802" y="279" font-size="22" font-weight="700" fill="#175A91" text-anchor="start">要追问的事</text>
+<text x="802" y="324" font-size="25" font-weight="700" fill="#172D40" text-anchor="start">看到什么会改变选择？</text>
+<text x="802" y="362" font-size="23" font-weight="400" fill="#405B70" text-anchor="start">据此划定试做范围。</text>
+<polyline points="8,471 74,471" fill="none" stroke="#DE611D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<polyline points="64,461 74,471 64,481" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="93" y="480" font-size="23" font-weight="400" fill="#405B70" text-anchor="start">虚线指向待查问题。两行分别描述两轮实践，互不构成因果。</text>
+</svg>

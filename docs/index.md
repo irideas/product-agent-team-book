@@ -6,7 +6,7 @@
 
 本书沿产品开发的九个阶段，带你判断想法是否值得投入、团队凭什么说已经做到了，以及产品交到用户手里以后，怎样发现并纠正偏差。
 
-**开始阅读　[引言：从想法到可靠协作](./introduction.md#introduction)**
+**开始阅读　[引言：能一起开头，怎样一起做完？](./introduction.md#introduction)**
 
 从随手说出一个想法开始，看看 Personal Agent 能帮你弄清什么，哪些工作可以托付，哪些选择还需要你。
 
@@ -81,7 +81,7 @@
 
 ## 全书目录 {#contents}
 
-[引言里的协作基线](./introduction.md#intro-cooperation)解释了团队动手前要共同明确什么。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。另见[专题集](#specials)，可查阅后续专题的范围。
+[从两轮返工出发](./introduction.md#intro-foundation)，看清为什么能接着聊，还要让团队接着做。顺读时，沿产品开发生命周期从 Discover 读到 Iterate。查具体问题时，可以从组织、工程或持续履行进入，按小标题选章。另见[专题集](#specials)，可查阅后续专题的范围。
 
 <!-- chapters:start -->
 
@@ -90,7 +90,7 @@
 #### 全书结构与协作起点 {#opening}
 
 - [总纲与全书地图](#overview)
-- [引言：从想法到可靠协作](./introduction.md#introduction)
+- [引言：能一起开头，怎样一起做完？](./introduction.md#introduction)
 
 ### 产品开发生命周期 {#part-development}
 
@@ -178,7 +178,7 @@
 
 #### 随书宣讲 {#lecture}
 
-- [从愿望到可用的 Web 产品](./talks/web.md#talk-web)　网页逐页讲稿，含图示说明和正文链接。
+- [从想法到实际使用](./talks/web.md#talk-web)　从两轮返工谈起，用创作工作台推演九阶段。逐页看投影与讲解，也可查十四种专业角色。
 - [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。
 
 ### 专题集 {#specials}

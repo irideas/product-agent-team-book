@@ -27,6 +27,12 @@ export default defineConfig({
         const token = tokens[index]
         const src = token.attrGet('src')
         if (src?.includes('/public/')) token.attrSet('src', '/' + src.split('/public/')[1])
+        if (src?.includes('/public/lecture/')) {
+          token.attrSet('loading','lazy')
+          token.attrSet('decoding','async')
+          token.attrSet('width','1920')
+          token.attrSet('height','1080')
+        }
         const tag = image(tokens, index, options, env, self)
         return src?.includes('/public/') ? '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">' + tag + '</span>' : tag
       }

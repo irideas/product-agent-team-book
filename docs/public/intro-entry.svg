@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1152 476" width="1152" height="476" font-family="Noto Sans CJK SC, Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="title">想保留的工作方式和试用版实际入口</title>
+<desc id="desc">试原型时表达的愿望是像聊天一样接着做。当时的试用版可以登录，点进对话起稿，先看到表单。左侧表示期望，右侧示意当时所见，两侧都不是截图。</desc>
+<rect x="0" y="0" width="1152" height="476" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0" y="2" width="536" height="387" rx="22" fill="#E9F5FF" stroke="none" stroke-width="1"/>
+<rect x="616" y="2" width="536" height="387" rx="22" fill="#F2F6F9" stroke="none" stroke-width="1"/>
+<text x="34" y="52" font-size="22" font-weight="700" fill="#175A91" text-anchor="start">A</text>
+<text x="83" y="52" font-size="28" font-weight="700" fill="#172D40" text-anchor="start">想保留的工作方式</text>
+<text x="650" y="52" font-size="22" font-weight="700" fill="#175A91" text-anchor="start">B</text>
+<text x="699" y="52" font-size="28" font-weight="700" fill="#172D40" text-anchor="start">试用版实际入口</text>
+<text x="34" y="92" font-size="24" font-weight="700" fill="#175A91" text-anchor="start">像聊天一样，有来有回</text>
+<text x="650" y="92" font-size="24" font-weight="700" fill="#AA460D" text-anchor="start">点进“对话起稿”，先看到表单</text>
+<rect x="35" y="122" width="466" height="236" rx="15" fill="#FFFFFF" stroke="#B3D7F2" stroke-width="2"/>
+<rect x="651" y="122" width="466" height="236" rx="15" fill="#FFFFFF" stroke="#CFDFEA" stroke-width="2"/>
+<circle cx="96" cy="188" r="33" fill="#E9F5FF"/>
+<circle cx="96" cy="181" r="10" fill="#175A91"/>
+<rect x="79" y="194" width="34" height="15" rx="7" fill="#175A91" stroke="none" stroke-width="1"/>
+<rect x="149" y="160" width="234" height="43" rx="16" fill="#E9F5FF" stroke="none" stroke-width="1"/>
+<polyline points="173,181 353,181" fill="none" stroke="#175A91" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229" y="220" width="231" height="43" rx="16" fill="#D5EAFB" stroke="none" stroke-width="1"/>
+<polyline points="253,241 430,241" fill="none" stroke="#175A91" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="149" y="280" width="174" height="43" rx="16" fill="#E9F5FF" stroke="none" stroke-width="1"/>
+<polyline points="173,301 293,301" fill="none" stroke="#175A91" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="96" cy="301" r="8" fill="#175A91"/>
+<polyline points="96,231 96,282" fill="none" stroke="#175A91" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<rect x="685" y="168" width="66" height="8" rx="4" fill="#94ABBA" stroke="none" stroke-width="1"/>
+<rect x="773" y="155" width="304" height="36" rx="6" fill="#FCFDFE" stroke="#91A9BA" stroke-width="2"/>
+<rect x="685" y="230" width="66" height="8" rx="4" fill="#94ABBA" stroke="none" stroke-width="1"/>
+<rect x="773" y="217" width="304" height="36" rx="6" fill="#FCFDFE" stroke="#91A9BA" stroke-width="2"/>
+<rect x="685" y="292" width="66" height="8" rx="4" fill="#94ABBA" stroke="none" stroke-width="1"/>
+<rect x="773" y="279" width="304" height="36" rx="6" fill="#FCFDFE" stroke="#91A9BA" stroke-width="2"/>
+<polyline points="576,12 576,185" fill="none" stroke="#DE611D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<polyline points="576,279 576,392" fill="none" stroke="#DE611D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<circle cx="576" cy="232" r="28" fill="#FFF0DF"/>
+<polyline points="564,240 573,222" fill="none" stroke="#DE611D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="578,240 587,222" fill="none" stroke="#DE611D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="404" width="1152" height="67" rx="12" fill="#FFF0DF" stroke="none" stroke-width="1"/>
+<polyline points="26,438 83,438" fill="none" stroke="#DE611D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/>
+<text x="102" y="448" font-size="25" font-weight="700" fill="#AA460D" text-anchor="start">差异</text>
+<text x="187" y="448" font-size="25" font-weight="700" fill="#172D40" text-anchor="start">想从对话开始，登录后点进这个入口却先看见表单。</text>
+</svg>

@@ -73,7 +73,7 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 若只有人主动观察才能及时发现同一种错判，就由人重新承担这项监测，暂停依赖 Agent 独立监测的操作。若问题仅在新客户端出现，可先缩小适用环境。两种修正对其他工作的影响不同，参见[下调、退出与恢复](../evolution/professional-autonomy.md#incident-duty)。
 
-再看[引言里的阅读困难](../introduction.md#intro-choice)。假如图里的字已经看得清，读者查完定义却仍找不到原来的段落，下一轮就要观察在哪一步丢了位置。继续放大图，解释不了这种困难。
+再看[引言中的期望](../introduction.md#intro-foundation)。假如更多创作者能开始起稿，却仍得重新输入刚才的想法，就要追查前一次输入在哪里失去作用。入口更好找，只能说明开始更容易，还不能说明创作者能接着做。
 
 沿九阶段走过一遍，再回头看最初提出想法的人。哪些判断需要他亲自作出？哪些困难原本可以由协作者更早发现？第二篇从 [Personal Agent 的协作设计](../organization/collaboration.md#collaboration) 开始，讨论怎样分担这些工作，同时保留团队提出不同意见的能力。
 
@@ -128,6 +128,6 @@ Human Owner（人类负责人）可以直接比较继续、转向和停止的后
 
 如果新的问题值得调查，回到 [Discover](./discover.md#phase-discover)。沿全书继续读，下一篇转向[个人与团队怎样分工](../organization/collaboration.md#collaboration)。面对同一项新发现，哪些事可以交给 Personal Agent，哪些取舍仍要由人来做？
 
-[宣讲 55 · 同一个坏结果，可能要回不同阶段](../talks/web.md#slide-55)
+[宣讲 66 · 同样要人帮忙，下一步该改哪里？](../talks/web.md#slide-66)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)　·　[随书宣讲逐页讲稿](../talks/web.md#talk-web)

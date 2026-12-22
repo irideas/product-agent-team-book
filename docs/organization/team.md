@@ -282,15 +282,15 @@ Chief 先在权限内安排临时承担者，约定谁可以继续发出操作�
 <details>
 <summary>随书宣讲 · 本章相关页</summary>
 
-[宣讲 26 · 岗位可以空缺，专业责任仍然存在](../talks/web.md#slide-26)
+[宣讲 12 · 加入团队、担任岗位、获得权限有什么区别？](../talks/web.md#slide-12)
 
-[宣讲 27 · 谁能派人，谁能把原件交到负责人手里](../talks/web.md#slide-27)
+[宣讲 15 · 看得见任务窗口，就能派工吗？](../talks/web.md#slide-15)
 
-[宣讲 28 · 一句“收到”离实际接手有多远](../talks/web.md#slide-28)
+[宣讲 60 · 前任联系不上，下一位能从哪里接着做？](../talks/web.md#slide-60)
 
-[宣讲 40 · 两份报告可以共享同一个错误](../talks/web.md#slide-40)
+[宣讲 51 · 两份报告都写“成功”，各自看到了什么？](../talks/web.md#slide-51)
 
-[宣讲 57 · 换了成员，哪些东西仍然有效](../talks/web.md#slide-57)
+[宣讲 13 · 人换了，哪些决定还有效？](../talks/web.md#slide-13)
 
 </details>
 

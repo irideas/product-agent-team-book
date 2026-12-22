@@ -13,7 +13,7 @@
             "id": "overview"
           },
           {
-            "text": "引言：从想法到可靠协作",
+            "text": "引言：能一起开头，怎样一起做完？",
             "link": "/introduction",
             "id": "introduction"
           }
@@ -263,10 +263,10 @@
         "id": "lecture",
         "items": [
           {
-            "text": "从愿望到可用的 Web 产品",
+            "text": "从想法到实际使用",
             "link": "/talks/web",
             "id": "talk-web",
-            "note": "网页逐页讲稿，含图示说明和正文链接。"
+            "note": "从两轮返工谈起，用创作工作台推演九阶段。逐页看投影与讲解，也可查十四种专业角色。"
           }
         ],
         "extra": "- [PDF 投影版](/team-development.pdf)　按页展示图示和要点，可用书签切换章节。"

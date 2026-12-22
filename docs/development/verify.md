@@ -162,13 +162,13 @@ AWS 阶段概述将上市准备材料列在发布工作下。Project Manager (De
 <details>
 <summary>用宣讲回看验证依据与放行取舍</summary>
 
-[宣讲 38 · 产品符合要求，仍可能没有解决问题](../talks/web.md#slide-38)
+[宣讲 50 · 保存规则都符合约定，创作者就能接着写吗？](../talks/web.md#slide-50)
 
-[宣讲 39 · 一次有用的测试，要让错误实现露出来](../talks/web.md#slide-39)
+[宣讲 49 · 收到两次保存请求，应该写入几次？](../talks/web.md#slide-49)
 
-[宣讲 41 · 试用者能用，运行方可能还接不住](../talks/web.md#slide-41)
+[宣讲 62 · 怎样让人接着写，又不丢掉刚补的内容？](../talks/web.md#slide-62)
 
-[宣讲 42 · 一项已知缺陷可以带着上线吗](../talks/web.md#slide-42)
+[宣讲 52 · 旧端不能安全保存，还能只开放给部分人吗？](../talks/web.md#slide-52)
 
 </details>
 
