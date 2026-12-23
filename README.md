@@ -6,14 +6,16 @@
 
 ### 顺读与查阅
 
-- **正文**　从[引言](src/book/introduction.md)进入[总纲与全书地图](src/book/read/index.md)，依次阅读[共同基础](src/book/development/basis.md)、[产品责任与专业组织](src/book/organization/index.md)、[工程采用](src/book/development/engineering.md)、[九阶段的专业应用](src/book/development/fields.md)和[持续履行与自主性](src/book/evolution/index.md)，最后读[结语](src/book/conclusion.md)。
-- **专题集**　[四组专题](src/book/topics/index.md)可以独立阅读。例如，查[任职和授权](src/book/topics/team.md)、[专业角色与阶段成果](src/book/topics/roles.md)、[研发信息治理](src/book/topics/workspace.md)或[产品运行与服务接管](src/book/topics/operations.md)。
+- **主线**　从[引言](src/book/introduction.md)进入[总纲与全书地图](src/book/read/index.md)，依次阅读[共同基础](src/book/development/basis.md)、[产品责任与专业组织](src/book/organization/index.md)、[工程采用](src/book/development/engineering.md)、[九阶段的专业应用](src/book/development/fields.md)和[持续履行与自主性](src/book/evolution/index.md)，最后读[结语](src/book/conclusion.md)。
+- **专题**　[四组专题](src/book/topics/index.md)可以独立阅读。例如，查[任职和授权](src/book/topics/team.md)、[专业角色与阶段成果](src/book/topics/roles.md)、[研发信息治理](src/book/topics/workspace.md)或[产品运行与服务接管](src/book/topics/operations.md)。
 - **[资源](https://product-agent-team.irideas.pro/resources/)**　按要交付的工作选择技能。可阅读原文、复制底稿并取得独立完整包。[作者源目录与版本](src/resources/README.md)
-- **更多**　[术语与模型](https://product-agent-team.irideas.pro/lookup/)解释概念、类型和关系。[专业依据](https://product-agent-team.irideas.pro/lookup/references.html)提供原始资料与采用说明。[Presentations](https://product-agent-team.irideas.pro/presentations/)提供逐页内容、投影与同版 PDF、PPTX。
+- **专业查阅**　查[术语](https://product-agent-team.irideas.pro/lookup/terms.html)、[模型](https://product-agent-team.irideas.pro/lookup/models.html)和[参考](https://product-agent-team.irideas.pro/lookup/references.html)，辨认含义、关系和来源。
+
+[阅读 Presentation](https://product-agent-team.irideas.pro/presentations/team-development/)，查看逐页内容和投影，取得同版 PDF、PPTX。
 
 ## 维护与出版
 
 - [工程文档](docs/README.md)说明产品、设计、成文规范及维护方式。[变更记录](CHANGELOG.md)与站内记录同源。
 - [书稿和原图](src/book/)、[界面与目录](src/site/.vitepress/)、[Presentation 编辑源](src/presentations/team-development/)、[固定制品](artifacts/README.md)分别维护。工程文档与研究材料不作为书站页面。
 - 在仓库根使用 Node 24.24.0、npm 11.21.3 和 Python 3。执行 `npm ci --ignore-scripts`、`npm run build`、`npm run preview`。网站位于 `build/review/site`。保留整个 `build/review` 目录即可通过 book.html 或 chapters.html 离线阅读和取用附件。
-- 正常构建只读取已选技能包及 Presentation，生成目录、同源查阅页、兼容页与读本。更改制品输入时依[出版维护规范](docs/operations/publishing.md)单独制作新版本。正式发布使用 main 上明确的提交与审核过的同一份 Pages 制品。
+- 正常构建只读取已选技能包及 Presentation，生成目录、同源查阅页与读本。更改制品输入时依[出版维护规范](docs/operations/publishing.md)单独制作新版本。正式发布使用 main 上明确的提交与审核过的同一份 Pages 制品。

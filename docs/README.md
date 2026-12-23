@@ -1,26 +1,15 @@
 # 电子书工程文档
 
-本目录服务于产品负责人、作者、编辑、设计者和出版维护者。读者从[书站](https://product-agent-team.irideas.pro/)阅读。书稿、资源原件和 Presentation 的编辑源归产品源码，工程文档不参与书站页面扫描。
+本目录供产品负责人、专业作者、设计和出版维护者协作使用。读书从[主线](../src/book/introduction.md)进入。书中术语以[术语表](../src/book/lookup/terms.md)为准。
 
-## 先按要解决的问题找依据
+| 工作问题 | 直接使用 | 维护责任 |
+|---|---|---|
+| 读者为什么需要它，交付到什么程度？ | [产品规格](specs/product.md) · [资源规格](specs/resources.md) | 产品负责人明确范围、使用条件和可接受结果 |
+| 页面、文件和制品怎样共同实现这些结果？ | [阅读设计](design/reading.md) · [资源设计](design/resources.md) · [出版设计](design/publishing.md) | 对应设计和工程人员维护已选方案及接口 |
+| 研究如何成文，旧决定什么时候改变？ | [专业内容规范](standards/content.md) · [变更规范](standards/change.md) | 专业作者、编辑和变更负责人维护共同做法 |
+| 怎样实际制作、发布、恢复？ | [出版操作](operations/publishing.md) | 出版维护者随脚本和环境更新 |
+| 为什么曾经出错，别的项目可借鉴什么？ | [主题经验](experience/README.md) | 经历和理解问题的人记录适用条件，经验不直接约束产品 |
 
-| 工作 | 先看什么 | 可以作出的判断 |
-| --- | --- | --- |
-| 改变作品范围或入口 | [产品](specs/product.md)与[阅读要求](specs/reading.md) | 哪些读者工作必须保留，哪些需要新的产品决定 |
-| 修改一段专业内容 | [章际分工](design/chapters.md)和[知识依据](standards/knowledge.md) | 谁维护定义、谁在用它、哪些前提不能删 |
-| 设计入口或返回关系 | [阅读设计](design/reading.md) | 正文、专题、资源和三个辅助入口如何互通 |
-| 把方法做成可采用成果 | [资源要求](specs/resources.md)和[资源设计](design/resources.md) | 谁用、得到什么、哪些条件下应停止，能否独立采用 |
-| 写稿或处理勘误 | [成文](standards/authoring.md)、[编校](standards/editorial.md)、[判例](standards/examples.md) | 修正依据、论证、呈现还是交接方式 |
-| 修改共享图或发布一次更新 | [交付要求](specs/delivery.md)、[出版设计](design/publishing.md)和[出版操作](operations/publishing.md) | 哪些源需改，哪些制品应重制，怎样确认上线对象 |
-| 发现冲突或需要接手 | [决定与维护](standards/change.md) | 谁能改变约定，如何处理现存版本和遗留问题 |
-| 借鉴同类问题 | [工程经验](experience/README.md) | 发生过什么、当时怎样解决、什么条件下可以复用 |
+规格规定目标，设计说明选定的实现。两者都可能先于上线。确认某项改变是否已经生效，须对照该次源提交、所选制品与公开入口。工程文档随项目公开，私有研究、逐章工作底稿和交接记录另存。
 
-## 文件各自说明什么
-
-**specs** 说明产品对读者的承诺和边界。**design** 记录满足这些要求所选择的方案，供理解具体实现及改变方案时使用。**standards** 规定长期共同工作的方法与适用条件。**operations** 说明维护者如何取得、生成和交付结果。**experience** 保存公开可复用的经验与适用边界，经验转成正式约定时遵循[维护规则](standards/change.md#经验与现行约定)。临时研究、私有证据和未采用草案留在获准工作空间。
-
-例如，一份委托技能的文件可以下载，但读者不知道何时有权交给团队。先查资源要求，再看具体技能怎样传递权源。如果原件已说明限制而页面没展示，修页面。如果原件也缺失，修技能内容和对应版本。若要改变谁可以代表负责人决定，需回到专业定义和有效决定。三个问题不能靠重打包一起解决。
-
-## 维护责任
-
-产品责任方维护范围、读者需求与交付边界。内容作者与编辑维护章际分工、专业主本及编校方法。站点和出版维护者维护技术设计、生成关系及操作路径。相应主题的实际参与者维护经验和反例。目录随权威文件的合并、迁移或停用一起改动。具体版本、部署或使用效果应查真实记录，不能由本索引推断。
+这里按[需求与规格](../src/book/development/requirements.md#requirement-records)区分要求、方案与生效事实，按[项目采用](../src/book/development/engineering.md#engineering-layers)选择可执行的工程做法。采用 [IREB](https://cpre.ireb.org/en/downloads-and-resources/glossary) 对需要与要求的区分，借鉴 [arc42](https://arc42.org/overview/) 对重要设计决定的表达和 [Diátaxis](https://diataxis.fr/start-here/) 按使用目的组织文档的做法。只维护本产品实际需要的内容。

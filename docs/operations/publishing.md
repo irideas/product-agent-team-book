@@ -1,50 +1,58 @@
-# 出版工程维护规范
+# 出版操作
 
-本规范供内容作者、站点维护者、制品制作者和负责正式出版的成员共同使用。它不是另一份产品规格或审批流程。产品出版要求见 [出版与交付规格](../specs/delivery.md)，实际生成及路径设计见 [出版工程设计](../design/publishing.md)。
+在仓库根执行。先依[出版设计](../design/publishing.md)找维护原件和受影响的制品。普通书稿修改从第一节开始，无需另装演示制作环境。
 
-## 1. 在开始改动前找到应维护的原件
+## 本地制作与预览
 
-- 修改正文、专题、术语、模型及专业依据，进入 src/book/ 对应作者源。实际术语及模型字段由既定主本维护，models.txt 仅维护查阅映射。章节目录及自动生成索引不作为新的专业定义源。依真实知识责任调整受影响部分，保持已经成立而未受改变的内容。
-- 修改资源，在 src/resources/ 找到对应技能或工程文档的唯一原件。正文、相关技能和目录都指向它。需要变动的是工作方法、版本、随件还是呈现方式，先依[资源设计](../design/resources.md)辨别。
-- 修改 Presentation 的演示内容、排序、文字及图示，进入 src/presentations/ 对应源。共享书图和专业定义仍由原权威章节/图源修改。后续产物需要重新制作时从此源生成，不直接编辑已发布PPTX、PDF、逐页Markdown或WebP来制造新源。
-- 修改网站导航、主题、组件及展示方式，进入 src/site/。现采用 VitePress 1.6.4与主题。在改变资源详情UI时先看其所解决的独立资源任务及真实内容，不把已做组件作为产品需求。不要把术语、模型和Presentation重新加入资源以凑分类。
-- 修改工程工作方式或产品规格，进入 docs/ 对应工程文档。应达到的产品责任和工程保障写在 docs/specs/，当前采用的实现关系写在 docs/design/，日常工作要求维护在 docs/standards/。不在docs工程文档里保存私有研究原文，因为整个仓库公开。
-- 修改正式制品，需要辨认同一具体成果的实际版本、新旧适用范围及已经发布的取件义务。artifacts 不作为普通作者编辑目录。临时生成的输出及cache不入库，正常构建只组装确定源和适用制品。
+使用 Node 24.24.0、npm 11.21.3、可用的 Python 3（命令名 `python3`）及锁文件。使用 UTF-8。若技能输入改变，先按下一节形成可选用的固定包。
 
-若发现当前说明与实际源、正式决定或运行制品矛盾，先区分事实订正、原设计缺陷和需要改变的产品责任。没有真实的新决定时不能自行修改对外承诺或资料许可。也不能把合理的日常工程处理变成不必要审批。
+```sh
+npm ci --ignore-scripts
+npm run build
+npm run preview
+```
 
-## 2. 开发与预览
+从预览实际给出的地址进入改变的页面。断网检查时保留完整 `build/review/`，从 `book.html` 或 `chapters.html` 打开。只复制一个 HTML 会丢失附件。构建重建 `build/stage/` 和 `build/review/`，不要在那里修稿或留待交接的文件。
 
-当前采用 Node 24.24.0、npm 11.21.3、VitePress 1.6.4 和现有主题。依锁定依赖安装，使用 npm ci --ignore-scripts，按需使用 --no-fund --no-audit选项。Python3 与 Node 工具用于工程构建。制作 Presentation 的 Linux 环境沿用已有的 Noto Sans CJK SC、librsvg 2、Cairo、Python3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6、Pillow 等实际依赖。普通站点构建不要求重新执行 Presentation 图像及PDF生成工具链。版本改变必须有真实目的与兼容安排。本轮不切换框架或默认升级主题。
+Windows 若只有 `python` 指向真实 Python 3，在 PowerShell 设置 `$env:PYTHONUTF8='1'`，把 `npm run build` 换成下列等价步骤。任一步失败就停止，避免把旧输出当成新制品。
 
-从仓库根使用项目约定的 npm run build、npm run preview。采用新目录后，两者须使用同一组装结果，先由 package.json 确认入口及路径。执行 npm run package:skills 只生成已确定新版本的技能制品，普通 build 仅核对并使用已有包。旧命令不得直接套用到新目录。调试时使用正常验明的 HTTP 入口，不能用缓存中的旧制品或另一个服务地址充当新候选。已经生成的站点可以作为一次检查对象。修改作者源、生成规则、选择的制品或环境之后应明确当前观察是否仍适用。不要在 build 目录修正页面以后宣称 src 已修复。
+```powershell
+python scripts/assemble.py
+if ($LASTEXITCODE) { throw '组装失败' }
+node scripts/contents.mjs --write
+if ($LASTEXITCODE) { throw '目录生成失败' }
+node node_modules/vitepress/bin/vitepress.js build build/stage
+if ($LASTEXITCODE) { throw '站点生成失败' }
+node scripts/reader.mjs
+if ($LASTEXITCODE) { throw '离线读本生成失败' }
+```
 
-将当前真实需要处理的工程问题与已有有效内容分别判断：普通正文编辑若没有改变 Presentation 实际使用的内容，只重新构建书站即可。如果某项引用、图示、稳定标识、页序、角色数据或者专业解释被 Presentation 实际使用且含义改变，则应安排其制品组的新制作或维持适用前提。当资源自身源与某个已发布取件包发生变化时，应明确产生新包的需要和版本，不无意义地在每次网站构建中重新生成旧包。
+## 只有独立制品变更时
 
-## 3. 独立制品制作及维护
+**技能。** 在 `src/resources/catalog.json` 和实际 `SKILL.md` 中对齐标识、版本。按真实文件填写清单，现行打包脚本只接收 Markdown 文件。用 `npm run package:skills` 制作包（Windows 可用 `python scripts/skills.py --package`）。同版冲突先查原件和随件，不覆盖旧包。到独立位置解包，离开作者目录按说明完成一项适用工作，对照原文件、相对引用、许可及专业输出。记录所用条件和未覆盖的宿主。再正常构建，核实页面、包和实际文件一致。
 
-Presentation：使用生成入口 npm run make:presentation（先执行 npm run build 准备输入），依据确定源、书章、共享SVG和角色资料制作对应 PDF、PPTX、逐页讲稿及图像。作品的稳定主题 ID 和当前页码分开维护。页序有变化时更新站点投影中的正文链接显示号，而不废除既有稳定锚。输出先保存在临时制作位置。被实际选用后保存于 artifacts/presentations 对应组。核对的对象是实际生成文件是否有可理解的图与文字、对应专业出处、可读页、有效链接以及同一页的正确图文关系。若存在现工作条件无法生成的成果，报告缺口，不将某份旧投影改名冒充新制品。形式正确的生成文件不会自动证明内容专业正确。
+**Presentation。** 在 Linux 制作环境备好 Noto Sans CJK SC、librsvg、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。先完成组装及目录生成，备妥 `build/stage/` 中所引章、角色和图。用干净的 `build/presentation/` 位置执行 `npm run make:presentation`。
 
-**资源制品。** 选择要发布的技能或工程文档原件及全部必要随件。从未借用作者目录的项目位置解包，按说明取得入口、完成适用工作，并说明工具或授权缺失时的处理。核对包内相对路径、权利、实际版本和用途与页面一致。记录适用宿主、所做的事、形成的专业结果与未覆盖范围。仅能在已登录内部环境找到的必要文件不能算作已交付。没有实际运行依据时，不声称已安装、已自动执行或取得持续效果。参见[资源要求](../specs/resources.md)。
+选用当次 `web.md`、`presentation.pdf`、`presentation.pptx` 和 `slides/`。按现行固定版的 `manifest.json` 结构，另行记录实际输入和输出文件相对路径与 SHA-256。生成器不自动切换正式版。将完整文件组放进新的固定版目录，再切换 `current.json` 的 `edition` 并重建。网页、投影、PDF 和 PPTX 必须指向相同专业内容。当前脚本有 144 页约束，改变页数前要一并处理页序、引用和读本约束。
 
-工程维护者保留正式制品与作者原件的确定身份、制作条件摘要、当前适用范围及真实发布记录。正式制品选择和仓库提交、公开构建及部署各自有实际作用：文件入库不自动使其在现场生效，源修订不自动使已公开旧制品产生变化。既有固定版本发生真实改变须记录新版本或明确例外，不用原名字悄悄覆盖历史取件。
+## 构建、选取与发布
 
-## 4. 维持可读、可取用和可接续
+仅在具备发布授权、拟发布内容已作为完整批次进入远端 main 时操作。用 `git ls-remote origin refs/heads/main` 取得完整提交并与拟发布源比对。下列 shell 变量都取自这次实际操作。不凭最近一次运行推断身份。
 
-编辑与迁移时保留章、术语、模型、专业角色及 Presentation 主题的稳定标识。展示名称可以调整，但已有实际公开链接应能继续取得相应知识。若实际必须改变入口，维护清楚的兼容路线及历史版本位置。对现有公开资源链接，区分旧目录页/锚与固定ZIP。对 Presentation 区分稳定主题 ID 和具体PDF页码。不要把旧业务范围或旧产品版本的链接移到无法解释其历史事实的新内容。
+```sh
+gh workflow run build.yml --ref main -f reviewed_sha="$sha"
+gh run list --workflow build.yml --branch main --commit "$sha"
+gh run view "$run"
+```
 
-维护资源真实详情及实际技能的查看能力而非下载列表：应能在网页理解其具体用途与适用场景，阅读 SKILL.md、相关实际随件和明确使用例，多文件有易理解的文件树、内容预览、源码复制，以及必要附属取件方式。已提供的技能应能独立取得，必要条件和真实限制在实际资料中表达。当素材来自同一原文件时，网站显示为其投影，不另行复制维护。当已选UI组件难以表达资料本身，修改组件或选用不复杂的普通Markdown，而非删减专业材料以适应组件。在不新增对外版权授权的前提下遵守已采用的原创资料内部项目使用范围及各外部原件权利。明确哪些内容未运行、仅为候选或无法离线使用。
+确认 [build.yml](../../.github/workflows/build.yml) 对该 SHA 成功。取对应运行摘要中的 Artifact、Archive、Manifest。Archive 是包含单一 `artifact.tar` 的 ZIP 的 SHA-256，Manifest 是站点相对路径按文件名排序后的散列清单摘要。两个值使用 64 个十六进制字符，不互换。按实际发布范围检查选定制品。Actions 中该归档保留 7 天。
 
-对本次实质变化观察真正可能受影响的成果。例如纯迁移旧PDF时比较确切已选文件及旧URL可以解释保持了什么。变化涉及页序时追稳定主题与新页面。变化涉及资源详情时从读者所需专业内容开始看真实原件是否可读而非先数下载按钮。模型源表变化时确认对应索引和章节稳定链接。保持现有成熟角色卡/术语/专业来源关系，发现缺失应补足实际设计和内容。不以审查次数、自动检查通过数或文件数替代成果。
+```sh
+gh workflow run pages.yml --ref main -f reviewed_sha="$sha" -f build_run="$run" -f artifact_id="$id" -f artifact_sha256="$archive" -f manifest_sha256="$manifest"
+gh run list --workflow pages.yml --branch main --commit "$sha"
+gh run view "$deploy"
+```
 
-## 5. 正式发布与异常处置
+[部署脚本](../../scripts/pages.py)核对仓库、运行、主干、制品和摘要，按原制品 ID 部署。确认 [pages.yml](../../.github/workflows/pages.yml) 的实际结果，再从[公开站](https://product-agent-team.irideas.pro/)按读者路径回读受影响的页面、Build 链接和下载。比较下载字节与选定文件，记录真实范围。仅能读到上版时如实报告。
 
-正式版本按当前项目授权安排进行出版。现有 GitHub Actions build workflow 使用 main 上准确 reviewed_sha 构建。依固定规则产生并保存待出版 site tar 与摘要清单，保留对应运行、artifact ID 和源提交。pages workflow 使用已接受原构建结果部署，不重新编译。CHANGELOG.md 记录已发生的重要变化，本次提交在构建时补入当前源信息，后续自然归档。Build 使用构建时刻。部署回执另据实际运行保留。工程文档自身不改公开站点时无需额外部署。若资源展示、正文、导航或制品有实际公开变化，需要采用对应的端到端出版结果。
-
-正常构建发现作者源被修改、未选用制品被覆盖、实际依赖缺失时，应定位是哪项生成或组装设计错误，不通过重新提交自动改写的源码掩盖。正式站若出现错误，先辨认是产品专业内容错误、实际采用范围未明、生成错误、文件取得失败还是部署了错误版本。修正相应权威依据或实际装配关系。不要把单一缓存异常误判为正式制品丢失。对已发布的旧版记录、仍有效的取件义务和正文历史入口保持现有保护。必要恢复时可依据实际可取得的已接受历史制品及既有发布机制处理，若旧制品的连接或工具不具备，应明确真实条件再组织工作，不擅自重建未知字节并称为回退。GitHub Actions构建临时artifact 有其实际保留期间，不自动构成长久正式制品库。需持续向读者提供的版本必须通过实际入库固定成果/已采用取件渠道维护。
-
-此规范不增设逐项审批，不要求每次编辑重新评审全部章节。版本、权源和实际结果按本项目已采用机制记录。有专业错误应从产生它的真实工作与工程设计中纠正。
-
-## 切换 Presentation 版本
-
-按正常组装步骤生成供引用的章节及图，再用具备字体和渲染依赖的环境执行 `python scripts/presentation.py`。从 `build/presentation/` 取得逐页稿、PDF、PPTX 和全部 WebP。核对共用图、页码与专业说明。将同次输出和记录输入、输出摘要的 manifest.json 放入新的固定版本目录，切换 `artifacts/presentations/team-development/current.json` 的 edition。保持旧版不变。重走站点构建，确认新旧入口和 PDF 页码对应相同内容。仅修订普通正文时不切换版本。
+**中断或恢复。** 先查运行与线上现状，避免重复触发。主干未变且原归档仍有效时可重用确切制品。若已过期，须重新构建并记录新身份。主干已推进则重新判断适用源，不能绕过主干约束。需要恢复旧内容时基于当前主干形成保留历史的修复提交，按正常流程发布。不得强推、改写已交付文件或把旧 Build 时间赋给新构建。

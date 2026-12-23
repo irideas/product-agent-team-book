@@ -12,6 +12,6 @@
 | 把使用困难写成可判断的要求 | [澄清产品需求并形成专业交件](skills/clarify-product-requirements/) | [对应书章](../book/development/requirements.md#requirements) |
 | 设计系统在并发和重试下应有的行为 | [系统行为设计与架构关系建模](skills/design-system-behavior/) | [对应书章](../book/development/architecture.md#architecture) |
 
-每个目录的 SKILL.md 是专业方法，README.md 说明采用条件与许可，随件按实际需要提供工作底稿、指南、来源或使用示范。[目录数据](catalog.json)维护站点入口与选版。scripts/skills.py 按选版产生详情页，页面相对路径为 /resources/技能标识/。源改变时先决定发行版，执行 `npm run package:skills`，在[固定制品目录](../../artifacts/resources/)取得完整 ZIP 与摘要。普通构建只读取这些文件。
+每项的 `SKILL.md` 说明工作方法，`README.md` 说明采用条件与许可。随件提供必要底稿、来源或使用示范。[当前清单](catalog.json)维护入口与选版，按标识和版本在[固定制品目录](../../artifacts/resources/)取完整 ZIP 与摘要。当前可采用项以清单为准，书中的教学材料归所属专业篇章。
 
-[原版材料](materials/)保留决定知识、Lint、投入比较、查询要求和原型接续原件；[形式化教学原件](../book/materials/versioned-reading/)归书中专题。读者通过[原版随件](https://product-agent-team.irideas.pro/resources/archive/)按原版本查找。原版文件保持原身份，当前技能包有各自的使用条件和版本。
+变更原件时按[资源规格](../../docs/specs/resources.md)界定实际用途，并按[出版操作](../../docs/operations/publishing.md)制作相应版本。

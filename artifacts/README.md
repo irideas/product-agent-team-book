@@ -1,7 +1,6 @@
-# 可独立取得的出版制品
+# 固定出版制品
 
-[Presentation 固定组](presentations/team-development/c4d2210/)保存原版 144 页逐页稿、WebP、PDF 与 PPTX。组内 manifest.json 记录原始发布源和摘要。站点用同组生成现行页面和原路径兼容页，图像与文件直接取原字节。
+- **Presentation**　[版本选择](presentations/team-development/current.json)的 `edition` 指定[演示目录](presentations/team-development/)中应取用的同一组网页稿、投影、PDF 和 PPTX。历史目录名不表示当前版。
+- **资源**　先查[当前清单](../src/resources/catalog.json)。按标识与版本从[制品目录](resources/)取对应 ZIP 和 `manifest.json`。清单外的文件不属于当前可采用项。
 
-[技能与模板](skills-and-templates/)按技能标识、发行版保留单独 ZIP 和 manifest.json。清单记录成员输入摘要、包大小与摘要。[原版九份随件](skills-and-templates/legacy-0.1/)保留其原有用途与限制。旧包不作为现行技能包替代品。
-
-制品从作者源制作，普通构建不得就地改写。详见[出版工程](../docs/operations/publishing.md)。
+制品由作者源制作，常规组装不改写既有版本。见[出版操作](../docs/operations/publishing.md)。

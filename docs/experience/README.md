@@ -11,6 +11,9 @@
 
 ## 工程与出版
 
+以下经验来自持续维护、有多种制品的专业电子书。只有单一格式、无需跨版本引用的项目可以省去相应机制。历史场景中的发布安排及入口名只描述当时上下文，现行要求见[产品规格](../specs/product.md)。
+
+
 - [产品信息架构与工程目录](publication-engineering/source-organization.md)：按真实产品用途和工程维护责任确定边界。
 - [知识迁移与同源表达](publication-engineering/content-migration.md)：迁移旧源的知识及多种阅读形态的同源关系。
 - [固定制品与实际出版](publication-engineering/publication-identity.md)：依据真实制品身份、读者取得及连续阅读结果管理出版。
