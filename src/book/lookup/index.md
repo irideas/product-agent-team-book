@@ -1,10 +1,12 @@
-# 专业查阅 {#reading-aids}
+# 查阅 {#reading-aids}
 
-术语表和模型对象清单解释本书使用的概念与关系。专业资料索引列出原始出处，《来源与取舍》说明采用的条件和限度。
+想核对一个词的边界、找到一项成果的主责，或追溯某种做法的原始出处，可以从下面四组资料进入。
 
-例如，读到“自主程度”时，先查[本书怎样界定自主与监督](./terms.md#terms-control)。若要核对原始框架，可在[专业框架与知识体系](./references.md#references-frameworks)找出处。若要弄清本书为何作这样的区分，再读[自主分工的参照与取舍](./sources.md#autonomy-sources)。
+例如，业务分析师负责整理需求，能否批准需求？先查[业务分析师在 Define 的主责](../topics/roles/define.md#p2-r3)，比较[获批需求](../topics/roles/define.md#aws-l174)与[跨专业确认](../topics/roles/define.md#aws-l199)，再看[团队的实际权责](../topics/team.md#team-mandate)。主要负责形成一份成果，不会自动取得批准权。
 
-要按章节连续阅读，可[从引言开始](../introduction.md#introduction)。
+核对术语和依据时，例如先查[自主与监督](./terms.md#terms-control)，再对照[专业框架原件](./references.md#references-frameworks)和[自主分工的参照与取舍](./sources.md#autonomy-sources)。需要按章顺读时，可[从引言开始](../introduction.md#introduction)。
+
+<span id="models-guide" data-relocated></span>
 
 <!-- chapters:start -->
 <!-- chapters:end -->

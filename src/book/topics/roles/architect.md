@@ -1,6 +1,6 @@
 # 架构师的跨阶段工作 {#role-path-5}
 
-[返回十四角色导读](./overview.md#role-overview-5)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/architect.md)
+[返回十四角色导读](./overview.md#role-overview-5)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/architect.md)
 
 决定系统如何分工、交换信息并在明确约束下达到质量目标，使各部件合起来仍能兑现产品承诺。九阶段都有主责，设计、规划与实现尤为集中；前期提供可行性和依赖依据，后期用实际运行发现更新架构选择。
 

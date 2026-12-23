@@ -49,7 +49,7 @@ if (main) {
     const hub = g.items.find(ch => ch.hub)
     return '- **['+g.text+'](..'+hub.link+'.md#'+hub.id+')**　'+g.mapNote
   }).join('\n'))
-  parts.push('[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。[专业查阅](../lookup/index.md#reading-aids)提供术语、模型与参考。[Presentation](../presentations/team-development/index.md#talk-web)提供逐页内容、PDF 和 PPTX。')
+  parts.push('## 查阅与资源 {#book-reference-map}', '[查阅](../lookup/index.md#reading-aids)　·　[术语与模型](../lookup/index.md#references-guide)　·　[专业角色与成果](../lookup/roles.md#role-reference)　·　[专业实践](../lookup/practices.md#practice-reference)　·　[专业依据](../lookup/index.md#professional-guide)', '[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。[Presentation](../presentations/team-development/index.md#talk-web)提供逐页内容、PDF 和 PPTX。')
 }
 parts.push(end)
 const a = source.indexOf(start), b = source.indexOf(end)

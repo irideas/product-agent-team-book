@@ -1,6 +1,6 @@
 # 项目经理的跨阶段工作 {#role-path-8}
 
-[返回十四角色导读](./overview.md#role-overview-8)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)
+[返回十四角色导读](./overview.md#role-overview-8)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)
 
 把相互依赖的专业工作组织到实际可用的人员、时间和资源上，并跟进阻塞与变更。九阶段都有主责，计划和实现最密集；协调检验、发布与后续复盘时，不以日程或状态汇总替代各专业判断。
 

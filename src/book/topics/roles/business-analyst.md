@@ -1,6 +1,6 @@
 # 业务分析师的跨阶段工作 {#role-path-3}
 
-[返回十四角色导读](./overview.md#role-overview-3)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)
+[返回十四角色导读](./overview.md#role-overview-3)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)
 
 把问题、流程、规则和预期收益整理成各专业可共同使用的依据。九阶段皆有主责，以需求定义最密集；随后维持需求与设计、测试和变更的对应，运行后用实际结果检视收益。它为产品取舍提供证据，也帮助开发和测试对同一行为得出一致判断。
 

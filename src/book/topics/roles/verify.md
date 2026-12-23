@@ -1,6 +1,6 @@
 # Verify 的专业主责 {#roles-verify}
 
-[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Verify 阶段正文](../../development/verify.md#phase-verify)
+[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Verify 阶段正文](../../development/verify.md#phase-verify)
 
 根据有效要求和实际候选，形成专业结论、缺陷信息及风险判断。本阶段共 29 项成果。
 
@@ -437,4 +437,4 @@
 
 </details>
 
-[上一阶段 · Build](./build.md#roles-build)　[返回主责分布](../roles.md#role-matrix)　[下一阶段 · Launch](./launch.md#roles-launch)
+[上一阶段 · Build](./build.md#roles-build)　[返回主责分布](../../lookup/roles.md#role-matrix)　[下一阶段 · Launch](./launch.md#roles-launch)

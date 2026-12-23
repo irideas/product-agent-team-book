@@ -1,6 +1,6 @@
 # Define 的专业主责 {#roles-define}
 
-[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Define 阶段正文](../../development/define.md#phase-define)
+[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Define 阶段正文](../../development/define.md#phase-define)
 
 明确目标、范围、业务规则、需求与接受条件，使设计拥有可依赖的产品约定。本阶段共 34 项成果。
 
@@ -595,4 +595,4 @@
 
 </details>
 
-[上一阶段 · Discover](./discover.md#roles-discover)　[返回主责分布](../roles.md#role-matrix)　[下一阶段 · Design](./design.md#roles-design)
+[上一阶段 · Discover](./discover.md#roles-discover)　[返回主责分布](../../lookup/roles.md#role-matrix)　[下一阶段 · Design](./design.md#roles-design)

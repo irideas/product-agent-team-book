@@ -187,7 +187,7 @@ for a in pages:
     box(0,0,1280,720,'FCFDFE')
     box(53,37,8,19,'F18B44')
     tx(73,32,720,28,f'{section:02}   /   '+group if num>2 else '个人智能体与产品开发',19,1,blue)
-    tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [136,137,139,140,141,142,143,12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '专业查阅' if group=='专业角色与专题查阅' else '随书 Presentation'
+    tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [136,137,139,140,141,142,143,12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '查阅' if group=='专业角色与专题查阅' else '随书 Presentation'
     tx(1046,32,190,27,tag,18,1,orange if tag=='实践回顾' else mute)
     if key==1:
         tx(56,128,1170,101,title,66,1,limit=52)
@@ -254,7 +254,8 @@ for a in pages:
             end=tx(55,193,left,196,a['claim'],29,1,ink,limit=21)
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
-    channel = ('专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '专业查阅' if a['ref'].startswith('lookup/') else '主线')
+    channel = ('查阅' if a['ref'].startswith(('lookup/', 'topics/roles/')) else
+               '专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '主线')
     label = a['name'] if channel == a['name'] else channel + '   /   ' + a['name']
     tx(56,671,550,31,label,17,1,blue,a['url'],limit=13)
     x=548 if key==3 else 632
@@ -274,12 +275,10 @@ print('Rendered',len(pages),flush=True)
 images=out/'slides'
 images.mkdir(exist_ok=True)
 digest=hashlib.sha256()
-sections2=list(sections.items())
 web=['# 从产品构想到可用的 Web 软件产品　逐页讲稿 {#talk-web}',
      '《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书 Presentation。开场回顾实际研发经历。会议室预约、计费和接管时间用于教学推演。出版记录展示本书一次真实发布的依据。网页保留每页图文说明、讲解和正文依据。',
      '[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)　·　<a href="/downloads/lecture.pptx" download="lecture.pptx">同版 PPTX</a>',
-     '## 按主题选读 {#talk-contents}',
-     '\n'.join(f'- [{g}](#{anchor})　{n}–{sections2[j+1][1][0]-1 if j+1<len(sections2) else len(pages)}' for j,(g,(n,anchor)) in enumerate(sections2))]
+     '<span id="talk-contents"></span>']
 aliases={18:'talk-discover',21:'talk-define',24:'web-evidence',26:'talk-plan',47:'web-proof',52:'talk-launch',65:'talk-iterate'}
 for a in pages:
     num=a['num'];key=a['k'];title=a['title'];g=a['group']
@@ -300,7 +299,7 @@ for a in pages:
     web+=[a['note']]
     links=['['+a['name']+'](../'+a['ref'].replace('#','.md#')+')']+['['+label+']('+url+')' for label,url in a['links'].items()]
     web+=['参阅　'+'　·　'.join(links)]
-    nav=([f"[上一页](#{pages[num-2]['id']})"] if num>1 else [])+['[Presentation 目录](#talk-contents)',f'[PDF 第 {num} 页](/team-development.pdf#page={num})']
+    nav=([f"[上一页](#{pages[num-2]['id']})"] if num>1 else [])+[f'[PDF 第 {num} 页](/team-development.pdf#page={num})']
     if num<len(pages):nav+=[f"[下一页](#{pages[num]['id']})"]
     web+=['　·　'.join(nav)]
 data=('\n\n'.join(web)+'\n').encode()

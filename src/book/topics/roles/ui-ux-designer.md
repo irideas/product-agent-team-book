@@ -1,6 +1,6 @@
 # 界面与用户体验设计师的跨阶段工作 {#role-path-4}
 
-[返回十四角色导读](./overview.md#role-overview-4)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/ui-ux-designer.md)
+[返回十四角色导读](./overview.md#role-overview-4)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/ui-ux-designer.md)
 
 弄清人如何理解信息、完成任务以及遇错后怎样恢复，并将发现变成交互与体验规格。主责任务由早期用户画像引入，集中在设计，在 Verify 核对实际界面与视觉设计的一致性；原型只是其中一种用来辨别方案的工具。
 

@@ -7,9 +7,9 @@
 ### 顺读与查阅
 
 - **主线**　从[引言](src/book/introduction.md)进入[总纲与全书地图](src/book/read/index.md)，依次阅读[共同基础](src/book/development/basis.md)、[产品责任与专业组织](src/book/organization/index.md)、[工程采用](src/book/development/engineering.md)、[九阶段的专业应用](src/book/development/fields.md)和[持续履行与自主性](src/book/evolution/index.md)，最后读[结语](src/book/conclusion.md)。
-- **专题**　[四组专题](src/book/topics/index.md)可以独立阅读。例如，查[任职和授权](src/book/topics/team.md)、[专业角色与阶段成果](src/book/topics/roles.md)、[研发信息治理](src/book/topics/workspace.md)或[产品运行与服务接管](src/book/topics/operations.md)。
+- **专题**　[四组专题](src/book/topics/index.md)可以独立阅读。例如，查[任职和授权](src/book/topics/team.md)、[专业分工与成果交付](src/book/topics/roles.md)、[研发信息治理](src/book/topics/workspace.md)或[产品运行与服务接管](src/book/topics/operations.md)。
+- **[查阅](https://product-agent-team.irideas.pro/lookup/)**　核对术语与模型、查[专业角色与成果](https://product-agent-team.irideas.pro/lookup/roles.html)或[专业实践](https://product-agent-team.irideas.pro/lookup/practices.html)，从专业依据追溯原件和采用范围。
 - **[资源](https://product-agent-team.irideas.pro/resources/)**　两个 ChatGPT Dots 案例分别用于日常协作和受任 Delegate 的产品工作。可阅读、复制原文和下载完整包。[原件与刊发依据](src/resources/README.md)
-- **专业查阅**　查[术语](https://product-agent-team.irideas.pro/lookup/terms.html)、[模型](https://product-agent-team.irideas.pro/lookup/models.html)和[参考](https://product-agent-team.irideas.pro/lookup/references.html)，辨认含义、关系和来源。
 
 [阅读 Presentation](https://product-agent-team.irideas.pro/presentations/team-development/)，查看逐页内容和投影，取得同版 PDF、PPTX。
 

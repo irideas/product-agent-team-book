@@ -4,6 +4,7 @@ import re
 import shutil
 from pathlib import Path
 import skills
+from lookup import join_views
 
 STAGE = Path("build/stage")
 PUBLIC = STAGE / "public"
@@ -30,6 +31,15 @@ def presentations():
     shutil.copyfile(EDITION/"presentation.pdf", PUBLIC/"team-development.pdf")
     shutil.copyfile(EDITION/"presentation.pptx", PUBLIC/"downloads/lecture.pptx")
     raw = (EDITION/"web.md").read_text()
+    # Both screen sizes and the offline edition follow the actual order in this edition.
+    headings = list(re.finditer(r'^## (.+?) \{#([\w-]+)\}$', raw, re.M))
+    sections = []
+    for i, heading in enumerate(headings):
+        end = headings[i + 1].start() if i + 1 < len(headings) else len(raw)
+        pages = re.findall(r'^### (\d+)　', raw[heading.end():end], re.M)
+        if pages:
+            sections.append(dict(title=heading[1], id=heading[2], start=int(pages[0]), end=int(pages[-1])))
+    write(".vitepress/sections.json", json.dumps(sections, ensure_ascii=False))
     content = raw
     write("talks/web.md", "---\nsearch: false\n---\n"+content)
     write("presentations/team-development/index.md", content.replace("](../", "](../../"))
@@ -75,8 +85,9 @@ if __name__ == "__main__":
 
     (PUBLIC/"downloads").mkdir(exist_ok=True)
     model_examples()
+    join_views(STAGE)
     presentations()
     index = STAGE/".vitepress/chapters.json"
     catalog = json.loads(index.read_text())
-    catalog.insert(-2, skills.write(STAGE))
+    catalog.insert(-1, skills.write(STAGE))
     index.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+"\n")

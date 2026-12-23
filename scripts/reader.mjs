@@ -10,21 +10,21 @@ const file = path => readFileSync(path,'utf8')
 const root = 'build/review/site/'
 const catalogue = JSON.parse(file('build/stage/.vitepress/chapters.json'))
 const chapters = catalogue.flatMap(topic=>topic.items.flatMap(group=>group.items.map(ch=>({...ch,channel:topic.id}))))
-// The nine detail pages belong to the reference topic, outside the main reading order.
-const roleTopic = chapters.findIndex(ch=>ch.id==='topic-roles')
-if (roleTopic < 0) throw Error('Missing role topic')
+// The joint reference owns both routes into the same nine card sets.
+const roleTopic = chapters.findIndex(ch=>ch.id==='role-reference')
+if (roleTopic < 0) throw Error('Missing joint reference')
 const cardData = JSON.parse(file('build/stage/topics/roles/data/primary-owners.json'))
-const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'topic-channel'}))
+const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'reference-channel'}))
 if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
-const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'topic-channel'}))
+const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'reference-channel'}))
 chapters.splice(roleTopic+1,0,guide,...profiles,...details)
 // Other topic chapters follow their parent in the offline edition.
 for (const entry of [...chapters]) {
-  if (entry.id === 'topic-roles' || !entry.pages?.length) continue
+  if (entry.id === 'role-reference' || !entry.pages?.length) continue
   chapters.splice(chapters.indexOf(entry)+1,0,...entry.pages.map(p=>({...p,channel:entry.channel})))
 }
-// Keep the authored matrix, role headings and links to the original cards in sync.
-const matrixText = file('build/stage/topics/roles.md')
+// Keep the generated matrix, role headings and links to the original cards in sync.
+const matrixText = file('build/stage/lookup/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
 if (new Set(rows.map(r=>r[6])).size!==286 || rows.length!==286 ||
     rows.filter(r=>r[1]==='Artifact').length!==233 || rows.filter(r=>r[1]==='Outcome').length!==53 ||
@@ -40,7 +40,7 @@ for (const [j,ch] of details.entries()) {
       if (part || matrixText.includes('#'+id+'"')) throw Error('Unexpected entry: '+id)
       continue
     }
-    if (!part?.startsWith(name) || !matrixText.includes('href=".'+ch.link.slice('/topics'.length)+'.html#'+id+'">'+cards.length+'</a>') ||
+    if (!part?.startsWith(name) || !matrixText.includes('href="..'+ch.link+'.html#'+id+'">'+cards.length+'</a>') ||
         part.split(sourceBase+'phases/').length!==cards.length+1) throw Error('Role link: '+id)
     for (const row of cards) if (!part.includes(row[5]+'（'+row[1]+' · ['+row[4]+']('+sourceBase+row[6]+')')) throw Error(row[6])
   }
@@ -143,6 +143,13 @@ const content = chapters.map((ch,i)=>{
   // A legacy URL keeps its local landing point online. In the single-file
   // edition the original fragment already belongs to the relocated section.
   let body=reader.render(md).replace(/<(?:a|span) id="[\w-]+" data-relocated><\/(?:a|span)>/g,'')
+
+  if (ch.id === 'talk-web') {
+    const sections = JSON.parse(file('build/stage/.vitepress/sections.json'))
+    const choices = sections.map(s=>`<li><a href="#${s.id}">${s.title} · ${s.start}–${s.end}</a></li>`)
+    body = body.replace('<span id="talk-contents"></span>',
+      `<details id="talk-contents"><summary>按主题选读</summary><ul>${choices.join('')}</ul></details>`)
+  }
   for (const role of profiles) {
     const slug=role.link.split('/').pop()
     body=body.replaceAll('href="./'+slug+'.html#aws-', 'href="#'+role.id+'-aws-')
@@ -176,7 +183,7 @@ for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
 if(/<img [^>]*src="(?!data:image|site\/lecture\/\d+\.webp")/.test(content))throw Error('inline assets')
 console.log(pages.size+' pages, '+checked+' internal links verified')
 const title=file('build/stage/index.md').split('\n')[0].slice(2)
-const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题</a><a href="#practice-resources">资源</a><a href="#reading-aids">专业查阅</a><a href="#talk-web">prezi</a><a href="https://github.com/irideas/product-agent-team-book">github</a></nav><main>'+content+'</main>'+footer.replace('/lookup/changes.html','site/lookup/changes.html')+'</html>'
+const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题</a><a href="#reading-aids">查阅</a><a href="#practice-resources">资源</a><a href="#talk-web">prezi</a><a href="https://github.com/irideas/product-agent-team-book">github</a></nav><main>'+content+'</main>'+footer.replace('/lookup/changes.html','site/lookup/changes.html')+'</html>'
 const figures = chapters.flatMap(ch => [...file(source(ch)).matchAll(/^!\[.*?\]\([^)]*\.svg\)/gm)])
 if (!figures.length || page.includes('<script') || page.split('data:image/svg+xml;base64,').length - 1 !== figures.length) throw Error('offline reader')
 writeFileSync('build/review/book.html',page)

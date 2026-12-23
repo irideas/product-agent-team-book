@@ -1,6 +1,6 @@
 # 产品负责人的跨阶段工作 {#role-path-2}
 
-[返回十四角色导读](./overview.md#role-overview-2)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)
+[返回十四角色导读](./overview.md#role-overview-2)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)
 
 把用户价值变成可选的产品方向、范围和优先级，并让交付结果回到最初的价值假设。主责集中于机会研究和后续迭代，中间用最小范围和指标指导计划、接收增量；某些阶段没有主责卡，仍可参与设计取舍或用户验收。
 

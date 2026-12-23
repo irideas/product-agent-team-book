@@ -1,6 +1,7 @@
 <script setup>
 import {defineAsyncComponent} from 'vue'
 const ResourceWorkspace = defineAsyncComponent(() => import('./ResourceWorkspace.vue'))
+import PresentationNav from './PresentationNav.vue'
 import BookChannels from './BookChannels.vue'
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData } from 'vitepress'
@@ -12,15 +13,18 @@ const collapsed = ref(false)
 const mounted = ref(false)
 // VitePress remounts the chapter on Back. Reopen only the disclosure
 // from which the reader followed a result, without changing history URLs.
+const returnLinks = '.vp-doc details a[href*="#aws-"], .responsibility-map a'
 const cardOrigins = new Map()
 let returningTo
 function rememberCard(event) {
   if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
   // The router changes the history entry in its window-level click listener.
-  const a = event.target.closest?.('.vp-doc details a[href*="#aws-l"]')
+  const a = event.target.closest?.(returnLinks)
   if (!a || a.target || a.origin !== location.origin || a.pathname === location.pathname) return
   const key = window.navigation?.currentEntry?.key || location.href + ':' + window.scrollY
-  cardOrigins.set(key, a.href)
+  // A single card can be used by several practices. Keep this occurrence.
+  const slot = [...document.querySelectorAll(returnLinks)].indexOf(a)
+  cardOrigins.set(key, { slot, href: a.href })
   if (cardOrigins.size > 64) cardOrigins.delete(cardOrigins.keys().next().value)
 }
 function rememberReturn(event) {
@@ -30,20 +34,31 @@ function rememberReturn(event) {
 function restoreCard() {
   oldBookmark()
   if (!returningTo) return
-  const link = [...document.querySelectorAll('.vp-doc details a[href*="#aws-l"]')]
-    .find(a => a.href === returningTo)
+  const {slot, href} = returningTo
+  const link = document.querySelectorAll(returnLinks)[slot]
   returningTo = undefined
-  if (!link) return
-  link.closest('details').open = true
+  if (link?.href !== href) return
+  const disclosure = link.closest('details')
+  if (disclosure) disclosure.open = true
   requestAnimationFrame(() => {
     if (!link.isConnected) return
     link.focus({ preventScroll: true })
-    link.scrollIntoView({ block: 'center', inline: 'nearest' })
+    link.scrollIntoView({ block: 'center', inline: 'center' })
   })
 }
 function oldBookmark() {
   if (!location.hash) return
   const link = document.getElementById(location.hash.slice(1))
+
+  if (link?.hasAttribute('data-relocated')) {
+    if (page.value.relativePath === 'topics/roles.md') location.replace('/lookup/roles.html' + location.hash)
+    if (page.value.relativePath === 'development/practices.md') location.replace('/lookup/practices.html' + location.hash)
+    if (link.id === 'models-guide') location.replace('#references-guide')
+  }
+  if (link?.matches('h3[id^="aws-p"]')) {
+    const results = link.nextElementSibling?.nextElementSibling
+    if (results?.matches('details.practice-results')) results.open = true
+  }
   if (link?.matches('details.result-card, details[id^="aws-p"]')) link.open = true
   if (page.value.relativePath === 'index.md' && link?.matches('a.book-legacy')) location.replace(link.href)
 }
@@ -119,6 +134,7 @@ function closeOutline(event) {
       </template>
       <template #nav-screen-content-before><BookChannels /></template>
       <template #doc-before>
+        <PresentationNav v-if="frontmatter.bookArea === 'presentation-channel'" :key="page.relativePath" />
         <ResourceWorkspace v-if="mounted && frontmatter.bookArea === 'resources-channel'" />
         <nav v-if="frontmatter.parents?.length" aria-label="页面位置" class="book-path">
           <ol>

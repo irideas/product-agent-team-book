@@ -1,6 +1,6 @@
 # 技术写作者的跨阶段工作 {#role-path-12}
 
-[返回十四角色导读](./overview.md#role-overview-12)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)
+[返回十四角色导读](./overview.md#role-overview-12)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)
 
 把版本所提供的能力、使用条件和限制写成受众能用的资料。主责见于检验、发布和运行：核对文档与实际行为，交出功能说明或用户指南，并持续维护面向客户的知识；写作不只是最后润色。
 

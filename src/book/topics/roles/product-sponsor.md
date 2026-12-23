@@ -1,6 +1,6 @@
 # 产品赞助人的跨阶段工作 {#role-path-1}
 
-[返回十四角色导读](./overview.md#role-overview-1)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)
+[返回十四角色导读](./overview.md#role-overview-1)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)
 
 把产品投入放回组织战略和资源选择中，判断哪些机会值得支持、哪些需要收窄或停止。样例中，产品赞助人在九个阶段均有主责成果：早期确认投资依据，设计阶段按授权审批架构治理事项，决定自研或采购以及如何应对重大风险，计划阶段确认资源与投入承诺，发布后再根据实际表现调整投入。架构的技术判断由相应专业人员承担。
 

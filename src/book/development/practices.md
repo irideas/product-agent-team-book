@@ -13,7 +13,7 @@
 
 本书按 Web 软件产品研发中的专业问题归纳出八组、30 项实践。编号只供查阅，团队按实际依赖组合使用。分类借鉴 [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) 的软件工程知识领域、[AWS AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases) 对产品过程与专业贡献的描述，以及 [OMG Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF) 对可组合实践的定义；具体划分属于本书。从[产品开发生命周期（PDLC）](./index.md#cycle-stages)可以查每个阶段的工作目的，从下列分组可以查具体做法。章末用[旧客户端的支持承诺](#practice-composition)说明怎样组合这些实践。怎样让不同实践使用相同的对象和判断依据，见[共同概念与完整方法的形成](./engineering.md#method-composition-foundation)。
 
-每项实践后都可以展开关联成果。例如，同一份集成测试结果，既可用于判断新旧接口能否共用，也能说明哪组制品经过检验。以下关联由本书按专业用途整理，供读者跨阶段查阅[成果卡](../topics/roles.md#role-matrix)。项目采用哪些成果、需要什么证据，取决于具体承诺和风险。AWS 样例本身按阶段与角色组织工作。
+每项实践的做法和例子后可转到[跨阶段成果查阅](../lookup/practices.md#practice-reference)。例如，同一份集成测试结果，既可用于判断新旧接口能否共用，也能说明哪组制品经过检验。关联由本书按专业用途整理。项目采用哪些成果、需要什么证据，取决于具体承诺和风险。AWS 样例本身按[阶段与角色](../lookup/roles.md#role-matrix)组织工作。
 
 [A　产品方向与价值](#practices-a)　·　[B　业务、需求与体验](#practices-b)
 

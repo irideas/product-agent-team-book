@@ -264,7 +264,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 ## AWS 十四种专业角色与阶段分工 {#aws-roles}
 
-本节说明各专业的职责和协作关系。查某个阶段由谁对具体成果负主要责任，可直接打开[专业角色与阶段主责分布](../topics/roles.md#role-matrix)。同一专业在一项工作中承担主责，在另一项工作中可能只提供意见。
+本节说明各专业的职责和协作关系。查某个阶段由谁对具体成果负主要责任，可直接打开[专业角色与阶段主责分布](../lookup/roles.md#role-matrix)。同一专业在一项工作中承担主责，在另一项工作中可能只提供意见。
 
 - **价值、规则与对外承诺**　[Product Sponsor](#role-product-sponsor) · [Product Owner](#role-product-owner) · [Business Analyst](#role-business-analyst) · [Sales & Marketing](#role-sales-marketing)
 - **设计决策与实现约束**　[UI/UX Designer](#role-ui-ux-designer) · [Architect](#role-architect) · [Security & Compliance](#role-security-compliance) · [Developer](#role-developer)
@@ -275,7 +275,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 下面按协作关系重组 [AWS 固定版角色卡](../lookup/sources.md#role-cards)的十四种 Role。各阶段链接按角色卡里的成果分工归类。**主责**表示在该阶段至少有一项成果由这个 Role 对结果负责（A）。**协作**表示在该阶段有承担具体工作的记录（R），但未列 A。两者都不能单独证明业务批准权。阶段章末的索引另按流程总表列出参与方，不从排列次序推定 A 或 R。已列主责的阶段还可能参与其他成果。原卡不穷列咨询与知会，未列阶段仍可能需要专业意见。各角色的应用、反例和交接方式是本书结合调价场景的分析。读者可以对照[各角色的原始说明](../lookup/sources.md#role-cards)。
 
-例如，Build 的 MVP 成果卡把开发人员列为主要负责者。团队要把各项工作组合成可用的最小产品，产品负责人还要依据目标判断是否接受这一增量。前者不能代替后者。查一张成果卡时看卡内的 Primary owner，查专业分工时看角色说明里的 A 与 R，查谁能作出实际决定时回到产品适用的权源。见[两种统计口径的差异](../topics/roles.md#shared-sign-off)。
+例如，Build 的 MVP 成果卡把开发人员列为主要负责者。团队要把各项工作组合成可用的最小产品，产品负责人还要依据目标判断是否接受这一增量。前者不能代替后者。查一张成果卡时看卡内的 Primary owner，查专业分工时看角色说明里的 A 与 R，查谁能作出实际决定时回到产品适用的权源。见[两种统计口径的差异](../lookup/roles.md#shared-sign-off)。
 
 这些角色描述工作所需的专业贡献。Post 才说明在具体组织中由哪个岗位持续承接。Chief 要使各专业意见能够共同支撑交付，Worker 按分工实际作出专业判断。赞助人和 Product Owner 可以来自执行团队之外。不能把十四种贡献逐一换成十四个 Worker，也不能把决定权全收给 Chief。
 

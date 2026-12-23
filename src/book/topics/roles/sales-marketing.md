@@ -1,6 +1,6 @@
 # 销售与市场专业的跨阶段工作 {#role-path-13}
 
-[返回十四角色导读](./overview.md#role-overview-13)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)
+[返回十四角色导读](./overview.md#role-overview-13)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)
 
 把竞争、市场和价格证据带入产品判断，再将实际可交付价值准确传给适用受众。主责见于机会研究和市场进入规划，以 Launch 的定位传播、营销材料和销售准备最集中；在 Operate 分析客户选择或放弃产品的原因，供团队调整产品方向。
 

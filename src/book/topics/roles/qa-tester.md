@@ -1,6 +1,6 @@
 # 质量与测试专业的跨阶段工作 {#role-path-10}
 
-[返回十四角色导读](./overview.md#role-overview-10)　·　[主责分布表](../roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)
+[返回十四角色导读](./overview.md#role-overview-10)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)
 
 把产品要求和风险变成可以判定的预期与证据。定义时核对需求与测试覆盖，设计和计划时准备检验办法，实现时观察集成表现，主责在 Verify 最集中；发布时在正式环境核对可用性，迭代时留下可复查的缺陷报告。
 

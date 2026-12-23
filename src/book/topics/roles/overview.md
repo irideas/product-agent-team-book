@@ -1,6 +1,6 @@
 # 十四个专业角色的全生命周期职责 {#role-overviews}
 
-[返回九阶段主责分布](../roles.md#role-matrix) · [团队组织与专业角色](../../organization/team.md#team)
+[返回九阶段主责分布](../../lookup/roles.md#role-matrix) · [团队组织与专业角色](../../organization/team.md#team)
 
 这里按 AWS 样例说明角色分工。Product Owner（产品负责人）提出值得投入的方向，产品赞助人在实际授权范围内决定怎样投入。角色分工没有指定现实中谁持续对产品负责。本书还讨论人类直接负责或与个人智能体共同履责的安排。业务分析师和设计师把产品承诺落实为业务规则和使用体验。架构师、开发人员和测试人员共同确定系统怎样实现这些要求、怎样发现偏差。项目经理协调资源与依赖，安全与合规人员明确贯穿各阶段的限制。发布、运行、技术写作、市场和支持人员帮助用户用上产品，并把实际使用情况带回下一轮决策。
 
@@ -192,4 +192,4 @@
 
 </details>
 
-[返回九阶段主责分布](../roles.md#role-matrix) · [共同签认](../roles.md#shared-sign-off) · [统计口径](../roles.md#role-counts)
+[返回九阶段主责分布](../../lookup/roles.md#role-matrix) · [共同签认](../../lookup/roles.md#shared-sign-off) · [统计口径](../../lookup/roles.md#role-counts)

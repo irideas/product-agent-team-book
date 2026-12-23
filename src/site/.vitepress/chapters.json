@@ -454,7 +454,130 @@
             "text": "专业角色与生命周期分工",
             "link": "/topics/roles",
             "id": "topic-roles",
-            "note": "查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。",
+            "note": "从一次产品导出看跨专业贡献、成果依赖、交付约定和实际岗位安排。"
+          },
+          {
+            "link": "/topics/competence",
+            "id": "team-competence",
+            "text": "专业能力与团队胜任",
+            "note": "从岗位面对的任务、个人表现和多方协同，判断哪些能力已经具备，哪些仍需补足。"
+          },
+          {
+            "link": "/topics/autonomy",
+            "id": "topic-autonomy",
+            "text": "专业活动的自主与监督",
+            "note": "一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。"
+          }
+        ],
+        "purpose": "岗位确定持续责任，角色说明工作所需的专业贡献。按实际问题选择任职、分工或自主范围，结合[团队配置](../organization/team.md#staffing)判断职责是否有人接手、工作能否独立完成。"
+      },
+      {
+        "text": "产品开发实践",
+        "id": "special-practice",
+        "mapNote": "从价值与持续经营到产品定义、Web 实现、工作编排与运行接管。",
+        "items": [
+          {
+            "link": "/topics/product-development",
+            "id": "topic-product-development",
+            "text": "产品开发实践",
+            "hub": true
+          },
+          {
+            "text": "产品价值、战略与投入选择",
+            "link": "/topics/value",
+            "id": "topic-value",
+            "note": "判断为哪些人改变什么，比较不同产品方向的投入、机会与风险。"
+          },
+          {
+            "text": "产品采用、收益实现与持续经营",
+            "id": "value-operation",
+            "link": "/topics/value/operation",
+            "note": "估算实际采用、持续服务成本和可归因的收益，再选择后续投入。"
+          },
+          {
+            "text": "产品定义、业务规则与版本演进",
+            "link": "/topics/prototype",
+            "id": "topic-prototype",
+            "note": "辨认新旧接口必须保留的业务含义，处理规则改变时的在途申请。"
+          },
+          {
+            "text": "跨应用产品契约与设计一致性",
+            "id": "delivery-identity",
+            "link": "/topics/prototype/contract",
+            "note": "让多应用围绕同一业务对象履行承诺，避免取错修订。"
+          },
+          {
+            "text": "原型研究与工程实现",
+            "id": "impl-prototype",
+            "link": "/topics/prototype/implementation",
+            "note": "区分原型里已选择的行为、模拟条件和适合继续维护的实现。"
+          },
+          {
+            "text": "Web 产品开发实践",
+            "link": "/topics/web",
+            "id": "topic-web",
+            "note": "从用户任务理解交互、访问、兼容、性能与持续运行条件。"
+          },
+          {
+            "link": "/topics/work-management",
+            "id": "topic-work-management",
+            "text": "具体产品研发的组织与交付",
+            "note": "从具体承诺推导分工，在条件变化时保护既有服务、组织交付。"
+          },
+          {
+            "text": "产品运行与持续履责",
+            "link": "/topics/operations",
+            "id": "topic-operations",
+            "note": "怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。"
+          }
+        ],
+        "purpose": "从投入取舍、设计与实现、工作安排、运行与接管中的具体问题进入。若要判断不同专业何时需要彼此的成果，可回到[九阶段及其依赖](../development/index.md#cycle-stages)。"
+      }
+    ]
+  },
+  {
+    "text": "查阅",
+    "id": "reference-channel",
+    "items": [
+      {
+        "text": "查阅",
+        "id": "browse-references",
+        "items": [
+          {
+            "text": "查阅",
+            "id": "reading-aids",
+            "link": "/lookup/"
+          }
+        ],
+        "compact": true
+      },
+      {
+        "id": "references-guide",
+        "text": "术语与模型",
+        "items": [
+          {
+            "text": "术语表",
+            "link": "/lookup/terms",
+            "id": "terms",
+            "note": "查英文名称、书中含义和容易混淆的概念。"
+          },
+          {
+            "text": "模型对象清单",
+            "link": "/lookup/models",
+            "id": "models",
+            "note": "按类型与问题域查对象身份、关联条件和具体例证。"
+          }
+        ]
+      },
+      {
+        "id": "role-guide",
+        "text": "专业角色与成果",
+        "items": [
+          {
+            "id": "role-reference",
+            "link": "/lookup/roles",
+            "text": "主责矩阵与阶段成果",
+            "note": "按阶段和角色定位 286 项成果，核对主要负责者、工作依据、完成条件和下游用途。",
             "pages": [
               {
                 "text": "十四个专业角色的全生命周期职责",
@@ -579,129 +702,25 @@
                 "id": "role-path-14"
               }
             ]
-          },
-          {
-            "link": "/topics/competence",
-            "id": "team-competence",
-            "text": "专业能力与团队胜任",
-            "note": "从岗位面对的任务、个人表现和多方协同，判断哪些能力已经具备，哪些仍需补足。"
-          },
-          {
-            "link": "/topics/autonomy",
-            "id": "topic-autonomy",
-            "text": "专业活动的自主与监督",
-            "note": "一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。"
           }
         ],
-        "purpose": "岗位确定持续责任，角色说明工作所需的专业贡献。按实际问题选择任职、分工或自主范围，结合[团队配置](../organization/team.md#staffing)判断职责是否有人接手、工作能否独立完成。"
+        "extra": "- [十四种角色的职责](../topics/roles/overview.md#role-overviews)　先了解专业贡献，再看该角色在不同阶段怎样与其他专业协作。"
       },
       {
-        "text": "产品开发实践",
-        "id": "special-practice",
-        "mapNote": "从价值与持续经营到产品定义、Web 实现、工作编排与运行接管。",
+        "id": "practice-guide",
+        "text": "专业实践",
         "items": [
           {
-            "link": "/topics/product-development",
-            "id": "topic-product-development",
-            "text": "产品开发实践",
-            "hub": true
-          },
-          {
-            "text": "产品价值、战略与投入选择",
-            "link": "/topics/value",
-            "id": "topic-value",
-            "note": "判断为哪些人改变什么，比较不同产品方向的投入、机会与风险。"
-          },
-          {
-            "text": "产品采用、收益实现与持续经营",
-            "id": "value-operation",
-            "link": "/topics/value/operation",
-            "note": "估算实际采用、持续服务成本和可归因的收益，再选择后续投入。"
-          },
-          {
-            "text": "产品定义、业务规则与版本演进",
-            "link": "/topics/prototype",
-            "id": "topic-prototype",
-            "note": "辨认新旧接口必须保留的业务含义，处理规则改变时的在途申请。"
-          },
-          {
-            "text": "跨应用产品契约与设计一致性",
-            "id": "delivery-identity",
-            "link": "/topics/prototype/contract",
-            "note": "让多应用围绕同一业务对象履行承诺，避免取错修订。"
-          },
-          {
-            "text": "原型研究与工程实现",
-            "id": "impl-prototype",
-            "link": "/topics/prototype/implementation",
-            "note": "区分原型里已选择的行为、模拟条件和适合继续维护的实现。"
-          },
-          {
-            "text": "Web 产品开发实践",
-            "link": "/topics/web",
-            "id": "topic-web",
-            "note": "从用户任务理解交互、访问、兼容、性能与持续运行条件。"
-          },
-          {
-            "link": "/topics/work-management",
-            "id": "topic-work-management",
-            "text": "具体产品研发的组织与交付",
-            "note": "从具体承诺推导分工，在条件变化时保护既有服务、组织交付。"
-          },
-          {
-            "text": "产品运行与持续履责",
-            "link": "/topics/operations",
-            "id": "topic-operations",
-            "note": "怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。"
-          }
-        ],
-        "purpose": "从投入取舍、设计与实现、工作安排、运行与接管中的具体问题进入。若要判断不同专业何时需要彼此的成果，可回到[九阶段及其依赖](../development/index.md#cycle-stages)。"
-      }
-    ]
-  },
-  {
-    "text": "专业查阅",
-    "id": "reference-channel",
-    "items": [
-      {
-        "text": "专业查阅",
-        "id": "browse-references",
-        "items": [
-          {
-            "text": "专业查阅",
-            "id": "reading-aids",
-            "link": "/lookup/"
-          }
-        ],
-        "compact": true
-      },
-      {
-        "id": "references-guide",
-        "text": "术语",
-        "items": [
-          {
-            "text": "术语表",
-            "link": "/lookup/terms",
-            "id": "terms",
-            "note": "查英文名称、书中含义和容易混淆的概念。"
-          }
-        ]
-      },
-      {
-        "id": "models-guide",
-        "text": "模型",
-        "items": [
-          {
-            "text": "模型对象清单",
-            "link": "/lookup/models",
-            "id": "models",
-            "note": "按类型与问题域查对象身份、关联条件和具体例证。"
+            "id": "practice-reference",
+            "link": "/lookup/practices",
+            "text": "实践与关联成果",
+            "note": "从要解决的问题查八组 30 项实践，追到关联成果及主线中的具体做法。"
           }
         ]
       },
       {
         "id": "professional-guide",
-        "text": "参考",
+        "text": "专业依据",
         "items": [
           {
             "text": "专业资料索引",

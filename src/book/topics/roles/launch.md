@@ -1,6 +1,6 @@
 # Launch 的专业主责 {#roles-launch}
 
-[返回主责分布表](../roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Launch 阶段正文](../../development/launch.md#phase-launch)
+[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Launch 阶段正文](../../development/launch.md#phase-launch)
 
 使获准产品范围实际生效，组织制品发布、采用与运行承接。本阶段共 31 项成果。
 
@@ -470,4 +470,4 @@
 
 </details>
 
-[上一阶段 · Verify](./verify.md#roles-verify)　[返回主责分布](../roles.md#role-matrix)　[下一阶段 · Operate](./operate.md#roles-operate)
+[上一阶段 · Verify](./verify.md#roles-verify)　[返回主责分布](../../lookup/roles.md#role-matrix)　[下一阶段 · Operate](./operate.md#roles-operate)

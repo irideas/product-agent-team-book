@@ -10,7 +10,7 @@
 
 ## 按阅读目的选择起点 {#reading-purposes}
 
-主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 技能案例，分别用于日常人机协作和受任代表的产品工作。[专业查阅](../lookup/index.md#reading-aids)用于查术语、模型及参考来源。
+主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[查阅](../lookup/index.md#reading-aids)用于核对术语、模型、专业角色与成果、实践及原始依据。[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。
 
 - **理解全书的主张**　从[引言](../introduction.md#intro-foundation)中的协作失效读到[三项研究](#studies)，再看一项产品承诺怎样贯穿[完整生命周期](../development/index.md#development-cycle)。
 - **把构想发展为一项委托**　先比较[投入与收益](../topics/value.md#topic-value)，再用[共同履责方法](../topics/owner.md#owner-delegation-choice)区分可以委托的调查和自己保留的取舍。

@@ -4,7 +4,7 @@
 
 [标准与公开规范](#references-standards) · [专业框架与知识体系](#references-frameworks) · [专业方法与实践指南](#references-guides) · [研究与行业案例](#references-research) · [技能包、方法工具与工程资产](#references-assets) · [协作平台与产品实例](#references-products)
 
-本目录将同一作品的章节、条款与配套示例合在一起。例如，AWS 样例在这里占一项，具体的 233 张工作产物卡和 53 张结果卡，可按[专业角色和阶段](../topics/roles.md#role-matrix)查阅。标准的适用范围取决于产品实际承担的义务，书中举例只说明所讨论的部分。
+本目录将同一作品的章节、条款与配套示例合在一起。例如，AWS 样例在这里占一项，具体的 233 张工作产物卡和 53 张结果卡，可按[专业角色和阶段](./roles.md#role-matrix)查阅。标准的适用范围取决于产品实际承担的义务，书中举例只说明所讨论的部分。
 
 ## 标准与公开规范 {#references-standards}
 
@@ -39,7 +39,7 @@
 | 业务连续性 · [NIST SP 800-34 Rev. 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) | 通过业务影响分析确定系统的恢复目标。旧请求的补救还要逐件追查。 | [服务恢复与用户补救](../topics/operations.md#operations-recovery) |
 | 安全软件开发 · [NIST SP 800-218，SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) | 把安全开发实践纳入已有研发活动。产品团队仍需分析具体风险，选择有效的保护措施。 | [Build](../development/build.md#phase-build) |
 | 软件配置管理 · [IEEE SWEBOK Guide V4，Configuration Management](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) | 参照知识域中的配置标识、变更控制、状态记录、审核和发布管理，辨认实际版本及恢复所需的原件。 | [研发信息与工作条件](../development/basis.md#basis-information) |
-| 产品开发生命周期样例 · [AWS Samples AI-PDLC 固定 55797ac5](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) | 选用九阶段、十四种专业角色和工作产物与结果的区分。用样例的成熟度评估区分自动化深度、覆盖面和组织准备。实际项目另行安排岗位和授权。 | [PDLC](../development/index.md#development-cycle)、[角色专题](../topics/roles.md#role-matrix)、[自主](../evolution/autonomy.md#activity-levels) |
+| 产品开发生命周期样例 · [AWS Samples AI-PDLC 固定 55797ac5](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060) | 选用九阶段、十四种专业角色和工作产物与结果的区分。用样例的成熟度评估区分自动化深度、覆盖面和组织准备。实际项目另行安排岗位和授权。 | [PDLC](../development/index.md#development-cycle)、[角色专题](./roles.md#role-matrix)、[自主](../evolution/autonomy.md#activity-levels) |
 
 ## 专业方法与实践指南 {#references-guides}
 

@@ -76,7 +76,7 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 - **Capability（能力）** 指特定主体在一定条件下取得所需结果的能力。成员、团队和产品都可以是这里的主体。
 - **Competence（胜任）** 指在给定的责任范围、工作条件和质量要求下可靠地履责。岗位要求、成员实际作出的贡献与可依靠的支持共同限定判断范围。见[岗位配置](../organization/team.md#competence)与[胜任证据](../topics/competence.md#competence-evidence)。
 
-**Product Sponsor（产品赞助人）** 是 AWS 样例中判断战略适配、投入和投资价值的专业角色。具体授权取决于组织安排。见[专业角色主责分布](../topics/roles.md#role-matrix)。
+**Product Sponsor（产品赞助人）** 是 AWS 样例中判断战略适配、投入和投资价值的专业角色。具体授权取决于组织安排。见[专业角色主责分布](./roles.md#role-matrix)。
 
 **Agent Team（智能体团队）** 由承担相互依赖职责的成员围绕共同结果组织起来。能看到多少个会话，不能说明谁能派工或作决定。
 

@@ -4,7 +4,7 @@
 
 需要区分团队的长期责任和一次项目的工作范围，可先看[团队组织与任职](./team.md#team-scope)。
 
-查专业分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](./roles.md#role-matrix)。
+查专业分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](../lookup/roles.md#role-matrix)。
 
 换人后接续工作需要厘清决定、依据和实际工作条件。先看[谁有权决定与哪些约束仍然适用](./decisions.md#decision-effect)，再在[研发信息治理](./workspace.md#governance-authority)中找回依据，查清[工作环境与工程设施](./work-environment.md#facilities-recovery)中哪些资料和操作条件能够恢复。
 

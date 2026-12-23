@@ -8,7 +8,7 @@
 
 **[开始阅读　引言](./introduction.md#introduction)**
 
-[总纲与全书地图](./read/index.md#overview)　·　[专题集](./topics/index.md#specials)　·　[资源 · ChatGPT Dots 协作技能](./resources/index.md#practice-resources)　·　[专业查阅](./lookup/index.md#reading-aids)　·　[Presentation](./presentations/team-development/index.md#talk-web)
+[总纲与全书地图](./read/index.md#overview)　·　[专题集](./topics/index.md#specials)　·　[查阅](./lookup/index.md#reading-aids)　·　[资源 · ChatGPT Dots 协作技能](./resources/index.md#practice-resources)　·　[Presentation](./presentations/team-development/index.md#talk-web)
 
 </div>
 
@@ -68,11 +68,11 @@
 
 <a class="book-legacy" id="delegated-work" href="./read/index.html#delegated-work">前往总纲与全书地图中的原位置</a>
 
-<a class="book-legacy" id="reading-aids" href="./lookup/index.html#reading-aids">前往专业查阅中的原位置</a>
+<a class="book-legacy" id="reading-aids" href="./lookup/index.html#reading-aids">前往查阅中的原位置</a>
 
 <a class="book-legacy" id="closing" href="./read/index.html#closing">前往总纲与全书地图中的原位置</a>
 
-<a class="book-legacy" id="references-guide" href="./lookup/index.html#references-guide">前往专业查阅中的原位置</a>
+<a class="book-legacy" id="references-guide" href="./lookup/index.html#references-guide">前往查阅中的原位置</a>
 
 <a class="book-legacy" id="lecture" href="./presentations/team-development/#talk-web">前往Presentation中的原位置</a>
 

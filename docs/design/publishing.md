@@ -7,6 +7,7 @@
 | 唯一维护处 | 使用关系 |
 |---|---|
 | `src/book/` 书稿及 `public/` 图源 | 术语表维护名称、含义和适用范围。专业篇章维护详细字段与解释。`lookup/models.txt` 提供映射，`scripts/models.mjs` 取定义和字段生成查阅内容。不得在生成页平行改义。 |
+| `src/book/topics/roles/` 与 `src/book/development/practices.md` | `scripts/lookup.py` 在临时树中用固定成果数据、角色说明和阶段原卡生成矩阵与定位入口。关联只在各实践的原文旁维护。组装时提取为查阅明细，并从同一关联生成每张相关卡的回链。原章节保留方法、论证和旧定位，离线合卷仅收一套明细。站内搜索用每张卡的原有标题和锚单独建索引，正文只保留原卡。 |
 | `src/site/.vitepress/` | `chapters.json` 维护书的层级、顺序与入口。配置、`BookChannels.vue`、`BookLayout.vue` 和离线读本共同使用归属。收录路由、是否列入目录与是否进入连续阅读是三个决定。 |
 | `src/resources/` | `catalog.json` 选定技能标识、实际刊发日期和包内文件，`skills/<id>/` 为真实文件。`scripts/skills.py` 以包内路径和字节核对固定 ZIP、输入和输出摘要。详情文件、复制原文和取件都服从同一选择。 |
 | `src/presentations/team-development/` | `presentation.txt` 是唯一演示编辑源。`scripts/presentation.py` 还取所引章名、角色资料和共用图。页序变化保留主题锚，站内引用显示当版页码。 |

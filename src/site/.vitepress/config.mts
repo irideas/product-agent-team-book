@@ -27,7 +27,7 @@ const short: Record<string,string> = {
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
   service:'现场纠偏与恢复', autonomy:'自主范围与能力保持',
   'professional-autonomy':'回归、发布建议与接管', conclusion:'结语',
-  specials:'专题集目录', 'reading-aids':'术语与模型', scope:'来源的采用与取舍', 'talk-web':'逐页讲稿与投影'
+  specials:'专题集目录', 'reading-aids':'查阅', scope:'来源的采用与取舍', 'talk-web':'逐页讲稿与投影'
 }
 const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
 const body = chapters.filter(t => !auxiliary.has(t.id))
@@ -39,7 +39,9 @@ function sidebar(tree: typeof chapters) {
       if (group.id.startsWith('browse-')) return []
       const links = group.items.filter(ch => !('lead' in ch && ch.lead) && !('hub' in ch && ch.hub)).map(ch => ({
         link: ch.link, text: short[ch.id] ?? ch.text,
-        ...(ch.id !== 'topic-roles' && 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
+        ...(ch.id === 'role-reference' && 'pages' in ch
+          ? { collapsed: true, items: ch.pages.map((p,i)=>i ? p : {...p, text:'十四种角色的职责', collapsed:true, items:ch.profiles}) }
+          : 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
       }))
       if ('compact' in group && group.compact) return links
       return [{
@@ -98,7 +100,7 @@ export default defineConfig({
     page.frontmatter.next = adjacent(i+1)
     if (page.relativePath === 'index.md') Object.assign(page.frontmatter,{sidebar:false,outline:false})
     if (/^(talks\/web|presentations\/)/.test(page.relativePath)) Object.assign(page.frontmatter, {
-      bookArea:'presentation-channel', sidebar:false, parents:[], pageClass:'presentation-page', outline:{level:2,label:'Presentation 目录'}
+      bookArea:'presentation-channel', sidebar:false, parents:[], pageClass:'presentation-page', outline:false
     })
     // Long essays need in-page navigation. The directory already lists its sections.
     if (page.relativePath.startsWith('resources/')) Object.assign(page.frontmatter,{sidebar:false,outline:false,parents:[],pageClass:'resource-page'})
@@ -165,18 +167,28 @@ export default defineConfig({
     siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
-      '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
+      '/topics/roles/':section('reference-channel'), '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
       '/talks/':[], '/presentations/':[], '/resources/':[], '/':sidebar(body)
     },
     bookLinks: [
       {id:'main',text:'主线',href:sequence[0].link+'.html'},
-      ...['topic-channel','resources-channel','reference-channel','presentation-channel'].map(id=>{
+      ...['topic-channel','reference-channel','resources-channel','presentation-channel'].map(id=>{
         const t=chapters.find(e=>e.id===id)!
         return {id, text:id==='presentation-channel'?'prezi':id==='topic-channel'?'专题':t.text,href:t.items[0].items[0].link}
       }),
       {id:'repository',text:'github',href:'https://github.com/irideas/product-agent-team-book'}
     ],
-    search: {provider:'local', options:{translations:{
+    search: {provider:'local', options:{
+      // The search index needs individual headings to reach a card. The book
+      // itself keeps native disclosures, with one original fragment per card.
+      _render(source, env, md) {
+        const html = md.render(source, env)
+        if (env.frontmatter?.search === false) return ''
+        if (!env.relativePath.startsWith('topics/roles/')) return html
+        return html.replace(/<details class="result-card" id="(aws-l\d+)">\s*<summary>(.*?)<\/summary>/g,
+          '<h3>$2<a href="#$1"></a></h3><details>')
+      },
+      translations:{
       button:{buttonText:'搜索全书',buttonAriaLabel:'搜索全书'},
       modal:{displayDetails:'显示正文摘录',resetButtonTitle:'清空搜索',backButtonTitle:'返回',
         noResultsText:'未找到相关内容',footer:{selectText:'打开',navigateText:'选择',closeText:'关闭'}}
