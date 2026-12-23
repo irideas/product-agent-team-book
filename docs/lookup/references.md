@@ -1,4 +1,4 @@
-# 专业参照目录 {#professional-references}
+# 专业资料索引 {#professional-references}
 
 在这里按资料类型查原始出处、书中用法和适用限制。要了解一项具体判断的来由，可以从表格右栏回到正文，或按专业问题查[来源与取舍](./sources.md#scope)。
 
@@ -49,7 +49,7 @@
 | 系统工程手册 · [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/6-1-technical-planning/) | 参考第 4.4、5.3–5.5、6.1–6.5 及 [6.8 节](https://www.nasa.gov/reference/6-8-decision-analysis/)，区分[决策分析](../topics/owner.md#decision-analysis)与决定，说明设计方案、规格符合性、使用效果和移交条件。软件团队需按实际风险裁剪。 | [工程体系](../development/engineering.md#engineering-layers)、[Design](../development/design.md#phase-design)、[Verify](../development/verify.md#phase-verify) |
 | 服务可靠性工程 · [Google Site Reliability Engineering Book（2016）](https://sre.google/sre-book/table-of-contents/) | 用服务指标、服务目标和错误预算解释可靠性取舍。事故复盘分清影响与促成条件。具体业务义务和人员安排需另行确定。 | [Operate](../development/operate.md#phase-operate)、[事件纠偏](../evolution/service.md#learning)、[引言](../introduction.md#intro-cooperation) |
 | 可靠性工程实践 · [Google SRE Workbook（2018）](https://sre.google/workbook/table-of-contents/) | 借鉴小范围发布的比较方法和设备退役事故的复盘。案例中的影响范围和损失只适用于该事件。 | [Launch](../development/launch.md#phase-launch)、[纠偏](../evolution/service.md#learning) |
-| 软件架构说明 · [arc42](https://docs.arc42.org/) | 适配上下文、运行视图、架构决定、质量情境用于解释架构选择和专业约束。架构文档模板不能替代真实领域规则、产品责任及设计方案。 | [架构与设计](../development/architecture.md#architecture) |
+| 软件架构说明 · [arc42](https://docs.arc42.org/) | 适配上下文、运行视图、架构决定、质量情境用于解释架构选择和专业约束。架构文档模板不能替代真实领域规则、产品责任及设计方案。 | [系统架构与设计取舍](../development/architecture.md#architecture) |
 | 表单通知 · [W3C WAI Tutorials：Forms Notifications](https://www.w3.org/WAI/tutorials/forms/notifications/) | 适配错误提示、字段级反馈与纠正方式。教程为实现指南，WCAG 才是相关符合性依据；实际业务结果与用户情境另行说明。 | [体验与质量](../development/fields.md#access) |
 | 可排序表格 · [W3C WAI ARIA APG Sortable Table Example](https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/) | 参照表头排序交互与方向标识，接口与数据库实际排序、分页集合一致性另由专业设计决定。 | [队列排序](../development/fields.md#queue-order) |
 | 浏览器特性支持 · [WebDX Baseline](https://web-platform-dx.github.io/baseline/) | 参照核心浏览器特性支持范围，帮助组织替代路径；目标用户浏览器、设备、输入条件及合同要求由产品决定。 | [浏览器能力与工作任务](../development/fields.md#web-work) |

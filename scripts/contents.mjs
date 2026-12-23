@@ -16,13 +16,13 @@ const end = '<!-- chapters:end -->'
 const links = new Set()
 const parts = [start]
 for (const topic of selected) {
-  if(main)
-  parts.push('### '+topic.text+' {#'+topic.id+'}')
   const lead = topic.items[0]?.items.find(ch => ch.lead)
-  if (lead) {
-    links.add(lead.link)
-    parts.push('['+(lead.label || lead.text)+'](..'+lead.link+(lead.link.endsWith('/')?'index':'')+'.md#'+lead.id+')' + (topic.intro ? '　'+topic.intro : ''))
-  } else if (topic.intro) parts.push(topic.intro)
+  if (main) {
+    const heading = lead ? '['+lead.text+'](..'+lead.link+(lead.link.endsWith('/')?'index':'')+'.md#'+lead.id+')' : topic.text
+    parts.push('### '+heading+' {#'+topic.id+'}')
+    if (lead) links.add(lead.link)
+  }
+  if (topic.intro) parts.push(topic.intro)
   for (const group of topic.items) {
     if (group.id.startsWith('browse-')) continue
     if (!group.items.length) throw Error('Empty section: '+group.text)
@@ -37,6 +37,12 @@ for (const topic of selected) {
     if (group.extra) rows.push(group.extra)
     parts.push(rows.join('\n'))
   }
+}
+if (main) {
+  parts.push('## 专题集 {#topic-map}', '按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。')
+  const groups = topics.find(t => t.id === 'topic-channel').items.filter(g => !g.id.startsWith('browse-'))
+  parts.push(groups.map(g => '- **['+g.text+'](../topics/index.md#'+g.id+')**　'+g.mapNote).join('\n'))
+  parts.push('查术语、模型和原始出处，请用[参考资料](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF。')
 }
 parts.push(end)
 const a = source.indexOf(start), b = source.indexOf(end)

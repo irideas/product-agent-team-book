@@ -8,6 +8,8 @@
 
 
 
+[主线章节](#contents)　·　[专题集](#topic-map)　·　[按专业问题查阅](#by-question)
+
 ## 产品价值与委托的条件 {#purpose}
 
 最终产品目标可以在研究中逐渐形成。起初，人和团队可以先约定调查范围、资料权限、资源上限、遇到哪些风险须停下，以及哪些决定留给人。调查结果可能支持开发新产品，也可能表明改进现有服务更合算，或使人及时放弃代价过高的设想。
@@ -20,7 +22,7 @@
 
 沿[产品开发生命周期](#routes)可以看清一项选择怎样成为用户能依赖的服务。顺读先从[产品责任与专业组织](../organization/index.md#organization)了解人怎样委托、团队怎样履责，再看[产品定义与开发体系](../development/basis.md#development-basis)怎样把承诺落实到各专业的工作中。随后进入[产品开发的各个阶段](../development/index.md#development-cycle)。读到[持续履行与自主性](../evolution/index.md#evolution)时，可以回到任一阶段，判断哪些工作能交给 Agent，何时需要人介入。
 
-需要定位章节时，可查[正文目录](#contents)，也可[按专业问题选读](#by-question)。要集中研究一个问题，可从[专题集](../topics/index.md#specials)直接进入相应专题，再沿文中链接回到各章。
+沿主线顺读可以追踪从产品构想到持续改进的全过程。十二个专题围绕具体专业问题展开，读者可以从专题回到相关章节。
 
 ## 产品责任与专业研发的分工 {#participants}
 
@@ -73,7 +75,7 @@
 
 为便于追踪这种联系，本书选用 [Amazon Web Services（AWS）产品团队样例](../lookup/sources.md#sources-phases)的九阶段模型。样例在每个阶段列出专业活动、承担者和相关成果。读者可以沿这条线索追踪一项承诺。实际项目可以并行开展多项工作，已有成果在适用条件不变时可以沿用。出现反证时，团队要找出哪项判断已失去依据，从那里开始改。
 
-### 从机会到方案 {#route-opportunity}
+### 机会、承诺与方案 {#route-opportunity}
 
 **[Discover　判断机会价值](../development/discover.md#phase-discover)**　业务分析、用户研究和市场人员调查现有做法、实际困难和替代办法。Product Owner 比较收益、成本和风险，向有权决定投入的人建议继续、补查或停止。
 
@@ -81,7 +83,7 @@
 
 **[Design　形成可实施的方案](../development/design.md#phase-design)**　设计人员和架构师会同开发、质量与安全人员比较使用体验、数据、接口和风险。选定的行为、保护措施和未决依赖，供实施团队估算工作量、准备环境。
 
-### 从计划到可交付结果 {#route-implementation}
+### 计划、构建与验证 {#route-implementation}
 
 **[Plan　落实执行与服务条件](../development/plan.md#phase-plan)**　Product Owner 确定优先次序，项目负责人落实人员、经费和日程。Chief 组织成员查明资料、技能、权限和环境是否具备，明确哪些工作可以开始，怎样观察预期收益。
 
@@ -89,7 +91,7 @@
 
 **[Verify　核实开放条件](../development/verify.md#phase-verify)**　质量、业务和运行人员分别核实产品是否符合要求、用户能否完成任务、发生偏差时能否得到处置。团队说明所能支持的用途、人群与剩余风险，供有权者决定开放范围。
 
-### 从开放到持续改进 {#route-improvement}
+### 开放、运行与改进 {#route-improvement}
 
 **[Launch　开放服务与初期稳定](../development/launch.md#phase-launch)**　发布负责人按授权开放服务。团队核对实际受影响的人群，依据现场表现建议继续、限制或回退，在权限内执行或交有权者决定。初期稳定后，日常值守人员接手未结事项。
 
@@ -103,7 +105,7 @@
 
 **产品选择与投入**　先[比较已有做法和替代方案](../development/discover.md#investment-choice)，再看[产品、团队与临时项目各自的成立条件](../development/product.md#initiation)。将[预期成效](../development/define.md#first-target)与[实际结果](../development/operate.md#service-evidence)对照。
 
-**组织与接手**　从[一项产品承诺](../development/engineering.md#first-adoption)确定[谁有能力承担](../organization/team.md#staffing)。出现分歧，沿[专业依赖](../development/fields.md#discipline-routes)找到[有权决定的人](../organization/responsibility.md#define-responsibility)。
+**组织分工与换任**　从[一项产品承诺](../development/engineering.md#first-adoption)确定[谁有能力承担](../organization/team.md#staffing)。出现分歧，沿[专业依赖](../development/fields.md#discipline-routes)找到[有权决定的人](../organization/responsibility.md#define-responsibility)。岗位换人时，查明[哪些权限可以接续](../topics/team.md#team-succession)。
 
 **工程变更与用户权益**　从[规格变化](../development/requirements.md#spec-delta)追到[新旧版本并存](../development/delivery.md#compatibility-window)。若出现[错误扣费](../evolution/service.md#correction)，先限制影响，再查[意见怎样传递](../organization/responsibility.md#advice-transfer)和[何时可以恢复](../evolution/service.md#recovery)。
 
@@ -117,7 +119,7 @@
 
 [自主范围与监督责任](../evolution/autonomy.md#activity-levels)随具体任务和环境改变。委托前应明确谁能发现偏差、谁来得及接管。
 
-## 正文目录 {#contents}
+## 主线章节 {#contents}
 
 [引言](../introduction.md#introduction)说明研究缘起与适用范围。[产品开发生命周期](#routes)适合顺读，[专业问题](#by-question)便于跨章查阅。[结语](../conclusion.md#conclusion)讨论这套协作方式已能解释的困难和仍待研究的条件。
 
@@ -131,14 +133,14 @@
 - [引言：Personal Agent 与自主产品开发](../introduction.md#introduction)
 - [总纲与全书地图](#overview)
 
-### 产品责任与专业组织 {#part-organization}
+### [产品责任与专业组织](../organization/index.md#organization) {#part-organization}
 
-[产品责任与专业组织 · 本组主文](../organization/index.md#organization)　产品一侧决定要为谁解决什么困难，专业团队说明能兑现到什么程度。两侧共同追踪使用者实际取得的结果。
+产品一侧决定要为谁解决什么困难，专业团队说明能兑现到什么程度。两侧共同追踪使用者实际取得的结果。
 
 #### 个人协作与产品决策 {#product-decisions}
 
 - [Personal Agent 的协作设计](../organization/collaboration.md#collaboration)
-- [Personal Agent 通用工作规范与要求](../organization/working-agreements.md#working-agreements)　六类 24 项，适用于日常协作。
+- [Personal Agent 通用工作规范](../organization/working-agreements.md#working-agreements)　六类 24 项，适用于日常协作。
 - [共同履责与主动提问](../organization/owner.md#owner)　Product Owner 如何调查、提问并组织产品选择。
 - [Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)　六类 22 项，受任后按授权履行。
 
@@ -147,9 +149,9 @@
 - [团队组织与专业角色](../organization/team.md#team)
 - [跨阶段的职责与交接](../organization/responsibility.md#responsibility)
 
-### 产品定义与开发体系 {#part-engineering}
+### [产品定义与开发体系](../development/basis.md#development-basis) {#part-engineering}
 
-[产品定义与开发体系 · 本组主文](../development/basis.md#development-basis)　查清产品约定怎样成为各专业的工作依据，选用适当的方法，辨明哪些成果可以沿用、哪些条件需要重新确认。
+查清产品约定怎样成为各专业的工作依据，选用适当的方法，辨明哪些成果可以沿用、哪些条件需要重新确认。
 
 #### 产品约定与工程基础 {#toc-engineering-basis}
 
@@ -160,7 +162,7 @@
 #### 从需求到运行 {#engineering-practice}
 
 - [需求与规格](../development/requirements.md#requirements)
-- [架构与设计](../development/architecture.md#architecture)
+- [系统架构与设计取舍](../development/architecture.md#architecture)
 - [交付与运行](../development/delivery.md#delivery)
 
 #### 成果依赖与专业判断 {#joint-work}
@@ -168,33 +170,33 @@
 - [跨专业成果的依赖与接收](../development/lifecycle.md#outcomes)
 - [跨阶段的专业判断](../development/fields.md#disciplines)
 
-### 产品开发生命周期 {#part-development}
+### [产品开发生命周期](../development/index.md#development-cycle) {#part-development}
 
-[产品开发生命周期 · 本组主文](../development/index.md#development-cycle)　先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
+先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
 
 [查看各阶段的目的与结果](#routes)。各章的“专业案例”说明哪些条件会改变判断。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。
 
-#### 从机会到方案 {#opportunity}
+#### 机会、承诺与方案 {#opportunity}
 
 - [Discover　判断机会价值](../development/discover.md#phase-discover)
 - [Define　明确产品承诺](../development/define.md#phase-define)
 - [Design　形成可实施的方案](../development/design.md#phase-design)
 
-#### 从计划到可交付结果 {#implementation}
+#### 计划、构建与验证 {#implementation}
 
 - [Plan　落实执行与服务条件](../development/plan.md#phase-plan)
 - [Build　交付可用增量](../development/build.md#phase-build)
 - [Verify　核实开放条件](../development/verify.md#phase-verify)
 
-#### 从开放到持续改进 {#improvement}
+#### 开放、运行与改进 {#improvement}
 
 - [Launch　开放服务与初期稳定](../development/launch.md#phase-launch)
 - [Operate　维持服务与价值](../development/operate.md#phase-operate)
 - [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
-### 持续履行与自主性 {#part-service}
+### [持续履行与自主性](../evolution/index.md#evolution) {#part-service}
 
-[持续履行与自主性 · 本组主文](../evolution/index.md#evolution)　产品承诺从作出时就约束后续工作。沿一项具体职责，判断谁能完成日常工作、谁发现例外、谁能及时介入。
+产品承诺从作出时就约束后续工作。沿一项具体职责，判断谁能完成日常工作、谁发现例外、谁能及时介入。
 
 <span id="service-obligations"></span>
 
@@ -210,5 +212,16 @@
 <span id="closing"></span>
 
 - [可靠委托与持续研发的条件](../conclusion.md#conclusion)　对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。
+
+## 专题集 {#topic-map}
+
+按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。
+
+- **[人机协作与产品责任](../topics/index.md#special-common)**　协作中的意图澄清、产品判断与代理权限。
+- **[通用工程体系](../topics/index.md#special-engineering)**　工程方法的建设与演进、研发信息治理与工作环境。
+- **[团队组织与能力](../topics/index.md#special-team)**　成员任职、跨阶段专业分工与研发自主程度。
+- **[产品开发实践](../topics/index.md#special-practice)**　从产品定义、Web 实现到工作编排与运行接管。
+
+查术语、模型和原始出处，请用[参考资料](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF。
 
 <!-- chapters:end -->

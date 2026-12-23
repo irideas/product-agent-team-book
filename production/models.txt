@@ -29,9 +29,9 @@ product|Supersession|逐条追溯时，分别定位新旧决定各一条适用�
 product|Responsibility for Work|已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。工作项的主责不代替[团队对产品或项目的持续责任](#model-team)。|topics/team#team-activity
 organization|Product Owner|实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。|topics/team#team-mandate
 organization|Membership|在 ORG 语境中，把成员与实际组织及相应角色关联。Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。|topics/team#team-posts
-organization|Post Holding|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可先后换任或按规则共同任职。|topics/team#team-posts
+organization|Post Holding|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。|topics/team#team-posts
 organization|Mandate|每项委任有自己的期限与依据。同一岗位可分别接受多项委任。下列委任人沿用本例的个人身份。|topics/team#team-mandate
-organization|Authorization|个人授权只适用于获授权者。三类岗位都可按有效依据获得业务授权，任职者须符合分工和其他行权条件。|topics/team#team-mandate
+organization|Authorization|[个人授权](../topics/team.md#team-succession)只适用于获授权者。三类岗位都可按有效依据获得业务授权，任职者须符合分工和其他行权条件。|topics/team#team-mandate
 organization|actedOnBehalfOf|从实际代理者指向被代表者，必要时限定到一次活动。行动的接收者与被代表者要分清。|topics/team#team-mandate
 engineering|Usage|逐条追溯时，把一次实际活动与一处固定条款（ContentLocation）关联，指出用途和证据。实现与独立检验可以分别用到同一条款。|topics/workspace#governance-use
 service|Acceptance|定位决定、工作项和受评组合，说明接受目的及限制。接收不合格报告与接受产品增量是两项判断。|development/lifecycle#acceptance

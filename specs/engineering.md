@@ -16,6 +16,8 @@ VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，�
 
 [模型对象清单](../docs/lookup/models.md)沿用[术语表](../docs/lookup/terms.md)条目的中英文名称及首句。首句应能独立解释词义。分类、约束和正文落点在 [production/models.txt](../production/models.txt) 中维护。清单中的字段和记录范围直接取自团队组织与任职、需求与规格、交付及运行专题的正文表格，由 [scripts/models.mjs](../scripts/models.mjs) 按行名引用。修改字段时先改原表，变更行名时同步更新映射。更新后运行 `node scripts/contents.mjs --write`，一并提交生成的清单和目录。稳定锚由英文名派生，更名须保留旧入口。
 
+主线与专题地图、各频道目录、面包屑和顺读关系共用 `docs/.vitepress/chapters.json`。章题用 `text`，选读链接可用 `label` 补充用途，侧栏短名在 `config.mts` 中维护。站点 `title` 保留正式书名，仅用 `themeConfig.siteTitle` 设置页眉短名。
+
 ## 信息服务和工作环境
 
 正式依据由仓库中的文件及其 Git 历史维护。已有 Actions 记录构建与部署。本项目沿用主干迭代，不另设 Wiki、强制 PR 或额外服务。开发环境需要具备当前任务所需的依赖、原件和访问条件。取得仓库写权限不会自动取得发布授权。

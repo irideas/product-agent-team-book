@@ -1,4 +1,4 @@
-# 按领域查术语 {#terms}
+# 术语表 {#terms}
 
 > **本章要点**　先按用途找到相邻概念，再沿段内链接回到做决定的地方。查岗位时要区分职责、任职与权限，查结果时要区分受理、完成和取得。
 
@@ -28,7 +28,7 @@
 
 - **Mandate（持续委任）** 规定代理人岗位为谁、就哪一产品承担哪些持续职责。一般的工作委托未必形成这项委任。
 - **actedOnBehalfOf（代表行为）** 在 W3C PROV-DM 中说明一个主体代表另一个主体开展了工作。
-- **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。具体[代表权限](./models.md#model-authorization)可以只授予一名任职者。
+- **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。具体[代表权限](./models.md#model-authorization)可以只授予一名任职者。参见[换任案例](../topics/team.md#team-succession)。
 
 **Bot** 在这里指协作者能识别和联系的自动化身份。仍能给同一个 Bot 发消息，不足以证明原来承担工作的人或智能体仍在任。见[Personal Agent 的协作设计](../organization/collaboration.md#collaboration)、[三种分工](../organization/collaboration.md#arrangements)、[代表权的收回](../organization/collaboration.md#return)和[Delegate 的工作依据](../organization/owner.md#stewardship)。
 
@@ -45,7 +45,7 @@
 - **PostCategory（岗位类别）** 区分岗位归属及共同职责和职权。参见[三类岗位及各自的归属](./models.md#model-postcategory)。
 - **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
 - **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
-- **Post Holding（任职关系）** 说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查适用的任职依据和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)。
+- **Post Holding（任职关系）** 说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查适用的任职依据和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)及[换任与共同履责](../topics/team.md#team-succession)。
 - **Actor（行动主体）** 指实际行事的人或智能体，记录时引用 Person 或 Agent 原有的身份。
 - **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
 

@@ -1,4 +1,5 @@
 <script setup>
+import BookChannels from './BookChannels.vue'
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData } from 'vitepress'
 import { onMounted, ref, watch, nextTick, onUnmounted } from 'vue'
@@ -112,7 +113,9 @@ function closeOutline(event) {
           </svg>
           {{ collapsed ? '展开目录' : '收起目录' }}
         </button>
+        <BookChannels />
       </template>
+      <template #nav-screen-content-before><BookChannels /></template>
       <template #doc-before>
         <nav v-if="frontmatter.parents?.length" aria-label="页面位置" class="book-path">
           <ol>

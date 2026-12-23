@@ -34,7 +34,6 @@
             "text": "产品责任与专业组织",
             "link": "/organization/",
             "id": "organization",
-            "label": "产品责任与专业组织 · 本组主文",
             "lead": true
           },
           {
@@ -43,7 +42,7 @@
             "id": "collaboration"
           },
           {
-            "text": "Personal Agent 通用工作规范与要求",
+            "text": "Personal Agent 通用工作规范",
             "id": "working-agreements",
             "link": "/organization/working-agreements",
             "note": "六类 24 项，适用于日常协作。"
@@ -93,7 +92,6 @@
             "text": "产品定义与开发体系",
             "link": "/development/basis",
             "id": "development-basis",
-            "label": "产品定义与开发体系 · 本组主文",
             "lead": true
           },
           {
@@ -124,7 +122,7 @@
             "id": "requirements"
           },
           {
-            "text": "架构与设计",
+            "text": "系统架构与设计取舍",
             "link": "/development/architecture",
             "id": "architecture"
           },
@@ -159,14 +157,13 @@
     "id": "part-development",
     "items": [
       {
-        "text": "从机会到方案",
+        "text": "机会、承诺与方案",
         "id": "opportunity",
         "items": [
           {
             "text": "产品开发生命周期",
             "link": "/development/",
             "id": "development-cycle",
-            "label": "产品开发生命周期 · 本组主文",
             "lead": true
           },
           {
@@ -187,7 +184,7 @@
         ]
       },
       {
-        "text": "从计划到可交付结果",
+        "text": "计划、构建与验证",
         "id": "implementation",
         "items": [
           {
@@ -208,7 +205,7 @@
         ]
       },
       {
-        "text": "从开放到持续改进",
+        "text": "开放、运行与改进",
         "id": "improvement",
         "items": [
           {
@@ -243,7 +240,6 @@
             "text": "持续履行与自主性",
             "link": "/evolution/",
             "id": "evolution",
-            "label": "持续履行与自主性 · 本组主文",
             "lead": true
           },
           {
@@ -283,10 +279,11 @@
         "id": "closing",
         "items": [
           {
-            "text": "可靠委托与持续研发的条件",
+            "text": "结语　可靠委托与持续研发的条件",
             "link": "/conclusion",
             "id": "conclusion",
-            "note": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。"
+            "note": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。",
+            "label": "可靠委托与持续研发的条件"
           }
         ],
         "compact": true
@@ -302,7 +299,7 @@
         "id": "browse-topics",
         "items": [
           {
-            "text": "专题集目录",
+            "text": "专题集",
             "id": "specials",
             "link": "/topics/"
           }
@@ -311,6 +308,7 @@
       },
       {
         "id": "special-common",
+        "mapNote": "协作中的意图澄清、产品判断与代理权限。",
         "text": "人机协作与产品责任",
         "items": [
           {
@@ -330,12 +328,14 @@
       {
         "text": "通用工程体系",
         "id": "special-engineering",
+        "mapNote": "工程方法的建设与演进、研发信息治理与工作环境。",
         "items": [
           {
             "text": "通用工程体系",
             "link": "/topics/engineering",
             "id": "topic-engineering",
-            "note": "哪些规范、方法与资产可供不同产品采用，具体项目怎样调整与补足。"
+            "note": "如何从产品经验中提炼共用方法，并依据实际使用结果改进工程资产。",
+            "label": "通用工程体系的建设与演进"
           },
           {
             "text": "研发信息治理",
@@ -354,6 +354,7 @@
       {
         "text": "团队组织与能力",
         "id": "special-team",
+        "mapNote": "成员任职、跨阶段专业分工与研发自主程度。",
         "items": [
           {
             "text": "团队组织与任职",
@@ -502,6 +503,7 @@
       {
         "text": "产品开发实践",
         "id": "special-practice",
+        "mapNote": "从产品定义、Web 实现到工作编排与运行接管。",
         "items": [
           {
             "text": "产品定义、设计与实现",
@@ -532,15 +534,15 @@
     ]
   },
   {
-    "text": "查阅",
+    "text": "参考资料",
     "id": "reference-channel",
     "items": [
       {
-        "text": "查阅导览",
+        "text": "参考资料导览",
         "id": "browse-references",
         "items": [
           {
-            "text": "查阅指南",
+            "text": "参考资料",
             "id": "reading-aids",
             "link": "/lookup/"
           }
@@ -548,11 +550,11 @@
         "compact": true
       },
       {
-        "text": "术语、模型与出处",
+        "text": "术语、模型与专业依据",
         "id": "references-guide",
         "items": [
           {
-            "text": "按领域查术语",
+            "text": "术语表",
             "link": "/lookup/terms",
             "id": "terms",
             "note": "查英文名称、书中含义和容易混淆的概念。"
@@ -564,7 +566,7 @@
             "note": "按类型与问题域查对象身份、关联条件和具体例证。"
           },
           {
-            "text": "专业参照目录",
+            "text": "专业资料索引",
             "link": "/lookup/references",
             "id": "professional-references",
             "note": "已知标准、方法或工具的名称时，按资料类型找原件和引用章节。"
@@ -592,15 +594,15 @@
     ]
   },
   {
-    "text": "随书宣讲",
+    "text": "演示文稿",
     "id": "talk-channel",
     "items": [
       {
-        "text": "随书宣讲",
+        "text": "演示文稿",
         "id": "lecture",
         "items": [
           {
-            "text": "从产品构想到可用的 Web 软件产品",
+            "text": "从产品构想到可用的 Web 软件产品　逐页讲稿",
             "link": "/talks/web",
             "id": "talk-web",
             "note": "独立阅读逐页讲稿或打开 PDF。"

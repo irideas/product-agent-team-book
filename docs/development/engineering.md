@@ -58,7 +58,7 @@
 
 ## 三条贯穿研发阶段的工程路径 {#engineering-paths}
 
-[需求与规格](./requirements.md#requirements)让不同专业能对同一事实分辨是否履约。[架构与设计](./architecture.md#architecture)把这些义务分配给可协作的部分，解决局部正确而整体失败的问题。[交付与运行](./delivery.md#delivery)查明用户实际使用的组合，并使团队在失败后仍能履行责任。
+[需求与规格](./requirements.md#requirements)让不同专业能对同一事实分辨是否履约。[系统架构与设计取舍](./architecture.md#architecture)把这些义务分配给可协作的部分，解决局部正确而整体失败的问题。[交付与运行](./delivery.md#delivery)查明用户实际使用的组合，并使团队在失败后仍能履行责任。
 
 三条路径同时影响一项产品选择。若日结来得太晚，需求人员要辨明用户最迟何时必须知道结果，架构人员判断外方能否给出更早的可靠依据，运行人员估算人工核对是否赶得上。如果没有一种方案满足承诺，先把后果交回产品一侧。若只缺一种观察手段，先补足工程条件。两者不能靠同一句“暂未通过”区分。
 
@@ -250,7 +250,7 @@ Superpowers 把主张完成前重新取得证据，与协作时核规格、查�
 
 运行反馈回来后，比较规定、可用条件和实际行动。规则要求保留原始时间，但本地导出时遗失，应修数据取得途径。材料可得却没人使用，要查分工或履行。各方照做仍无法识别迟到结果，才有理由重开方法设计。三者可以并存。维护者发布修订时须说明哪些旧判断受影响，让采用方能从[现场处置记录](../evolution/service.md#learning)反查自己是否需要重验。
 
-**继续横读**　[专业实践](./practices.md#practices) → [需求与规格](./requirements.md#requirements) → [架构与设计](./architecture.md#architecture) → [交付与运行](./delivery.md#delivery)
+**继续横读**　[专业实践](./practices.md#practices) → [需求与规格](./requirements.md#requirements) → [系统架构与设计取舍](./architecture.md#architecture) → [交付与运行](./delivery.md#delivery)
 
 **回到研发工作**　[Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Build　交付可用增量](../development/build.md#phase-build) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 

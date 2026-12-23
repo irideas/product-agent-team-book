@@ -19,7 +19,7 @@
 
 ## 通用工程体系 {#special-engineering}
 
-- [通用工程体系](../topics/engineering.md#topic-engineering)　哪些规范、方法与资产可供不同产品采用，具体项目怎样调整与补足。
+- [通用工程体系的建设与演进](../topics/engineering.md#topic-engineering)　如何从产品经验中提炼共用方法，并依据实际使用结果改进工程资产。
 - [研发信息治理](../topics/workspace.md#topic-workspace)　怎样识别权威原件、适用版本和维护者，使接任者取得有效依据。
 - [工作环境与工程设施](../topics/work-environment.md#topic-work-environment)　怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。
 

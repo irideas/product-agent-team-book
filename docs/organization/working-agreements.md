@@ -1,4 +1,4 @@
-# Personal Agent 通用工作规范与要求 {#working-agreements}
+# Personal Agent 通用工作规范 {#working-agreements}
 
 [委托理解与主动澄清](#working-agreements-group-1)　·　[历史语义与事实判断](#working-agreements-group-2)　·　[组织工作与持续协作](#working-agreements-group-3)　·　[信息与工作环境](#working-agreements-group-4)　·　[信息表达与成果使用](#working-agreements-group-5)　·　[维护协作能力与长期改善](#working-agreements-group-6)
 

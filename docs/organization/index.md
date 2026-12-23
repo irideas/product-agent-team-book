@@ -18,7 +18,7 @@
 
 例如，接任者要能区分讨论中的规则与对现有用户生效的规则，确认自己能维护哪些记录。原任职者的临时访问权随其授权条件失效，接任者依本人职责取得所需权限。[研发信息的效力与保存](../development/basis.md#information-authority)说明这些信息怎样随产品版本延续。
 
-这些要求适用于查资料、提建议和受任组织工作等不同安排。[Personal Agent 通用工作规范与要求](./working-agreements.md#working-agreements)分六类展开 24 项要求，其中[交接与异常处置](./working-agreements.md#working-agreements-13)说明原执行者离开后，怎样让工作继续。
+这些要求适用于查资料、提建议和受任组织工作等不同安排。[Personal Agent 通用工作规范](./working-agreements.md#working-agreements)分六类展开 24 项要求，其中[交接与异常处置](./working-agreements.md#working-agreements-13)说明原执行者离开后，怎样让工作继续。
 
 ## 产品负责人的分工与代理权限 {#organization-promise}
 

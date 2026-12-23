@@ -2,7 +2,7 @@
 
 > **本章要点**　标准说明适用要求，方法帮助组织判断，工具提供手段，样例展示一种安排。用到具体产品时，还要查哪些条件成立、谁有权采纳。
 
-[标准与规范](#source-standards)解释哪些条件可以据以判断。[方法与实践](#source-practices)说明怎样形成意见。[技能包与工具](#source-tools)给出可检验的做法。[示例与行业应用](#source-examples)保留来源自己的分工和背景。按名称或资料类型查[专业参照目录](./references.md#professional-references)，按概念查[术语表](./terms.md#terms)。
+[标准与规范](#source-standards)解释哪些条件可以据以判断。[方法与实践](#source-practices)说明怎样形成意见。[技能包与工具](#source-tools)给出可检验的做法。[示例与行业应用](#source-examples)保留来源自己的分工和背景。按名称或资料类型查[专业资料索引](./references.md#professional-references)，按概念查[术语表](./terms.md#terms)。
 
 例如，要查输入错误提示是否合格，先到[正文](../development/fields.md#access)分清用户遇到的障碍，再对照[无障碍条款](#source-standards)和[具体实现预期](#web-guidance)。要查一份就绪意见能不能用来放行，则从[使用和生产两种签认](../development/verify.md#basis-work-verify)读到[决定的实际作用](../development/launch.md#basis-work-launch)，需要时再找[原活动和原卡](#discipline-sources)。
 

@@ -8,20 +8,19 @@ import { withChanges } from '../../scripts/edition.mjs'
 // Compact labels belong only to the sidebar. The contents and chapter
 // footer keep the full titles from the same three-level catalogue.
 const short: Record<string,string> = {
-  overview:'总纲与全书地图', introduction:'引言', opening:'研究缘起与读路',
-  opportunity:'机会与方案', implementation:'计划与交付', improvement:'开放与改进',
+  introduction:'引言',
   'phase-discover':'Discover 判断机会', 'phase-define':'Define 明确承诺',
   'phase-design':'Design 选择方案', 'phase-plan':'Plan 落实条件',
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-engineering':'工程体系的构建与采用', 'topic-roles':'PDLC 专业角色',
-  collaboration:'协作方式', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队与专业角色',
-  responsibility:'职责与交接', product:'产品与约定', system:'通用工程体系',
+  'topic-engineering':'工程体系建设与演进', 'topic-roles':'PDLC 专业角色',
+  collaboration:'个人智能体协作设计', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队组织与专业角色',
+  responsibility:'跨阶段职责交接', product:'产品模型与约定', system:'工程体系的采用与裁剪',
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
-  service:'纠偏与恢复', autonomy:'自主范围与能力',
-  'professional-autonomy':'回归、发布与接管', conclusion:'结语',
-  terms:'术语', scope:'来源与取舍', 'talk-web':'逐页讲稿'
+  service:'现场纠偏与恢复', autonomy:'自主范围与能力保持',
+  'professional-autonomy':'回归、发布建议与接管', conclusion:'结语',
+  specials:'专题集目录', 'reading-aids':'参考资料导览', scope:'来源的采用与取舍', 'talk-web':'逐页讲稿与 PDF'
 }
 const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
 const body = chapters.filter(t => !auxiliary.has(t.id))
@@ -48,7 +47,7 @@ const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
 type Crumb = {text:string, link:string}
 const parents = new Map<string,Crumb[]>()
 const directory = sequence.find(ch=>ch.id==='overview')!
-const rootCrumb = {text:'正文目录',link:directory.link+'#contents'}
+const rootCrumb = {text:'主线章节',link:directory.link+'#contents'}
 const crumb = ({text,link}:Crumb) => ({text,link:link.endsWith('/') ? link : link+'.html'})
 for (const topic of chapters) {
   const entries = topic.items.flatMap(group=>group.items)
@@ -80,7 +79,7 @@ export default defineConfig({
     page.frontmatter.prev = adjacent(i-1)
     page.frontmatter.next = adjacent(i+1)
     if (page.relativePath === 'index.md') Object.assign(page.frontmatter,{sidebar:false,outline:false})
-    if (page.relativePath === 'talks/web.md') page.frontmatter.outline = {level:2,label:'宣讲章节'}
+    if (page.relativePath === 'talks/web.md') page.frontmatter.outline = {level:2,label:'演示文稿目录'}
     // Long essays need in-page navigation. The directory already lists its sections.
     if (page.relativePath === 'topics/index.md') page.frontmatter.outline = false
   },
@@ -98,7 +97,8 @@ export default defineConfig({
         const link = tokens[index]
         if (link.attrGet('class') === 'header-anchor') {
           const heading = link.attrGet('aria-label')?.replace(/^Permalink to "(.+)"$/, '$1').replace(/\s*\{#[^}]+\}$/, '')
-          if (heading) link.attrSet('aria-label', '定位到“' + heading + '”')
+          // Group headings on the book map link to their opening chapter.
+          if (heading) link.attrSet('aria-label', '定位到“' + heading.replace(/^\[([^\]]+)\]\([^)]+\)$/, '$1') + '”')
         }
         return linkOpen ? linkOpen(tokens,index,options,env,self) : self.renderToken(tokens,index,options)
       }
@@ -140,15 +140,13 @@ export default defineConfig({
   ],
   themeConfig: {
     aside: false, sidebarMenuLabel: '目录', outlineTitle: '本章导航',
+    siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
       '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
       '/talks/':section('talk-channel'), '/':sidebar(body)
     },
-    nav: [{text:'正文',link:'/introduction',activeMatch:'^/(introduction|read/|development/|organization/|evolution/|conclusion)'},
-      {text:'专题',link:'/topics/',activeMatch:'^/topics/'},{text:'查阅',link:'/lookup/',activeMatch:'^/lookup/'},
-      {text:'宣讲',link:'/talks/web',activeMatch:'^/talks/'},
-      {text:'GitHub',link:'https://github.com/irideas/product-agent-team-book'}],
+    nav: [{text:'GitHub',link:'https://github.com/irideas/product-agent-team-book'}],
     search: {provider:'local', options:{translations:{
       button:{buttonText:'搜索全书',buttonAriaLabel:'搜索全书'},
       modal:{displayDetails:'显示正文摘录',resetButtonTitle:'清空搜索',backButtonTitle:'返回',
