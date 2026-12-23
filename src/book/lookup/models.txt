@@ -20,7 +20,7 @@ service|Build Artifact|在来源系统中按制品标识定位。一次构建尝
 service|Release|同一次发布可以支持多次部署。|development/delivery#deployment-evidence
 service|Deployment|要知道具体实例实际读入了哪份配置，还要查[运行时的观察记录](../topics/workspace.md#governance-runtime)。|development/delivery#deployment-evidence
 service|Service|指明所属产品、服务对象、入口、承诺和有效负责方。|topics/operations#operations-scope
-service|Reservation|原预约与新预约即使占用相同时段也有不同标识。其他业务用自己的事项类型。|topics/operations#reservation-remedy
+service|Reservation|申请本身尚不能证明预约成立。原预约与新预约即使占用相同时段也有不同标识。其他业务用自己的事项类型。|topics/operations#reservation-remedy
 service|Incident|需要跟进时沿用事件标识，关联实际服务和受影响事项。服务恢复后，个别预约可能仍待补救。|topics/operations#operations-recovery
 @relation|关系与适用条件
 product|Requirement Expression|同一要求可以有多处表达，生效范围可能不同。|development/requirements#requirement-records-scope
@@ -32,10 +32,10 @@ organization|memberOf|单有成员身份不说明实际任职。|topics/team#tea
 organization|Membership|Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。|topics/team#team-posts
 organization|holds / heldBy|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。|topics/team#team-posts
 organization|Mandate|每项委任有自己的期限与依据。同一岗位可分别接受多项委任。下列委任人沿用本例的个人身份。|topics/team#team-mandate
-organization|Authorization|[个人授权](../topics/team.md#team-succession)只适用于获授权者。三类岗位都可按有效依据获得业务授权，任职者须符合分工和其他行权条件。|topics/team#team-mandate
+organization|Authorization|[个人授权](../topics/team.md#team-succession)只适用于获授权者。授权也可指向三类岗位中的具体岗位。针对岗位或附有任职条件时须核实当时的任职和分工。换岗不自动撤销无任职条件的个人授权。|topics/team#team-mandate
 organization|actedOnBehalfOf|从实际代理者指向被代表者，必要时限定到一次活动。行动的接收者与被代表者要分清。|topics/team#team-mandate
 engineering|Usage|逐条追溯时，把一次实际活动与一处固定条款（ContentLocation）关联，指出用途和证据。实现与独立检验可以分别用到同一条款。|topics/workspace#governance-use
-service|Acceptance|定位决定、工作项和受评组合，说明接受目的及限制。接收不合格报告与接受产品增量是两项判断。|development/lifecycle#acceptance
+service|Acceptance|定位决定、工作项和受评组合，说明接受目的及限制。接收方可以接受一份准确指出产品缺陷的报告，同时退回受评的增量。|development/lifecycle#acceptance
 service|Release Authorization|许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。|development/delivery#operational-transfer
 @value|定位值与组合值
 product|Execution Record|本栏表示原生执行记录的定位值。例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/engineering/work-management#execution-and-work

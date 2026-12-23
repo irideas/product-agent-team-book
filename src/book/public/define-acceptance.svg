@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 406" width="840" height="406" role="img" aria-labelledby="title desc">
 <title id="title">获准需求与专业承接范围</title>
-<desc id="desc">产品方批准固定版本。执行专业结合各自条件确认承接范围。接口暂不支持按预约编号查询时，独立页面与测试设计可继续，受影响的承诺交由有权者处理。</desc>
+<desc id="desc">产品方批准固定版本。执行专业结合各自条件确认承接范围。接口暂不支持按原申请查询权威结果时，独立页面与测试设计可继续，受影响的承诺交由有权者处理。</desc>
 <defs><marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#37779D"/></marker><marker id="alt" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#AE4F0F"/></marker></defs>
 <rect width="840" height="406" fill="#fff"/>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
@@ -13,7 +13,7 @@
 <text x="655.5" y="49.5" font-size="21" font-weight="700" fill="#145C88">各执行专业确认承接条件</text>
 <text x="655.5" y="76.5" font-size="19" font-weight="400" fill="#18334B">说明可行范围、异议和依赖</text>
 <rect x="10" y="144" width="820" height="74" rx="10" fill="#F4F7FA"/>
-<text x="420" y="188" font-size="21" font-weight="700" fill="#18334B">教学例　能判定“已订妥”，但设施方暂不支持按预约编号查询</text>
+<text x="420" y="188" font-size="21" font-weight="700" fill="#18334B">教学例　能判定“已订妥”，但设施方暂不支持按原申请查权威结果</text>
 <path d="M655 103 V142" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
 <path d="M206 218 V260" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
 <path d="M634 218 V260" fill="none" stroke="#AE4F0F" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#alt)"/>

@@ -12,7 +12,7 @@ Discover 是产品机会研究阶段。新产品的构思、已有产品的用�
 
 *图：Discover 将机会研究结果转化为有条件的投入选择，继续的范围以实际授权为准。*
 
-AWS 的 Discover 阶段提供了专业活动及成果的参照。本书区分 Activity（专业活动）、Artifact（工作产物）和 Outcome（已经形成的工作结果或决定），详细关系见[专业活动与成果](./lifecycle.md#result-relations)。章末保留原样例的活动与成果入口。
+AWS 的 Discover 阶段提供了专业活动及成果的参照。本书区分 Activity（专业活动）、Artifact（工作产物）和 Outcome（过程结果，即与该项工作目的相关、可以核实的决定或状态），详细关系见[专业活动与成果](./lifecycle.md#result-relations)。章末保留原样例的活动与成果入口。
 
 ## 需要、替代办法与可达范围
 

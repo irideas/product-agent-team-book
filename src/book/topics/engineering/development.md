@@ -76,6 +76,8 @@
 
 迁移需要先确定真实消费者和各自的已生效支持关系，再确认新旧组合、数据格式、回退和恢复的边界。已写入的数据、签发的凭据或其他已经发生的外部效果也许不能因切回旧程序而撤销。旧支持退出须依据实际有效责任、相关对象处置及有权决定。只发现近期没有旧访问不能成为自行撤旧的依据。
 
+若迁移约定保持像素级视觉一致，可借鉴 [PSTACK Visual Parity](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/visual-parity.md)。修改前先固定参照版本、界面状态和比较条件。以表单为例，空白、填写出错和已提交分别取样，固定字体、视口和数据，逐状态计算图像差异。迁移后两张截图相同，仍不能证明键盘可达、状态消息能被读出或提交确实生效。若产品已决定重新设计界面，应按新要求判断，不能用旧画面否决获准的改变。
+
 [0.1重构技能](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/refactor-with-behavior-evidence/SKILL.md)和[迁移技能](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/migrate-existing-consumers/SKILL.md)体现了两种不同的专业交件。并结合[系统行为设计](./design.md#eng-design)，可以把可靠演进的必要条件在实现前明确下来。
 
 ## 开发交件应使后续工作实际接续 {#development-delivery}
