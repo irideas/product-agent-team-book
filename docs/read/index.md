@@ -6,9 +6,18 @@
 
 **自主产品开发**指团队能在授权范围内自行组织专业工作，查明问题，选择和实施方案，发现偏差时及时纠正或请有权者介入。某项具体工作仍可以[完全由人承担](../evolution/autonomy.md#activity-levels)。
 
+[主线章节](#contents)　·　[专题集](#topic-map)　·　[阅读目的](#reading-purposes)　·　[按专业问题查阅](#by-question)
 
+## 按阅读目的选择起点 {#reading-purposes}
 
-[主线章节](#contents)　·　[专题集](#topic-map)　·　[按专业问题查阅](#by-question)
+主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。资料库提供术语、模型、原始依据和可单独使用的资料。
+
+- **理解全书的主张**　从[引言](../introduction.md#intro-foundation)中的协作失效读到[三项研究](#studies)，再看一项产品承诺怎样贯穿[完整生命周期](../development/index.md#development-cycle)。
+- **把构想发展为一项委托**　先比较[投入与收益](../topics/value.md#topic-value)，再用[共同履责方法](../topics/owner.md#owner-delegation-choice)区分可以委托的调查和自己保留的取舍。
+- **组织团队接手工作**　辨认[必须取得的上游成果](../development/lifecycle.md#result-relations)，按[能力与任职条件](../organization/team.md#staffing)配备成员，落实[受阻时的处置](../topics/work-management.md#work-intervention)。
+- **承担一项专业工作**　从[角色导读](../topics/roles/overview.md#role-overviews)找到相应阶段，再沿[判断之间的依赖](../development/fields.md#discipline-routes)查明要交付什么、谁会使用以及适用限制。
+- **建设或采用共用方法**　对照[工程体系的构成](../topics/engineering.md#engineering-fields)与[项目采用](../development/engineering.md#first-adoption)，从[随书资料](../resources/index.md#practice-resources)选择样件，判断在自己的环境中还缺哪些条件。
+- **向他人讲解并讨论取舍**　通过[同版讲稿与投影](../talks/web.md#talk-contents)选择论题。沿每页出处回到原章，把实际经历、教学假设和仍需实践回答的问题分开。
 
 ## 产品价值与委托的条件 {#purpose}
 
@@ -20,9 +29,9 @@
 
 对希望独立评判这些方法的读者，书中给出选择的理由和依据。即使使用别的工具，也可以据此指出局限，提出更好的办法。
 
-沿[产品开发生命周期](#routes)可以看清一项选择怎样成为用户能依赖的服务。顺读先从[产品责任与专业组织](../organization/index.md#organization)了解人怎样委托、团队怎样履责，再看[产品定义与开发体系](../development/basis.md#development-basis)怎样把承诺落实到各专业的工作中。随后进入[产品开发的各个阶段](../development/index.md#development-cycle)。读到[持续履行与自主性](../evolution/index.md#evolution)时，可以回到任一阶段，判断哪些工作能交给 Agent，何时需要人介入。
+全书以[产品开发生命周期](#routes)为主线。顺读先从[共同基础](../development/basis.md#development-basis)理解产品、生命周期和[专业成果之间的依赖](../development/lifecycle.md#result-relations)，再看[产品负责人和专业团队怎样分工](../organization/index.md#organization)，以及[项目怎样采用工程体系](../development/engineering.md#first-adoption)。随后沿[九个阶段](../development/index.md#cycle-stages)追踪产品承诺如何落实到服务，最后讨论[持续履责与自主性](../evolution/index.md#evolution)，辨明哪些工作可以委托，何时需要人介入。
 
-沿主线顺读可以追踪从产品构想到持续改进的全过程。十二个专题围绕具体专业问题展开，读者可以从专题回到相关章节。
+沿主线顺读可以追踪从产品构想到持续改进的全过程。各专题围绕具体专业问题展开，读者可以从专题回到相关章节。
 
 ## 产品责任与专业研发的分工 {#participants}
 
@@ -71,7 +80,7 @@
 
 ![从机会选择、工程实施到实际使用，专业团队持续分工，工程方法贯穿各段。使用结果分别改变产品取舍、团队分工和方法的适用条件。](../public/research-paths.svg)
 
-*图 2　横向读一项工作的延续，纵向看作出同一项选择时需要哪些专业条件。*
+*图 2　一项工作在各阶段怎样延续，以及每次选择需要哪些专业条件。*
 
 为便于追踪这种联系，本书选用 [Amazon Web Services（AWS）产品团队样例](../lookup/sources.md#sources-phases)的九阶段模型。样例在每个阶段列出专业活动、承担者和相关成果。读者可以沿这条线索追踪一项承诺。实际项目可以并行开展多项工作，已有成果在适用条件不变时可以沿用。出现反证时，团队要找出哪项判断已失去依据，从那里开始改。
 
@@ -121,7 +130,7 @@
 
 ## 主线章节 {#contents}
 
-[引言](../introduction.md#introduction)说明研究缘起与适用范围。[产品开发生命周期](#routes)适合顺读，[专业问题](#by-question)便于跨章查阅。[结语](../conclusion.md#conclusion)讨论这套协作方式已能解释的困难和仍待研究的条件。
+[引言](../introduction.md#introduction)说明研究缘起与适用范围。[产品开发生命周期](#routes)概括各阶段的用途，[专业问题](#by-question)便于跨章查阅。[结语](../conclusion.md#conclusion)讨论这套协作方式已能解释的困难和仍待研究的条件。
 
 
 <!-- chapters:start -->
@@ -132,6 +141,16 @@
 
 - [引言：Personal Agent 与自主产品开发](../introduction.md#introduction)
 - [总纲与全书地图](#overview)
+
+### [产品定义与开发体系](../development/basis.md#development-basis) {#part-foundation}
+
+先辨认产品要改变的结果，再看产品承诺如何约束各阶段的工作，专业人员如何判断上游成果能否采用。
+
+<span id="toc-engineering-basis"></span>
+
+- [产品模型与有效约定](../development/product.md#product)
+- [产品开发生命周期](../development/index.md#development-cycle)
+- [跨专业成果的依赖与接收](../development/lifecycle.md#outcomes)
 
 ### [产品责任与专业组织](../organization/index.md#organization) {#part-organization}
 
@@ -149,32 +168,27 @@
 - [团队组织与专业角色](../organization/team.md#team)
 - [跨阶段的职责与交接](../organization/responsibility.md#responsibility)
 
-### [产品定义与开发体系](../development/basis.md#development-basis) {#part-engineering}
+### 工程采用与专业工作 {#part-engineering}
 
-查清产品约定怎样成为各专业的工作依据，选用适当的方法，辨明哪些成果可以沿用、哪些条件需要重新确认。
+团队怎样把共用方法用于本产品，怎样落实需求、架构和交付条件？[专业实践](../development/practices.md#practices)按八类问题提供选用依据，初读可以按需选读。
 
-#### 产品约定与工程基础 {#toc-engineering-basis}
+<span id="engineering-practice"></span>
 
-- [产品模型与有效约定](../development/product.md#product)
 - [通用工程体系与项目采用](../development/engineering.md#system)
-- [专业实践](../development/practices.md#practices)　八组 30 项实践，按工作目的组合使用。
-
-#### 从需求到运行 {#engineering-practice}
-
 - [需求与规格](../development/requirements.md#requirements)
 - [系统架构与设计取舍](../development/architecture.md#architecture)
 - [交付与运行](../development/delivery.md#delivery)
+- [专业实践](../development/practices.md#practices)　八组 30 项实践，按工作目的组合使用。
 
-#### 成果依赖与专业判断 {#joint-work}
-
-- [跨专业成果的依赖与接收](../development/lifecycle.md#outcomes)
-- [跨阶段的专业判断](../development/fields.md#disciplines)
-
-### [产品开发生命周期](../development/index.md#development-cycle) {#part-development}
+### 九阶段的专业应用 {#part-development}
 
 先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)
 
 [查看各阶段的目的与结果](#routes)。各章的“专业案例”说明哪些条件会改变判断。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。
+
+<span id="joint-work"></span>
+
+- [跨阶段的专业判断](../development/fields.md#disciplines)
 
 #### 机会、承诺与方案 {#opportunity}
 
@@ -218,10 +232,10 @@
 按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。
 
 - **[人机协作与产品责任](../topics/index.md#special-common)**　协作中的意图澄清、产品判断与代理权限。
-- **[通用工程体系](../topics/index.md#special-engineering)**　工程方法的建设与演进、研发信息治理与工作环境。
+- **[通用工程体系](../topics/index.md#special-engineering)**　共用方法的建设、研发决策、信息治理、工程配置和工作条件。
 - **[团队组织与能力](../topics/index.md#special-team)**　成员任职、跨阶段专业分工与研发自主程度。
-- **[产品开发实践](../topics/index.md#special-practice)**　从产品定义、Web 实现到工作编排与运行接管。
+- **[产品开发实践](../topics/index.md#special-practice)**　从价值与持续经营到产品定义、Web 实现、工作编排与运行接管。
 
-查术语、模型和原始出处，请用[参考资料](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF。
+查术语、模型和原始出处，请用[资料库](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF、PPTX。
 
 <!-- chapters:end -->

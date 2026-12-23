@@ -8,29 +8,31 @@ import { withChanges } from '../../scripts/edition.mjs'
 // Compact labels belong only to the sidebar. The contents and chapter
 // footer keep the full titles from the same three-level catalogue.
 const short: Record<string,string> = {
+  'development-cycle':'产品开发生命周期', 'development-basis':'产品定义与开发体系',
   introduction:'引言',
   'phase-discover':'Discover 判断机会', 'phase-define':'Define 明确承诺',
   'phase-design':'Design 选择方案', 'phase-plan':'Plan 落实条件',
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-engineering':'工程体系建设与演进', 'topic-roles':'PDLC 专业角色',
+  'topic-value':'产品价值与投入', 'topic-engineering':'工程体系建设与演进', 'topic-roles':'PDLC 专业角色',
   collaboration:'个人智能体协作设计', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队组织与专业角色',
   responsibility:'跨阶段职责交接', product:'产品模型与约定', system:'工程体系的采用与裁剪',
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
   service:'现场纠偏与恢复', autonomy:'自主范围与能力保持',
   'professional-autonomy':'回归、发布建议与接管', conclusion:'结语',
-  specials:'专题集目录', 'reading-aids':'参考资料导览', scope:'来源的采用与取舍', 'talk-web':'逐页讲稿与 PDF'
+  specials:'专题集目录', 'reading-aids':'资料库导览', scope:'来源的采用与取舍', 'talk-web':'逐页讲稿与投影'
 }
 const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
 const body = chapters.filter(t => !auxiliary.has(t.id))
 const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
 function sidebar(tree: typeof chapters) {
   return tree.map(topic => ({
-    text: topic.text, link: topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-organization'].includes(topic.id) && tree.length>1,
+    text: topic.text, link: topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length>1,
     items: topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
-      const links = group.items.filter(ch => !('lead' in ch && ch.lead)).map(({id, link, text}) => ({
-        link, text: short[id] ?? text
+      const links = group.items.filter(ch => !('lead' in ch && ch.lead)).map(ch => ({
+        link: ch.link, text: short[ch.id] ?? ch.text,
+        ...(ch.id !== 'topic-roles' && 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
       }))
       if ('compact' in group && group.compact) return links
       return [{
@@ -69,6 +71,8 @@ for (const topic of chapters) {
 export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   description: '产品责任、专业团队与用户实际所得之间的关系',
+  // Leave both the fixed header and the parent trail visible on H1 deep links.
+  scrollOffset: 166,
   base: '/', lastUpdated: false, appearance: false,
   srcExclude: ['talks/booking.md'],
   transformPageData(page) {
@@ -143,7 +147,7 @@ export default defineConfig({
     siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
-      '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
+      '/topics/':section('topic-channel'), '/resources/':section('reference-channel'), '/lookup/':section('reference-channel'),
       '/talks/':section('talk-channel'), '/':sidebar(body)
     },
     nav: [{text:'GitHub',link:'https://github.com/irideas/product-agent-team-book'}],

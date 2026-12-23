@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" role="img" aria-labelledby="title"><title id="title">代办暂停后　·　用业务事实确定接续责任</title><desc>停止受理只改变新的入口。已生效的取消、在途请求、未知结果和疑似错撤各有不同的处理责任。</desc><defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#32637e"/></marker></defs><rect width="760" height="410" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#203d54" font-size="22" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">代办暂停后　·　用业务事实确定接续责任</text>
+<rect x="112.5" y="64.0" width="535" height="72" rx="10" fill="#fff1df"/>
+<text x="380" y="95" text-anchor="middle" fill="#a84d16" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">暂停新的代办请求</text>
+<text x="380" y="122" text-anchor="middle" fill="#a84d16" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">保留原请求身份、确认对象和设施方记录</text>
+<path d="M380 136V164H132V186" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M380 164V186" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M380 164H628V186" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="23.5" y="189.0" width="217" height="72" rx="10" fill="#e8f4fb"/>
+<text x="132" y="220" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">已合法取消</text>
+<text x="132" y="247" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">设施方确认生效</text>
+<path d="M132 261V288" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="23.5" y="290.0" width="217" height="72" rx="10" fill="#e8f4fb"/>
+<text x="132" y="321" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">保留取消结果</text>
+<text x="132" y="348" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">查通知和后续分配</text>
+<rect x="271.5" y="189.0" width="217" height="72" rx="10" fill="#e8f4fb"/>
+<text x="380" y="220" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">处理中或状态未知</text>
+<text x="380" y="247" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">核实在途与外部效果</text>
+<path d="M380 261V288" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="271.5" y="290.0" width="217" height="72" rx="10" fill="#e8f4fb"/>
+<text x="380" y="321" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">防止重复办理</text>
+<text x="380" y="348" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">追到最终答复</text>
+<rect x="519.5" y="189.0" width="217" height="72" rx="10" fill="#fff1df"/>
+<text x="628" y="220" text-anchor="middle" fill="#a84d16" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">疑似错撤</text>
+<text x="628" y="247" text-anchor="middle" fill="#a84d16" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">旧确认可能被误用</text>
+<path d="M628 261V288" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="519.5" y="290.0" width="217" height="72" rx="10" fill="#e8f4fb"/>
+<text x="628" y="321" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">限制同类动作</text>
+<text x="628" y="348" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">交有权方纠正与补救</text>
+<text x="380" y="395" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">按列读。箭头表示依据已有记录选择处置，软件回退不会撤销已生效的业务。</text>
+</svg>

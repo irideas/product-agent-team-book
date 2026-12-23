@@ -7,7 +7,7 @@ const close = inject('close-screen', () => {})
 const sections = [
   { text: '主线章节', href: '/introduction.html', matches: /^(introduction\.md|read\/|organization\/|development\/|evolution\/|conclusion\.md)/ },
   { text: '专题集', href: '/topics/', matches: /^topics\// },
-  { text: '参考资料', href: '/lookup/', matches: /^lookup\// }
+  { text: '资料库', href: '/lookup/', matches: /^(lookup|resources)\// }
 ]
 </script>
 

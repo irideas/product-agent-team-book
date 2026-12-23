@@ -185,7 +185,7 @@ for a in pages:
     box(0,0,1280,720,'FCFDFE')
     box(53,37,8,19,'F18B44')
     tx(73,32,720,28,f'{section:02}   /   '+group if num>2 else '个人智能体与产品开发',19,1,blue)
-    tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '专业查阅' if group=='专业角色与专题查阅' else '随书宣讲'
+    tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [136,137,139,140,141,142,143,12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '专业查阅' if group=='专业角色与专题查阅' else '随书宣讲'
     tx(1109,32,120,27,tag,18,1,orange if tag=='实践回顾' else mute)
     if key==1:
         tx(56,128,1170,101,title,66,1,limit=52)
@@ -216,7 +216,7 @@ for a in pages:
             tx(56,610,1168,33,'— 表示该阶段没有单列的主责卡，仍可参与。各图按本角色峰值绘制，跨页请比较数字。',18,0,mute)
         elif 'rows' in a:
             tx(55,147,1165,96,a['claim'],29,0,mute)
-            rows=a['rows'];wide=key in (47,4,69,50,74,21,6,92,98,27,56,38,45,63,13,49,77,97,20,37,67,79,7,108,110,111,112,114,115,116,117,118,120,122,130,135,83)
+            rows=a['rows'];wide=key in (47,4,69,50,74,21,6,92,98,27,56,38,45,63,13,49,77,97,20,37,67,79,7,108,110,111,112,114,115,116,117,118,120,122,130,135,83,136,137,138,139,140,141,144)
             if key in (7,108):
                 tx(55,580,1150,60,'协作收益   /   '+('把不完整的想法变成可以比较、可以纠正的选择。' if key==7 else '让适任的专业成员接手工作，减少人反复督促和协调的负担。'),24,1,teal)
             if key==83:
@@ -252,7 +252,7 @@ for a in pages:
             end=tx(55,193,left,196,a['claim'],29,1,ink,limit=21)
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
-    tx(56,671,550,31,'正文   /   '+a['name'],17,1,blue,a['url'],limit=13)
+    tx(56,671,550,31,('专题' if a['ref'].startswith('topics/') else '资料库' if a['ref'].startswith(('resources/','lookup/')) else '主线')+'   /   '+a['name'],17,1,blue,a['url'],limit=13)
     x=548 if key==3 else 632
     for label,url in a['links'].items():
         tx(x,671,min(380,1030-x),30,label,16,0,blue,url,limit=14)
@@ -273,7 +273,7 @@ digest=hashlib.sha256()
 sections2=list(sections.items())
 web=['# 从产品构想到可用的 Web 软件产品　逐页讲稿 {#talk-web}',
      '《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书宣讲。开场回顾实际研发经历。会议室预约、计费和接管时间用于教学推演。出版记录展示本书一次真实发布的依据。网页保留每页图文说明、讲解和正文依据。',
-     '[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)',
+     '[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)　·　<a href="/downloads/lecture.pptx" download="lecture.pptx">同版 PPTX</a>',
      '## 按主题选读 {#talk-contents}',
      '\n'.join(f'- [{g}](#{anchor})　{n}–{sections2[j+1][1][0]-1 if j+1<len(sections2) else len(pages)}' for j,(g,(n,anchor)) in enumerate(sections2))]
 aliases={18:'talk-discover',21:'talk-define',24:'web-evidence',26:'talk-plan',47:'web-proof',52:'talk-launch',65:'talk-iterate'}
@@ -311,3 +311,11 @@ with fitz.open(assets/'team-development.pdf') as check:
         text=clean(p.get_text())
         assert clean(a['title']) in text and clean(a['claim']) in text and '�' not in text, (a['num'],text)
 print(stamp)
+
+# Page numbers change with composition. The stable source ids never change.
+numbers={a['id']:a['num'] for a in pages}
+for md in D.rglob('*.md'):
+    if '.vitepress' in md.parts:continue
+    old=md.read_text()
+    new=re.sub(r'(\[宣讲\s+)\d+(\s*·[^\]\n]*\]\([^\n)]*talks/web\.md#(slide-\d+)\))',lambda m:m[1]+str(numbers[m[3]])+m[2],old)
+    if old!=new:md.write_text(new)

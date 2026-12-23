@@ -2,13 +2,13 @@
 product|Product|以持续的产品身份关联各期项目和实际使用结果。首期项目结束，产品仍可继续运营。|development/product#initiation
 product|Project|本例的研发项目归属一款产品。独立的前期调查不必先设项目。|topics/team#team-scope
 product|Requirement|需要跨版本追踪时才设独立标识，归属一款产品。要求的内容和当前效力分别查规格与决定。|development/requirements#effective-expression
-product|Decision|跨期引用时记录实际决定者、权源条款（ContentLocation）和作出时间（DateTime）。生效期间和适用范围要看具体决定条款。|topics/prototype#requirement-supersession
+product|Decision|跨期引用时用固定记录位置（ContentLocation）辨认事项与实际选择，落实决定者、权源条款、作出时间（DateTime）及适用条件。可有多处局部替代，各指回被改变的条款和范围。参见[要求的局部替代](../topics/prototype.md#requirement-supersession)。|topics/decisions#decision-effect
 product|Work Issue|正式承接时，产品、项目或固定调查依据三选一，至少一项明确结果条件。主责方与实际执行者可以不同。|topics/team#team-activity
 product|Activity|这里记录一次实际发生的活动。中断后接手者另行开展的活动可以继续关联原工作项。|topics/team#team-activity
-organization|Person|沿用本人身份。一个人可以使用多个账号，仅凭账号不足以判定实际行动者。|topics/team#team-mandate
-organization|Agent|沿用实际智能体身份。一次工具运行结束，智能体在任的岗位仍可保留。|organization/team#posts
+organization|Person|沿用本人身份。一个人可以使用多个账号，仅凭账号不足以判定实际行动者。|topics/team#team-scope
+organization|Agent|沿用实际智能体身份。一次工具运行结束，智能体在任的岗位仍可保留。|topics/team#team-scope
 organization|Organization|个人设置代理人岗位，无须另设机构。|topics/team#team-posts
-organization|Team|本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。|topics/team#team-scope
+organization|Team|本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。承接专业工作后设一个 Chief 岗位和至少一个 Worker 岗位，岗位数与任职人数分别计算。|topics/team#team-scope
 organization|Role|引用专业目录中的确定版本。架构师的同一项专业定义可供不同团队和岗位采用。|topics/team#team-posts
 organization|Post|更换任职者，岗位标识不变。类别与[岗位归属](#model-postcategory)相互制约。|topics/team#team-posts
 engineering|Engineering System|产品选用确定的版本，分别记录所采用的组成、补充规则和例外。仅有通用版本号无法还原产品的实际选择。|topics/engineering#local-fit
@@ -28,8 +28,9 @@ product|Adoption|关联决定、选定条款、产品或项目、生效期间和
 product|Supersession|逐条追溯时，分别定位新旧决定各一条适用规定（ContentLocation），给出两者重合的范围与生效条件。范围以外的旧约定继续有效。处置在途事项还要查原业务事件及时间。|topics/prototype#requirement-supersession
 product|Responsibility for Work|已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。工作项的主责不代替[团队对产品或项目的持续责任](#model-team)。|topics/team#team-activity
 organization|Product Owner|实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。|topics/team#team-mandate
-organization|Membership|在 ORG 语境中，把成员与实际组织及相应角色关联。Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。|topics/team#team-posts
-organization|Post Holding|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。|topics/team#team-posts
+organization|memberOf|单有成员身份不说明实际任职。|topics/team#team-posts
+organization|Membership|Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。|topics/team#team-posts
+organization|holds / heldBy|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。|topics/team#team-posts
 organization|Mandate|每项委任有自己的期限与依据。同一岗位可分别接受多项委任。下列委任人沿用本例的个人身份。|topics/team#team-mandate
 organization|Authorization|[个人授权](../topics/team.md#team-succession)只适用于获授权者。三类岗位都可按有效依据获得业务授权，任职者须符合分工和其他行权条件。|topics/team#team-mandate
 organization|actedOnBehalfOf|从实际代理者指向被代表者，必要时限定到一次活动。行动的接收者与被代表者要分清。|topics/team#team-mandate
@@ -38,6 +39,7 @@ service|Acceptance|定位决定、工作项和受评组合，说明接受目的�
 service|Release Authorization|许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。|development/delivery#operational-transfer
 @value|定位值与组合值
 product|Execution Record|例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/work-management#execution-and-work
+organization|Action|这里用组合值描述动作的定义。实际行动及其效果从相应的业务记录和专业活动查明。|topics/team#team-actions
 organization|Actor|每次指认取 `Ref<Person>` 或 `Ref<Agent>`。机构名称不能代替实际行权者。|topics/team#team-activity
 engineering|Content Location|例如仓库、完整提交、路径和必要片段，或文档标识与固定版本。主分支名会随修改而变化。|topics/workspace#governance-use
 service|Runtime Configuration|只记录与判断有关的制品、配置、环境、依赖和观察时点。对没有查明的组成保留未知。|topics/workspace#governance-runtime

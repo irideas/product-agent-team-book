@@ -1,0 +1,13 @@
+flowchart LR
+    R[读者] -->|申请和读取| UI[文档界面或API]
+    E[编辑者] -->|请求正式发布| PUB[发布模块]
+    UI -->|创建及读取会话| READ[阅读会话服务]
+    READ -->|查询实际访问资格| AUTH[授权系统]
+    READ -->|查询当前版本| CATALOG[(发布目录)]
+    READ -->|建立与读取保护| SESS[(会话记录)]
+    READ -->|按绑定版本读取| STORE[(不可变版本内容)]
+    PUB -->|切换当前版本| CATALOG
+    PUB -->|提供已就绪的版本| STORE
+    GC[保留管理与清理模块] -->|查询当前版本| CATALOG
+    GC -->|查有效保护| SESS
+    GC -->|有条件清理| STORE

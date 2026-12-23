@@ -31,7 +31,7 @@ for (const topic of selected) {
     const rows = group.items.filter(ch => !ch.lead).map(ch => {
       if (links.has(ch.link)) throw Error('Duplicate chapter: '+ch.link)
       links.add(ch.link)
-      const href = ch.id === 'overview' ? '#overview' : '..'+ch.link+'.md#'+ch.id
+      const href = ch.id === 'overview' ? '#overview' : '..'+ch.link+(ch.link.endsWith('/')?'index':'')+'.md#'+ch.id
       return '- ['+(ch.label || ch.text)+']('+href+')'+(ch.note ? '　'+ch.note : '')
     })
     if (group.extra) rows.push(group.extra)
@@ -42,7 +42,7 @@ if (main) {
   parts.push('## 专题集 {#topic-map}', '按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。')
   const groups = topics.find(t => t.id === 'topic-channel').items.filter(g => !g.id.startsWith('browse-'))
   parts.push(groups.map(g => '- **['+g.text+'](../topics/index.md#'+g.id+')**　'+g.mapNote).join('\n'))
-  parts.push('查术语、模型和原始出处，请用[参考资料](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF。')
+  parts.push('查术语、模型和原始出处，请用[资料库](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF、PPTX。')
 }
 parts.push(end)
 const a = source.indexOf(start), b = source.indexOf(end)

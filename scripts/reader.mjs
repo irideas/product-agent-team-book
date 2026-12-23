@@ -17,6 +17,11 @@ const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'topi
 if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
 const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'topic-channel'}))
 chapters.splice(roleTopic+1,0,guide,...profiles,...details)
+// Other topic chapters follow their parent in the offline edition.
+for (const entry of [...chapters]) {
+  if (entry.id === 'topic-roles' || !entry.pages?.length) continue
+  chapters.splice(chapters.indexOf(entry)+1,0,...entry.pages.map(p=>({...p,channel:entry.channel})))
+}
 // Keep the authored matrix, role headings and links to the original cards in sync.
 const matrixText = file('docs/topics/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
@@ -60,6 +65,11 @@ for (const path of readdirSync(root, { recursive:true }).filter(path=>path.endsW
 const pages = new Map(chapters.map(ch=>[location(ch),file(root+location(ch).slice(1))]))
 pages.set('/index.html',file(root+'index.html'))
 const url = 'https://book.invalid'
+const downloads = new Set(JSON.parse(file('resources/catalog.json')).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip'))
+downloads.add('/downloads/lecture.pptx')
+for(const path of downloads){
+  if (!readFileSync(root+path.slice(1)).equals(readFileSync(path.endsWith('.pptx')?'production/lecture.pptx':'docs/public'+path))) throw Error(path)
+}
 const pdf = '/team-development.pdf'
 const pdfFile = readFileSync(root+pdf.slice(1))
 const manuscript = file('docs/talks/web.md').replaceAll('\r','')
@@ -100,6 +110,7 @@ for(const [path, html] of pages){
     const target = new URL(raw,url+path)
     if(target.origin!==url) continue
     const key = target.pathname.endsWith('/')?target.pathname+'index.html':target.pathname
+    if(downloads.has(key) && !target.hash) continue
     if(key===pdf){
       if(target.hash){
         const n=Number(target.hash.slice(6))
@@ -134,6 +145,7 @@ const content = chapters.map((ch,i)=>{
   if (profiles.includes(ch)) body = body.replace(/(id="|href="#)(aws-\d+-[a-z]+)"/g, '$1'+ch.id+'-$2"')
   body = body.replaceAll('href="#lecture"','href="#talk-web"')
   body = body.replace(/<img [^>]*>/g, '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">$&</span>')
+  body = body.replaceAll('href="/downloads/', 'href="site/downloads/')
   body = body.replaceAll('href="/team-development.pdf', 'href="site/team-development.pdf')
   for (const [,path,name] of body.matchAll(/src="((?:\.\.?\/)+public\/([\w-]+\.svg))"/g)){
     const svg = readFileSync(root+name)
@@ -146,6 +158,7 @@ const content = chapters.map((ch,i)=>{
   return '<section>'+body+'<nav>'+step(chapters[i-1],'上一章')+step(chapters[i+1],'下一章')+'</nav></section>'
 }).join('\n')
 for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
+  if(dest.startsWith('site/') && downloads.has(dest.slice(4))) continue
   if(dest.split('#')[0]==='site'+pdf) continue
   if(dest.startsWith('https://')) continue
   if(!dest.startsWith('#')||content.split('id="'+decodeURIComponent(dest.slice(1))+'"').length!==2)throw Error('offline target '+dest)
@@ -153,7 +166,7 @@ for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
 if(/<img [^>]*src="(?!data:image|site\/lecture\/\d+\.webp")/.test(content))throw Error('inline assets')
 console.log(pages.size+' pages, '+checked+' internal links verified')
 const title=file('docs/index.md').split('\n')[0].slice(2)
-const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('docs/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线章节</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题集</a><a href="#reading-aids">参考资料</a><a href="#talk-web">演示文稿</a></nav><main>'+content+'</main></html>'
+const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('docs/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线章节</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题集</a><a href="#reading-aids">资料库</a><a href="#talk-web">演示文稿</a></nav><main>'+content+'</main></html>'
 const figures = chapters.flatMap(ch => [...file(source(ch)).matchAll(/^!\[.*?\]\([^)]*\.svg\)/gm)])
 if (!figures.length || page.includes('<script') || page.split('data:image/svg+xml;base64,').length - 1 !== figures.length) throw Error('offline reader')
 if (existsSync('review-dist')) renameSync('review-dist','review-dist.previous-'+Date.now())
@@ -166,7 +179,7 @@ writeFileSync('review-dist/chapters.html',page.replace('</style>',chapterStyle+'
 const paths=readdirSync('review-dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='SHA256SUMS').map(f=>(f.parentPath+'/'+f.name).replaceAll('\\','/').replace(/^review-dist\//,'')).sort()
 const manifest = paths.map(p=>{
   const data=readFileSync('review-dist/'+p)
-  if((/\.pdf$/i.test(p) && p!=='site'+pdf)||/\.map$|\.zip$|(?:^|\/)\./i.test(p)||/libfile_|libdir_|Sentinel_|\/workspace\/|\/Users\/|[A-Z]:\\Users\\/i.test(data.toString()))throw Error('unexpected content '+p)
+  if((/\.pdf$/i.test(p) && p!=='site'+pdf)||(/\.(zip|pptx)$/i.test(p) && !downloads.has(p.replace(/^site\//,'/')))||/\.map$|(?:^|\/)\./i.test(p)||/libfile_|libdir_|Sentinel_|\/workspace\/|\/Users\/|[A-Z]:\\Users\\/i.test(data.toString()))throw Error('unexpected content '+p)
   return createHash('sha256').update(data).digest('hex')+'  '+p
 }).join('\n')+'\n'
 writeFileSync('review-dist/SHA256SUMS',manifest)

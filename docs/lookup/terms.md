@@ -7,7 +7,7 @@
 需要辨认一个对象、查明它属于哪一类或怎样与其他对象关联时，参见[模型对象清单](./models.md#models)。例如，[任职与授权](./models.md#relation-organization)分开说明谁在任、谁能代表负责人作出决定。
 
 - [个人与委托](#terms-owner)　Product Owner、Human Owner、Personal Agent、Delegate、Bot、协作基线
-- [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、Post Holding、Handoff
+- [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、holds / heldBy、Action、Handoff。另查[专业角色中英对照](#terms-roles)
 - [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
 - [工程实践与运行证据](#terms-practice)　规格、架构决定、隐私影响、验证与确认、服务目标
 - [版本与回退](#terms-revision)　Revision、Pull Request、commit、构建制品、部署范围、Rollback
@@ -26,7 +26,7 @@
 
 **Delegate（代理人岗位）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
 
-- **Mandate（持续委任）** 规定代理人岗位为谁、就哪一产品承担哪些持续职责。一般的工作委托未必形成这项委任。
+- **Mandate（持续委任）** 规定代理人岗位为谁、就哪一产品承担哪些持续职责。一般的工作委托未必形成这项委任。可对照[一次调查与持续负责](../organization/team.md#accepting-work)。
 - **actedOnBehalfOf（代表行为）** 在 W3C PROV-DM 中说明一个主体代表另一个主体开展了工作。
 - **Authorization（授权）** 规定有权主体允许谁采取哪些行动或作出哪些有实际效力的决定。具体[代表权限](./models.md#model-authorization)可以只授予一名任职者。参见[换任案例](../topics/team.md#team-succession)。
 
@@ -44,10 +44,14 @@
 - **Post（岗位）** 是负责人一侧或团队为持续承担职责设置的位置。岗位可以暂时空缺。
 - **PostCategory（岗位类别）** 区分岗位归属及共同职责和职权。参见[三类岗位及各自的归属](./models.md#model-postcategory)。
 - **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
-- **Membership（成员关系）** 说明成员以何种身份参与哪个组织。仅知道成员属于团队，无法确定他从何时起担任哪个岗位。
-- **Post Holding（任职关系）** 说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。本书用这个名称区分任职与成员关系。W3C ORG 用 `holds` 和 `heldBy` 表达主体与岗位的关联。任职何时生效、能行使哪些职权，要查适用的任职依据和授权。见[同一专业角色在两个岗位上的分工](../topics/team.md#team-posts)及[换任与共同履责](../topics/team.md#team-succession)。
+- **memberOf（组织归属）** 说明人或智能体是哪个组织的成员，无须由此指明专业角色。
+- **Membership（成员关系）** 在组织本体的语境中关联实际主体、组织和所承担的角色。知道成员属于团队，还不足以辨认他具体担任哪个岗位、何时在任。
+- **holds / heldBy（任职关系）** 把具体任职者与所担任的岗位关联起来。W3C ORG 用这两个方向描述组织中的任职。本书另说明任职依据、期间和分工，并将这一关系用于个人保留的代理人岗位。见[两个岗位采用同一专业角色](../topics/team.md#team-posts)及[换任与共同履责](../topics/team.md#team-succession)。
 - **Actor（行动主体）** 指实际行事的人或智能体，记录时引用 Person 或 Agent 原有的身份。
-- **Authority（权限）** 限定可以作哪些决定、采取哪些行动。任职者能否放行产品，须查适用的授权。见[持续委任、实际任职与代表权限](../topics/team.md#team-mandate)。
+- **Decision Rights（决策权）** 说明针对特定事项由谁在何种条件下作决定。
+- **Delegation（委授）** 是在可委授的范围内交付明确职责或权限的行为。查[实际权源](../topics/decisions.md#decision-rights)时要分清授予者本有何权、可否下授及行权边界。
+- **Authority（权限）** 说明依据当前适用的组织规则、任职和业务授权可以作出哪些决定或采取哪些行动。查[常态职权与具体授权](../topics/team.md#team-mandate)时须分清来源、对象及条件。
+- **Action（业务动作）** 说明可以对什么对象或关系采取哪一类行动，以及成立时会产生什么业务效果。见[动作与行权条件](../topics/team.md#team-actions)。动作定义不表明实际发生过。
 
 - **Person（个人）** 是实际参与工作或作出决定的自然人。
 - **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
@@ -75,14 +79,35 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 - **Organization（组织）** 由按共同规则协作、承担相应责任的成员构成。
 - **Team（团队）** 是围绕共同成果持续协作的组织。本书主要讨论 Product Agent Team。
 - **Product Agent Team（产品智能体团队）** 持续承担产品的专业研发。
-- **Chief（团队负责人）** 岗位的任职者组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
-- **Worker（专业工作承担者）** 岗位的任职者对所承担的具体专业判断和交件负责。
+- **Chief（团队负责人）** 是承担团队统筹职责的岗位类别。任职者组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
+- **Worker（专业工作承担者）** 是承担具体专业工作的岗位类别。任职者对分工范围内的判断和交件负责，可依据专业事实提出异议。
 
-Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该类别的共同组织职责，行使相应职权。具体岗位可以配置不同的专业角色，任职者还要具备相应的专业能力。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
+Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工作的团队设一个 Chief 岗位和至少一个 Worker 岗位。任职人数还取决于空缺和兼任情况。成员有效任职后承担该类别的共同组织职责，行使相应职权。具体岗位可以配置不同的专业角色，任职者还要具备相应的专业能力。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
 
 见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
 **Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。见[从任职到可靠接续](../organization/team.md#handoff)。
+
+### 专业角色中英对照 {#terms-roles}
+
+[十四种专业角色](../topics/roles/overview.md#role-overviews)来自 AWS 样例。按实际职责选择角色，再落实到岗位、成员及授权。这里的名称说明专业分工，不能据此推断业务权限。
+
+| 专业职责 | 样例英文名称 |
+| --- | --- |
+| [产品赞助人](../topics/roles/overview.md#role-overview-1) | Product Sponsor |
+| [产品负责人](../topics/roles/overview.md#role-overview-2) | Product Owner |
+| [业务分析师](../topics/roles/overview.md#role-overview-3) | Business Analyst |
+| [界面与用户体验设计师](../topics/roles/overview.md#role-overview-4) | UI/UX Designer |
+| [架构师](../topics/roles/overview.md#role-overview-5) | Architect |
+| [安全与合规专业](../topics/roles/overview.md#role-overview-6) | Security & Compliance |
+| [站点可靠性工程师](../topics/roles/overview.md#role-overview-7) | Site Reliability Engineer |
+| [项目经理](../topics/roles/overview.md#role-overview-8) | Project Manager |
+| [开发人员](../topics/roles/overview.md#role-overview-9) | Developer |
+| [质量与测试专业](../topics/roles/overview.md#role-overview-10) | QA / Tester |
+| [发布经理](../topics/roles/overview.md#role-overview-11) | Release Manager |
+| [技术写作者](../topics/roles/overview.md#role-overview-12) | Technical Writer |
+| [销售与市场专业](../topics/roles/overview.md#role-overview-13) | Sales & Marketing |
+| [客户支持与客户成功专业](../topics/roles/overview.md#role-overview-14) | Customer Support / Success |
 
 ## 产品、工程与交付 {#terms-product}
 
@@ -99,7 +124,7 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 - **Initiative（改变举措）** 说明为推动改变而采取的行动。
 - **Project（项目）** 是为取得特定成果而组织的临时工作，有明确的结束条件。
 
-委托、任职与授权可在同一决定中明确。任何一项单独成立，都不足以证明其余两项成立。具体行权还要满足适用的任职、授权及现场条件。参见[持续委任与实际授权](../topics/team.md#team-mandate)。
+持续委任、任职与授权可在同一决定中明确。任何一项单独成立，都不足以证明其余两项成立。具体行权还要满足适用的任职、授权及现场条件。参见[持续委任与实际授权](../topics/team.md#team-mandate)。
 
 见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
@@ -142,7 +167,10 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 - **Responsibility for Work（工作主责）** 标明谁对一项已承接工作及其结果负责。
 - **Execution Record（执行记录）** 标明某项工具执行及其实际经过。参见[执行与工作项](../topics/work-management.md#execution-and-work)。
 - **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。
-- **Decision（决定）** 是有权一方作出的选择。
+- **Decision（决定）** 是有权主体就明确事项作出的选择，效力取决于对象、范围与条件。可查[决定、采用和运行事实](../topics/decisions.md#decision-effect)。
+- **Proposal（提案）** 提出可供研究的改变或方案。
+- **Recommendation（建议）** 说明专业人员倾向的选择及成立条件。
+- **Approval（批准）** 表示有权主体对特定对象作出同意，可能是最终决定，也可能是必要条件之一。参见[批准与接受](../topics/decisions.md#decision-acts)。
 - **Adoption（采用）** 指有权方明确选定哪些内容在约定范围内适用。
 - **Supersession（替代）** 指新决定在指定范围内改变原有约定的效力。
 - **Acceptance（接受）** 指有权方确认具体成果可用于约定目的。
@@ -151,7 +179,7 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 - **Engineering System（工程体系）** 规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。
 - **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 - **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
-- **Work Issue（工作项）** 记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Work Issue（工作项）** 记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。此处英文只标识本书关系示例中的工作项，另见[看板与服务语境](../topics/work-management.md#work-definition)。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
 
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
@@ -177,7 +205,11 @@ Chief 和 Worker 是团队内部的岗位类别。成员有效任职后承担该
 
 - **Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。
 - **Decision Log（决策记录）** 保存已经作出的选择、依据和适用范围。
-- **Agent Notes（智能体工作笔记）** 供成员找回背景与进展。
+- **形式规格** 用具有明确数学语义的语言描述所选行为或性质。[TLA+ 与 TLC](../topics/engineering/formal.md#formal-language)分别是规格语言和模型检查工具。检查结论受模型、配置与所选性质限制。
+- **Lint** 对源代码、配置等结构化内容作静态分析，识别可机械判定的违规。详见[规则及覆盖范围](../topics/engineering/governance.md#governance-lint)。
+- **PSTACK** 指 Cursor 的工程实践与技能集合。[Open Pstack](../topics/engineering/methods.md#method-port)是社区移植，取用时要区分上游版本、内容取舍和宿主适配。
+
+- **[Agent Notes](../topics/engineering/governance.md#agent-notes)** 是 DeepSeek Harness 保存工程提案、决定与取舍理由的实践。后续研发还要分清采纳、实现、替代和归档各自的依据。日常进度与会话记忆另行维护。参阅[分类、维护和冻结归档](../topics/decisions.md#dsh-notes)。
 
 决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
 

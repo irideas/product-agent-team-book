@@ -48,7 +48,7 @@
 
 #### 决定 · Decision {#model-decision}
 
-决定是有权一方作出的选择。跨期引用时记录实际决定者、权源条款（ContentLocation）和作出时间（DateTime）。生效期间和适用范围要看具体决定条款。　[决定详述](../topics/prototype.md#requirement-supersession)
+决定是有权主体就明确事项作出的选择，效力取决于对象、范围与条件。跨期引用时用固定记录位置（ContentLocation）辨认事项与实际选择，落实决定者、权源条款、作出时间（DateTime）及适用条件。可有多处局部替代，各指回被改变的条款和范围。参见[要求的局部替代](../topics/prototype.md#requirement-supersession)。　[决定详述](../topics/decisions.md#decision-effect)
 
 #### 工作项 · Work Issue {#model-work-issue}
 
@@ -84,19 +84,31 @@
 
 #### 个人 · Person {#model-person}
 
-个人是实际参与工作或作出决定的自然人。沿用本人身份。一个人可以使用多个账号，仅凭账号不足以判定实际行动者。　[个人详述](../topics/team.md#team-mandate)
+个人是实际参与工作或作出决定的自然人。沿用本人身份。一个人可以使用多个账号，仅凭账号不足以判定实际行动者。
+
+**本例字段**　name: String [1]，沿用可辨认的个人身份
+
+[个人详述](../topics/team.md#team-scope)
 
 #### 智能体 · Agent {#model-agent}
 
-智能体能在给定范围内根据已有信息作出判断并采取行动。沿用实际智能体身份。一次工具运行结束，智能体在任的岗位仍可保留。　[智能体详述](../organization/team.md#posts)
+智能体能在给定范围内根据已有信息作出判断并采取行动。沿用实际智能体身份。一次工具运行结束，智能体在任的岗位仍可保留。
+
+**本例字段**　name: String [1]，沿用可持续辨认的智能体身份。模型名或会话标题不足以指认它
+
+[智能体详述](../topics/team.md#team-scope)
 
 #### 组织 · Organization {#model-organization}
 
-组织由按共同规则协作、承担相应责任的成员构成。个人设置代理人岗位，无须另设机构。　[组织详述](../topics/team.md#team-posts)
+组织由按共同规则协作、承担相应责任的成员构成。个人设置代理人岗位，无须另设机构。
+
+**本例字段**　name: String [1]，指实际组织。团队在这里是一种组织
+
+[组织详述](../topics/team.md#team-posts)
 
 #### 团队 · Team {#model-team}
 
-团队是围绕共同成果持续协作的组织。本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。
+团队是围绕共同成果持续协作的组织。本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。承接专业工作后设一个 Chief 岗位和至少一个 Worker 岗位，岗位数与任职人数分别计算。
 
 **本例字段**　name: String [1]；product: `Ref<Product>` [1]
 
@@ -212,6 +224,7 @@
 
 **本例字段**
 
+- **工作项**　work: `Ref<Work Issue>` [1]（内嵌时由所在工作项确定）
 - **直接主责方**　responsible: `Ref<Team|Person|Agent>` [0..1]；正式承接后相对于有效范围 [1]
 - **主责岗位**　mainPost: `Ref<Post>` [0..1]，仅在团队承担时使用，须为该团队的 Chief 或 Worker 岗位
 - **支持团队**　supportedBy: `Ref<Team>` [0..*]
@@ -238,13 +251,30 @@
 
 [产品负责人详述](../topics/team.md#team-mandate)
 
+#### 组织归属 · memberOf {#model-memberof}
+
+组织归属说明人或智能体是哪个组织的成员，无须由此指明专业角色。单有成员身份不说明实际任职。
+
+**本例字段**　member: `Ref<Person|Agent>` [1]、organization: `Ref<Organization>` [1]
+
+[组织归属详述](../topics/team.md#team-posts)
+
 #### 成员关系 · Membership {#model-membership}
 
-成员关系说明成员以何种身份参与哪个组织。在 ORG 语境中，把成员与实际组织及相应角色关联。Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。　[成员关系详述](../topics/team.md#team-posts)
+成员关系在组织本体的语境中关联实际主体、组织和所承担的角色。Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。
 
-#### 任职关系 · Post Holding {#model-post-holding}
+**本例字段**
 
-任职关系说明具体的人或智能体在什么时期、依据什么安排担任哪个岗位。每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。
+- **成员**　member: `Ref<Person|Agent>` [1]
+- **组织**　organization: `Ref<Organization>` [1]
+- **专业角色**　role: `Ref<Role>` [1]
+- **成员关系期间**　memberDuring: Interval [0..1]
+
+[成员关系详述](../topics/team.md#team-posts)
+
+#### 任职关系 · holds / heldBy {#model-post-holding}
+
+任职关系把具体任职者与所担任的岗位关联起来。每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。
 
 **本例字段**
 
@@ -319,6 +349,19 @@
 执行记录标明某项工具执行及其实际经过。例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。　[执行记录详述](../topics/work-management.md#execution-and-work)
 
 ### 组织与授权 {#value-organization}
+
+#### 业务动作 · Action {#model-action}
+
+业务动作说明可以对什么对象或关系采取哪一类行动，以及成立时会产生什么业务效果。这里用组合值描述动作的定义。实际行动及其效果从相应的业务记录和专业活动查明。
+
+**本例字段**
+
+- **动作名称**　actionName: String [1]
+- **作用对象类型**　objectType: String [1]
+- **业务效果**　effect: String [1]
+- **适用条件**　conditions: ContentLocation [1]
+
+[业务动作详述](../topics/team.md#team-actions)
 
 #### 行动主体 · Actor {#model-actor}
 

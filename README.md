@@ -6,10 +6,10 @@
 
 ### 顺读与查阅
 
-- **正文**　从[引言](docs/introduction.md)进入[总纲与全书地图](docs/read/index.md)，依次阅读[产品责任与专业组织](docs/organization/index.md)、[产品定义与开发体系](docs/development/basis.md)、[产品开发生命周期](docs/development/index.md)、[持续履行与自主性](docs/evolution/index.md)，最后读[结语](docs/conclusion.md)。
-- **专题集**　[十二篇专题](docs/topics/index.md)可以独立阅读。例如，查[任职和授权](docs/topics/team.md)、[专业角色与阶段成果](docs/topics/roles.md)、[研发信息治理](docs/topics/workspace.md)或[产品运行与服务接管](docs/topics/operations.md)。
-- **查阅**　[术语](docs/lookup/terms.md)解释概念与边界，[专业参照](docs/lookup/references.md)和[来源与取舍](docs/lookup/sources.md)说明原始材料的用途。
-- **随书宣讲**　[网页逐页讲稿](docs/talks/web.md)含图示说明和正文链接。[投影版 PDF](docs/public/team-development.pdf)含可检索文字和分节书签。
+- **正文**　从[引言](docs/introduction.md)进入[总纲与全书地图](docs/read/index.md)，依次阅读[共同基础](docs/development/basis.md)、[产品责任与专业组织](docs/organization/index.md)、[工程采用](docs/development/engineering.md)、[九阶段的专业应用](docs/development/fields.md)和[持续履行与自主性](docs/evolution/index.md)，最后读[结语](docs/conclusion.md)。
+- **专题集**　[四组专题](docs/topics/index.md)可以独立阅读。例如，查[任职和授权](docs/topics/team.md)、[专业角色与阶段成果](docs/topics/roles.md)、[研发信息治理](docs/topics/workspace.md)或[产品运行与服务接管](docs/topics/operations.md)。
+- **[资料库](docs/lookup/index.md)**　[术语](docs/lookup/terms.md)解释概念与边界，[专业参照](docs/lookup/references.md)和[来源与取舍](docs/lookup/sources.md)说明原始材料的用途。[随书实践资料](docs/resources/index.md)包括技能、方法和工作页，原件在 [resources](resources/)。
+- **随书宣讲**　[网页逐页讲稿](docs/talks/web.md)含图示说明和正文链接。[投影版 PDF](docs/public/team-development.pdf)含可检索文字和分节书签，另有[同版 PPTX](production/lecture.pptx)。
 
 ### 按专业问题选读
 

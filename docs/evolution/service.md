@@ -49,7 +49,7 @@
 
 班次结束时，未决事项要交给[能持续处置的人](../organization/team.md#succession)。对仍有迟到或重复可能的旧路径，只有确认不再产生新影响、存量已逐项处置或得到持续保护，才能撤去相应过渡措施。经过一段安静时间本身不能说明旧路径失效。
 
-[宣讲 92 · Operate　预约有效，组织者却进不了门](../talks/web.md#slide-61)
+[宣讲 99 · Operate　预约有效，组织者却进不了门](../talks/web.md#slide-61)
 
 ### 处置接续与实际工作条件 {#response-succession}
 
@@ -73,7 +73,7 @@ Chief 应组织当前事实和接续条件：当前保护措施及其有效范�
 
 同一发现需要回到不同承担者。运行人员查谁仍需帮助，测试人员补入遗漏的条件，工程方法的维护者判断其他产品是否也会漏查。Chief（团队负责人）说明专业结论受到多大影响，Delegate（代理人岗位）将结果与原来想保护的利益对照。若补救本身掩盖了代价，Product Owner 需要重新比较方案。这样的反馈才让 Iterate 有依据改变投入与做法。
 
-[宣讲 98 · Iterate　咨询减少后，组织者能否按时出发](../talks/web.md#slide-65)
+[宣讲 106 · Iterate　咨询减少后，组织者能否按时出发](../talks/web.md#slide-65)
 
 ## 更正意见与补救后果 {#correction}
 
@@ -100,7 +100,7 @@ Chief 应组织当前事实和接续条件：当前保护措施及其有效范�
 
 **纠错不能抹去历史。** 保留原定价说明、各渠道当时采用的价格表版本和更正适用的范围。若迟到的旧表再次进入渠道，渠道又可能按旧结论扣款，应重新查受影响的订单。按接收方分别说明已经纠正的决定、尚未补救的影响和仍未知的范围，不能只报“已全部通知”。
 
-[宣讲 96 · 更正价格以后，谁还在依赖旧结论](../talks/web.md#slide-63)
+[宣讲 104 · 更正价格以后，谁还在依赖旧结论](../talks/web.md#slide-63)
 
 ### 业务结果与履职缺口 {#outcome-and-duty}
 
@@ -144,6 +144,6 @@ Product Owner 还需判断，这项纠正能否由现有团队持续承担，还
 
 **回到研发工作**　[Launch　开放服务与初期稳定](../development/launch.md#phase-launch) · [Operate　维持服务与价值](../development/operate.md#phase-operate) · [Iterate　依据成效重议方向](../development/iterate.md#phase-iterate)
 
-[宣讲 119 · 自主产品开发应当创造什么价值](../talks/web.md#slide-83)
+[宣讲 127 · 自主产品开发应当创造什么价值](../talks/web.md#slide-83)
 
 [返回全书目录](../index.md#contents)　·　[查阅领域术语](../lookup/terms.md#terms)

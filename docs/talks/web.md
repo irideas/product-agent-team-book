@@ -2,22 +2,22 @@
 
 《探索 Personal Agent 组织 Agent Team 开展自主产品开发》随书宣讲。开场回顾实际研发经历。会议室预约、计费和接管时间用于教学推演。出版记录展示本书一次真实发布的依据。网页保留每页图文说明、讲解和正文依据。
 
-[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)
+[从封面开始](#slide-01)　·　[专业角色附页](#slide-84)　·　[PDF 投影版](/team-development.pdf)　·　<a href="/downloads/lecture.pptx" download="lecture.pptx">同版 PPTX</a>
 
 ## 按主题选读 {#talk-contents}
 
 - [协作的起点](#web-intent)　1–8
 - [委托为何中断](#talk-origins)　9–19
-- [个人委托与专业分工](#talk-organization)　20–32
-- [通用基础与产品实践](#talk-methods)　33–46
-- [从机会到实施准备](#talk-map)　47–61
-- [实现、集成与证据](#talk-build)　62–70
-- [Web 体验与专业判断](#talk-web-practice)　71–83
-- [开放服务与持续履责](#talk-continuity)　84–91
-- [运行、补救和下一轮选择](#talk-operate)　92–102
-- [渐进自主与接管](#web-autonomy)　103–115
-- [回到产品价值](#talk-return)　116–119
-- [专业角色与专题查阅](#talk-roles)　120–135
+- [个人委托与专业分工](#talk-organization)　20–33
+- [通用基础与产品实践](#talk-methods)　34–49
+- [从机会到实施准备](#talk-map)　50–66
+- [实现、集成与证据](#talk-build)　67–76
+- [Web 体验与专业判断](#talk-web-practice)　77–90
+- [开放服务与持续履责](#talk-continuity)　91–98
+- [运行、补救和下一轮选择](#talk-operate)　99–110
+- [渐进自主与接管](#web-autonomy)　111–123
+- [回到产品价值](#talk-return)　124–128
+- [专业角色与专题查阅](#talk-roles)　129–144
 
 ## 协作的起点 {#web-intent}
 
@@ -377,11 +377,27 @@ Human Owner 可以直接承担产品负责工作，也可以委任 Delegate。�
 
 参阅　[共同履责与主动提问](../organization/owner.md#fit)
 
-[上一页](#slide-09)　·　[宣讲目录](#talk-contents)　·　[PDF 第 23 页](/team-development.pdf#page=23)　·　[下一页](#slide-10)
+[上一页](#slide-09)　·　[宣讲目录](#talk-contents)　·　[PDF 第 23 页](/team-development.pdf#page=23)　·　[下一页](#slide-136)
 
-### 24　一个代理人岗位可由小组共同履责 {#slide-10}
+### 24　委托之后，人的回答怎样改变工作 {#slide-136}
 
-![第 24 页投影，一个代理人岗位可由小组共同履责](../public/lecture/24.webp)
+![第 24 页投影，委托之后，人的回答怎样改变工作](../public/lecture/24.webp)
+
+负责人同意研究一次代办取消，保留扩大范围和对外开放的决定。
+
+- **代理人**　核对原有约束与待决定事项，说明允许调查哪种情况。
+- **团队**　由统筹岗位的任职者落实研究人选、可用条件和依赖。
+- **共同接续**　若场地只允许查询，继续研究交互与授权，暂停依赖真实取消的联调。
+
+这是教学设定。接手者须能取得依据并实际开展获准工作。人同意调查，不能推导出可以操作真实预约。
+
+参阅　[产品责任与委任](../topics/owner.md#owner-handover)
+
+[上一页](#slide-114)　·　[宣讲目录](#talk-contents)　·　[PDF 第 24 页](/team-development.pdf#page=24)　·　[下一页](#slide-10)
+
+### 25　一个代理人岗位可由小组共同履责 {#slide-10}
+
+![第 25 页投影，一个代理人岗位可由小组共同履责](../public/lecture/25.webp)
 
 Delegate 可以由多名成员共同承担。对外代表、决定权限和持续跟进要分别说明。
 
@@ -393,11 +409,11 @@ Delegate 可以由多名成员共同承担。对外代表、决定权限和持�
 
 参阅　[共同履责与主动提问](../organization/owner.md#fit)
 
-[上一页](#slide-114)　·　[宣讲目录](#talk-contents)　·　[PDF 第 24 页](/team-development.pdf#page=24)　·　[下一页](#slide-127)
+[上一页](#slide-136)　·　[宣讲目录](#talk-contents)　·　[PDF 第 25 页](/team-development.pdf#page=25)　·　[下一页](#slide-127)
 
-### 25　直接履责与代理委任具有不同权源 {#slide-127}
+### 26　直接履责与代理委任具有不同权源 {#slide-127}
 
-![第 25 页投影，直接履责与代理委任具有不同权源](../public/lecture/25.webp)
+![第 26 页投影，直接履责与代理委任具有不同权源](../public/lecture/26.webp)
 
 负责人可以直接与团队协作，也可设立代理人岗位 Delegate。任职者按委任范围履责，代表权限另据授权确定。
 
@@ -407,11 +423,11 @@ D1、D2 共同任职。D1 可以在获准范围作出取舍。把决定权再授
 
 参阅　[团队组织与任职](../topics/team.md#team-mandate)
 
-[上一页](#slide-10)　·　[宣讲目录](#talk-contents)　·　[PDF 第 25 页](/team-development.pdf#page=25)　·　[下一页](#slide-11)
+[上一页](#slide-10)　·　[宣讲目录](#talk-contents)　·　[PDF 第 26 页](/team-development.pdf#page=26)　·　[下一页](#slide-11)
 
-### 26　专业团队应当能提出异议 {#slide-11}
+### 27　专业团队应当能提出异议 {#slide-11}
 
-![第 26 页投影，专业团队应当能提出异议](../public/lecture/26.webp)
+![第 27 页投影，专业团队应当能提出异议](../public/lecture/27.webp)
 
 Product Agent Team 是承担产品研发的智能体团队。Chief 统筹专业工作，Worker 在职责范围内形成专业结论。
 
@@ -423,13 +439,13 @@ Chief 需要让冲突显现，说明其对整体的影响。决定是否投入�
 
 参阅　[产品责任与专业组织](../organization/index.md#organization)
 
-[上一页](#slide-127)　·　[宣讲目录](#talk-contents)　·　[PDF 第 26 页](/team-development.pdf#page=26)　·　[下一页](#slide-12)
+[上一页](#slide-127)　·　[宣讲目录](#talk-contents)　·　[PDF 第 27 页](/team-development.pdf#page=27)　·　[下一页](#slide-12)
 
-### 27　专业职责、岗位和任职分别说明什么 {#slide-12}
+### 28　专业职责、岗位和任职分别说明什么 {#slide-12}
 
-![第 27 页投影，专业职责、岗位和任职分别说明什么](../public/lecture/27.webp)
+![第 28 页投影，专业职责、岗位和任职分别说明什么](../public/lecture/28.webp)
 
-Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在某个组织中的成员身份，Membership 说明成员关系，Post Holding 说明谁在何时担任哪个岗位。
+Role 表示专业职责，Post 表示岗位。Membership 说明成员与组织的关系。holds / heldBy 说明实际任职者和具体岗位；任职依据与期间须另行明确。
 
 读图　成员任职于岗位，岗位承担专业职责。丁兼任配置管理岗与发布与运行岗。发布与运行岗同时承担发布管理和可靠性工程。任职不能替代授权或独立核查。
 
@@ -437,13 +453,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与专业角色](../organization/team.md#configuration-posts)　·　[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)
 
-[上一页](#slide-11)　·　[宣讲目录](#talk-contents)　·　[PDF 第 27 页](/team-development.pdf#page=27)　·　[下一页](#slide-125)
+[上一页](#slide-11)　·　[宣讲目录](#talk-contents)　·　[PDF 第 28 页](/team-development.pdf#page=28)　·　[下一页](#slide-125)
 
-### 28　同一专业角色可以由不同类别岗位承担 {#slide-125}
+### 29　同一专业角色可以由不同类别岗位承担 {#slide-125}
 
-![第 28 页投影，同一专业角色可以由不同类别岗位承担](../public/lecture/28.webp)
+![第 29 页投影，同一专业角色可以由不同类别岗位承担](../public/lecture/29.webp)
 
-团队内部设 Chief 与 Worker 两类岗位。同一版架构师（Architect）专业职责可以配置到两类岗位上。
+承接专业工作的团队设一个 Chief 岗位和至少一个 Worker 岗位。两类岗位都可承担架构师的专业职责。
 
 读图　智能体 A 和 B 在团队 T 分别担任 Chief 岗 C 和 Worker 岗 W。两个岗位引用同一版 Architect 定义，承担不同的组织责任。
 
@@ -451,11 +467,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与任职](../topics/team.md#team-posts)　·　[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)
 
-[上一页](#slide-12)　·　[宣讲目录](#talk-contents)　·　[PDF 第 28 页](/team-development.pdf#page=28)　·　[下一页](#slide-13)
+[上一页](#slide-12)　·　[宣讲目录](#talk-contents)　·　[PDF 第 29 页](/team-development.pdf#page=29)　·　[下一页](#slide-13)
 
-### 29　接替一项工作，其他职责仍然存在 {#slide-13}
+### 30　接替一项工作，其他职责仍然存在 {#slide-13}
 
-![第 29 页投影，接替一项工作，其他职责仍然存在](../public/lecture/29.webp)
+![第 30 页投影，接替一项工作，其他职责仍然存在](../public/lecture/30.webp)
 
 丁兼任配置管理与发布。戊只接替配置管理时，丁仍可负责发布。
 
@@ -467,11 +483,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与专业角色](../organization/team.md#posts)
 
-[上一页](#slide-125)　·　[宣讲目录](#talk-contents)　·　[PDF 第 29 页](/team-development.pdf#page=29)　·　[下一页](#slide-14)
+[上一页](#slide-125)　·　[宣讲目录](#talk-contents)　·　[PDF 第 30 页](/team-development.pdf#page=30)　·　[下一页](#slide-14)
 
-### 30　不同执行环境可以支持同一种分工 {#slide-14}
+### 31　不同执行环境可以支持同一种分工 {#slide-14}
 
-![第 30 页投影，不同执行环境可以支持同一种分工](../public/lecture/30.webp)
+![第 31 页投影，不同执行环境可以支持同一种分工](../public/lecture/31.webp)
 
 以 Dot 和 Codex 为例，能开会话、共享资料或传回结果，只说明存在技术通道。
 
@@ -483,11 +499,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与专业角色](../organization/team.md#team-duty)
 
-[上一页](#slide-13)　·　[宣讲目录](#talk-contents)　·　[PDF 第 30 页](/team-development.pdf#page=30)　·　[下一页](#slide-15)
+[上一页](#slide-13)　·　[宣讲目录](#talk-contents)　·　[PDF 第 31 页](/team-development.pdf#page=31)　·　[下一页](#slide-15)
 
-### 31　分派专业工作需要明确权限 {#slide-15}
+### 32　分派专业工作需要明确权限 {#slide-15}
 
-![第 31 页投影，分派专业工作需要明确权限](../public/lecture/31.webp)
+![第 32 页投影，分派专业工作需要明确权限](../public/lecture/32.webp)
 
 同一条消息可能在传递结果，也可能在安排下一步。接收人需要知道发送者依据什么作出安排。
 
@@ -499,11 +515,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与专业角色](../organization/team.md#team-duty)
 
-[上一页](#slide-14)　·　[宣讲目录](#talk-contents)　·　[PDF 第 31 页](/team-development.pdf#page=31)　·　[下一页](#slide-16)
+[上一页](#slide-14)　·　[宣讲目录](#talk-contents)　·　[PDF 第 32 页](/team-development.pdf#page=32)　·　[下一页](#slide-16)
 
-### 32　同一项产品承诺需要多个专业共同维护 {#slide-16}
+### 33　同一项产品承诺需要多个专业共同维护 {#slide-16}
 
-![第 32 页投影，同一项产品承诺需要多个专业共同维护](../public/lecture/32.webp)
+![第 33 页投影，同一项产品承诺需要多个专业共同维护](../public/lecture/33.webp)
 
 质量人员在需求形成时就能指出歧义。等到交付前才加入，可能已经无法从现有设计恢复关键事实。
 
@@ -515,13 +531,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[跨阶段的职责与交接](../organization/responsibility.md#post-work)
 
-[上一页](#slide-15)　·　[宣讲目录](#talk-contents)　·　[PDF 第 32 页](/team-development.pdf#page=32)　·　[下一页](#slide-98)
+[上一页](#slide-15)　·　[宣讲目录](#talk-contents)　·　[PDF 第 33 页](/team-development.pdf#page=33)　·　[下一页](#slide-98)
 
 ## 通用基础与产品实践 {#talk-methods}
 
-### 33　两类可复用基础与具体产品实践 {#slide-98}
+### 34　两类可复用基础与具体产品实践 {#slide-98}
 
-![第 33 页投影，两类可复用基础与具体产品实践](../public/lecture/33.webp)
+![第 34 页投影，两类可复用基础与具体产品实践](../public/lecture/34.webp)
 
 通用工程体系回答采用什么方法和资产，团队组织与能力回答怎样使适任成员真正承担；具体开发实践回答这些条件怎样成为实际产品价值。
 
@@ -531,11 +547,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#research-relations)
 
-[上一页](#slide-16)　·　[宣讲目录](#talk-contents)　·　[PDF 第 33 页](/team-development.pdf#page=33)　·　[下一页](#slide-27)
+[上一页](#slide-16)　·　[宣讲目录](#talk-contents)　·　[PDF 第 34 页](/team-development.pdf#page=34)　·　[下一页](#slide-27)
 
-### 34　产品、项目和版本承担不同的时间责任 {#slide-27}
+### 35　产品、项目和版本承担不同的时间责任 {#slide-27}
 
-![第 34 页投影，产品、项目和版本承担不同的时间责任](../public/lecture/34.webp)
+![第 35 页投影，产品、项目和版本承担不同的时间责任](../public/lecture/35.webp)
 
 一次改造项目可以结束。仍在使用旧版本的人，可能继续享有原来约定的服务。
 
@@ -547,11 +563,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#basis-project)
 
-[上一页](#slide-98)　·　[宣讲目录](#talk-contents)　·　[PDF 第 34 页](/team-development.pdf#page=34)　·　[下一页](#slide-126)
+[上一页](#slide-98)　·　[宣讲目录](#talk-contents)　·　[PDF 第 35 页](/team-development.pdf#page=35)　·　[下一页](#slide-126)
 
-### 35　产品、项目和团队的责任并不同时结束 {#slide-126}
+### 36　产品、项目和团队的责任并不同时结束 {#slide-126}
 
-![第 35 页投影，产品、项目和团队的责任并不同时结束](../public/lecture/35.webp)
+![第 36 页投影，产品、项目和团队的责任并不同时结束](../public/lecture/36.webp)
 
 一项产品、首次建设项目、持续承担研发的团队具有各自身份和成立条件。
 
@@ -561,11 +577,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与任职](../topics/team.md#team-scope)
 
-[上一页](#slide-27)　·　[宣讲目录](#talk-contents)　·　[PDF 第 35 页](/team-development.pdf#page=35)　·　[下一页](#slide-28)
+[上一页](#slide-27)　·　[宣讲目录](#talk-contents)　·　[PDF 第 36 页](/team-development.pdf#page=36)　·　[下一页](#slide-28)
 
-### 36　共用方法要经过项目选择 {#slide-28}
+### 37　共用方法要经过项目选择 {#slide-28}
 
-![第 36 页投影，共用方法要经过项目选择](../public/lecture/36.webp)
+![第 37 页投影，共用方法要经过项目选择](../public/lecture/37.webp)
 
 遇到无回音的请求，一种通用做法是重试。能否照用，取决于重复执行会造成什么后果。
 
@@ -575,11 +591,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[通用工程体系与项目采用](../development/engineering.md#engineering-layers)
 
-[上一页](#slide-126)　·　[宣讲目录](#talk-contents)　·　[PDF 第 36 页](/team-development.pdf#page=36)　·　[下一页](#slide-130)
+[上一页](#slide-126)　·　[宣讲目录](#talk-contents)　·　[PDF 第 37 页](/team-development.pdf#page=37)　·　[下一页](#slide-130)
 
-### 37　方法采用与实际生效之间的差异 {#slide-130}
+### 38　方法采用与实际生效之间的差异 {#slide-130}
 
-![第 37 页投影，方法采用与实际生效之间的差异](../public/lecture/37.webp)
+![第 38 页投影，方法采用与实际生效之间的差异](../public/lecture/38.webp)
 
 项目决定采用逐次授权的新版下载组件，启用条件是完成旧地址迁移。
 
@@ -591,11 +607,27 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[通用工程体系](../topics/engineering.md#adoption-effect)
 
-[上一页](#slide-28)　·　[宣讲目录](#talk-contents)　·　[PDF 第 37 页](/team-development.pdf#page=37)　·　[下一页](#slide-116)
+[上一页](#slide-28)　·　[宣讲目录](#talk-contents)　·　[PDF 第 38 页](/team-development.pdf#page=38)　·　[下一页](#slide-137)
 
-### 38　专业规则、方法和工具如何配合 {#slide-116}
+### 39　版本保护要考虑读取与回收的交错 {#slide-137}
 
-![第 38 页投影，专业规则、方法和工具如何配合](../public/lecture/38.webp)
+![第 39 页投影，版本保护要考虑读取与回收的交错](../public/lecture/39.webp)
+
+读者刚选中旧版，系统就发布了新版。若保护登记晚于回收判断，阅读可能中断。
+
+- **行为**　画出读者选定、登记保护、回收检查和真正删除的先后。
+- **约束**　有效阅读仍依赖的数据必须可取。保护登记与回收判断需要一致的协调。
+- **反例**　让删除发生在选定与登记之间，再对照具体存储原语能否排除此顺序。
+
+教学推演不代表已经运行模型检查。有限配置中的结果也要回到实现，核对原子性和故障条件。
+
+参阅　[并发设计的形式化建模](../topics/engineering/formal.md#eng-formal)
+
+[上一页](#slide-130)　·　[宣讲目录](#talk-contents)　·　[PDF 第 39 页](/team-development.pdf#page=39)　·　[下一页](#slide-116)
+
+### 40　专业规则、方法和工具如何配合 {#slide-116}
+
+![第 40 页投影，专业规则、方法和工具如何配合](../public/lecture/40.webp)
 
 规则保护必要的产品和专业条件；方法说明怎样完成分析；实践给出适用场景；工具实现部分操作。
 
@@ -607,11 +639,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[通用工程体系与项目采用](../development/engineering.md#engineering-layers)　·　[Essence](https://www.omg.org/spec/Essence/1.2/PDF)　·　[SPEM](https://www.omg.org/spec/SPEM/2.0/PDF/)
 
-[上一页](#slide-130)　·　[宣讲目录](#talk-contents)　·　[PDF 第 38 页](/team-development.pdf#page=38)　·　[下一页](#slide-29)
+[上一页](#slide-137)　·　[宣讲目录](#talk-contents)　·　[PDF 第 40 页](/team-development.pdf#page=40)　·　[下一页](#slide-29)
 
-### 39　一次成功交付能说明哪些条件 {#slide-29}
+### 41　一次成功交付能说明哪些条件 {#slide-29}
 
-![第 39 页投影，一次成功交付能说明哪些条件](../public/lecture/39.webp)
+![第 41 页投影，一次成功交付能说明哪些条件](../public/lecture/41.webp)
 
 方法有效、成员胜任、换人后仍能履责，需要不同的观察。
 
@@ -623,11 +655,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与专业角色](../organization/team.md#evidence)
 
-[上一页](#slide-116)　·　[宣讲目录](#talk-contents)　·　[PDF 第 39 页](/team-development.pdf#page=39)　·　[下一页](#slide-30)
+[上一页](#slide-116)　·　[宣讲目录](#talk-contents)　·　[PDF 第 41 页](/team-development.pdf#page=41)　·　[下一页](#slide-30)
 
-### 40　让专业实践围绕同一个结果配合 {#slide-30}
+### 42　让专业实践围绕同一个结果配合 {#slide-30}
 
-![第 40 页投影，让专业实践围绕同一个结果配合](../public/lecture/40.webp)
+![第 42 页投影，让专业实践围绕同一个结果配合](../public/lecture/42.webp)
 
 书中把三十项实践按用途分成八组。一项产品改变通常要组合使用其中多组。
 
@@ -637,11 +669,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[专业实践](../development/practices.md#practice-composition)
 
-[上一页](#slide-29)　·　[宣讲目录](#talk-contents)　·　[PDF 第 40 页](/team-development.pdf#page=40)　·　[下一页](#slide-31)
+[上一页](#slide-29)　·　[宣讲目录](#talk-contents)　·　[PDF 第 42 页](/team-development.pdf#page=42)　·　[下一页](#slide-31)
 
-### 41　五类模型共同说明一项产品承诺 {#slide-31}
+### 43　五类模型共同说明一项产品承诺 {#slide-31}
 
-![第 41 页投影，五类模型共同说明一项产品承诺](../public/lecture/41.webp)
+![第 43 页投影，五类模型共同说明一项产品承诺](../public/lecture/43.webp)
 
 业务领域说明谁有权作决定，产品说明服务谁，需求规定应满足的条件，设计与数据说明如何做到并留下依据。
 
@@ -651,11 +683,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#basis-models)
 
-[上一页](#slide-30)　·　[宣讲目录](#talk-contents)　·　[PDF 第 41 页](/team-development.pdf#page=41)　·　[下一页](#slide-32)
+[上一页](#slide-30)　·　[宣讲目录](#talk-contents)　·　[PDF 第 43 页](/team-development.pdf#page=43)　·　[下一页](#slide-32)
 
-### 42　工作产物在下游怎样使用 {#slide-32}
+### 44　工作产物在下游怎样使用 {#slide-32}
 
-![第 42 页投影，工作产物在下游怎样使用](../public/lecture/42.webp)
+![第 44 页投影，工作产物在下游怎样使用](../public/lecture/44.webp)
 
 活动是实际开展的工作。产物可以保存和移交。结果则是已形成的选择或已确认的变化。
 
@@ -665,11 +697,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#basis-outcomes)
 
-[上一页](#slide-31)　·　[宣讲目录](#talk-contents)　·　[PDF 第 42 页](/team-development.pdf#page=42)　·　[下一页](#slide-53)
+[上一页](#slide-31)　·　[宣讲目录](#talk-contents)　·　[PDF 第 44 页](/team-development.pdf#page=44)　·　[下一页](#slide-53)
 
-### 43　研发信息要能在不同环境里继续使用 {#slide-53}
+### 45　研发信息要能在不同环境里继续使用 {#slide-53}
 
-![第 43 页投影，研发信息要能在不同环境里继续使用](../public/lecture/43.webp)
+![第 45 页投影，研发信息要能在不同环境里继续使用](../public/lecture/45.webp)
 
 先确定哪一份记录对当前工作有效，再看接手人能否取得原件并开展工作。
 
@@ -681,11 +713,27 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#information-authority)
 
-[上一页](#slide-32)　·　[宣讲目录](#talk-contents)　·　[PDF 第 43 页](/team-development.pdf#page=43)　·　[下一页](#slide-115)
+[上一页](#slide-32)　·　[宣讲目录](#talk-contents)　·　[PDF 第 45 页](/team-development.pdf#page=45)　·　[下一页](#slide-138)
 
-### 44　有效信息与可用环境共同支持工作 {#slide-115}
+### 46　工程决定的效力与长期理由 {#slide-138}
 
-![第 44 页投影，有效信息与可用环境共同支持工作](../public/lecture/44.webp)
+![第 46 页投影，工程决定的效力与长期理由](../public/lecture/46.webp)
+
+读者接手一项约束时，需要同时查明当前要求和当初为何放弃另一种做法。
+
+- **现行规则**　查适用对象、固定版本、生效依据和已被替代的部分。
+- **长期知识**　DSH 的 Agent Notes 保存重要选择、理由、后果与重新考虑的条件。
+- **实际状态**　查运行中的组合及业务事实。文档更新不会自动改变服务行为。
+
+记录选择的人未必有权作决定。发生局部替代时，在仍适用的范围保留旧约束及其理由。
+
+参阅　[研发决策与决策知识管理](../topics/decisions.md#dsh-notes)
+
+[上一页](#slide-53)　·　[宣讲目录](#talk-contents)　·　[PDF 第 46 页](/team-development.pdf#page=46)　·　[下一页](#slide-115)
+
+### 47　有效信息与可用环境共同支持工作 {#slide-115}
+
+![第 47 页投影，有效信息与可用环境共同支持工作](../public/lecture/47.webp)
 
 新成员需要取得原来仍生效的业务约定，也需要真实可操作的身份、工具、依赖和设备。
 
@@ -697,11 +745,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#information-authority)　·　[Kubernetes](https://kubernetes.io/docs/concepts/configuration/configmap/)
 
-[上一页](#slide-53)　·　[宣讲目录](#talk-contents)　·　[PDF 第 44 页](/team-development.pdf#page=44)　·　[下一页](#slide-54)
+[上一页](#slide-138)　·　[宣讲目录](#talk-contents)　·　[PDF 第 47 页](/team-development.pdf#page=47)　·　[下一页](#slide-54)
 
-### 45　从一项工作找到实际交付的版本 {#slide-54}
+### 48　从一项工作找到实际交付的版本 {#slide-54}
 
-![第 45 页投影，从一项工作找到实际交付的版本](../public/lecture/45.webp)
+![第 48 页投影，从一项工作找到实际交付的版本](../public/lecture/48.webp)
 
 以 GitHub 为例。工作项的进度、变更的内容、执行过的检查、已发出的版本分别由不同记录说明。
 
@@ -713,11 +761,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品定义与开发体系](../development/basis.md#information-services)
 
-[上一页](#slide-115)　·　[宣讲目录](#talk-contents)　·　[PDF 第 45 页](/team-development.pdf#page=45)　·　[下一页](#slide-131)
+[上一页](#slide-115)　·　[宣讲目录](#talk-contents)　·　[PDF 第 48 页](/team-development.pdf#page=48)　·　[下一页](#slide-131)
 
-### 46　本书的一次真实构建与正式部署 {#slide-131}
+### 49　本书的一次真实构建与正式部署 {#slide-131}
 
-![第 46 页投影，本书的一次真实构建与正式部署](../public/lecture/46.webp)
+![第 49 页投影，本书的一次真实构建与正式部署](../public/lecture/49.webp)
 
 本书提交 740dbd4 经构建 51076688171 生成制品 17553713454。部署 51076903671 选用该制品发布到 GitHub Pages。
 
@@ -727,13 +775,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[研发信息治理](../topics/workspace.md#book-release-evidence)　·　[构建记录](https://github.com/irideas/product-agent-team-book/actions/runs/51076688171)　·　[部署记录](https://github.com/irideas/product-agent-team-book/actions/runs/51076903671)
 
-[上一页](#slide-54)　·　[宣讲目录](#talk-contents)　·　[PDF 第 46 页](/team-development.pdf#page=46)　·　[下一页](#slide-17)
+[上一页](#slide-54)　·　[宣讲目录](#talk-contents)　·　[PDF 第 49 页](/team-development.pdf#page=49)　·　[下一页](#slide-17)
 
 ## 从机会到实施准备 {#talk-map}
 
-### 47　沿完整生命周期追踪用户结果 {#slide-17}
+### 50　沿完整生命周期追踪用户结果 {#slide-17}
 
-![第 47 页投影，沿完整生命周期追踪用户结果](../public/lecture/47.webp)
+![第 50 页投影，沿完整生命周期追踪用户结果](../public/lecture/50.webp)
 
 产品开发生命周期（PDLC）从机会研究延伸到投入使用后的改进。本书选用 AWS 样例的九个阶段组织专业工作。
 
@@ -743,13 +791,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[产品开发生命周期](../development/index.md#development-cycle)
 
-[上一页](#slide-131)　·　[宣讲目录](#talk-contents)　·　[PDF 第 47 页](/team-development.pdf#page=47)　·　[下一页](#slide-18)
+[上一页](#slide-131)　·　[宣讲目录](#talk-contents)　·　[PDF 第 50 页](/team-development.pdf#page=50)　·　[下一页](#slide-18)
 
 <span id="talk-discover"></span>
 
-### 48　Discover　出发前为什么还要打电话 {#slide-18}
+### 51　Discover　出发前为什么还要打电话 {#slide-18}
 
-![第 48 页投影，Discover　出发前为什么还要打电话](../public/lecture/48.webp)
+![第 51 页投影，Discover　出发前为什么还要打电话](../public/lecture/51.webp)
 
 14:00 在 A 会议室开会，大家 13:30 就要出发。日历里已有地点，组织者却仍打电话询问。
 
@@ -761,11 +809,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Discover 判断机会价值](../development/discover.md#booking-discover)
 
-[上一页](#slide-17)　·　[宣讲目录](#talk-contents)　·　[PDF 第 48 页](/team-development.pdf#page=48)　·　[下一页](#slide-19)
+[上一页](#slide-17)　·　[宣讲目录](#talk-contents)　·　[PDF 第 51 页](/team-development.pdf#page=51)　·　[下一页](#slide-19)
 
-### 49　先调查能查到的事实，留下真正的取舍 {#slide-19}
+### 52　先调查能查到的事实，留下真正的取舍 {#slide-19}
 
-![第 49 页投影，先调查能查到的事实，留下真正的取舍](../public/lecture/49.webp)
+![第 52 页投影，先调查能查到的事实，留下真正的取舍](../public/lecture/52.webp)
 
 若已有渠道能解决大部分困难，修改指引也许比开发新入口更合适。
 
@@ -775,11 +823,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Discover 判断机会价值](../development/discover.md#basis-work-discover)
 
-[上一页](#slide-18)　·　[宣讲目录](#talk-contents)　·　[PDF 第 49 页](/team-development.pdf#page=49)　·　[下一页](#slide-20)
+[上一页](#slide-18)　·　[宣讲目录](#talk-contents)　·　[PDF 第 52 页](/team-development.pdf#page=52)　·　[下一页](#slide-20)
 
-### 50　研究投入价值时，分母要包括未办成的人 {#slide-20}
+### 53　研究投入价值时，分母要包括未办成的人 {#slide-20}
 
-![第 50 页投影，研究投入价值时，分母要包括未办成的人](../public/lecture/50.webp)
+![第 53 页投影，研究投入价值时，分母要包括未办成的人](../public/lecture/53.webp)
 
 只访谈进入查询页面的人，会遗漏没有找到入口、改打电话和已经放弃的人。
 
@@ -791,13 +839,29 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Discover 判断机会价值](../development/discover.md#investment-choice)
 
-[上一页](#slide-19)　·　[宣讲目录](#talk-contents)　·　[PDF 第 50 页](/team-development.pdf#page=50)　·　[下一页](#slide-21)
+[上一页](#slide-19)　·　[宣讲目录](#talk-contents)　·　[PDF 第 53 页](/team-development.pdf#page=53)　·　[下一页](#slide-139)
+
+### 54　投入选择取决于会改变结论的事实 {#slide-139}
+
+![第 54 页投影，投入选择取决于会改变结论的事实](../public/lecture/54.webp)
+
+教学例中，新建方案的三年净现值比改造多 7.35 万元。哪些新事实值得优先调查？
+
+- **同一口径**　按年折现率 8% 换算，优势在第三年末约为 9.26 万元。
+- **选择翻转**　若第三年末新增值守成本 16 万元，其他条件不变，改造更优。
+- **进一步调查**　先查负载与计价阶梯。值守若也提高收入，再比较净影响。
+
+比较的是产品方案的增量结果。团队节约工时与产品使用者实际获益要分别取得依据，避免重复计入。
+
+参阅　[产品价值、战略与投入选择](../topics/value.md#topic-value)
+
+[上一页](#slide-20)　·　[宣讲目录](#talk-contents)　·　[PDF 第 54 页](/team-development.pdf#page=54)　·　[下一页](#slide-21)
 
 <span id="talk-define"></span>
 
-### 51　Define　把期待分成三种不同的承诺 {#slide-21}
+### 55　Define　把期待分成三种不同的承诺 {#slide-21}
 
-![第 51 页投影，Define　把期待分成三种不同的承诺](../public/lecture/51.webp)
+![第 55 页投影，Define　把期待分成三种不同的承诺](../public/lecture/55.webp)
 
 组织者希望出发前有准信。答应查到进展、答应按时给出决定、答应有房，所需能力逐级变化。
 
@@ -809,11 +873,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Define 明确产品承诺](../development/define.md#booking-define)
 
-[上一页](#slide-20)　·　[宣讲目录](#talk-contents)　·　[PDF 第 51 页](/team-development.pdf#page=51)　·　[下一页](#slide-22)
+[上一页](#slide-139)　·　[宣讲目录](#talk-contents)　·　[PDF 第 55 页](/team-development.pdf#page=55)　·　[下一页](#slide-22)
 
-### 52　有效预约由有权分配的一方确认 {#slide-22}
+### 56　有效预约由有权分配的一方确认 {#slide-22}
 
-![第 52 页投影，有效预约由有权分配的一方确认](../public/lecture/52.webp)
+![第 56 页投影，有效预约由有权分配的一方确认](../public/lecture/56.webp)
 
 产品承担代交、查询和转达的责任。设施方保留分配权。申请已收、分配生效、用户获知是三个不同事实。
 
@@ -823,11 +887,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Define 明确产品承诺](../development/define.md#basis-work-define)
 
-[上一页](#slide-21)　·　[宣讲目录](#talk-contents)　·　[PDF 第 52 页](/team-development.pdf#page=52)　·　[下一页](#slide-129)
+[上一页](#slide-21)　·　[宣讲目录](#talk-contents)　·　[PDF 第 56 页](/team-development.pdf#page=56)　·　[下一页](#slide-129)
 
-### 53　有效要求并不等于规格文件的最新版本 {#slide-129}
+### 57　有效要求并不等于规格文件的最新版本 {#slide-129}
 
-![第 53 页投影，有效要求并不等于规格文件的最新版本](../public/lecture/53.webp)
+![第 57 页投影，有效要求并不等于规格文件的最新版本](../public/lecture/57.webp)
 
 一条要求可以由多个规格表达；实际判断需要明确哪种表达凭什么生效并适用于什么对象。
 
@@ -837,11 +901,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[需求与规格](../development/requirements.md#effective-expression)
 
-[上一页](#slide-22)　·　[宣讲目录](#talk-contents)　·　[PDF 第 53 页](/team-development.pdf#page=53)　·　[下一页](#slide-23)
+[上一页](#slide-22)　·　[宣讲目录](#talk-contents)　·　[PDF 第 57 页](/team-development.pdf#page=57)　·　[下一页](#slide-23)
 
-### 54　能看到预约，不代表能看到所有资料 {#slide-23}
+### 58　能看到预约，不代表能看到所有资料 {#slide-23}
 
-![第 54 页投影，能看到预约，不代表能看到所有资料](../public/lecture/54.webp)
+![第 58 页投影，能看到预约，不代表能看到所有资料](../public/lecture/58.webp)
 
 先明确使用目的。确认房间是否可用，通常用不到全部参会者姓名和会议内容。
 
@@ -853,13 +917,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Define 明确产品承诺](../development/define.md#requirements-signoff)
 
-[上一页](#slide-129)　·　[宣讲目录](#talk-contents)　·　[PDF 第 54 页](/team-development.pdf#page=54)　·　[下一页](#slide-24)
+[上一页](#slide-129)　·　[宣讲目录](#talk-contents)　·　[PDF 第 58 页](/team-development.pdf#page=58)　·　[下一页](#slide-24)
 
 <span id="web-evidence"></span>
 
-### 55　Design　原型要帮助团队作出选择 {#slide-24}
+### 59　Design　原型要帮助团队作出选择 {#slide-24}
 
-![第 55 页投影，Design　原型要帮助团队作出选择](../public/lecture/55.webp)
+![第 59 页投影，Design　原型要帮助团队作出选择](../public/lecture/59.webp)
 
 把待定和已确认两种状态给目标使用者试。观察到什么差异，会让团队改变方案？
 
@@ -871,11 +935,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Design 形成可实施的方案](../development/design.md#prototype-purpose)　·　[AWS · 交互原型](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md)　·　[GOV.UK](https://www.gov.uk/service-manual/design/making-prototypes)
 
-[上一页](#slide-23)　·　[宣讲目录](#talk-contents)　·　[PDF 第 55 页](/team-development.pdf#page=55)　·　[下一页](#slide-25)
+[上一页](#slide-23)　·　[宣讲目录](#talk-contents)　·　[PDF 第 59 页](/team-development.pdf#page=59)　·　[下一页](#slide-25)
 
-### 56　撤销旧预约，不能误伤同一时段的新预约 {#slide-25}
+### 60　撤销旧预约，不能误伤同一时段的新预约 {#slide-25}
 
-![第 56 页投影，撤销旧预约，不能误伤同一时段的新预约](../public/lecture/56.webp)
+![第 60 页投影，撤销旧预约，不能误伤同一时段的新预约](../public/lecture/60.webp)
 
 设施方已撤销 R1，随后又确认 R2。两笔预约的房间和时段相同。此时 R1 的取消通知才到。
 
@@ -885,11 +949,27 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Design 形成可实施的方案](../development/design.md#booking-design)
 
-[上一页](#slide-24)　·　[宣讲目录](#talk-contents)　·　[PDF 第 56 页](/team-development.pdf#page=56)　·　[下一页](#slide-35)
+[上一页](#slide-24)　·　[宣讲目录](#talk-contents)　·　[PDF 第 60 页](/team-development.pdf#page=60)　·　[下一页](#slide-140)
 
-### 57　把同一条规则写进设计、实现和测试 {#slide-35}
+### 61　从本人查询扩展到代办取消 {#slide-140}
 
-![第 57 页投影，把同一条规则写进设计、实现和测试](../public/lecture/57.webp)
+![第 61 页投影，从本人查询扩展到代办取消](../public/lecture/61.webp)
+
+后续试点引入新的授权和状态改变。能查询预约的人未必可以代他人取消。
+
+- **D1 研究**　只研究本次代办，保留原查询承诺。
+- **D2 范围**　甲场地获准开发和受控交付，不包括公开服务和长期授权。
+- **D3 技术**　在有权处理的一方，把授权、仍为原修订和真正取消绑定起来。
+
+本例的 D1 至 D7 是七项决定的代号，与前面任职例的成员代号无关。若预约从 R1 改为 R2，旧确认不能撤销新安排。
+
+参阅　[研发决策与决策知识管理](../topics/decisions.md#decision-case)
+
+[上一页](#slide-25)　·　[宣讲目录](#talk-contents)　·　[PDF 第 61 页](/team-development.pdf#page=61)　·　[下一页](#slide-35)
+
+### 62　把同一条规则写进设计、实现和测试 {#slide-35}
+
+![第 62 页投影，把同一条规则写进设计、实现和测试](../public/lecture/62.webp)
 
 从原型进入开发时，团队需要共同保护的结果是“R1 的消息只能改变 R1”。
 
@@ -901,13 +981,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Design 形成可实施的方案](../development/design.md#design-model-coordination)
 
-[上一页](#slide-25)　·　[宣讲目录](#talk-contents)　·　[PDF 第 57 页](/team-development.pdf#page=57)　·　[下一页](#slide-26)
+[上一页](#slide-140)　·　[宣讲目录](#talk-contents)　·　[PDF 第 62 页](/team-development.pdf#page=62)　·　[下一页](#slide-26)
 
 <span id="talk-plan"></span>
 
-### 58　Plan　联调取决于接手人能做什么 {#slide-26}
+### 63　Plan　联调取决于接手人能做什么 {#slide-26}
 
-![第 58 页投影，Plan　联调取决于接手人能做什么](../public/lecture/58.webp)
+![第 63 页投影，Plan　联调取决于接手人能做什么](../public/lecture/63.webp)
 
 管理员看得到两笔原始记录，下一班成员却只能看到房间已被占用。这会改变能开始的工作。
 
@@ -917,11 +997,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Plan 落实执行与服务条件](../development/plan.md#booking-plan)
 
-[上一页](#slide-35)　·　[宣讲目录](#talk-contents)　·　[PDF 第 58 页](/team-development.pdf#page=58)　·　[下一页](#slide-117)
+[上一页](#slide-35)　·　[宣讲目录](#talk-contents)　·　[PDF 第 63 页](/team-development.pdf#page=63)　·　[下一页](#slide-117)
 
-### 59　实际工作的开始依赖专业成果和条件 {#slide-117}
+### 64　实际工作的开始依赖专业成果和条件 {#slide-117}
 
-![第 59 页投影，实际工作的开始依赖专业成果和条件](../public/lecture/59.webp)
+![第 64 页投影，实际工作的开始依赖专业成果和条件](../public/lecture/64.webp)
 
 一个工作项已分配，不意味着对应的专业工作已经具备开展条件。
 
@@ -933,11 +1013,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Plan 落实执行与服务条件](../development/plan.md#ready-work)
 
-[上一页](#slide-26)　·　[宣讲目录](#talk-contents)　·　[PDF 第 59 页](/team-development.pdf#page=59)　·　[下一页](#slide-55)
+[上一页](#slide-26)　·　[宣讲目录](#talk-contents)　·　[PDF 第 64 页](/team-development.pdf#page=64)　·　[下一页](#slide-55)
 
-### 60　计划要反映资源冲突和等待 {#slide-55}
+### 65　计划要反映资源冲突和等待 {#slide-55}
 
-![第 60 页投影，计划要反映资源冲突和等待](../public/lecture/60.webp)
+![第 65 页投影，计划要反映资源冲突和等待](../public/lecture/65.webp)
 
 让两个人并行工作，首先要确认他们可以独立使用所需的环境和数据。
 
@@ -949,11 +1029,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Plan 落实执行与服务条件](../development/plan.md#ready-work)
 
-[上一页](#slide-117)　·　[宣讲目录](#talk-contents)　·　[PDF 第 60 页](/team-development.pdf#page=60)　·　[下一页](#slide-128)
+[上一页](#slide-117)　·　[宣讲目录](#talk-contents)　·　[PDF 第 65 页](/team-development.pdf#page=65)　·　[下一页](#slide-128)
 
-### 61　工作项与实际专业活动怎样连续 {#slide-128}
+### 66　工作项与实际专业活动怎样连续 {#slide-128}
 
-![第 61 页投影，工作项与实际专业活动怎样连续](../public/lecture/61.webp)
+![第 66 页投影，工作项与实际专业活动怎样连续](../public/lecture/66.webp)
 
 工作项记录需要追踪的专业责任及结果，实际专业活动由真实参与者开展并形成相应成果。
 
@@ -963,13 +1043,13 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[团队组织与任职](../topics/team.md#team-activity)　·　[A2A Task](https://a2a-protocol.org/v1.0.1/specification/)
 
-[上一页](#slide-55)　·　[宣讲目录](#talk-contents)　·　[PDF 第 61 页](/team-development.pdf#page=61)　·　[下一页](#slide-33)
+[上一页](#slide-55)　·　[宣讲目录](#talk-contents)　·　[PDF 第 66 页](/team-development.pdf#page=66)　·　[下一页](#slide-33)
 
 ## 实现、集成与证据 {#talk-build}
 
-### 62　Build　从一次申请做出可运行的增量 {#slide-33}
+### 67　Build　从一次申请做出可运行的增量 {#slide-33}
 
-![第 62 页投影，Build　从一次申请做出可运行的增量](../public/lecture/62.webp)
+![第 67 页投影，Build　从一次申请做出可运行的增量](../public/lecture/67.webp)
 
 设施方已经收件，答复在途中丢失。组织者再次点击时，页面上只有一条记录，设施方究竟收到几笔？
 
@@ -979,11 +1059,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Build 交付可用增量](../development/build.md#booking-build)
 
-[上一页](#slide-128)　·　[宣讲目录](#talk-contents)　·　[PDF 第 62 页](/team-development.pdf#page=62)　·　[下一页](#slide-34)
+[上一页](#slide-128)　·　[宣讲目录](#talk-contents)　·　[PDF 第 67 页](/team-development.pdf#page=67)　·　[下一页](#slide-34)
 
-### 63　一次重试与另一次新申请 {#slide-34}
+### 68　一次重试与另一次新申请 {#slide-34}
 
-![第 63 页投影，一次重试与另一次新申请](../public/lecture/63.webp)
+![第 68 页投影，一次重试与另一次新申请](../public/lecture/68.webp)
 
 同一操作的重试应找回原结果。用户撤销后又主动申请，即使房间和时段相同，也要保留新申请。
 
@@ -995,11 +1075,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[Build 交付可用增量](../development/build.md#booking-build)
 
-[上一页](#slide-33)　·　[宣讲目录](#talk-contents)　·　[PDF 第 63 页](/team-development.pdf#page=63)　·　[下一页](#slide-37)
+[上一页](#slide-33)　·　[宣讲目录](#talk-contents)　·　[PDF 第 68 页](/team-development.pdf#page=68)　·　[下一页](#slide-37)
 
-### 64　消息到达的次序不能代替业务生效的次序 {#slide-37}
+### 69　消息到达的次序不能代替业务生效的次序 {#slide-37}
 
-![第 64 页投影，消息到达的次序不能代替业务生效的次序](../public/lecture/64.webp)
+![第 69 页投影，消息到达的次序不能代替业务生效的次序](../public/lecture/69.webp)
 
 最晚收到的是 R1 的撤销消息。此刻仍然有效的却是早已确认的 R2。
 
@@ -1011,11 +1091,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[跨阶段的专业判断](../development/fields.md#review-promise)
 
-[上一页](#slide-34)　·　[宣讲目录](#talk-contents)　·　[PDF 第 64 页](/team-development.pdf#page=64)　·　[下一页](#slide-38)
+[上一页](#slide-34)　·　[宣讲目录](#talk-contents)　·　[PDF 第 69 页](/team-development.pdf#page=69)　·　[下一页](#slide-38)
 
-### 65　付款没有回音，先查资金动作是否生效 {#slide-38}
+### 70　付款没有回音，先查资金动作是否生效 {#slide-38}
 
-![第 65 页投影，付款没有回音，先查资金动作是否生效](../public/lecture/65.webp)
+![第 70 页投影，付款没有回音，先查资金动作是否生效](../public/lecture/70.webp)
 
 换成付款场景，可以看清盲目重试的代价。对方已扣款和请求根本未到，页面都可能显示超时。
 
@@ -1027,11 +1107,11 @@ Role 表明专业职责，Post 是组织中的岗位。Member 是实际主体在
 
 参阅　[跨阶段的专业判断](../development/fields.md#configuration)
 
-[上一页](#slide-37)　·　[宣讲目录](#talk-contents)　·　[PDF 第 65 页](/team-development.pdf#page=65)　·　[下一页](#slide-39)
+[上一页](#slide-37)　·　[宣讲目录](#talk-contents)　·　[PDF 第 70 页](/team-development.pdf#page=70)　·　[下一页](#slide-39)
 
-### 66　变更评议只覆盖实际看过的内容 {#slide-39}
+### 71　变更评议只覆盖实际看过的内容 {#slide-39}
 
-![第 66 页投影，变更评议只覆盖实际看过的内容](../public/lecture/66.webp)
+![第 71 页投影，变更评议只覆盖实际看过的内容](../public/lecture/71.webp)
 
 Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史中的一次提交。同一 PR 先有 A，后来又推入 B。
 
@@ -1041,11 +1121,11 @@ Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史�
 
 参阅　[跨阶段的专业判断](../development/fields.md#change-evidence)　·　[GitHub](https://docs.github.com/en/pull-requests/reference/pull-request-reviews)
 
-[上一页](#slide-38)　·　[宣讲目录](#talk-contents)　·　[PDF 第 66 页](/team-development.pdf#page=66)　·　[下一页](#slide-40)
+[上一页](#slide-38)　·　[宣讲目录](#talk-contents)　·　[PDF 第 71 页](/team-development.pdf#page=71)　·　[下一页](#slide-40)
 
-### 67　F17 通过测试，生产环境仍有旧路由 {#slide-40}
+### 72　F17 通过测试，生产环境仍有旧路由 {#slide-40}
 
-![第 67 页投影，F17 通过测试，生产环境仍有旧路由](../public/lecture/67.webp)
+![第 72 页投影，F17 通过测试，生产环境仍有旧路由](../public/lecture/72.webp)
 
 候选制品 F17 在测试环境 E1 能保护 R2。若生产仍有一条旧路径写入相同数据，新入口也会受到影响。
 
@@ -1057,11 +1137,11 @@ Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史�
 
 参阅　[跨阶段的专业判断](../development/fields.md#configuration)
 
-[上一页](#slide-39)　·　[宣讲目录](#talk-contents)　·　[PDF 第 67 页](/team-development.pdf#page=67)　·　[下一页](#slide-41)
+[上一页](#slide-39)　·　[宣讲目录](#talk-contents)　·　[PDF 第 72 页](/team-development.pdf#page=72)　·　[下一页](#slide-41)
 
-### 68　客户端与服务要按组合判断 {#slide-41}
+### 73　客户端与服务要按组合判断 {#slide-41}
 
-![第 68 页投影，客户端与服务要按组合判断](../public/lecture/68.webp)
+![第 73 页投影，客户端与服务要按组合判断](../public/lecture/73.webp)
 
 新版客户端和旧服务分别通过测试，不能据此推断新版客户端连到旧服务时会怎样。
 
@@ -1073,11 +1153,27 @@ Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史�
 
 参阅　[Build 交付可用增量](../development/build.md#integration-coverage)
 
-[上一页](#slide-40)　·　[宣讲目录](#talk-contents)　·　[PDF 第 68 页](/team-development.pdf#page=68)　·　[下一页](#slide-36)
+[上一页](#slide-40)　·　[宣讲目录](#talk-contents)　·　[PDF 第 73 页](/team-development.pdf#page=73)　·　[下一页](#slide-141)
 
-### 69　工具可以同步规格，不能替产品作决定 {#slide-36}
+### 74　配置变化会改变原有证据的适用范围 {#slide-141}
 
-![第 69 页投影，工具可以同步规格，不能替产品作决定](../public/lecture/69.webp)
+![第 74 页投影，配置变化会改变原有证据的适用范围](../public/lecture/74.webp)
+
+库存教学例中，同版程序更换导出配置。仓库按列读取，原来入库 12 件、出库 3 件，换序后含义恰好相反。
+
+- **集成**　从一笔原始记录追到导出文件和对账系统读入值。
+- **配置**　固定程序、列序、实际加载的配置与消费端约定。
+- **独立验证**　依业务记录确定预期，重查受影响路径并保留完整回归义务。
+
+示例未实际运行。旧报告可说明旧组合的结果。不能仅因程序版本相同，就把报告用于新组合。
+
+参阅　[库存导出中的增量组合与独立验证](../topics/engineering/combination.md#eng-combination)
+
+[上一页](#slide-41)　·　[宣讲目录](#talk-contents)　·　[PDF 第 74 页](/team-development.pdf#page=74)　·　[下一页](#slide-36)
+
+### 75　工具可以同步规格，不能替产品作决定 {#slide-36}
+
+![第 75 页投影，工具可以同步规格，不能替产品作决定](../public/lecture/75.webp)
 
 想把“旧通知不得改变新预约”写入工程依据，先分清谁决定规则、谁维护规格、谁按规格工作。
 
@@ -1087,13 +1183,13 @@ Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史�
 
 两个工具解决的工作不同。团队要知道哪一项原来有效的要求仍需保留，才能判断这次修改有没有误删内容。
 
-参阅　[来源与取舍](../lookup/sources.md#engineering-methods)　·　[OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)　·　[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/commit/ba452cf919061c5869deb6ab7e8816928e9dace5)
+参阅　[来源与取舍](../lookup/sources.md#engineering-methods)　·　[OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)　·　[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.agents/notes/README.zh.md)
 
-[上一页](#slide-41)　·　[宣讲目录](#talk-contents)　·　[PDF 第 69 页](/team-development.pdf#page=69)　·　[下一页](#slide-42)
+[上一页](#slide-141)　·　[宣讲目录](#talk-contents)　·　[PDF 第 75 页](/team-development.pdf#page=75)　·　[下一页](#slide-42)
 
-### 70　从专业方法到可采用的证据 {#slide-42}
+### 76　从专业方法到可采用的证据 {#slide-42}
 
-![第 70 页投影，从专业方法到可采用的证据](../public/lecture/70.webp)
+![第 76 页投影，从专业方法到可采用的证据](../public/lecture/76.webp)
 
 团队说修复已经完成，专业人员要能说明预期从哪里来，检查的是什么，实际看到了什么。
 
@@ -1105,13 +1201,13 @@ Pull Request（PR）用于讨论拟合入的变更。commit 是源代码历史�
 
 参阅　[通用工程体系与项目采用](../development/engineering.md#practice-proof)　·　[PSTACK](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)　·　[Superpowers](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)
 
-[上一页](#slide-36)　·　[宣讲目录](#talk-contents)　·　[PDF 第 70 页](/team-development.pdf#page=70)　·　[下一页](#slide-118)
+[上一页](#slide-36)　·　[宣讲目录](#talk-contents)　·　[PDF 第 76 页](/team-development.pdf#page=76)　·　[下一页](#slide-118)
 
 ## Web 体验与专业判断 {#talk-web-practice}
 
-### 71　Web产品首先服务真实用户任务 {#slide-118}
+### 77　Web产品首先服务真实用户任务 {#slide-118}
 
-![第 71 页投影，Web产品首先服务真实用户任务](../public/lecture/71.webp)
+![第 77 页投影，Web产品首先服务真实用户任务](../public/lecture/77.webp)
 
 用户、设备、浏览器、输入方式、网络条件和业务要求共同决定真实支持范围。
 
@@ -1123,11 +1219,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[Web 软件开发实践](../topics/web.md#web-practice-conditions)　·　[WebDX Baseline](https://web.dev/baseline)
 
-[上一页](#slide-42)　·　[宣讲目录](#talk-contents)　·　[PDF 第 71 页](/team-development.pdf#page=71)　·　[下一页](#slide-119)
+[上一页](#slide-42)　·　[宣讲目录](#talk-contents)　·　[PDF 第 77 页](/team-development.pdf#page=77)　·　[下一页](#slide-119)
 
-### 72　一次取消请求与预约的当前状态 {#slide-119}
+### 78　一次取消请求与预约的当前状态 {#slide-119}
 
-![第 72 页投影，一次取消请求与预约的当前状态](../public/lecture/72.webp)
+![第 78 页投影，一次取消请求与预约的当前状态](../public/lecture/78.webp)
 
 预约 X1、取消请求 K 和传输 K 的 HTTP 调用分别记录。请求被拒绝时，X1 可能已经因另一次操作失效。
 
@@ -1137,11 +1233,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[Web 软件开发实践](../topics/web.md#web-practice-contract)　·　[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)
 
-[上一页](#slide-118)　·　[宣讲目录](#talk-contents)　·　[PDF 第 72 页](/team-development.pdf#page=72)　·　[下一页](#slide-120)
+[上一页](#slide-118)　·　[宣讲目录](#talk-contents)　·　[PDF 第 78 页](/team-development.pdf#page=78)　·　[下一页](#slide-120)
 
-### 73　Web安全从真实业务权力出发 {#slide-120}
+### 79　Web安全从真实业务权力出发 {#slide-120}
 
-![第 73 页投影，Web安全从真实业务权力出发](../public/lecture/73.webp)
+![第 79 页投影，Web安全从真实业务权力出发](../public/lecture/79.webp)
 
 页面隐藏入口不能替代服务端的对象授权。访问范围、敏感资料和实际业务权力需进入产品定义和设计。
 
@@ -1153,11 +1249,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[Web 软件开发实践](../topics/web.md#web-practice-security)　·　[OWASP ASVS](https://owasp.org/projects/ASVS)
 
-[上一页](#slide-119)　·　[宣讲目录](#talk-contents)　·　[PDF 第 73 页](/team-development.pdf#page=73)　·　[下一页](#slide-121)
+[上一页](#slide-119)　·　[宣讲目录](#talk-contents)　·　[PDF 第 79 页](/team-development.pdf#page=79)　·　[下一页](#slide-121)
 
-### 74　性能指标与使用者真正取得结果 {#slide-121}
+### 80　性能指标与使用者真正取得结果 {#slide-121}
 
-![第 74 页投影，性能指标与使用者真正取得结果](../public/lecture/74.webp)
+![第 80 页投影，性能指标与使用者真正取得结果](../public/lecture/80.webp)
 
 页面显示得快不代表用户在所需时间取得业务结果。
 
@@ -1169,11 +1265,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[Web 软件开发实践](../topics/web.md#web-practice-performance)　·　[Web Vitals](https://web.dev/articles/vitals)
 
-[上一页](#slide-120)　·　[宣讲目录](#talk-contents)　·　[PDF 第 74 页](/team-development.pdf#page=74)　·　[下一页](#slide-43)
+[上一页](#slide-120)　·　[宣讲目录](#talk-contents)　·　[PDF 第 80 页](/team-development.pdf#page=80)　·　[下一页](#slide-43)
 
-### 75　上游指南如何进入项目 {#slide-43}
+### 81　上游指南如何进入项目 {#slide-43}
 
-![第 75 页投影，上游指南如何进入项目](../public/lecture/75.webp)
+![第 81 页投影，上游指南如何进入项目](../public/lecture/81.webp)
 
 以 Google Modern Web Guidance 为例。作者可以用演示和预期结果评估一条指南；Agent 取回的 guide.md 并不包含整套评估环境。
 
@@ -1185,11 +1281,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[来源与取舍](../lookup/sources.md#web-guidance)　·　[Google Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)
 
-[上一页](#slide-121)　·　[宣讲目录](#talk-contents)　·　[PDF 第 75 页](/team-development.pdf#page=75)　·　[下一页](#slide-44)
+[上一页](#slide-121)　·　[宣讲目录](#talk-contents)　·　[PDF 第 81 页](/team-development.pdf#page=81)　·　[下一页](#slide-44)
 
-### 76　输入法选字时，回车只确认候选字 {#slide-44}
+### 82　输入法选字时，回车只确认候选字 {#slide-44}
 
-![第 76 页投影，输入法选字时，回车只确认候选字](../public/lecture/76.webp)
+![第 82 页投影，输入法选字时，回车只确认候选字](../public/lecture/82.webp)
 
 同一个回车键有两种含义。用户正在选字时触发发送，会把尚未写完的消息交出去。
 
@@ -1201,11 +1297,11 @@ WebDX Baseline 是平台特性支持参照，不等于用户设备统计或本�
 
 参阅　[来源与取舍](../lookup/sources.md#web-guidance)　·　[Google Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src/blob/473cb7037e079edfb101076a6e30c33c9d4050cd/README.md)
 
-[上一页](#slide-43)　·　[宣讲目录](#talk-contents)　·　[PDF 第 76 页](/team-development.pdf#page=76)　·　[下一页](#slide-45)
+[上一页](#slide-43)　·　[宣讲目录](#talk-contents)　·　[PDF 第 82 页](/team-development.pdf#page=82)　·　[下一页](#slide-45)
 
-### 77　键盘用户需要找到错误并回到输入处 {#slide-45}
+### 83　键盘用户需要找到错误并回到输入处 {#slide-45}
 
-![第 77 页投影，键盘用户需要找到错误并回到输入处](../public/lecture/77.webp)
+![第 83 页投影，键盘用户需要找到错误并回到输入处](../public/lecture/83.webp)
 
 回到预约表单。提交失败时，用户需要知道哪个字段出错，以及怎样继续。
 
@@ -1217,11 +1313,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[跨阶段的专业判断](../development/fields.md#web-work)　·　[WCAG 2.2](https://www.w3.org/TR/WCAG22/#cc3)
 
-[上一页](#slide-44)　·　[宣讲目录](#talk-contents)　·　[PDF 第 77 页](/team-development.pdf#page=77)　·　[下一页](#slide-46)
+[上一页](#slide-44)　·　[宣讲目录](#talk-contents)　·　[PDF 第 83 页](/team-development.pdf#page=83)　·　[下一页](#slide-46)
 
-### 78　对话框消失后，操作仍要能接续 {#slide-46}
+### 84　对话框消失后，操作仍要能接续 {#slide-46}
 
-![第 78 页投影，对话框消失后，操作仍要能接续](../public/lecture/78.webp)
+![第 84 页投影，对话框消失后，操作仍要能接续](../public/lecture/84.webp)
 
 用户取消一个操作后，如果键盘焦点回到整页开头，就得重新寻找刚才的预约。
 
@@ -1233,13 +1329,13 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[跨阶段的专业判断](../development/fields.md#web-work)　·　[WCAG 2.2](https://www.w3.org/TR/WCAG22/#cc3)
 
-[上一页](#slide-45)　·　[宣讲目录](#talk-contents)　·　[PDF 第 78 页](/team-development.pdf#page=78)　·　[下一页](#slide-47)
+[上一页](#slide-45)　·　[宣讲目录](#talk-contents)　·　[PDF 第 84 页](/team-development.pdf#page=84)　·　[下一页](#slide-47)
 
 <span id="web-proof"></span>
 
-### 79　Verify　先分开三个独立判断 {#slide-47}
+### 85　Verify　先分开三个独立判断 {#slide-47}
 
-![第 79 页投影，Verify　先分开三个独立判断](../public/lecture/79.webp)
+![第 85 页投影，Verify　先分开三个独立判断](../public/lecture/85.webp)
 
 模拟设施方点了同意，页面能显示已订妥。用户能否据此行动，运行人员能否接手，还要分别判断。
 
@@ -1251,11 +1347,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Verify 核实开放条件](../development/verify.md#basis-work-verify)
 
-[上一页](#slide-46)　·　[宣讲目录](#talk-contents)　·　[PDF 第 79 页](/team-development.pdf#page=79)　·　[下一页](#slide-48)
+[上一页](#slide-46)　·　[宣讲目录](#talk-contents)　·　[PDF 第 85 页](/team-development.pdf#page=85)　·　[下一页](#slide-48)
 
-### 80　用独立的业务记录确定预期结果 {#slide-48}
+### 86　用独立的业务记录确定预期结果 {#slide-48}
 
-![第 80 页投影，用独立的业务记录确定预期结果](../public/lecture/80.webp)
+![第 86 页投影，用独立的业务记录确定预期结果](../public/lecture/86.webp)
 
 若页面与测试脚本都读取同一份错误缓存，两个结果完全一致，仍可能一起错。
 
@@ -1267,11 +1363,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Verify 核实开放条件](../development/verify.md#booking-verify)
 
-[上一页](#slide-47)　·　[宣讲目录](#talk-contents)　·　[PDF 第 80 页](/team-development.pdf#page=80)　·　[下一页](#slide-49)
+[上一页](#slide-47)　·　[宣讲目录](#talk-contents)　·　[PDF 第 86 页](/team-development.pdf#page=86)　·　[下一页](#slide-49)
 
-### 81　修复确认和回归判断各有任务 {#slide-49}
+### 87　修复确认和回归判断各有任务 {#slide-49}
 
-![第 81 页投影，修复确认和回归判断各有任务](../public/lecture/81.webp)
+![第 87 页投影，修复确认和回归判断各有任务](../public/lecture/87.webp)
 
 为防止重复申请而新增的去重规则，也可能挡住一次合法的新申请。
 
@@ -1283,11 +1379,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Verify 核实开放条件](../development/verify.md#verify-risk-backed-design)
 
-[上一页](#slide-48)　·　[宣讲目录](#talk-contents)　·　[PDF 第 81 页](/team-development.pdf#page=81)　·　[下一页](#slide-50)
+[上一页](#slide-48)　·　[宣讲目录](#talk-contents)　·　[PDF 第 87 页](/team-development.pdf#page=87)　·　[下一页](#slide-50)
 
-### 82　规格符合性和真实可用性要分别确认 {#slide-50}
+### 88　规格符合性和真实可用性要分别确认 {#slide-50}
 
-![第 82 页投影，规格符合性和真实可用性要分别确认](../public/lecture/82.webp)
+![第 88 页投影，规格符合性和真实可用性要分别确认](../public/lecture/88.webp)
 
 产品如实显示“待分配”，可能符合要求。但到 13:30 仍没有答复，组织者依然无法安排出发。
 
@@ -1298,11 +1394,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Verify 核实开放条件](../development/verify.md#booking-verify)
 
-[上一页](#slide-49)　·　[宣讲目录](#talk-contents)　·　[PDF 第 82 页](/team-development.pdf#page=82)　·　[下一页](#slide-51)
+[上一页](#slide-49)　·　[宣讲目录](#talk-contents)　·　[PDF 第 88 页](/team-development.pdf#page=88)　·　[下一页](#slide-51)
 
-### 83　未通过的事项怎样影响放行 {#slide-51}
+### 89　未通过的事项怎样影响放行 {#slide-51}
 
-![第 83 页投影，未通过的事项怎样影响放行](../public/lecture/83.webp)
+![第 89 页投影，未通过的事项怎样影响放行](../public/lecture/89.webp)
 
 先说明偏差会影响谁、可能造成什么后果，哪些保护能真正限制影响。
 
@@ -1314,15 +1410,29 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Verify 核实开放条件](../development/verify.md#release-boundary)
 
-[上一页](#slide-50)　·　[宣讲目录](#talk-contents)　·　[PDF 第 83 页](/team-development.pdf#page=83)　·　[下一页](#slide-52)
+[上一页](#slide-50)　·　[宣讲目录](#talk-contents)　·　[PDF 第 89 页](/team-development.pdf#page=89)　·　[下一页](#slide-142)
+
+### 90　接受缺陷报告，仍可拒收产品 {#slide-142}
+
+![第 90 页投影，接受缺陷报告，仍可拒收产品](../public/lecture/90.webp)
+
+C7 会错撤改期后的预约。质量人员给出证据，试点代表有权拒收。
+
+读图　团队接受关于 C7 的缺陷报告，试点代表拒收 C7，接受修复后的 C8，产品负责人仍暂缓对外开放。
+
+修复后的 C8 只获得受控试点接收。场地方补充答复以后，仍须由有权者重新决定是否开放。
+
+参阅　[Verify 核实开放条件](../development/verify.md#booking-cancel-verify)
+
+[上一页](#slide-51)　·　[宣讲目录](#talk-contents)　·　[PDF 第 90 页](/team-development.pdf#page=90)　·　[下一页](#slide-52)
 
 ## 开放服务与持续履责 {#talk-continuity}
 
 <span id="talk-launch"></span>
 
-### 84　Launch　许可、部署与用户访问 {#slide-52}
+### 91　Launch　许可、部署与用户访问 {#slide-52}
 
-![第 84 页投影，Launch　许可、部署与用户访问](../public/lecture/84.webp)
+![第 91 页投影，Launch　许可、部署与用户访问](../public/lecture/91.webp)
 
 开放许可确定执行方有权在什么条件下向哪些用户开放服务。用户能否实际访问，还取决于资格及入口条件。
 
@@ -1332,11 +1442,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Launch 开放服务与初期稳定](../development/launch.md#phase-launch)
 
-[上一页](#slide-51)　·　[宣讲目录](#talk-contents)　·　[PDF 第 84 页](/team-development.pdf#page=84)　·　[下一页](#slide-132)
+[上一页](#slide-142)　·　[宣讲目录](#talk-contents)　·　[PDF 第 91 页](/team-development.pdf#page=91)　·　[下一页](#slide-132)
 
-### 85　发行、部署、开放和实际服务分别成立 {#slide-132}
+### 92　发行、部署、开放和实际服务分别成立 {#slide-132}
 
-![第 85 页投影，发行、部署、开放和实际服务分别成立](../public/lecture/85.webp)
+![第 92 页投影，发行、部署、开放和实际服务分别成立](../public/lecture/92.webp)
 
 一次发行可以包含固定内容；部署活动使用制品和配置；开放决定规定入口、人群和条件；实际使用需要具体观察。
 
@@ -1346,11 +1456,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[交付与运行](../development/delivery.md#deployment-evidence)
 
-[上一页](#slide-52)　·　[宣讲目录](#talk-contents)　·　[PDF 第 85 页](/team-development.pdf#page=85)　·　[下一页](#slide-56)
+[上一页](#slide-52)　·　[宣讲目录](#talk-contents)　·　[PDF 第 92 页](/team-development.pdf#page=92)　·　[下一页](#slide-56)
 
-### 86　追查一次失败，不必公开全部内容 {#slide-56}
+### 93　追查一次失败，不必公开全部内容 {#slide-56}
 
-![第 86 页投影，追查一次失败，不必公开全部内容](../public/lecture/86.webp)
+![第 93 页投影，追查一次失败，不必公开全部内容](../public/lecture/93.webp)
 
 要查清一笔预约走了哪条路，可先核对获准使用的业务编号、时间、入口和服务版本。
 
@@ -1362,11 +1472,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[产品定义与开发体系](../development/basis.md#information-authority)
 
-[上一页](#slide-132)　·　[宣讲目录](#talk-contents)　·　[PDF 第 86 页](/team-development.pdf#page=86)　·　[下一页](#slide-57)
+[上一页](#slide-132)　·　[宣讲目录](#talk-contents)　·　[PDF 第 93 页](/team-development.pdf#page=93)　·　[下一页](#slide-57)
 
-### 87　部署记录只能证明制品到了哪里 {#slide-57}
+### 94　部署记录只能证明制品到了哪里 {#slide-57}
 
-![第 87 页投影，部署记录只能证明制品到了哪里](../public/lecture/87.webp)
+![第 94 页投影，部署记录只能证明制品到了哪里](../public/lecture/94.webp)
 
 组织者从日历进入时，请求可能仍经过旧路由。管理员在新入口看到 R2，无法解释普通用户的经历。
 
@@ -1378,11 +1488,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Launch 开放服务与初期稳定](../development/launch.md#basis-work-launch)
 
-[上一页](#slide-56)　·　[宣讲目录](#talk-contents)　·　[PDF 第 87 页](/team-development.pdf#page=87)　·　[下一页](#slide-58)
+[上一页](#slide-56)　·　[宣讲目录](#talk-contents)　·　[PDF 第 94 页](/team-development.pdf#page=94)　·　[下一页](#slide-58)
 
-### 88　回退程序以前，先确认旧端能读新数据 {#slide-58}
+### 95　回退程序以前，先确认旧端能读新数据 {#slide-58}
 
-![第 88 页投影，回退程序以前，先确认旧端能读新数据](../public/lecture/88.webp)
+![第 95 页投影，回退程序以前，先确认旧端能读新数据](../public/lecture/95.webp)
 
 新旧端并存期间，要保护已经按新规则写入的记录。旧程序能启动，仍可能误读这些记录。
 
@@ -1394,11 +1504,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[交付与运行](../development/delivery.md#compatibility-window)
 
-[上一页](#slide-57)　·　[宣讲目录](#talk-contents)　·　[PDF 第 88 页](/team-development.pdf#page=88)　·　[下一页](#slide-59)
+[上一页](#slide-57)　·　[宣讲目录](#talk-contents)　·　[PDF 第 95 页](/team-development.pdf#page=95)　·　[下一页](#slide-59)
 
-### 89　首批使用者取得的结果决定下一步 {#slide-59}
+### 96　首批使用者取得的结果决定下一步 {#slide-59}
 
-![第 89 页投影，首批使用者取得的结果决定下一步](../public/lecture/89.webp)
+![第 96 页投影，首批使用者取得的结果决定下一步](../public/lecture/96.webp)
 
 把同一批获准人员、实际到达新入口的人和成功取得正确结果的人分开观察。
 
@@ -1410,11 +1520,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Launch 开放服务与初期稳定](../development/launch.md#booking-launch)
 
-[上一页](#slide-58)　·　[宣讲目录](#talk-contents)　·　[PDF 第 89 页](/team-development.pdf#page=89)　·　[下一页](#slide-60)
+[上一页](#slide-58)　·　[宣讲目录](#talk-contents)　·　[PDF 第 96 页](/team-development.pdf#page=96)　·　[下一页](#slide-60)
 
-### 90　从发布值守转入日常服务 {#slide-60}
+### 97　从发布值守转入日常服务 {#slide-60}
 
-![第 90 页投影，从发布值守转入日常服务](../public/lecture/90.webp)
+![第 97 页投影，从发布值守转入日常服务](../public/lecture/97.webp)
 
 首批开放后，更换值班成员也是一次实际交接。新的责任人要知道哪些事仍会影响用户。
 
@@ -1426,11 +1536,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[跨阶段的职责与交接](../organization/responsibility.md#continuing-responsibility)
 
-[上一页](#slide-59)　·　[宣讲目录](#talk-contents)　·　[PDF 第 90 页](/team-development.pdf#page=90)　·　[下一页](#slide-122)
+[上一页](#slide-59)　·　[宣讲目录](#talk-contents)　·　[PDF 第 97 页](/team-development.pdf#page=97)　·　[下一页](#slide-122)
 
-### 91　服务开始后，原有承诺仍须履行 {#slide-122}
+### 98　服务开始后，原有承诺仍须履行 {#slide-122}
 
-![第 91 页投影，服务开始后，原有承诺仍须履行](../public/lecture/91.webp)
+![第 98 页投影，服务开始后，原有承诺仍须履行](../public/lecture/98.webp)
 
 有权者确定执行方在什么条件下可以向哪些人开放。用户能否使用，还取决于实际入口、资格、配置和服务状态。
 
@@ -1442,13 +1552,13 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Launch 开放服务与初期稳定](../development/launch.md#phase-launch)
 
-[上一页](#slide-60)　·　[宣讲目录](#talk-contents)　·　[PDF 第 91 页](/team-development.pdf#page=91)　·　[下一页](#slide-61)
+[上一页](#slide-60)　·　[宣讲目录](#talk-contents)　·　[PDF 第 98 页](/team-development.pdf#page=98)　·　[下一页](#slide-61)
 
 ## 运行、补救和下一轮选择 {#talk-operate}
 
-### 92　Operate　预约有效，组织者却进不了门 {#slide-61}
+### 99　Operate　预约有效，组织者却进不了门 {#slide-61}
 
-![第 92 页投影，Operate　预约有效，组织者却进不了门](../public/lecture/92.webp)
+![第 99 页投影，Operate　预约有效，组织者却进不了门](../public/lecture/99.webp)
 
 14:00，组织者刷卡失败。支持人员向设施方确认 R2 有效。这解释了房间分给谁，仍未解释为什么进不去。
 
@@ -1458,11 +1568,25 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[Operate 维持服务与价值](../development/operate.md#booking-operate)
 
-[上一页](#slide-122)　·　[宣讲目录](#talk-contents)　·　[PDF 第 92 页](/team-development.pdf#page=92)　·　[下一页](#slide-123)
+[上一页](#slide-122)　·　[宣讲目录](#talk-contents)　·　[PDF 第 99 页](/team-development.pdf#page=99)　·　[下一页](#slide-143)
 
-### 93　恢复处理以后，哪些事项仍需补救 {#slide-123}
+### 100　暂停代办入口以后的四类责任 {#slide-143}
 
-![第 93 页投影，恢复处理以后，哪些事项仍需补救](../public/lecture/93.webp)
+![第 100 页投影，暂停代办入口以后的四类责任](../public/lecture/100.webp)
+
+假设后续另获开放许可。出现异常时，暂停新请求并不解决用户已经提交的事项。
+
+读图　停止受理只改变新的入口。已生效的取消、在途请求、未知结果和疑似错撤各有不同的处理责任。
+
+对照预约方的有效记录分清已发生、正在处理和暂时不明的结果。对疑似错撤的安排，由有权方处置并追踪用户能否继续使用。
+
+参阅　[Operate 维持服务与价值](../development/operate.md#booking-cancel-operate)
+
+[上一页](#slide-61)　·　[宣讲目录](#talk-contents)　·　[PDF 第 100 页](/team-development.pdf#page=100)　·　[下一页](#slide-123)
+
+### 101　恢复处理以后，哪些事项仍需补救 {#slide-123}
+
+![第 101 页投影，恢复处理以后，哪些事项仍需补救](../public/lecture/101.webp)
 
 服务已经可以处理新申请。中断前发出的请求，还需逐笔找回原来的责任和处理结果。
 
@@ -1474,11 +1598,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[产品运行与服务接管](../topics/operations.md#operations-recovery)
 
-[上一页](#slide-61)　·　[宣讲目录](#talk-contents)　·　[PDF 第 93 页](/team-development.pdf#page=93)　·　[下一页](#slide-62)
+[上一页](#slide-143)　·　[宣讲目录](#talk-contents)　·　[PDF 第 101 页](/team-development.pdf#page=101)　·　[下一页](#slide-62)
 
-### 94　新请求恢复处理，旧事项仍要逐笔追踪 {#slide-62}
+### 102　新请求恢复处理，旧事项仍要逐笔追踪 {#slide-62}
 
-![第 94 页投影，新请求恢复处理，旧事项仍要逐笔追踪](../public/lecture/94.webp)
+![第 102 页投影，新请求恢复处理，旧事项仍要逐笔追踪](../public/lecture/102.webp)
 
 门禁恢复时，会议可能已经改在别处。服务恢复、组织者进门、会议如期举行各有自己的事实。
 
@@ -1488,11 +1612,11 @@ WCAG 2.2 的键盘、焦点与错误标识要求给出判断依据。这条任�
 
 参阅　[现场判断、纠偏与恢复](../evolution/service.md#outstanding)
 
-[上一页](#slide-123)　·　[宣讲目录](#talk-contents)　·　[PDF 第 94 页](/team-development.pdf#page=94)　·　[下一页](#slide-133)
+[上一页](#slide-123)　·　[宣讲目录](#talk-contents)　·　[PDF 第 102 页](/team-development.pdf#page=102)　·　[下一页](#slide-133)
 
-### 95　服务恢复之后仍可能存在业务义务 {#slide-133}
+### 103　服务恢复之后仍可能存在业务义务 {#slide-133}
 
-![第 95 页投影，服务恢复之后仍可能存在业务义务](../public/lecture/95.webp)
+![第 103 页投影，服务恢复之后仍可能存在业务义务](../public/lecture/103.webp)
 
 X1取消后同房同时段出现X2，若迟到通知按房间和时段错误匹配，就会把真实有效的X2显示成取消。
 
@@ -1502,11 +1626,11 @@ X1取消后同房同时段出现X2，若迟到通知按房间和时段错误匹�
 
 参阅　[产品运行与服务接管](../topics/operations.md#reservation-remedy)
 
-[上一页](#slide-62)　·　[宣讲目录](#talk-contents)　·　[PDF 第 95 页](/team-development.pdf#page=95)　·　[下一页](#slide-63)
+[上一页](#slide-62)　·　[宣讲目录](#talk-contents)　·　[PDF 第 103 页](/team-development.pdf#page=103)　·　[下一页](#slide-63)
 
-### 96　更正价格以后，谁还在依赖旧结论 {#slide-63}
+### 104　更正价格以后，谁还在依赖旧结论 {#slide-63}
 
-![第 96 页投影，更正价格以后，谁还在依赖旧结论](../public/lecture/96.webp)
+![第 104 页投影，更正价格以后，谁还在依赖旧结论](../public/lecture/104.webp)
 
 切换到计费例子。错误价格表已经流入多个渠道，撤回文件并不会自动改变已生成的订单。
 
@@ -1518,11 +1642,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[现场判断、纠偏与恢复](../evolution/service.md#recipient-effects)
 
-[上一页](#slide-133)　·　[宣讲目录](#talk-contents)　·　[PDF 第 96 页](/team-development.pdf#page=96)　·　[下一页](#slide-64)
+[上一页](#slide-133)　·　[宣讲目录](#talk-contents)　·　[PDF 第 104 页](/team-development.pdf#page=104)　·　[下一页](#slide-64)
 
-### 97　渠道失联后，补救责任仍在 {#slide-64}
+### 105　渠道失联后，补救责任仍在 {#slide-64}
 
-![第 97 页投影，渠道失联后，补救责任仍在](../public/lecture/97.webp)
+![第 105 页投影，渠道失联后，补救责任仍在](../public/lecture/105.webp)
 
 合作渠道取过旧表，却不能说明用于哪些订单。现有证据表明存在接触，误用范围仍然未知。
 
@@ -1534,13 +1658,13 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[现场判断、纠偏与恢复](../evolution/service.md#recovery)
 
-[上一页](#slide-63)　·　[宣讲目录](#talk-contents)　·　[PDF 第 97 页](/team-development.pdf#page=97)　·　[下一页](#slide-65)
+[上一页](#slide-63)　·　[宣讲目录](#talk-contents)　·　[PDF 第 105 页](/team-development.pdf#page=105)　·　[下一页](#slide-65)
 
 <span id="talk-iterate"></span>
 
-### 98　Iterate　咨询减少后，组织者能否按时出发 {#slide-65}
+### 106　Iterate　咨询减少后，组织者能否按时出发 {#slide-65}
 
-![第 98 页投影，Iterate　咨询减少后，组织者能否按时出发](../public/lecture/98.webp)
+![第 106 页投影，Iterate　咨询减少后，组织者能否按时出发](../public/lecture/106.webp)
 
 电话少了，也可能是组织者改去线下询问或已经放弃。要看 13:30 之前哪些人能够决定行程。
 
@@ -1550,11 +1674,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[Iterate 依据成效重议方向](../development/iterate.md#booking-iterate)
 
-[上一页](#slide-64)　·　[宣讲目录](#talk-contents)　·　[PDF 第 98 页](/team-development.pdf#page=98)　·　[下一页](#slide-134)
+[上一页](#slide-64)　·　[宣讲目录](#talk-contents)　·　[PDF 第 106 页](/team-development.pdf#page=106)　·　[下一页](#slide-134)
 
-### 99　测量遗漏会改变产品判断 {#slide-134}
+### 107　测量遗漏会改变产品判断 {#slide-134}
 
-![第 99 页投影，测量遗漏会改变产品判断](../public/lecture/99.webp)
+![第 107 页投影，测量遗漏会改变产品判断](../public/lecture/107.webp)
 
 教学推演中，四周内至少 90% 的合格申请应无需人工协调就能办成。只看有结果的 88 笔，80/88 约为 91%。
 
@@ -1564,11 +1688,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[产品运行与服务接管](../topics/operations.md#service-goal-evidence)　·　[SRE 指标](https://sre.google/workbook/implementing-slos/)
 
-[上一页](#slide-65)　·　[宣讲目录](#talk-contents)　·　[PDF 第 99 页](/team-development.pdf#page=99)　·　[下一页](#slide-66)
+[上一页](#slide-65)　·　[宣讲目录](#talk-contents)　·　[PDF 第 107 页](/team-development.pdf#page=107)　·　[下一页](#slide-66)
 
-### 100　同样的用户困难，需要回到不同决定 {#slide-66}
+### 108　同样的用户困难，需要回到不同决定 {#slide-66}
 
-![第 100 页投影，同样的用户困难，需要回到不同决定](../public/lecture/100.webp)
+![第 108 页投影，同样的用户困难，需要回到不同决定](../public/lecture/108.webp)
 
 知道房间还没有分配，有时能让人早点改计划。有时，使用者需要的其实是按时作出决定。
 
@@ -1580,11 +1704,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[Iterate 依据成效重议方向](../development/iterate.md#example-iterate)
 
-[上一页](#slide-134)　·　[宣讲目录](#talk-contents)　·　[PDF 第 100 页](/team-development.pdf#page=100)　·　[下一页](#slide-67)
+[上一页](#slide-134)　·　[宣讲目录](#talk-contents)　·　[PDF 第 108 页](/team-development.pdf#page=108)　·　[下一页](#slide-67)
 
-### 101　把现场教训带回适当的地方 {#slide-67}
+### 109　把现场教训带回适当的地方 {#slide-67}
 
-![第 101 页投影，把现场教训带回适当的地方](../public/lecture/101.webp)
+![第 109 页投影，把现场教训带回适当的地方](../public/lecture/109.webp)
 
 多支团队都漏测了旧客户端，不宜把每次失误都归给当班人员。先看他们用的是哪份依据。
 
@@ -1596,11 +1720,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[现场判断、纠偏与恢复](../evolution/service.md#learning)
 
-[上一页](#slide-66)　·　[宣讲目录](#talk-contents)　·　[PDF 第 101 页](/team-development.pdf#page=101)　·　[下一页](#slide-68)
+[上一页](#slide-66)　·　[宣讲目录](#talk-contents)　·　[PDF 第 109 页](/team-development.pdf#page=109)　·　[下一页](#slide-68)
 
-### 102　同一产品要接续，换产品要重新选择 {#slide-68}
+### 110　同一产品要接续，换产品要重新选择 {#slide-68}
 
-![第 102 页投影，同一产品要接续，换产品要重新选择](../public/lecture/102.webp)
+![第 110 页投影，同一产品要接续，换产品要重新选择](../public/lecture/110.webp)
 
 新成员接手同一产品，需要找回仍然有效的决定。另一个产品借用方法，要先判断原先的前提是否成立。
 
@@ -1610,13 +1734,13 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[持续履行与自主性](../evolution/index.md#evolution)
 
-[上一页](#slide-67)　·　[宣讲目录](#talk-contents)　·　[PDF 第 102 页](/team-development.pdf#page=102)　·　[下一页](#slide-69)
+[上一页](#slide-67)　·　[宣讲目录](#talk-contents)　·　[PDF 第 110 页](/team-development.pdf#page=110)　·　[下一页](#slide-69)
 
 ## 渐进自主与接管 {#web-autonomy}
 
-### 103　批准方式相同，专业判断可以不同 {#slide-69}
+### 111　批准方式相同，专业判断可以不同 {#slide-69}
 
-![第 103 页投影，批准方式相同，专业判断可以不同](../public/lecture/103.webp)
+![第 111 页投影，批准方式相同，专业判断可以不同](../public/lecture/111.webp)
 
 两组都由有权人逐次批准，Agent 按指令执行。比较的工作是形成发布建议。
 
@@ -1627,11 +1751,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#release-advice)
 
-[上一页](#slide-68)　·　[宣讲目录](#talk-contents)　·　[PDF 第 103 页](/team-development.pdf#page=103)　·　[下一页](#slide-70)
+[上一页](#slide-68)　·　[宣讲目录](#talk-contents)　·　[PDF 第 111 页](/team-development.pdf#page=111)　·　[下一页](#slide-70)
 
-### 104　把自主程度落到一项完整活动 {#slide-70}
+### 112　把自主程度落到一项完整活动 {#slide-70}
 
-![第 104 页投影，把自主程度落到一项完整活动](../public/lecture/104.webp)
+![第 112 页投影，把自主程度落到一项完整活动](../public/lecture/112.webp)
 
 选择回归判断作为比较对象。目标是查明旧客户端重试会不会把新预约错标为已撤销。
 
@@ -1643,11 +1767,11 @@ Chief 组织查明技术影响和可继续的工作。Delegate 跟进受影响�
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#activity-scope)
 
-[上一页](#slide-69)　·　[宣讲目录](#talk-contents)　·　[PDF 第 104 页](/team-development.pdf#page=104)　·　[下一页](#slide-71)
+[上一页](#slide-69)　·　[宣讲目录](#talk-contents)　·　[PDF 第 112 页](/team-development.pdf#page=112)　·　[下一页](#slide-71)
 
-### 105　L0 到 L4 比较人仍需承担的工作 {#slide-71}
+### 113　L0 到 L4 比较人仍需承担的工作 {#slide-71}
 
-![第 105 页投影，L0 到 L4 比较人仍需承担的工作](../public/lecture/105.webp)
+![第 113 页投影，L0 到 L4 比较人仍需承担的工作](../public/lecture/113.webp)
 
 本书用五种分工描述一项活动。要分别看常态工作、例外发现和后果控制。
 
@@ -1657,11 +1781,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#activity-levels)
 
-[上一页](#slide-70)　·　[宣讲目录](#talk-contents)　·　[PDF 第 105 页](/team-development.pdf#page=105)　·　[下一页](#slide-72)
+[上一页](#slide-70)　·　[宣讲目录](#talk-contents)　·　[PDF 第 113 页](/team-development.pdf#page=113)　·　[下一页](#slide-72)
 
-### 106　从 L1 到 L2，先交出常态判断 {#slide-72}
+### 114　从 L1 到 L2，先交出常态判断 {#slide-72}
 
-![第 106 页投影，从 L1 到 L2，先交出常态判断](../public/lecture/106.webp)
+![第 114 页投影，从 L1 到 L2，先交出常态判断](../public/lecture/114.webp)
 
 看人到底补做了哪一步，比看 Agent 生成了多少内容更有用。
 
@@ -1673,11 +1797,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#regression-duty)
 
-[上一页](#slide-71)　·　[宣讲目录](#talk-contents)　·　[PDF 第 106 页](/team-development.pdf#page=106)　·　[下一页](#slide-73)
+[上一页](#slide-71)　·　[宣讲目录](#talk-contents)　·　[PDF 第 114 页](/team-development.pdf#page=114)　·　[下一页](#slide-73)
 
-### 107　先独立形成判断，再与实际结果对照 {#slide-73}
+### 115　先独立形成判断，再与实际结果对照 {#slide-73}
 
-![第 107 页投影，先独立形成判断，再与实际结果对照](../public/lecture/107.webp)
+![第 115 页投影，先独立形成判断，再与实际结果对照](../public/lecture/115.webp)
 
 保留原有处置方式，让 Agent 独立提交建议及依据，暂不把建议用于真实行动。
 
@@ -1689,11 +1813,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#complete-work)
 
-[上一页](#slide-72)　·　[宣讲目录](#talk-contents)　·　[PDF 第 107 页](/team-development.pdf#page=107)　·　[下一页](#slide-74)
+[上一页](#slide-72)　·　[宣讲目录](#talk-contents)　·　[PDF 第 115 页](/team-development.pdf#page=115)　·　[下一页](#slide-74)
 
-### 108　教学样本中，94 份一致仍有两次漏报 {#slide-74}
+### 116　教学样本中，94 份一致仍有两次漏报 {#slide-74}
 
-![第 108 页投影，教学样本中，94 份一致仍有两次漏报](../public/lecture/108.webp)
+![第 116 页投影，教学样本中，94 份一致仍有两次漏报](../public/lecture/116.webp)
 
 教学数据共 100 份。应当转交的 20 份中识别了 18 份。可直接采用的 80 份中，76 份被正确放行。
 
@@ -1705,11 +1829,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#missed-exceptions)
 
-[上一页](#slide-73)　·　[宣讲目录](#talk-contents)　·　[PDF 第 108 页](/team-development.pdf#page=108)　·　[下一页](#slide-75)
+[上一页](#slide-73)　·　[宣讲目录](#talk-contents)　·　[PDF 第 116 页](/team-development.pdf#page=116)　·　[下一页](#slide-75)
 
-### 109　L3 的前提是例外能被发现并接住 {#slide-75}
+### 117　L3 的前提是例外能被发现并接住 {#slide-75}
 
-![第 109 页投影，L3 的前提是例外能被发现并接住](../public/lecture/109.webp)
+![第 117 页投影，L3 的前提是例外能被发现并接住](../public/lecture/117.webp)
 
 若需要人不断主动搜寻遗漏，例外发现仍然依赖人。把监督改成等待通知之前，需要证明确实能及时接手。
 
@@ -1721,11 +1845,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#regression-autonomy)
 
-[上一页](#slide-74)　·　[宣讲目录](#talk-contents)　·　[PDF 第 109 页](/team-development.pdf#page=109)　·　[下一页](#slide-76)
+[上一页](#slide-74)　·　[宣讲目录](#talk-contents)　·　[PDF 第 117 页](/team-development.pdf#page=117)　·　[下一页](#slide-76)
 
-### 110　接管要算到阻断真正生效 {#slide-76}
+### 118　接管要算到阻断真正生效 {#slide-76}
 
-![第 110 页投影，接管要算到阻断真正生效](../public/lecture/110.webp)
+![第 118 页投影，接管要算到阻断真正生效](../public/lecture/118.webp)
 
 另看有截止时间的资格办理。办理方将锁定结果，旧意见已经送出。以下均为教学假设。
 
@@ -1735,11 +1859,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#takeover-window)
 
-[上一页](#slide-75)　·　[宣讲目录](#talk-contents)　·　[PDF 第 110 页](/team-development.pdf#page=110)　·　[下一页](#slide-77)
+[上一页](#slide-75)　·　[宣讲目录](#talk-contents)　·　[PDF 第 118 页](/team-development.pdf#page=118)　·　[下一页](#slide-77)
 
-### 111　停止发送与阻止采用是两项能力 {#slide-77}
+### 119　停止发送与阻止采用是两项能力 {#slide-77}
 
-![第 111 页投影，停止发送与阻止采用是两项能力](../public/lecture/111.webp)
+![第 119 页投影，停止发送与阻止采用是两项能力](../public/lecture/119.webp)
 
 值班人失联，Agent 可以停止继续发送。已经送到办理方手里的旧意见仍可能被使用。
 
@@ -1751,11 +1875,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[回归判断、发布建议与运行接管](../evolution/professional-autonomy.md#incident-duty)
 
-[上一页](#slide-76)　·　[宣讲目录](#talk-contents)　·　[PDF 第 111 页](/team-development.pdf#page=111)　·　[下一页](#slide-78)
+[上一页](#slide-76)　·　[宣讲目录](#talk-contents)　·　[PDF 第 119 页](/team-development.pdf#page=119)　·　[下一页](#slide-78)
 
-### 112　L4 依靠范围内的工程保护 {#slide-78}
+### 120　L4 依靠范围内的工程保护 {#slide-78}
 
-![第 112 页投影，L4 依靠范围内的工程保护](../public/lecture/112.webp)
+![第 120 页投影，L4 依靠范围内的工程保护](../public/lecture/120.webp)
 
 当人不能及时介入时，系统仍须在声明范围内控制后果。例如依据失效后，办理端能拒绝采用过期意见。
 
@@ -1767,11 +1891,11 @@ L0 由人承担，L1 由 Agent 局部辅助。L2 中 Agent 能完成常态工作
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#beyond-supervision)
 
-[上一页](#slide-77)　·　[宣讲目录](#talk-contents)　·　[PDF 第 112 页](/team-development.pdf#page=112)　·　[下一页](#slide-79)
+[上一页](#slide-77)　·　[宣讲目录](#talk-contents)　·　[PDF 第 120 页](/team-development.pdf#page=120)　·　[下一页](#slide-79)
 
-### 113　八项有辅助，独立承担仍可能为零 {#slide-79}
+### 121　八项有辅助，独立承担仍可能为零 {#slide-79}
 
-![第 113 页投影，八项有辅助，独立承担仍可能为零](../public/lecture/113.webp)
+![第 121 页投影，八项有辅助，独立承担仍可能为零](../public/lecture/121.webp)
 
 十项适用活动都完成了。八项由 Agent 起草，人逐项作判断。另两项完全由人做。
 
@@ -1783,11 +1907,11 @@ AWS 样例在成熟一行还描述大量自主活动。仅有参与率不能推�
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#coverage-depth)　·　[AWS · 采用评估](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/adoption/maturity-assessment.md)
 
-[上一页](#slide-78)　·　[宣讲目录](#talk-contents)　·　[PDF 第 113 页](/team-development.pdf#page=113)　·　[下一页](#slide-99)
+[上一页](#slide-78)　·　[宣讲目录](#talk-contents)　·　[PDF 第 121 页](/team-development.pdf#page=121)　·　[下一页](#slide-99)
 
-### 114　外部参照各有比较对象 {#slide-99}
+### 122　外部参照各有比较对象 {#slide-99}
 
-![第 114 页投影，外部参照各有比较对象](../public/lecture/114.webp)
+![第 122 页投影，外部参照各有比较对象](../public/lecture/122.webp)
 
 AWS 工作流采用、SFIA 专业责任和本书的自主程度分别描述不同的工作关系。
 
@@ -1797,11 +1921,11 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#autonomy-references)　·　[SFIA](https://sfia-online.org/en/sfia-9/skills/functional-testing)　·　[SAE J3016](https://saemobilus.sae.org/standards/j3016_202609-taxonomy-definitions-terms-related-driving-automation-systems-road-motor-vehicles)
 
-[上一页](#slide-79)　·　[宣讲目录](#talk-contents)　·　[PDF 第 114 页](/team-development.pdf#page=114)　·　[下一页](#slide-80)
+[上一页](#slide-79)　·　[宣讲目录](#talk-contents)　·　[PDF 第 122 页](/team-development.pdf#page=122)　·　[下一页](#slide-80)
 
-### 115　条件变化时，只收回受影响的工作 {#slide-80}
+### 123　条件变化时，只收回受影响的工作 {#slide-80}
 
-![第 115 页投影，条件变化时，只收回受影响的工作](../public/lecture/115.webp)
+![第 123 页投影，条件变化时，只收回受影响的工作](../public/lecture/123.webp)
 
 换用另一套设施服务后，同一编号可能不再代表同一笔预约。原来的自动判断随之失去依据。
 
@@ -1811,13 +1935,13 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[自主范围与能力保持](../evolution/autonomy.md#adjustment)
 
-[上一页](#slide-99)　·　[宣讲目录](#talk-contents)　·　[PDF 第 115 页](/team-development.pdf#page=115)　·　[下一页](#slide-81)
+[上一页](#slide-99)　·　[宣讲目录](#talk-contents)　·　[PDF 第 123 页](/team-development.pdf#page=123)　·　[下一页](#slide-81)
 
 ## 回到产品价值 {#talk-return}
 
-### 116　从四类事件回看专业工作条件 {#slide-81}
+### 124　从四类事件回看专业工作条件 {#slide-81}
 
-![第 116 页投影，从四类事件回看专业工作条件](../public/lecture/116.webp)
+![第 124 页投影，从四类事件回看专业工作条件](../public/lecture/124.webp)
 
 过去，人反复回来纠偏。改进工作首先要分清，究竟是什么让下一位无法继续。
 
@@ -1827,11 +1951,11 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#conditions-from-practice)
 
-[上一页](#slide-80)　·　[宣讲目录](#talk-contents)　·　[PDF 第 116 页](/team-development.pdf#page=116)　·　[下一页](#slide-82)
+[上一页](#slide-80)　·　[宣讲目录](#talk-contents)　·　[PDF 第 124 页](/team-development.pdf#page=124)　·　[下一页](#slide-82)
 
-### 117　产品的实际结果会改变原来的选择 {#slide-82}
+### 125　产品的实际结果会改变原来的选择 {#slide-82}
 
-![第 117 页投影，产品的实际结果会改变原来的选择](../public/lecture/117.webp)
+![第 125 页投影，产品的实际结果会改变原来的选择](../public/lecture/125.webp)
 
 会议组织者需要在出发前作决定。若设施方总在出发后答复，查询页面做得再准确，原目标仍可能落空。
 
@@ -1841,11 +1965,11 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#responsibility-through-pdlc)
 
-[上一页](#slide-81)　·　[宣讲目录](#talk-contents)　·　[PDF 第 117 页](/team-development.pdf#page=117)　·　[下一页](#slide-124)
+[上一页](#slide-81)　·　[宣讲目录](#talk-contents)　·　[PDF 第 125 页](/team-development.pdf#page=125)　·　[下一页](#slide-124)
 
-### 118　研究成果如何影响下一款产品 {#slide-124}
+### 126　研究成果如何影响下一款产品 {#slide-124}
 
-![第 118 页投影，研究成果如何影响下一款产品](../public/lecture/118.webp)
+![第 126 页投影，研究成果如何影响下一款产品](../public/lecture/126.webp)
 
 同一产品的责任要接续，共用方法和专业能力则需要提炼并按新产品采用。
 
@@ -1855,11 +1979,11 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#research-outlook)
 
-[上一页](#slide-82)　·　[宣讲目录](#talk-contents)　·　[PDF 第 118 页](/team-development.pdf#page=118)　·　[下一页](#slide-83)
+[上一页](#slide-82)　·　[宣讲目录](#talk-contents)　·　[PDF 第 126 页](/team-development.pdf#page=126)　·　[下一页](#slide-83)
 
-### 119　自主产品开发应当创造什么价值 {#slide-83}
+### 127　自主产品开发应当创造什么价值 {#slide-83}
 
-![第 119 页投影，自主产品开发应当创造什么价值](../public/lecture/119.webp)
+![第 127 页投影，自主产品开发应当创造什么价值](../public/lecture/127.webp)
 
 值得做的产品能给用户持续创造价值，不值得投入的工作能够及时停止；人的精力更多用于真正需要本人参与的选择。
 
@@ -1871,13 +1995,29 @@ AWS 的 L0 至 L3 及覆盖评估用于理解工作流采用。SFIA 描述专业
 
 参阅　[结语 可靠委托与持续研发的条件](../conclusion.md#research-outlook)
 
-[上一页](#slide-124)　·　[宣讲目录](#talk-contents)　·　[PDF 第 119 页](/team-development.pdf#page=119)　·　[下一页](#slide-84)
+[上一页](#slide-124)　·　[宣讲目录](#talk-contents)　·　[PDF 第 127 页](/team-development.pdf#page=127)　·　[下一页](#slide-144)
+
+### 128　从一个具体困难选用随书资料 {#slide-144}
+
+![第 128 页投影，从一个具体困难选用随书资料](../public/lecture/128.webp)
+
+资料库提供可以带走的独立方法。先明确需要解决的工作，再判断采用条件。
+
+- **协作**　核对持续意图和许可，准备交接，接续受阻工作。
+- **产品**　比较增量投入，传递查询要求，交接原型中选定的行为。
+- **工程**　分开记录授权、提案、决定和理由，推演并发反例或设计防复发规则。
+
+这些资料可用于教学与研究。技能未安装，规则未实现，模型未运行检查。资料不授予业务权限，采用收益须由实际工作说明。
+
+参阅　[随书实践资料](../resources/index.md#practice-resources)
+
+[上一页](#slide-83)　·　[宣讲目录](#talk-contents)　·　[PDF 第 128 页](/team-development.pdf#page=128)　·　[下一页](#slide-84)
 
 ## 专业角色与专题查阅 {#talk-roles}
 
-### 120　十四种专业角色怎样支撑产品开发 {#slide-84}
+### 129　十四种专业角色怎样支撑产品开发 {#slide-84}
 
-![第 120 页投影，十四种专业角色怎样支撑产品开发](../public/lecture/120.webp)
+![第 129 页投影，十四种专业角色怎样支撑产品开发](../public/lecture/129.webp)
 
 AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 张可归入十四种角色，另有一项跨角色共同签认。
 
@@ -1887,11 +2027,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[PDLC 专业角色](../topics/roles.md#role-counts)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-83)　·　[宣讲目录](#talk-contents)　·　[PDF 第 120 页](/team-development.pdf#page=120)　·　[下一页](#slide-85)
+[上一页](#slide-144)　·　[宣讲目录](#talk-contents)　·　[PDF 第 129 页](/team-development.pdf#page=129)　·　[下一页](#slide-85)
 
-### 121　Product Sponsor（产品赞助人） {#slide-85}
+### 130　Product Sponsor（产品赞助人） {#slide-85}
 
-![第 121 页投影，Product Sponsor（产品赞助人）](../public/lecture/121.webp)
+![第 130 页投影，Product Sponsor（产品赞助人）](../public/lecture/130.webp)
 
 把产品投入放回组织战略和资源选择中，判断哪些机会值得支持、哪些需要收窄或停止。样例中，产品赞助人在九个阶段均有主责成果：早期确认投资依据，设计阶段按授权审批架构治理事项，决定自研或采购以及如何应对重大风险，计划阶段确认资源与投入承诺，发布后再根据实际表现调整投入。架构的技术判断由相应专业人员承担。
 
@@ -1901,11 +2041,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-1)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-84)　·　[宣讲目录](#talk-contents)　·　[PDF 第 121 页](/team-development.pdf#page=121)　·　[下一页](#slide-86)
+[上一页](#slide-84)　·　[宣讲目录](#talk-contents)　·　[PDF 第 130 页](/team-development.pdf#page=130)　·　[下一页](#slide-86)
 
-### 122　Product Owner（产品负责人） {#slide-86}
+### 131　Product Owner（产品负责人） {#slide-86}
 
-![第 122 页投影，Product Owner（产品负责人）](../public/lecture/122.webp)
+![第 131 页投影，Product Owner（产品负责人）](../public/lecture/131.webp)
 
 把用户价值变成可选的产品方向、范围和优先级，并让交付结果回到最初的价值假设。主责集中于机会研究和后续迭代，中间用最小范围和指标指导计划、接收增量；某些阶段没有主责卡，仍可参与设计取舍或用户验收。
 
@@ -1915,11 +2055,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-2)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-85)　·　[宣讲目录](#talk-contents)　·　[PDF 第 122 页](/team-development.pdf#page=122)　·　[下一页](#slide-87)
+[上一页](#slide-85)　·　[宣讲目录](#talk-contents)　·　[PDF 第 131 页](/team-development.pdf#page=131)　·　[下一页](#slide-87)
 
-### 123　Business Analyst（业务分析师） {#slide-87}
+### 132　Business Analyst（业务分析师） {#slide-87}
 
-![第 123 页投影，Business Analyst（业务分析师）](../public/lecture/123.webp)
+![第 132 页投影，Business Analyst（业务分析师）](../public/lecture/132.webp)
 
 把问题、流程、规则和预期收益整理成各专业可共同使用的依据。九阶段皆有主责，以需求定义最密集；随后维持需求与设计、测试和变更的对应，运行后用实际结果检视收益。它为产品取舍提供证据，也帮助开发和测试对同一行为得出一致判断。
 
@@ -1929,11 +2069,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-3)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-86)　·　[宣讲目录](#talk-contents)　·　[PDF 第 123 页](/team-development.pdf#page=123)　·　[下一页](#slide-88)
+[上一页](#slide-86)　·　[宣讲目录](#talk-contents)　·　[PDF 第 132 页](/team-development.pdf#page=132)　·　[下一页](#slide-88)
 
-### 124　UI/UX Designer（界面与用户体验设计师） {#slide-88}
+### 133　UI/UX Designer（界面与用户体验设计师） {#slide-88}
 
-![第 124 页投影，UI/UX Designer（界面与用户体验设计师）](../public/lecture/124.webp)
+![第 133 页投影，UI/UX Designer（界面与用户体验设计师）](../public/lecture/133.webp)
 
 弄清人如何理解信息、完成任务以及遇错后怎样恢复，并将发现变成交互与体验规格。主责任务由早期用户画像引入，集中在设计，在 Verify 核对实际界面与视觉设计的一致性；原型只是其中一种用来辨别方案的工具。
 
@@ -1943,11 +2083,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-4)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-87)　·　[宣讲目录](#talk-contents)　·　[PDF 第 124 页](/team-development.pdf#page=124)　·　[下一页](#slide-89)
+[上一页](#slide-87)　·　[宣讲目录](#talk-contents)　·　[PDF 第 133 页](/team-development.pdf#page=133)　·　[下一页](#slide-89)
 
-### 125　Architect（架构师） {#slide-89}
+### 134　Architect（架构师） {#slide-89}
 
-![第 125 页投影，Architect（架构师）](../public/lecture/125.webp)
+![第 134 页投影，Architect（架构师）](../public/lecture/134.webp)
 
 决定系统如何分工、交换信息并在明确约束下达到质量目标，使各部件合起来仍能兑现产品承诺。九阶段都有主责，设计、规划与实现尤为集中；前期提供可行性和依赖依据，后期用实际运行发现更新架构选择。
 
@@ -1957,11 +2097,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-5)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-88)　·　[宣讲目录](#talk-contents)　·　[PDF 第 125 页](/team-development.pdf#page=125)　·　[下一页](#slide-90)
+[上一页](#slide-88)　·　[宣讲目录](#talk-contents)　·　[PDF 第 134 页](/team-development.pdf#page=134)　·　[下一页](#slide-90)
 
-### 126　Security & Compliance（安全与合规专业） {#slide-90}
+### 135　Security & Compliance（安全与合规专业） {#slide-90}
 
-![第 126 页投影，Security & Compliance（安全与合规专业）](../public/lecture/126.webp)
+![第 135 页投影，Security & Compliance（安全与合规专业）](../public/lecture/135.webp)
 
 把数据保护、适用约束和防护要求变成可实施的控制及证据。九阶段皆有主责，定义和运行较集中：先辨认规则及受影响数据，中段安排保护与验证，上线后继续检查权限、监测事件并保留审计依据。
 
@@ -1971,11 +2111,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-6)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-89)　·　[宣讲目录](#talk-contents)　·　[PDF 第 126 页](/team-development.pdf#page=126)　·　[下一页](#slide-91)
+[上一页](#slide-89)　·　[宣讲目录](#talk-contents)　·　[PDF 第 135 页](/team-development.pdf#page=135)　·　[下一页](#slide-91)
 
-### 127　Site Reliability Engineer（站点可靠性工程师） {#slide-91}
+### 136　Site Reliability Engineer（站点可靠性工程师） {#slide-91}
 
-![第 127 页投影，Site Reliability Engineer（站点可靠性工程师）](../public/lecture/127.webp)
+![第 136 页投影，Site Reliability Engineer（站点可靠性工程师）](../public/lecture/136.webp)
 
 让服务在可控条件下运行，并使故障可观察、可处置。主要责任从计划中的环境、交付通路和服务目标开始，经过生产就绪核查与发布支持，集中到运行时的观测、恢复与容量管理。
 
@@ -1985,11 +2125,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-7)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-90)　·　[宣讲目录](#talk-contents)　·　[PDF 第 127 页](/team-development.pdf#page=127)　·　[下一页](#slide-100)
+[上一页](#slide-90)　·　[宣讲目录](#talk-contents)　·　[PDF 第 136 页](/team-development.pdf#page=136)　·　[下一页](#slide-100)
 
-### 128　Project Manager（项目经理） {#slide-100}
+### 137　Project Manager（项目经理） {#slide-100}
 
-![第 128 页投影，Project Manager（项目经理）](../public/lecture/128.webp)
+![第 137 页投影，Project Manager（项目经理）](../public/lecture/137.webp)
 
 把相互依赖的专业工作组织到实际可用的人员、时间和资源上，并跟进阻塞与变更。九阶段都有主责，计划和实现最密集；协调检验、发布与后续复盘时，不以日程或状态汇总替代各专业判断。
 
@@ -1999,11 +2139,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-8)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-91)　·　[宣讲目录](#talk-contents)　·　[PDF 第 128 页](/team-development.pdf#page=128)　·　[下一页](#slide-101)
+[上一页](#slide-91)　·　[宣讲目录](#talk-contents)　·　[PDF 第 137 页](/team-development.pdf#page=137)　·　[下一页](#slide-101)
 
-### 129　Developer（开发人员） {#slide-101}
+### 138　Developer（开发人员） {#slide-101}
 
-![第 129 页投影，Developer（开发人员）](../public/lecture/129.webp)
+![第 138 页投影，Developer（开发人员）](../public/lecture/138.webp)
 
 把有效的产品规格和设计落实为可运行、可维护的实现。主责集中在 Build，包括代码、集成与最小可行产品；前期贡献投入估算，后期核实迁移预案、准备发布演示，并交付修复版本，帮助下游辨认某种行为究竟出自哪一版实现。
 
@@ -2013,11 +2153,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-9)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-100)　·　[宣讲目录](#talk-contents)　·　[PDF 第 129 页](/team-development.pdf#page=129)　·　[下一页](#slide-102)
+[上一页](#slide-100)　·　[宣讲目录](#talk-contents)　·　[PDF 第 138 页](/team-development.pdf#page=138)　·　[下一页](#slide-102)
 
-### 130　QA / Tester（质量与测试专业） {#slide-102}
+### 139　QA / Tester（质量与测试专业） {#slide-102}
 
-![第 130 页投影，QA / Tester（质量与测试专业）](../public/lecture/130.webp)
+![第 139 页投影，QA / Tester（质量与测试专业）](../public/lecture/139.webp)
 
 把产品要求和风险变成可以判定的预期与证据。定义时核对需求与测试覆盖，设计和计划时准备检验办法，实现时观察集成表现，主责在 Verify 最集中；发布时在正式环境核对可用性，迭代时留下可复查的缺陷报告。
 
@@ -2027,11 +2167,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-10)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-101)　·　[宣讲目录](#talk-contents)　·　[PDF 第 130 页](/team-development.pdf#page=130)　·　[下一页](#slide-103)
+[上一页](#slide-101)　·　[宣讲目录](#talk-contents)　·　[PDF 第 139 页](/team-development.pdf#page=139)　·　[下一页](#slide-103)
 
-### 131　Release Manager（发布经理） {#slide-103}
+### 140　Release Manager（发布经理） {#slide-103}
 
-![第 131 页投影，Release Manager（发布经理）](../public/lecture/131.webp)
+![第 140 页投影，Release Manager（发布经理）](../public/lecture/140.webp)
 
 把一个已准备好的版本可靠地交到指定环境和人群，并在异常时能够回退。样例的主责从部署预案开始，在检验阶段关注流水线和就绪状态，集中于正式发布、判定材料与上线观察；组织发布和决定是否放行是不同责任。
 
@@ -2041,11 +2181,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-11)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-102)　·　[宣讲目录](#talk-contents)　·　[PDF 第 131 页](/team-development.pdf#page=131)　·　[下一页](#slide-104)
+[上一页](#slide-102)　·　[宣讲目录](#talk-contents)　·　[PDF 第 140 页](/team-development.pdf#page=140)　·　[下一页](#slide-104)
 
-### 132　Technical Writer（技术写作者） {#slide-104}
+### 141　Technical Writer（技术写作者） {#slide-104}
 
-![第 132 页投影，Technical Writer（技术写作者）](../public/lecture/132.webp)
+![第 141 页投影，Technical Writer（技术写作者）](../public/lecture/141.webp)
 
 把版本所提供的能力、使用条件和限制写成受众能用的资料。主责见于检验、发布和运行：核对文档与实际行为，交出功能说明或用户指南，并持续维护面向客户的知识；写作不只是最后润色。
 
@@ -2055,11 +2195,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-12)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-103)　·　[宣讲目录](#talk-contents)　·　[PDF 第 132 页](/team-development.pdf#page=132)　·　[下一页](#slide-105)
+[上一页](#slide-103)　·　[宣讲目录](#talk-contents)　·　[PDF 第 141 页](/team-development.pdf#page=141)　·　[下一页](#slide-105)
 
-### 133　Sales & Marketing（销售与市场专业） {#slide-105}
+### 142　Sales & Marketing（销售与市场专业） {#slide-105}
 
-![第 133 页投影，Sales & Marketing（销售与市场专业）](../public/lecture/133.webp)
+![第 142 页投影，Sales & Marketing（销售与市场专业）](../public/lecture/142.webp)
 
 把竞争、市场和价格证据带入产品判断，再将实际可交付价值准确传给适用受众。主责见于机会研究和市场进入规划，以 Launch 的定位传播、营销材料和销售准备最集中；在 Operate 分析客户选择或放弃产品的原因，供团队调整产品方向。
 
@@ -2069,11 +2209,11 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-13)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-104)　·　[宣讲目录](#talk-contents)　·　[PDF 第 133 页](/team-development.pdf#page=133)　·　[下一页](#slide-106)
+[上一页](#slide-104)　·　[宣讲目录](#talk-contents)　·　[PDF 第 142 页](/team-development.pdf#page=142)　·　[下一页](#slide-106)
 
-### 134　Customer Support / Success（客户支持与客户成功专业） {#slide-106}
+### 143　Customer Support / Success（客户支持与客户成功专业） {#slide-106}
 
-![第 134 页投影，Customer Support / Success（客户支持与客户成功专业）](../public/lecture/134.webp)
+![第 143 页投影，Customer Support / Success（客户支持与客户成功专业）](../public/lecture/143.webp)
 
 让客户知道怎样开始、遇事得到帮助，并把使用困难带回团队。在 Define 设计支持流程，在 Verify 招募试用者，在 Launch 确认支持流程可以实际使用。运行期间处理请求，跟踪客户的使用状况与续约意向，向产品团队提供后续改进的依据。
 
@@ -2083,18 +2223,18 @@ AWS 样例有 233 张工作产物卡和 53 张结果卡。按卡片主责，285 
 
 参阅　[十四个专业角色的全生命周期职责](../topics/roles/overview.md#role-overview-14)　·　[AWS · 角色说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)
 
-[上一页](#slide-105)　·　[宣讲目录](#talk-contents)　·　[PDF 第 134 页](/team-development.pdf#page=134)　·　[下一页](#slide-107)
+[上一页](#slide-105)　·　[宣讲目录](#talk-contents)　·　[PDF 第 143 页](/team-development.pdf#page=143)　·　[下一页](#slide-107)
 
-### 135　从专题地图查回具体问题 {#slide-107}
+### 144　从专题地图查回具体问题 {#slide-107}
 
-![第 135 页投影，从专题地图查回具体问题](../public/lecture/135.webp)
+![第 144 页投影，从专题地图查回具体问题](../public/lecture/144.webp)
 
 人机协作与产品责任是共同前提。其余专题按通用工程体系、团队组织与能力、产品开发实践归入相关入口。
 
-读图　十二个专题按专业问题分组。共同前提两项作为独立入口；其余三个研究方向各有主要专题。关联并非真实活动顺序。
+读图　各专题按专业问题分组。共同前提两项作为独立入口；其余三个研究方向各有主要专题。关联并非真实活动顺序。
 
-委任边界可对读《Personal Agent 协作》和《产品责任与委任》。团队分工可从《团队组织与任职》进入角色矩阵。追查运行后果，可从《Web 软件开发实践》转到《产品运行与服务接管》。十二个专题都可独立阅读。
+委任边界可对读《Personal Agent 协作》和《产品责任与委任》。团队分工可从《团队组织与任职》进入角色矩阵。追查运行后果，可从《Web 软件开发实践》转到《产品运行与服务接管》。专题可独立阅读，角色和成果也能按阶段查阅。
 
 参阅　[专题集](../topics/index.md#specials)
 
-[上一页](#slide-106)　·　[宣讲目录](#talk-contents)　·　[PDF 第 135 页](/team-development.pdf#page=135)
+[上一页](#slide-106)　·　[宣讲目录](#talk-contents)　·　[PDF 第 144 页](/team-development.pdf#page=144)

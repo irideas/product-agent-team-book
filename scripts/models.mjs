@@ -25,13 +25,16 @@ function fields(source, key) {
 const catalog = new Map([
   ['Product','Product'], ['Project','Project（产品研发项目）'],
   ['Team','Team（本节的产品团队）'], ['Role','Role'], ['Post','Post'],
-  ['Post Holding','Post Holding'], ['Authorization','Authorization'], ['Mandate','Mandate'],
+  ['holds / heldBy','holds / heldBy'], ['Authorization','Authorization'], ['Mandate','Mandate'],
   ['Product Owner','产品负责关系（本例）'], ['Work Issue','Work Issue'],
   ['Responsibility for Work','当前责任承担'], ['Activity','实际 Activity（事实已知时）']
 ])
+for (const name of ['Person','Agent','Organization','Membership','memberOf','Action']) catalog.set(name,name)
 const eventLabels = new Map([['Release','发布'], ['Deployment','部署'], ['Release Authorization','开放']])
 // The chapter supplies each type and multiplicity. Long rows are easier to scan by field.
 const labels = {
+  member:'成员', organization:'组织', memberDuring:'成员关系期间',
+  actionName:'动作名称', objectType:'作用对象类型', effect:'业务效果',
   name:'名称', team:'承担团队', scope:'适用范围', responsibility:'职责条款',
   effectiveFrom:'生效时间', effectiveUntil:'终止时间', basis:'依据',
   grantor:'授权方', grantee:'获授权者', conditions:'适用条件',
@@ -77,7 +80,8 @@ for (const row of read('production/models.txt').trim().split('\n')) {
   }
   const [domain,term,rule,source] = row.split('|')
   const item = terms.get(term)
-  const anchor = 'model-'+term.toLowerCase().replaceAll(' ','-')
+  // Keep the published fragment when a preferred term changes.
+  const anchor = term === 'holds / heldBy' ? 'model-post-holding' : 'model-'+term.toLowerCase().replaceAll(' ','-')
   if (!domains[domain] || !item?.section || !source || seen.has(anchor)) throw Error(row)
   seen.add(anchor)
   if (!group.sections.has(domain)) group.sections.set(domain,[])

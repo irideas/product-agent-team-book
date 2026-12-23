@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" role="img" aria-labelledby="title"><title id="title">错误时序　·　选定版本后，登记保护之前</title><defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#32637e"/></marker></defs><rect width="760" height="370" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#203d54" font-size="22" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">错误时序　·　选定版本后，登记保护之前</text>
+<rect x="11.0" y="52.0" width="202" height="48" rx="10" fill="#e8f4fb"/>
+<text x="112" y="83" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">会话服务</text>
+<path d="M112 100V308" stroke="#32637e" stroke-dasharray="4 6" stroke-width="1.5"/>
+<rect x="279.0" y="52.0" width="202" height="48" rx="10" fill="#e8f4fb"/>
+<text x="380" y="83" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">版本目录与登记</text>
+<path d="M380 100V308" stroke="#32637e" stroke-dasharray="4 6" stroke-width="1.5"/>
+<rect x="547.0" y="52.0" width="202" height="48" rx="10" fill="#e8f4fb"/>
+<text x="648" y="83" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">清理任务</text>
+<path d="M648 100V308" stroke="#32637e" stroke-dasharray="4 6" stroke-width="1.5"/>
+<path d="M380 141H112" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="246" y="131" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">① 选定 V1，未保护</text>
+<path d="M380 199H648" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="514" y="189" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">② 发布 V2，通知清理</text>
+<path d="M648 254H380" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="514" y="244" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">③ 无保护，删除 V1</text>
+<path d="M112 292H380" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="246" y="282" text-anchor="middle" fill="#a84d16" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">④ 登记 V1，竟获成功</text>
+<text x="380" y="344" text-anchor="middle" fill="#a84d16" font-size="19" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">错误后果　会话已经确认，所需内容却已被删除。</text>
+</svg>

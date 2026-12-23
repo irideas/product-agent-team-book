@@ -4,7 +4,9 @@
 
 例如，设施管理方先撤销预约 R1，随后为同一房间、同一时段确认预约 R2。迟到的取消通知只对 R1 有效。团队要查清管理方撤销的是哪笔预约、依据哪次修订，不能按本地收信顺序推断业务决定的生效顺序。如果设计把同一房间、同一时段当成同一次预约，开发照此实现，测试又按实现推导预期，各环节都可能按时完成，R2 却被误取消。
 
-**同一项产品承诺需要在不同专业之间延续。** 本组从承诺的形成讲到工程方法的采用，再看各项专业成果如何支持后续判断。[产品开发生命周期](./index.md#development-cycle)（Product Development Life Cycle，PDLC）则按阶段说明从研究机会到维护服务的各项工作。
+**同一项产品承诺需要在不同专业之间延续。** 本组先辨认产品与承诺，再看不同阶段的专业成果能否供下一项工作使用。[产品开发生命周期](./index.md#development-cycle)（Product Development Life Cycle，PDLC）则按阶段说明从研究机会到维护服务的各项工作。
+
+生命周期包括发现机会、定义产品、设计方案、安排计划、构建增量、独立评价、开放服务、持续运行和依据成效调整方向。它说明工作的目的和依赖。需求尚待取舍时，团队仍可比较可行方案。运行中如果发现原来的资格判断有误，团队就要回到定义和设计，同时继续处理已经受影响的用户。
 
 ## 两项可复用的基础与产品开发实践 {#research-relations}
 
@@ -229,7 +231,7 @@
 | 业务功能 | 一种实际服务及其作用 | 应维护的主要事实 |
 | --- | --- | --- |
 | 产品版本及工程资产管理 | GitHub 仓库的 Code 区管理版本化文件，可按需分库 | 产品定义与有效规格、领域知识、技术决定、源代码、构建配置、测试依据、版本标识及其变化；私有来源和过程记录按权限需要另行管理 |
-| 工作项与计划管理 | GitHub Issues、[Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) | GitHub Issues 记录工作项（Work Issue）的范围、责任及讨论。Projects 汇集工作项及 PR，用于组织计划、维护状态和呈现依赖关系。项目状态不能代替产品真实行为 |
+| 工作项与计划管理 | GitHub Issues、[Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) | GitHub Issues 记录工作项的范围、责任及讨论。Projects 汇集工作项及 PR，用于组织计划、维护状态和呈现依赖关系。项目状态不能代替产品真实行为 |
 | 变更与专业评议 | GitHub Pull Requests（PR，变更合入请求） | 变更目的、确切提交和差异、评议及合并记录；对代码提交（commit）A 的意见不涵盖后来 B 新增的改动 |
 | 自动执行与工程运行记录 | [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) 及其执行器（Runner） | 版本化 Workflow 定义、实际 Workflow Run 输入、环境、日志、检查范围和输出；成功记录的效力限定在实际运行条件及观察内容 |
 | 产品制品与开放 | GitHub Releases、制品仓库、部署服务 | 发行版本、制品摘要、对应来源、部署环境及生效状态等。发行记录与真实用户取得产品服务是不同信息，后者由实际运行与产品结果说明 |
@@ -264,4 +266,4 @@ Product Owner 负责维护产品目标和已有承诺。各专业人员用模型
 
 以会议室预约为例，可以沿着一笔预约追踪决定权、生效时点和员工实际使用会议室的结果。后文也会用报表等其他产品说明同一类专业关系。不同产品各有自己的规则和责任范围。
 
-本篇先从[产品模型与有效约定](./product.md#product)说明产品承担的责任，再沿需求、设计、交付和跨专业协作追踪承诺的落实。下一篇[产品开发生命周期](./index.md#development-cycle)把这些专业工作放回从研究机会到持续改进的全过程。
+下一章从[产品模型与有效约定](./product.md#product)辨认产品承担的责任。随后回到[生命周期](./index.md#development-cycle)，看不同专业怎样[接收和沿用成果](./lifecycle.md#outcomes)。

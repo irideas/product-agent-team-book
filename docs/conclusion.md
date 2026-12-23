@@ -50,6 +50,18 @@ Product Agent Team 承担专业研发。团队以 Chief、Worker 两类岗位组
 
 <span id="after-handoff"></span>**规范维护要保留既有的专业知识。** 接任者应取得[现行原件、修订理由和未完事项](./development/engineering.md#records)，辨明哪些要求仍然有效、哪些条件已经改变，再针对实际缺口修订。换人后，同一产品仍按生效的决定继续工作。换产品时，工程体系维护者要把有复用价值的方法整理成[说明适用范围和采用条件的工程成果](./topics/engineering.md#shared-capability)，供其他团队判断。
 
+## 从一项决定到下一次接手 {#decision-to-service}
+
+在[预约代办的教学情境](./topics/decisions.md#decision-case)中，负责人允许团队研究单次取消，随后同意在甲场地受控试点。负责技术取舍的人明确，办理方须在取消时核对用户确认的仍是同一修订。换人后，接手者从现行规格取得约束，从 [Agent Notes 等工程决定知识](./topics/decisions.md#dsh-notes)了解为何仅凭预约编号会错撤改期后的安排。
+
+质量人员发现候选 C7 仍能错撤。团队接受这份缺陷报告，试点代表拒收产品。修正后的 C8 经受控接收，产品负责人仍暂缓对外开放。这几项判断分别针对报告、试点成果和真实用户范围。即使后来另获开放许可，团队仍须追踪在途请求和疑似错撤事项，直到用户能够获得可信结果与必要补救。
+
+![移交同一项试点，现行约定说明允许的范围，决定知识保留当时的理由，制品和业务记录说明实际发生的结果。](./public/decision-evidence-guide.svg)
+
+*三行对应接手人要解决的不同问题。任一类依据都不能单独说明其余两类事实。*
+
+同一产品需要保留具体决定和未结义务。其他产品可以借鉴的是[识别实际配置与独立预期的方法](./topics/engineering/combination.md#eng-combination)。库存导出的教学例中，列序变化会颠倒入库与出库的业务含义。仓库要查的是实际导入结果，预约产品要查的是有权处理方究竟改变了哪次安排。两者可以共用分析方法，各自的业务判据仍须独立取得。
+
 ## 渐进自主的成效与研究局限 {#research-outlook}
 
 团队可以把一项专业工作交给 Agent 到什么程度，取决于谁能完成正常工作、识别异常并控制后果。以[发布建议](./evolution/professional-autonomy.md#release-advice)为例，两次发布都可以由人批准、Agent 执行。专业成员依据受检组合形成建议，与 Agent 独立识别配置差异并建议暂缓，转交的专业判断并不相同。即使按钮仍可操作，原有证据也只对受检组合有效。
@@ -66,4 +78,4 @@ Product Agent Team 承担专业研发。团队以 Chief、Worker 两类岗位组
 
 **当人作出一项重要选择后，团队能把它落实到用户的实际体验中，在条件改变时带回新的证据，在成员更换后继续履行仍然有效的承诺，这份委托才值得长期维持。**
 
-[回读引言](./introduction.md#introduction)　·　[主线章节](./read/index.md#contents)　·　[按专业问题查阅](./read/index.md#by-question)
+[选用随书资料](./resources/index.md#practice-resources)　·　[回读引言](./introduction.md#introduction)　·　[主线章节](./read/index.md#contents)　·　[按专业问题查阅](./read/index.md#by-question)

@@ -48,7 +48,7 @@ L2 的“完整”包括常规专业选择。若工程师每次都要补选遗�
 
 遇到混合分工，直接说明差异。例如 Agent 能独立完成分析，人决定是否接纳风险，部署程序按决定执行。若讨论整次上线，就必须保留人的决定。若只讨论分析，可以另按其监测和处置条件判断。没有证据区分两档时，留下未知，按有依据的范围安排工作。无人值守而又缺乏保护属于缺口，不能据此认定已达某档。
 
-[宣讲 104 · 把自主程度落到一项完整活动](../talks/web.md#slide-70)
+[宣讲 112 · 把自主程度落到一项完整活动](../talks/web.md#slide-70)
 
 ### 自主等级的参照与适用范围 {#autonomy-references}
 
@@ -121,7 +121,7 @@ AWS [Human-in-the-Loop Framework](https://github.com/aws-samples/sample-claude-c
 
 假如漏掉的两份都在测试结束后换过配置，而 Agent 只核对了构建编号，即使人把收到的 22 份全看完，也发现不了这两份。团队应保留对配置变化的主动核对，补齐识别变化的依据，再判断能否把这项监测交出去。影子运行可以检验判断质量，实际执行速度、外部效力和故障后的保护仍要在获准的环境中另行确认。若专门挑了难例来试，这里的比例也不能用来预测日常发生率。
 
-[宣讲 108 · 教学样本中，94 份一致仍有两次漏报](../talks/web.md#slide-74)
+[宣讲 116 · 教学样本中，94 份一致仍有两次漏报](../talks/web.md#slide-74)
 
 ### 能力证据、实际活动与评价口径 {#autonomy-evidence}
 
@@ -179,7 +179,7 @@ AWS [Human-in-the-Loop Framework](https://github.com/aws-samples/sample-claude-c
 
 反过来，长期没有事故也可能因为从未遇见需要接管的情形。扩大范围前，应当检查代表性的正常任务、困难条件和失联情况下的实际反应。若只能在有人提醒时识别风险，就应保留那项监督。回到[三类证据](../organization/team.md#evidence)判断到底是方法不适用、岗位能力不足，还是现有工作没有真正做到。
 
-[宣讲 112 · L4 依靠范围内的工程保护](../talks/web.md#slide-78)
+[宣讲 120 · L4 依靠范围内的工程保护](../talks/web.md#slide-78)
 
 ## 失联时仍能维持的保护 {#fallback}
 
@@ -193,7 +193,7 @@ AWS [Human-in-the-Loop Framework](https://github.com/aws-samples/sample-claude-c
 
 ![例外出现后，人及时接管与系统独立保护各需什么结果](../public/autonomy.svg)
 
-[宣讲 111 · 停止发送与阻止采用是两项能力](../talks/web.md#slide-77)
+[宣讲 119 · 停止发送与阻止采用是两项能力](../talks/web.md#slide-77)
 
 ## 辅助与代表范围的调整 {#reduce}
 

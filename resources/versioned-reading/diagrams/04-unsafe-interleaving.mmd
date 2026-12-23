@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant A as 读者R1
+    participant S as 会话服务
+    participant C as 发布目录/会话记录
+    participant P as 发布管理
+    participant G as 清理模块
+    participant D as 版本内容存储
+    A->>S: 申请开始阅读
+    S->>C: 查当前版本
+    C-->>S: V1（尚未建立保护）
+    P->>D: 提供已就绪的V2
+    P->>C: 当前版本切至V2
+    G->>C: 查V1是否有活跃保护
+    C-->>G: 当前为V2且无V1活跃绑定
+    G->>D: 删除V1内容
+    S->>C: 错误地登记R1绑定旧选择V1
+    C-->>S: 记录写入
+    S-->>A: 返回会话成功（错误承诺）
+    A->>S: 使用会话读取章节
+    S->>D: 读绑定版本V1
+    D-->>S: V1内容不存在
+    S-->>A: 无法取得受保护版本
