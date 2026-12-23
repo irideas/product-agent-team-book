@@ -20,6 +20,63 @@ function locate(anchor) {
   if(item) return item
   return skills.find(x=>location.pathname.endsWith('/'+x.id+'/'))
 }
+const downloadStatus = ref('')
+const checking = ref(false)
+let request
+function stopDownload() {
+  request?.abort()
+  request = undefined
+  checking.value = false
+  downloadStatus.value = ''
+}
+async function download() {
+  if (checking.value) return
+  const item = current.value
+  if (!window.crypto?.subtle) {
+    downloadStatus.value = '浏览器无法核对文件，请通过 HTTPS 打开本站后重试。'
+    return
+  }
+  const token = new AbortController()
+  request = token
+  checking.value = true
+  downloadStatus.value = '正在取得并核对文件…'
+  const timeout = setTimeout(() => token.abort(), 30000)
+  try {
+    const result = await fetch('/downloads/' + item.filename, {
+      cache: 'no-store', signal: token.signal, redirect: 'error'
+    })
+    if (!result.ok) {
+      if (request === token) downloadStatus.value = '下载请求未成功（HTTP ' + result.status + '）。请重试或刷新详情。'
+      return
+    }
+    const bytes = await result.arrayBuffer()
+    const digest = await crypto.subtle.digest('SHA-256', bytes)
+    if (request !== token) return
+    const actual = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, '0')).join('')
+    if (actual !== item.sha) {
+      downloadStatus.value = '取得的文件与本页内容不一致，已停止下载。请刷新页面，确认内容后再下载。'
+      return
+    }
+    // Hand the browser exactly the bytes compared above. Never fetch the stable URL twice.
+    const url = URL.createObjectURL(new Blob([bytes], { type: 'application/zip' }))
+    const link = document.createElement('a')
+    link.href = url
+    link.download = item.filename
+    link.click()
+    setTimeout(() => URL.revokeObjectURL(url), 60000)
+    downloadStatus.value = '文件与本页一致，已发起下载。'
+  } catch {
+    if (request === token) downloadStatus.value = token.signal.aborted
+      ? '取件超时，请稍后重试。' : '未能取得或核对文件，下载未开始。请检查网络后重试。'
+  } finally {
+    clearTimeout(timeout)
+    if (request === token) {
+      request = undefined
+      checking.value = false
+    }
+  }
+}
+
 function setFile(doc) {
   info.value=false
   source.value=doc
@@ -41,6 +98,7 @@ function readLink(e) {
   if(doc) { e.preventDefault(); e.stopPropagation(); fileLink(doc) }
 }
 async function open(item, anchor='') {
+  stopDownload()
   info.value=false
   current.value=item
   const doc=item.documents.find(d=>anchor===d.id || anchor.startsWith(d.id+'-'))
@@ -57,6 +115,7 @@ function inspect(item,event) {
   open(item)
 }
 function restore() {
+  stopDownload()
   modal.value?.close()
   current.value=null
   source.value=null
@@ -67,6 +126,7 @@ function restore() {
   })
 }
 function dismiss() {
+  stopDownload()
   if(history.state?.fromCatalogue) history.back()
   else {
     // A direct link has no catalogue entry to return to.
@@ -96,6 +156,7 @@ onMounted(()=>{
 })
 watch(()=>page.value.relativePath,enter,{flush:'post'})
 onUnmounted(()=>{
+  stopDownload()
   window.removeEventListener('resize',resize)
   window.removeEventListener('popstate',follow,true)
   window.removeEventListener('hashchange',follow)
@@ -184,7 +245,10 @@ async function copy() {
           <div><button :aria-expanded="info" @click="info=!info">来源与许可</button>
             <small v-if="info">{{ current.basis }} 读者可在自己的项目内部使用、复制、修改和组合随书原创资料。未授予对外再分发或再许可，第三方资料依原许可。本站不安装技能，未验证宿主运行效果。</small>
           </div>
-          <a class="get-package" download :href="'/downloads/'+current.filename" :title="'SHA-256 '+current.sha">下载 ZIP · {{ (current.size/1024).toFixed(1) }} KB</a>
+          <div class="package-action">
+            <button class="get-package" type="button" :aria-disabled="checking" :title="'SHA-256 '+current.sha" @click="download">下载 ZIP · {{ (current.size/1024).toFixed(1) }} KB</button>
+            <output aria-live="polite">{{ downloadStatus }}</output>
+          </div>
         </footer>
       </template>
     </dialog>

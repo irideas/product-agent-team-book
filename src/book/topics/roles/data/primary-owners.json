@@ -1595,7 +1595,7 @@
       "Product Owner",
       "Product Owner",
       "accepted increments",
-      "记录哪些增量被接收及适用范围",
+      "记录经评议获接受的增量及适用范围",
       "phases/5-build/outcomes/accepted-increments.md"
     ],
     [
@@ -2072,7 +2072,7 @@
       "Release Manager",
       "Release Manager",
       "released product in production",
-      "确认制品已实际投入正式运行",
+      "记录并签认制品已部署至生产环境",
       "phases/7-launch/artifacts/released-product-in-production.md"
     ],
     [

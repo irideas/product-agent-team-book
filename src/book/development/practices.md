@@ -346,7 +346,7 @@
 - **计划**　[功能开关计划](../topics/roles/plan.md#aws-l329)、[已配置可用的环境](../topics/roles/plan.md#aws-l330)、[可运行的持续集成与交付流水线](../topics/roles/plan.md#aws-l331)、[变更记录评议办法](../topics/roles/plan.md#aws-l351)
 - **实现**　[范围变更决定](../topics/roles/build.md#aws-l394)、[已合入主干的代码](../topics/roles/build.md#aws-l406)、[集成测试结果](../topics/roles/build.md#aws-l411)、[变更影响报告](../topics/roles/build.md#aws-l413)、[变更决策材料](../topics/roles/build.md#aws-l423)、[经过评议的变更记录](../topics/roles/build.md#aws-l428)
 - **验证**　[回归测试结果](../topics/roles/verify.md#aws-l487)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)
-- **开放**　[生产环境中的实际版本](../topics/roles/launch.md#aws-l551)
+- **开放**　[生产部署记录](../topics/roles/launch.md#aws-l551)
 - **运行**　[依赖项补丁落实情况](../topics/roles/operate.md#aws-l616)
 - **迭代**　[应用补丁发布](../topics/roles/iterate.md#aws-l704)
 
@@ -408,7 +408,7 @@
 
 - **计划**　[功能开关计划](../topics/roles/plan.md#aws-l329)、[部署操作手册](../topics/roles/plan.md#aws-l344)
 - **验证**　[面向开放的综合就绪评估](../topics/roles/verify.md#aws-l472)、[首批开放人群获批](../topics/roles/verify.md#aws-l473)、[开放日期承诺](../topics/roles/verify.md#aws-l474)、[已知问题与风险接受决定](../topics/roles/verify.md#aws-l475)、[迁移手册演练结果](../topics/roles/verify.md#aws-l480)、[生产就绪评议签认](../topics/roles/verify.md#aws-l481)、[分功能测试就绪评估](../topics/roles/verify.md#aws-l482)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)、[开放准备进展材料](../topics/roles/verify.md#aws-l499)
-- **开放**　[发布当天的实时状态](../topics/roles/launch.md#aws-l538)、[继续或回退决定](../topics/roles/launch.md#aws-l539)、[回退安全性确认](../topics/roles/launch.md#aws-l542)、[发布期间的架构信号](../topics/roles/launch.md#aws-l543)、[发布现场执行安排](../topics/roles/launch.md#aws-l544)、[开放决策材料](../topics/roles/launch.md#aws-l546)、[是否开放的决定](../topics/roles/launch.md#aws-l547)、[生产环境中的实际版本](../topics/roles/launch.md#aws-l551)、[生产环境验证](../topics/roles/launch.md#aws-l552)、[发布窗口趋于稳定](../topics/roles/launch.md#aws-l553)
+- **开放**　[发布当天的实时状态](../topics/roles/launch.md#aws-l538)、[继续或回退决定](../topics/roles/launch.md#aws-l539)、[回退安全性确认](../topics/roles/launch.md#aws-l542)、[发布期间的架构信号](../topics/roles/launch.md#aws-l543)、[发布现场执行安排](../topics/roles/launch.md#aws-l544)、[开放决策材料](../topics/roles/launch.md#aws-l546)、[是否开放的决定](../topics/roles/launch.md#aws-l547)、[生产部署记录](../topics/roles/launch.md#aws-l551)、[生产环境验证](../topics/roles/launch.md#aws-l552)、[发布窗口趋于稳定](../topics/roles/launch.md#aws-l553)
 - **运行**　[常态运行交接](../topics/roles/operate.md#aws-l639)
 - **迭代**　[弃用与退出计划](../topics/roles/iterate.md#aws-l703)、[应用补丁发布](../topics/roles/iterate.md#aws-l704)
 

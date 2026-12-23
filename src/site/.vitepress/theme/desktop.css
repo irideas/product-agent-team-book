@@ -460,3 +460,11 @@ html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 @media (max-width:440px) { .book-shell .VPNavBarTitle .title span { font-size:.84rem; } }
 
 .book-shell .vp-doc figure.book-illustration .book-figure { margin-block: 0; }
+
+.VPLocalSearchBox .book-search-wait {
+  padding: .6rem 1rem 1rem;
+  color: var(--vp-c-text-2);
+  line-height: 1.6;
+  font-size: .9rem;
+}
+.VPLocalSearchBox:has(#localsearch-input:placeholder-shown) .book-search-wait { display:none; }

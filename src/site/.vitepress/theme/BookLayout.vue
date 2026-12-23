@@ -46,6 +46,31 @@ function restoreCard() {
     link.scrollIntoView({ block: 'center', inline: 'center' })
   })
 }
+// The local search dialog can accept a query before the lazy index arrives.
+// Do not announce “no results” until VitePress has actually answered.
+let searchDelay
+function searchProgress({ target }) {
+  if (target.id !== 'localsearch-input') return
+  clearTimeout(searchDelay)
+  const list = target.closest('.VPLocalSearchBox')?.querySelector('ul.results')
+  if (!list) return
+  list.parentElement.querySelector('.book-search-wait')?.remove()
+  if (!target.value.trim()) return
+  searchDelay = setTimeout(() => {
+    if (!list.isConnected || list.childElementCount || !target.value.trim()) return
+    const note = document.createElement('div')
+    note.className = 'book-search-wait'
+    note.setAttribute('role', 'status')
+    list.after(note)
+    note.textContent = '正在查找全书内容… 若长时间没有响应，请检查网络并刷新页面。'
+    const observer = new MutationObserver(() => {
+      note.remove()
+      observer.disconnect()
+    })
+    observer.observe(list, { childList: true })
+  }, 650)
+}
+
 function oldBookmark() {
   if (!location.hash) return
   const link = document.getElementById(location.hash.slice(1))
@@ -64,12 +89,15 @@ function oldBookmark() {
 }
 onMounted(() => {
   mounted.value = true
+  document.addEventListener('input', searchProgress)
   oldBookmark()
   window.addEventListener('hashchange',oldBookmark)
   window.addEventListener('popstate',rememberReturn)
 })
 onUnmounted(() => {
   window.removeEventListener('hashchange',oldBookmark)
+  document.removeEventListener('input', searchProgress)
+  clearTimeout(searchDelay)
   window.removeEventListener('popstate',rememberReturn)
 })
 watch(() => page.value.relativePath, () => {

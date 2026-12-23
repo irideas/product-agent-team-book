@@ -21,6 +21,9 @@ python scripts/assemble.py
 if ($LASTEXITCODE) { throw '组装失败' }
 node scripts/contents.mjs --write
 if ($LASTEXITCODE) { throw '目录生成失败' }
+python scripts/assemble.py --check-presentation-inputs
+if ($LASTEXITCODE) { throw '演示文稿的输入已变化或缺失' }
+
 node node_modules/vitepress/bin/vitepress.js build build/stage
 if ($LASTEXITCODE) { throw '站点生成失败' }
 node scripts/reader.mjs
@@ -31,9 +34,9 @@ if ($LASTEXITCODE) { throw '离线读本生成失败' }
 
 **技能。** 在 `src/resources/catalog.json` 和 `SKILL.md` 中对齐稳定标识，列出实际 Markdown 文件。包随书刊发，无独立版本号。首次发布或包内容变更，按北京时间填入本次刊发日期；改期须在发布前校正。用 `npm run package:skills`（Windows 可用 `python scripts/skills.py --package`）更新固定包及清单。对照包内路径、字节及许可，在独立目录按实际用途走查代表场景，说明未验证的宿主条件。正常构建后从读者入口对照原文、下载与离线内容。旧包退出当前发布范围，不为其建立别名。
 
-**Presentation。** 在 Linux 制作环境备好 Noto Sans CJK SC、librsvg、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。先完成组装及目录生成，备妥 `build/stage/` 中所引章、角色和图。用干净的 `build/presentation/` 位置执行 `npm run make:presentation`。
+**Presentation。** 在 Linux 制作环境备好 Noto Sans CJK SC、librsvg、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。先单独执行组装和目录生成两步，到 `node scripts/contents.mjs --write` 为止。备妥 `build/stage/` 中所引章、角色和图。用干净的 `build/presentation/` 位置执行 `npm run make:presentation`。
 
-选用当次 `web.md`、`presentation.pdf`、`presentation.pptx` 和 `slides/`。按现行固定版的 `manifest.json` 结构，另行记录实际输入和输出文件相对路径与 SHA-256。生成器不自动切换正式版。将完整文件组放进新的固定版目录，再切换 `current.json` 的 `edition` 并重建。网页、投影、PDF 和 PPTX 必须指向相同专业内容。当前脚本有 144 页约束，改变页数前要一并处理页序、引用和读本约束。
+选用当次 `web.md`、`presentation.pdf`、`presentation.pptx` 和 `slides/`。按现行固定版的 `manifest.json` 结构，另行记录实际输入和输出文件相对路径与 SHA-256。常规构建在目录生成后逐项核对所选清单的输入。仅 Markdown、TXT、Python 和 SVG 文件的 LF 与 CRLF 可等价。若输入变化或缺失，查明原因，恢复误改或用实际输入重制整组。保留旧清单，不用现稿摘要覆盖旧清单。生成器不自动切换正式版。将完整文件组放进新的固定版目录，再切换 `current.json` 的 `edition` 并重建。网页、投影、PDF 和 PPTX 必须指向相同专业内容。当前脚本有 144 页约束，改变页数前要一并处理页序、引用和读本约束。
 
 ## 构建、选取与发布
 

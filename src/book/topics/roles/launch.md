@@ -316,13 +316,13 @@
 
 </details>
 <details class="result-card" id="aws-l551">
-<summary>生产环境中的实际版本　·　工作产物</summary>
+<summary>生产部署记录　·　工作产物</summary>
 
-**用途**　确认制品已实际投入正式运行（Artifact · [released product in production](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md)）
+**用途**　记录并签认制品已部署至生产环境（Artifact · [released product in production](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md)）
 
 - **工作依据与内容**　取得开放决定、变更批准和回退安全确认后，按部署手册利用已验证的流水线发布，对照交付清单执行即时冒烟测试和健康检查。
 - **完成条件**　记录版本和完整服务、镜像、迁移清单，逐环境、逐批次记部署时间，注明开放时的功能开关、实际执行的迁移及可逆性，保留检查结果和发布经理、可靠性工程师、值班工程师签认。
-- **使用与交接**　值班人员据此确认实际运行内容，测试人员据此验证生产，安全与架构人员追溯变更及初始状态。
+- **使用与交接**　值班人员据此查明当次部署的实际组合，测试人员据此验证生产，安全与架构人员追溯变更及初始状态。这是原卡规定的经签认部署记录，不是产品自身；实际运行组合随后可能改变，向用户开放及用户能否取得服务仍须分别查明。
 - **加速路径**　必须实际部署。
 
 主责　[发布经理](./release-manager.md#aws-7-launch)　·　[流程表第 551 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L551)

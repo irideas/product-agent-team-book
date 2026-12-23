@@ -134,6 +134,8 @@ for(const [path, html] of pages){
 }
 if(slides.size !== sheetCount) throw Error('PDF page references')
 const step=(ch,dir)=>inSequence(ch)?'<a href="#'+ch.id+'">'+dir+' · '+ch.text+'</a>':''
+const packages = JSON.parse(file('build/stage/.vitepress/packages.json'))
+
 const content = chapters.map((ch,i)=>{
   const md = withChanges(file(source(ch)), edition)
   const html = pages.get(location(ch))
@@ -143,6 +145,15 @@ const content = chapters.map((ch,i)=>{
   // A legacy URL keeps its local landing point online. In the single-file
   // edition the original fragment already belongs to the relocated section.
   let body=reader.render(md).replace(/<(?:a|span) id="[\w-]+" data-relocated><\/(?:a|span)>/g,'')
+
+  if (ch.channel === 'resources-channel' && ch.id.startsWith('skill-')) {
+    const item = packages.find(x => 'skill-' + x.id === ch.id)
+    const zip = readFileSync(root + 'downloads/' + item.filename)
+    if (createHash('sha256').update(zip).digest('hex') !== item.sha) throw Error('Package mismatch: ' + item.id)
+    body = body.replace(/<span class="package-access">[^<]+<\/span>/,
+      `<a href="/downloads/${item.filename}" download>下载完整技能包（ZIP，${item.size} 字节）</a>`)
+    if (!body.includes('href="/downloads/' + item.filename + '"')) throw Error('Missing offline link: ' + item.id)
+  }
 
   if (ch.id === 'talk-web') {
     const sections = JSON.parse(file('build/stage/.vitepress/sections.json'))

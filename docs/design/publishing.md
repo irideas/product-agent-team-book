@@ -11,13 +11,13 @@
 | `src/site/.vitepress/` | `chapters.json` 维护书的层级、顺序与入口。配置、`BookChannels.vue`、`BookLayout.vue` 和离线读本共同使用归属。收录路由、是否列入目录与是否进入连续阅读是三个决定。 |
 | `src/resources/` | `catalog.json` 选定技能标识、实际刊发日期和包内文件，`skills/<id>/` 为真实文件。`scripts/skills.py` 以包内路径和字节核对固定 ZIP、输入和输出摘要。详情文件、复制原文和取件都服从同一选择。 |
 | `src/presentations/team-development/` | `presentation.txt` 是唯一演示编辑源。`scripts/presentation.py` 还取所引章名、角色资料和共用图。页序变化保留主题锚，站内引用显示当版页码。 |
-| `artifacts/` | `resources/<id>/<version>/` 保留选定包和清单。`presentations/team-development/current.json` 选择整版逐页稿、投影图、PDF 和 PPTX。清单给出确切字节依据，不凭名称选“最新”。 |
+| `artifacts/` | `resources/<id>/<id>.zip` 与同目录 `manifest.json` 固定刊发包。`presentations/team-development/current.json` 选择整版逐页稿、投影图、PDF 和 PPTX。清单给出确切字节依据，不凭名称选“最新”。 |
 | `CHANGELOG.md` | `scripts/edition.mjs` 与读本组装使用同次构建身份，记录页采用真实源提交和读者摘要。本地预览不生成正式号。 |
 
 ## 站点与离线读本
 
 1. `scripts/assemble.py` 重建临时 `build/stage/` 和输出位置。复制书稿、站点界面和公开素材，选用固定制品并投影到使用入口。包的原始材料目录和模型映射不直接当页面发布。
-2. `scripts/contents.mjs` 在临时树生成目录及查阅内容。混合页面保留作者写的导读和专业说明，只更新指定生成区。VitePress 1.6.4 和现有主题由临时树生成 `build/review/site/`。
+2. `scripts/contents.mjs` 在临时树生成目录及查阅内容。混合页面保留作者写的导读和专业说明，只更新指定生成区。以组装好的页面、共用图、演示编辑源和生成器核对所选演示组的实际输入，发现变化或缺失时停止出版并列出差异。VitePress 1.6.4 和现有主题由临时树生成 `build/review/site/`。
 3. `scripts/reader.mjs` 使用组装后的实际内容、图、深链及附件生成 `book.html`、`chapters.html` 和 `SHA256SUMS`。整套 `build/review/` 供离线阅读。Pages 只取其中的 `site/`，不把工作区、缓存或离线包整个公开。
 
 **发布范围。** 页面与下载从选定项生成，不扫描目录自动发布历史文件。撤出资源时必须同时消除归档生成、别名、旧 ZIP 投影、离线依赖、搜索和书内失效引用。失效资源不保兼容。有效知识留在适当章节。单份 Presentation 直接展示，旧的有效作品引用和下载路径可指向同版文件。没有目录项的变更记录仍需有独立页面与页脚入口。作者路径与网站路径不必相同。

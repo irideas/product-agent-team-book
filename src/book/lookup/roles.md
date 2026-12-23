@@ -1,6 +1,6 @@
 # 专业角色与成果 {#role-reference}
 
-**想查一项成果由谁主责？** 在[矩阵](#role-matrix)中选阶段和角色的交点。例如，打开[业务分析师在 Define 的主责](../topics/roles/define.md#p2-r3)，可对照[获批需求](../topics/roles/define.md#aws-l174)与[跨专业需求确认](../topics/roles/define.md#aws-l199)。前者要有权采用，后者说明各执行方能承接的部分与例外。
+已知成果名称时，可通过全书搜索直接打开对应成果卡。若要比较某一阶段由哪些专业负责，可在[九阶段主责矩阵](#role-matrix)选角色与阶段的交点。例如，打开[业务分析师在 Define 的主责](../topics/roles/define.md#p2-r3)，可对照[获批需求](../topics/roles/define.md#aws-l174)与[跨专业需求确认](../topics/roles/define.md#aws-l199)。前者要有权采用，后者说明各执行方能承接的部分与例外。
 
 **想了解谁会用到这些成果？** 从[十四种角色的职责](../topics/roles/overview.md#role-overviews)进入相应的跨阶段工作。按问题找关联成果，见[专业实践](./practices.md#practice-reference)。要把分工用于自己的团队，先读[专业责任和交付约定](../topics/roles.md#aws-deliverables)及[一次导出的协作推演](../topics/roles.md#role-dependencies)。
 
@@ -28,7 +28,7 @@
 
 ## 主责统计的依据 {#role-counts}
 
-Build 的最小可行产品 [MVP](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) 是独立 Artifact，原卡明确写 Developer 为 Primary owner、Product Owner 为 Stakeholder。它综合代码、自动化测试和可观测实现，判断的是首个端到端可用产品是否成立；它不等同原型，也不是完整功能版本。该卡计入 Developer × Build 一次，不能因其由多种工件组成而删掉，也不能给 Product Owner 再计一次。
+Build 的最小可行产品 [MVP](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) 是独立 Artifact，原卡明确写 Developer 为 Primary owner、Product Owner 为 Stakeholder。在该AWS样例中，MVP属于产品首轮迭代，综合代码、自动化测试和可观测实现，判断该轮端到端可用产品是否成立；它不等同原型，也不是完整功能版本。本书的通用MVP定义不以是否首轮建设为必要条件。该卡计入 Developer × Build 一次，不能因其由多种工件组成而删掉，也不能给 Product Owner 再计一次。
 
 [14 份 Role 说明](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-14-roles)的责任表中，标为 A 的条目对应 284 项成果。另两项是 [Define 的共同签认](../topics/roles/define.md#aws-l199)和 [Build 的 MVP](../topics/roles/build.md#aws-l402)。前者由实际承担相应要求的专业共同确认，不要求十四个角色通签。后者在 Developer 角色表的 A 栏未单列，原成果卡明确指定了主责。职责表与成果卡是不同视角，统计以原卡 Primary owner 为准，不能根据活动文档中的角色排序、Stakeholder 或消费方推断主责。
 

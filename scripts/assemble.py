@@ -2,6 +2,7 @@
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
 import skills
 from lookup import join_views
@@ -19,6 +20,30 @@ def check(folder):
             raise ValueError(f"Changed fixed file: {path}")
 
 
+def check_inputs():
+    """Run after chapters and generated reference sections have been assembled."""
+    inputs = json.loads((EDITION/"manifest.json").read_text())["inputs"]
+    required = {"src/presentations/team-development/presentation.txt", "scripts/presentation.py"}
+    missing = required.difference(inputs)
+    if missing:
+        raise ValueError(f"Incomplete Presentation input list: {sorted(missing)}")
+    changed = []
+    for name, expected in inputs.items():
+        path = Path(name)
+        if not path.is_file():
+            changed.append(name + " (missing)")
+            continue
+        data = path.read_bytes()
+        if skills.digest(data) == expected:
+            continue
+        if path.suffix in {".md", ".txt", ".py", ".svg"}:
+            lf = data.replace(b"\r\n", b"\n")
+            if expected in {skills.digest(lf), skills.digest(lf.replace(b"\n", b"\r\n"))}:
+                continue
+        changed.append(name)
+    if changed:
+        raise ValueError("Review changed inputs and rebuild the Presentation:\n" + "\n".join(changed))
+
 def write(path, text):
     output = STAGE / path
     output.parent.mkdir(exist_ok=True, parents=True)
@@ -27,7 +52,11 @@ def write(path, text):
 
 def presentations():
     check(EDITION)
-    shutil.copytree(EDITION/"slides", PUBLIC/"lecture")
+    # Publish only the projections in the selected edition, never adjacent work files.
+    (PUBLIC/"lecture").mkdir()
+    for name in json.loads((EDITION/"manifest.json").read_text())["files"]:
+        if re.fullmatch(r"slides/\d+\.webp", name):
+            shutil.copyfile(EDITION/name, PUBLIC/"lecture"/Path(name).name)
     shutil.copyfile(EDITION/"presentation.pdf", PUBLIC/"team-development.pdf")
     shutil.copyfile(EDITION/"presentation.pptx", PUBLIC/"downloads/lecture.pptx")
     raw = (EDITION/"web.md").read_text()
@@ -75,6 +104,11 @@ def model_examples():
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--check-presentation-inputs"]:
+        check_inputs()
+        sys.exit(0)
+    if sys.argv[1:]:
+        sys.exit("Expected no arguments or --check-presentation-inputs")
     for folder in [STAGE, Path("build/review")]:
         if folder.resolve().parent != Path("build").absolute() or folder.is_symlink():
             raise ValueError(f"Unexpected output directory: {folder}")

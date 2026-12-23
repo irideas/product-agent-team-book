@@ -21,7 +21,7 @@ const short: Record<string,string> = {
   'topic-decisions':'研发决策与知识管理', 'topic-workspace':'信息治理与工程文档',
   'configuration-delivery':'配置、版本与交付', 'topic-autonomy':'自主与监督',
   'topic-value':'产品价值与投入', 'eng-development':'开发技术与重构', 'eng-work-management':'研发活动与工作管理',
-  'topic-work-management':'产品研发的组织与交付', 'topic-prototype':'业务规则与版本演进', 'value-operation':'收益实现与持续经营', 'delivery-identity':'跨应用产品契约', 'topic-roles':'PDLC 专业角色',
+  'topic-work-management':'产品研发的组织与交付', 'topic-prototype':'业务规则与版本演进', 'value-operation':'收益实现与持续经营', 'delivery-identity':'跨应用产品契约', 'topic-roles':'角色与专业分工',
   collaboration:'个人智能体协作设计', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队组织与专业角色',
   responsibility:'跨阶段职责交接', product:'产品模型与约定', system:'工程体系的采用与裁剪',
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
@@ -40,7 +40,8 @@ function sidebar(tree: typeof chapters) {
       const links = group.items.filter(ch => !('lead' in ch && ch.lead) && !('hub' in ch && ch.hub)).map(ch => ({
         link: ch.link, text: short[ch.id] ?? ch.text,
         ...(ch.id === 'role-reference' && 'pages' in ch
-          ? { collapsed: true, items: ch.pages.map((p,i)=>i ? p : {...p, text:'十四种角色的职责', collapsed:true, items:ch.profiles}) }
+          ? { collapsed: true, items: ch.pages.map((p,i)=>i ? p : {...p, text:'十四种专业角色', collapsed:true,
+            items:ch.profiles.map(role=>({...role,text:role.text.replace(/的跨阶段工作$/, '')}))}) }
           : 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
       }))
       if ('compact' in group && group.compact) return links

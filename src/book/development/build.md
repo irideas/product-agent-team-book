@@ -42,7 +42,7 @@ Build 交付的是实现及其实际组合：相互兼容的组件、构建制�
 
 [测试预期的来源](../organization/responsibility.md#post-work)也会改变结论。实现和自动检查若沿用同一份错误示例，集成成功也可能掩盖对外方规则的误解。
 
-**Definition of Done（完成定义）** 规定一项增量必须满足的质量条件。[本批评议及其记录](./lifecycle.md#completion-and-acceptance)另有完成条件。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。交出增量和允许正式使用，需要分别判断。
+在产品增量的语境下，**Definition of Done（完成定义）** 规定相应增量必须达到的条件。[本批评议及其记录](./lifecycle.md#completion-and-acceptance)另有完成条件。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。交出增量和允许正式使用，需要分别判断。
 
 使用完成定义时先说清对象。修复是否生效、证据能否支持判断、约定记录是否完整要分别说明。测试报告如实记载了失败，也可能满足报告的完成定义。若该项失败违反增量的接受条件，完整报告仍不能证明增量可接受。
 
@@ -66,13 +66,19 @@ Build 交付的是实现及其实际组合：相互兼容的组件、构建制�
 
 在预订服务中，模拟“已收件”和“已分配”两种回复的交互原型，能检查组织者是否分得清两种状态。完成实际申请、识别同笔重试、查询设施方记录，并从用户入口展示正确结果，才形成可以独立接受的预订增量。后续可以再交新的查询方式或支持另一个受众，前提是它们满足原有保证；单独一个页面或接口，也可以是有价值的实现产物，但若依赖尚未接通，就不能按一个已经完成的用户结果接收。
 
-本书所说的 MVP（Minimum Viable Product，最小可行产品）是首个能让目标用户得到实际价值、让团队从使用中学习的有限范围版本。在 [AWS MVP 原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)中，它由实现、自动测试、观测等多个成果组合，独立记录就绪判断。小范围试验可以模拟部分依赖。交付 MVP 时，团队要说明首批用户能实际办成哪些事，并提供相应的证据。大小、视觉精细程度和代码是否可复用，都不决定它属于哪一种成果。
+本书所说的 MVP（Minimum Viable Product，最小可行产品）是围绕选定用户的问题形成的最小连贯可用产品，使团队能够从真实使用取得有意义的价值或反馈。在新产品建设的情境中，它通常是首期产品成果。已有产品探索新方向时，也可以围绕新问题形成 MVP。发布次数和版本名称不能决定产品是否满足这些条件。
+
+在 [AWS MVP 原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)中，它是该样例的首轮产品版本，由实现、自动测试、观测等成果共同形成，并独立记录就绪判断。团队据此判断实际用户能否在规定条件下完成核心任务，而不只评价组成部分是否各自就绪。
+
+探索原型和受控试验可以模拟某些尚未取得的依赖。如果本次目标已经要求使用者取得真实业务结果，这些模拟条件必须与实际能力明确区分，不能以模拟的业务成功代替真实产品履约。
+
+交付 MVP 时，应说明用户实际可以完成哪些工作、必要条件、支持限制及相应依据。功能多少、视觉精细程度及原型代码能否复用，都不能单独决定成果是否属于 MVP。
 
 [代码提交、构建记录和运行记录](./basis.md#basis-information)各有用途。代码提交显示源码的变化，构建记录说明怎样生成制品，运行记录则说明该制品在特定配置、数据和依赖下的表现。交接时要留下影响后续工作的[配置与变更依据](./practices.md#practice-16)，注明开关状态、接口版本、环境差异及限制；权限或凭据按受控方式取得，不抄入交接材料。源码相同而环境选择了另一接口，或者同一个构建标签实际对应不同制品，都要重新核对受影响结论。
 
-![询价应保留原票。开发人员注明哪次调用会改变原票状态，交出制品、配置和依赖，以及同一张票在询价前后的记录。开放许可另行决定。](../public/build-increment-package.svg)
+![设施方已受理但答复丢失。按原申请标识重试后，核对设施方只有一笔申请记录。](../public/build-increment-package.svg)
 
-*图　实现者交出可辨认的增量，并说明哪些调用会改变原票状态。*
+*图　以预约申请重试为例，交验增量时要说明实际使用的制品、配置和依赖，给出两次请求与同一笔受理记录的对应依据。*
 
 ### 从制品找回实际实现条件 {#build-origin}
 
@@ -151,7 +157,7 @@ AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organizati
 | 评估工作方法 | [Project Manager (Delivery)](../organization/team.md#role-project-manager) | [工作方式改进](../topics/roles/build.md#aws-l399) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/process-improvement-actions.md) · [399](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L399) |
 | 执行防御性检查 | [Security & Compliance](../organization/team.md#role-security-compliance)、[Developer](../organization/team.md#role-developer) | [防御性检查报告](../topics/roles/build.md#aws-l400) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/vulnerability-scan-report.md) · [400](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L400) |
 | 分流风险并跟踪处置 | [Security & Compliance](../organization/team.md#role-security-compliance) | [风险分流](../topics/roles/build.md#aws-l401) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/triaged-vulnerabilities.md) · [401](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L401) |
-| 交付最小产品 | [Developer](../organization/team.md#role-developer)、[Product Owner](../organization/team.md#role-product-owner) | [最小可用产品](../topics/roles/build.md#aws-l402) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) · [402](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L402) |
+| 交付最小产品 | [Developer](../organization/team.md#role-developer)、[Product Owner](../organization/team.md#role-product-owner) | [最小可行产品](../topics/roles/build.md#aws-l402) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) · [402](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L402) |
 | 落实已分配事项 | [Developer](../organization/team.md#role-developer) | [已实现任务](../topics/roles/build.md#aws-l403) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/implemented-workitems.md) · [403](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L403) |
 | 实现产品功能 | [Developer](../organization/team.md#role-developer) | [功能实现](../topics/roles/build.md#aws-l404) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/feature-code.md) · [404](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L404) |
 | 评议代码 | [Developer](../organization/team.md#role-developer)、[Security & Compliance](../organization/team.md#role-security-compliance) | [代码评议](../topics/roles/build.md#aws-l405) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/reviewed-code.md) · [405](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L405) |

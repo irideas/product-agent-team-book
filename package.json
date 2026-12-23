@@ -7,7 +7,7 @@
   },
   "packageManager": "npm@11.21.3",
   "scripts": {
-    "build": "python3 scripts/assemble.py && node scripts/contents.mjs --write && vitepress build build/stage && node scripts/reader.mjs",
+    "build": "python3 scripts/assemble.py && node scripts/contents.mjs --write && python3 scripts/assemble.py --check-presentation-inputs && vitepress build build/stage && node scripts/reader.mjs",
     "preview": "vitepress preview build/stage",
     "package:skills": "python3 scripts/skills.py --package",
     "make:presentation": "python3 scripts/presentation.py"

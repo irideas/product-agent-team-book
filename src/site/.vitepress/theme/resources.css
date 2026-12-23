@@ -54,6 +54,16 @@ body:has(.package-dialog[open]) { overflow:hidden; }
 .package-dialog footer button { padding-left:0; }
 .package-dialog small { display:block; font-size:.8rem; }
 .package-dialog .get-package { color:white; background:var(--book-link); border-radius:7px; padding:.6rem .85rem; font-weight:600; }
+.package-dialog .package-action { text-align:right; max-width:24rem; }
+.package-action output:not(:empty) { display:block; margin-top:.3rem; font-size:.86rem; line-height:1.45; }
+.package-dialog .get-package[aria-disabled="true"] { cursor:progress; }
+@media(max-width:849px) {
+  .resource-hub .package-dialog > footer:has(output:not(:empty)) {
+    display:grid; grid-template-columns:1fr; max-height:43dvh; overflow:auto;
+  }
+  .package-dialog .package-action:has(output:not(:empty)) { text-align:left; }
+}
+
 @media(min-width:850px) {
   .files > summary { display:none; }
 }
@@ -75,7 +85,7 @@ body:has(.package-dialog[open]) { overflow:hidden; }
   .file-view { flex:1; }
   .paper { padding:.9rem 1rem 2rem; }
   .resource-hub .package-dialog > footer:has(small) { display:grid; grid-template-columns:1fr; max-height:43dvh; overflow:auto; }
-  .package-dialog footer:has(small) a.get-package { text-align:center; }
+  .package-dialog footer:has(small) .get-package { text-align:center; }
   .package-dialog footer { padding-bottom:max(.65rem,env(safe-area-inset-bottom)); }
   .package-dialog .get-package { padding:.6rem; }
 }

@@ -122,7 +122,7 @@ def write(stage):
                 f"`{name}`　·　ChatGPT Dots　·　[取用条件与下载](#adopt-{name})　·　[书中方法](../../{article}.md#{ref})",
                 item["basis"], viewer(item,files),
                 f"## 使用条件与下载 {{#adopt-{name}}}",
-                f"[下载完整技能包（ZIP，{record['bytes']:,} 字节）](/downloads/{archive.name})。保留目录结构。网站不执行安装，实际可用范围取决于宿主条件与授权。",
+                '<span class="package-access">请启用 JavaScript，在技能详情中核对并下载整包</span>。保留目录结构。网站不执行安装，实际可用范围取决于宿主条件与授权。',
                 f"SHA-256　`{record['sha256']}`",
                 "读者可在自己的项目内部使用、复制、修改和组合随书原创资料。此授权不包括对外再分发或再许可。第三方资料遵循各自许可。",
                 "[返回资源](../index.md#practice-resources)"]

@@ -41,10 +41,10 @@ AWS 的产品开发生命周期（PDLC）样例用成果卡描述工作产物（
 | [签署版产品章程](./roles/define.md#aws-l168) | Artifact | 载有决定范围、投入和权责的正式文本 | 是否由适当主体签署，授权何时生效，哪些范围受到约束 |
 | [架构决定记录](./roles/design.md#aws-l251) | Outcome | 各项决定的取舍、背景、版本及替代记录 | 关键取舍是否都可追溯。已被替代的决定只解释历史 |
 | [升级规则](./roles/plan.md#aws-l323) | Outcome | 规则正文及批准记录 | 规则是否已生效，相关角色是否知道在什么条件下向谁提出问题 |
-| [最小可用产品](./roles/build.md#aws-l402) | Artifact | 同一版本的可运行产品及其相关材料 | 约定的核心路径是否能由实际使用者独立完成 |
+| [最小可行产品](./roles/build.md#aws-l402) | Artifact | 同一版本的可运行产品及其相关材料 | 约定的核心路径是否能由实际使用者独立完成 |
 | [功能就绪评估](./roles/verify.md#aws-l482) | Artifact | 含观察、覆盖、剩余风险和建议的评估报告 | 是否已有足够依据作出专业判断，哪些风险仍须决定人处理 |
 | [放行决策材料](./roles/launch.md#aws-l546) | Outcome | 评议所需的候选、风险、就绪意见和恢复材料 | 是否已具备评议条件。另有[放行决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)说明最终选择 |
-| [正式部署记录](./roles/launch.md#aws-l551) | Artifact | 原文标题指向已发布产品，正文定义的是经签认的部署记录 | 当时什么版本进入哪个环境，之后是否回退，当前入口实际提供什么 |
+| [生产部署记录](./roles/launch.md#aws-l551) | Artifact | 原文标题指向已发布产品，正文定义的是经签认的部署记录 | 当时什么版本进入哪个环境，之后是否回退，当前入口实际提供什么 |
 | [客户启用记录](./roles/operate.md#aws-l621) | Artifact | 分群记录、启用时间和遇到的困难 | 哪些使用者实际达到约定的启用条件 |
 | [后续投入决定](./roles/iterate.md#aws-l684) | Outcome | 决议、依据、范围与生效条件的记录 | 已选择继续、改变或退出。后续实施情况另查 |
 

@@ -202,7 +202,7 @@ AWS Samples 的 [AI-PDLC 九阶段总表](https://github.com/aws-samples/sample-
 - **Entry criteria** 列出开始工作所需的前提。
 - **Exit signal** 说明如何从事实辨认工作以何种方式结束，可能包括延后或取消。
 
-原卡中的 **Accelerated MVP** 给出精简开发最小可用产品时的处理建议。选用前要查清这些简化做法所依赖的条件在当前产品中能否成立。样例把发布决定所用的资料包也归为 Outcome。读者仍须另查有权者是否已经作出决定、决定是否已经实施。
+原卡中的 **Accelerated MVP** 给出精简开发最小可行产品时的处理建议。选用前要查清这些简化做法所依赖的条件在当前产品中能否成立。样例把发布决定所用的资料包也归为 Outcome。读者仍须另查有权者是否已经作出决定、决定是否已经实施。
 
 **采用范围。** 本书保留九阶段的目的和专业依赖。各章先说明如何形成和使用判断，再说明商业背景、可调整的安排与受托边界。这里的 Personal Agent 与团队分工、内部服务取舍、预约服务修复示例和退回条件是本书的设计分析。样例的会议节奏、材料件数、签认安排和商业假设不直接成为其他组织的规则。以下专业来源分别补足具体判断。
 
@@ -240,7 +240,7 @@ AWS 的[隐私影响评估卡](https://github.com/aws-samples/sample-claude-code
 
 [Site Reliability Engineer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md) · [Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md) · [Customer Support / Success](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/customer-support.md)
 
-**从角色卡反查会有遗漏。** 固定总表第 402 行列出最小可用产品（MVP）的交付。[MVP 成果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)明确由开发人员主责、Product Owner 参与，但同版开发人员的角色卡没有单列这项成果。因此查阶段责任要对照[构建章的索引](../development/build.md#basis-build)，不能用角色卡里没写这一条来免除交付责任。另有跨专业共同确认的成果，保留共同分工，不人为指定单一角色。
+**从角色卡反查会有遗漏。** 固定总表第 402 行列出最小可行产品（MVP）的交付。[MVP 成果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)明确由开发人员主责、Product Owner 参与，但同版开发人员的角色卡没有单列这项成果。因此查阶段责任要对照[构建章的索引](../development/build.md#basis-build)，不能用角色卡里没写这一条来免除交付责任。另有跨专业共同确认的成果，保留共同分工，不人为指定单一角色。
 
 ### 专业主责与签认的来源 {#sample-roles}
 

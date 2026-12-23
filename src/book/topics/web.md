@@ -156,4 +156,4 @@ Google 的 [Core Web Vitals](https://web.dev/articles/vitals) 提供真实浏览
 
 一个 Product Agent Team 要交付有价值的 Web 软件，所需的不仅是能够使用某种前端框架的成员。它需要用户研究、交互与服务设计、需求与业务分析、客户端与服务端专业工程、质量、安全、性能与运行能力。具体由哪些岗位和成员承担可以因产品而异，重要的是对实际业务行为、使用条件及专业成果的覆盖没有缺失，团队能确认用户在约定条件下实际取得的结果。
 
-从业务要求追溯到具体实现，可读[产品定义、设计与实现](./prototype.md#topic-prototype)。当服务恢复后仍有未确认的取消请求，参见[产品运行与服务接管](./operations.md#operations-recovery)。
+从业务要求追溯到具体实现，可读[产品定义、业务规则与版本演进](./prototype.md#topic-prototype)。当服务恢复后仍有未确认的取消请求，参见[产品运行与持续履责](./operations.md#operations-recovery)。
