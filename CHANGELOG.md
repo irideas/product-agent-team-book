@@ -7,6 +7,10 @@
 
 ### 2026-12-23
 
+- 10:35:00 · [`7cf2adc`](https://github.com/irideas/product-agent-team-book/commit/7cf2adc1319656b1bfe72210745734d214340027)　页眉采用 Product Agent Team 短名，分开书内阅读、演示文稿和网站工具。全书地图增加四组专题入口，区分工程体系的建设与项目采用，新增换任案例直达链接。
+
+- 02:46:46 · [`6a0b9f7`](https://github.com/irideas/product-agent-team-book/commit/6a0b9f7d940c3832101b7e1fbd1a9433c79ab2a6)　区分三项研究与贯穿产品开发的三个专业维度，补充项目适用范围、并行工作条件与代表权限，同步结语总图和演示文稿。
+
 - 02:37:53 · [`459886b`](https://github.com/irideas/product-agent-team-book/commit/459886b9a81697452b8ada04a91e51c8801698d1)　说明岗位授权、产品与项目的责任范围、研究方案与实施依据的区别。模型清单直接列出正文中的专业字段和适用条件。
 
 - 02:31:55 · [`92f1df4`](https://github.com/irideas/product-agent-team-book/commit/92f1df40904c8e1ab54aecd5fdc0d15140b6ef09)　新增需求批准与专业承接图，重绘专业分工、岗位任职、预约状态和组合评价四图，同步宣讲及 PDF。
