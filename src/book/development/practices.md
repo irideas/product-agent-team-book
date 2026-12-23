@@ -310,7 +310,7 @@
 
 - **计划**　[可运行的持续集成与交付流水线](../topics/roles/plan.md#aws-l331)
 - **实现**　[最小可行产品](../topics/roles/build.md#aws-l402)、[已实现工作项](../topics/roles/build.md#aws-l403)、[功能代码](../topics/roles/build.md#aws-l404)、[已合入主干的代码](../topics/roles/build.md#aws-l406)、[已接入观测的代码](../topics/roles/build.md#aws-l408)、[集成测试结果](../topics/roles/build.md#aws-l411)、[技术阻碍得到解决](../topics/roles/build.md#aws-l417)
-- **迭代**　[应用补丁发布](../topics/roles/iterate.md#aws-l704)
+- **迭代**　[已发布的应用补丁版本](../topics/roles/iterate.md#aws-l704)
 
 </details>
 
@@ -348,7 +348,7 @@
 - **验证**　[回归测试结果](../topics/roles/verify.md#aws-l487)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)
 - **开放**　[生产部署记录](../topics/roles/launch.md#aws-l551)
 - **运行**　[依赖项补丁落实情况](../topics/roles/operate.md#aws-l616)
-- **迭代**　[应用补丁发布](../topics/roles/iterate.md#aws-l704)
+- **迭代**　[已发布的应用补丁版本](../topics/roles/iterate.md#aws-l704)
 
 </details>
 
@@ -410,7 +410,7 @@
 - **验证**　[面向开放的综合就绪评估](../topics/roles/verify.md#aws-l472)、[首批开放人群获批](../topics/roles/verify.md#aws-l473)、[开放日期承诺](../topics/roles/verify.md#aws-l474)、[已知问题与风险接受决定](../topics/roles/verify.md#aws-l475)、[迁移手册演练结果](../topics/roles/verify.md#aws-l480)、[生产就绪评议签认](../topics/roles/verify.md#aws-l481)、[功能就绪评估](../topics/roles/verify.md#aws-l482)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)、[开放准备进展材料](../topics/roles/verify.md#aws-l499)
 - **开放**　[发布当天的实时状态](../topics/roles/launch.md#aws-l538)、[继续或回退决定](../topics/roles/launch.md#aws-l539)、[回退安全性确认](../topics/roles/launch.md#aws-l542)、[发布期间的架构信号](../topics/roles/launch.md#aws-l543)、[发布现场执行安排](../topics/roles/launch.md#aws-l544)、[开放决策材料](../topics/roles/launch.md#aws-l546)、[是否开放的决定](../topics/roles/launch.md#aws-l547)、[生产部署记录](../topics/roles/launch.md#aws-l551)、[生产环境验证](../topics/roles/launch.md#aws-l552)、[发布窗口趋于稳定](../topics/roles/launch.md#aws-l553)
 - **运行**　[常态运行交接](../topics/roles/operate.md#aws-l639)
-- **迭代**　[弃用与退出计划](../topics/roles/iterate.md#aws-l703)、[应用补丁发布](../topics/roles/iterate.md#aws-l704)
+- **迭代**　[弃用与退出计划](../topics/roles/iterate.md#aws-l703)、[已发布的应用补丁版本](../topics/roles/iterate.md#aws-l704)
 
 </details>
 

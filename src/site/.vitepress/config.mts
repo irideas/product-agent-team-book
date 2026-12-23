@@ -44,6 +44,7 @@ const short: Record<string,string> = {
   'configuration-delivery':'配置、版本与交付', 'topic-autonomy':'自主与监督',
   'topic-value':'产品价值与投入', 'eng-development':'开发技术与重构', 'eng-work-management':'研发活动与工作管理',
   'topic-work-management':'产品研发的组织与交付', 'topic-prototype':'业务规则与版本演进', 'value-operation':'收益实现与持续经营', 'delivery-identity':'跨应用产品契约', 'topic-roles':'角色与专业分工',
+  'role-path-4':'UI/UX 设计师',
   collaboration:'个人智能体协作设计', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队组织与专业角色',
   responsibility:'跨阶段职责交接', product:'产品模型与约定', system:'工程体系的采用与裁剪',
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
@@ -76,7 +77,7 @@ function sidebar(tree: typeof chapters) {
       const links = group.items.filter(ch => !('lead' in ch && ch.lead) && !('hub' in ch && ch.hub)).map(ch => ({
         link: routeLink(ch), text: ('kind' in ch && ch.kind === 'case' ? '综合案例 · ' : '') + (short[ch.id] ?? ('label' in ch ? ch.label : ch.text)),
         ...('pages' in ch && ch.pages ? { collapsed: true, items: ch.pages.map(page => ({
-          link:page.link, text:page.text.replace(/的跨阶段工作$/, '').replace(/ 的专业主责$/, '')
+          link:page.link, text:short[page.id] ?? page.text.replace(/的跨阶段工作$/, '').replace(/ 的专业主责$/, '')
         })) } : {})
       }))
       if (!auxiliary.has(topic.id) || ('compact' in group && group.compact)) return links

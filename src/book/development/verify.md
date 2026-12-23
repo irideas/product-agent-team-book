@@ -41,7 +41,7 @@ NASA 的[产品验证与确认解释](https://www.nasa.gov/reference/2-0-fundame
 
 检验设计从**要支持的决定**开始。以老用户切换新版为例，团队先明确必须保住的结果：旧订单不能漏认、不能重复办，授权用户仍能取得正确状态。随后选能区分两种行为的条件：同一订单重试和新订单恰好同额，看似相近，预期相反。
 
-QA / Tester（质量与测试人员）规定拟检对象、阈值、观察条件和预期来源，业务分析人员用有效规则和事实数据说明预期为何成立；Developer（开发人员）提供可运行制品与定位手段；使用者与运行专业说明实际入口与恢复条件。项目经理再协调共用环境、夹具、修复与重测窗口。这些分工直接服务于判断，不以增加评审人数代替早期专业设计。
+QA / Tester（质量与测试专业）规定拟检对象、阈值、观察条件和预期来源，业务分析人员用有效规则和事实数据说明预期为何成立；Developer（开发人员）提供可运行制品与定位手段；使用者与运行专业说明实际入口与恢复条件。项目经理再协调共用环境、夹具、修复与重测窗口。这些分工直接服务于判断，不以增加评审人数代替早期专业设计。
 
 记录检验所指的产品版本、配置、环境、独立预期、实际观察和结论范围。面对没有取得预期结果的情形，先决定下一步该做什么。
 
@@ -149,7 +149,7 @@ QA / Tester（质量与测试人员）规定拟检对象、阈值、观察条件
 
 **三条箭头共同限制开放范围。** 三类证据可以并行取得。第一笔扣款是否生效仍然未知，客服就不能请旅客直接再付一次。团队据此建议暂缓开放受影响的渠道。有权者决定是否采纳及实际开放范围，其他渠道仍按各自的证据判断。
 
-**用户验收。** 在 Amazon Web Services（AWS）的样例中，Business Analyst（业务分析师）[组织用户验收测试](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/uat-coordination-results.md)（User Acceptance Testing，UAT），记录参与者、工作情境和结果。Web 产品要让使用者从自己的设备和获准入口尝试真实任务。AI 助手可以整理结果、对照接受条件、指出尚未处理的缺陷。[验收与试用签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/uat-beta-sign-off.md)由具有签认权限的质量与测试人员（QA / Tester）和产品负责人（Product Owner）依据验收结果与缺陷处置情况作出。助手提供的材料不能代替本人签认。
+**用户验收。** 在 Amazon Web Services（AWS）的样例中，Business Analyst（业务分析师）[组织用户验收测试](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/uat-coordination-results.md)（User Acceptance Testing，UAT），记录参与者、工作情境和结果。Web 产品要让使用者从自己的设备和获准入口尝试真实任务。AI 助手可以整理结果、对照接受条件、指出尚未处理的缺陷。[验收与试用签认](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/uat-beta-sign-off.md)由质量与测试专业（QA / Tester）和产品负责人（Product Owner）中具有相应权限的签认人依据验收结果与缺陷处置情况作出。助手提供的材料不能代替本人签认。
 
 **生产运行准备。** 在 Production Readiness Review（生产就绪评议，PRR）中，站点可靠性工程师、发布经理和架构师核实值守安排、服务目标、观测与回退能力。就改期服务而言，团队需要演示值守人员能否在承诺时间内查到交易结果，或将问题交给有权处置的人并得到答复。[接管服务的条件](../topics/operations.md#operations-takeover)需要日常运行人员在开放前参与确认。
 
@@ -177,7 +177,7 @@ AWS 阶段概述将上市准备材料列在发布工作下。交付项目经理�
 
 **首批用户已经选定，服务仍可能需要推迟开放。** AWS 的[首批用户示例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-launch-cohort.md)由 Product Sponsor 和 Product Owner 确认首批人群，写明扩大范围的条件和退出或回退办法。团队把适用的版本、环境、待处理的问题和拟开放日期交给 [Launch](./launch.md#phase-launch) 的负责人，由有权者根据实际部署条件决定能否执行。即使名单没有变化，共用的付款服务一旦换版，团队仍须说明[原来的意见还能支持哪些判断](./lifecycle.md#acceptance)。
 
-## 专业案例　能区分两种实现的测试设计 {#example-verify}
+## 教学推演　能区分两种实现的测试设计 {#example-verify}
 
 计费规则要求先把一个月的用量相加，最后才把费用四舍五入到分。另一种实现会先把每笔费用四舍五入，再相加。只用整分金额测试，两者完全一样。
 

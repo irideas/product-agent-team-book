@@ -347,13 +347,13 @@
 ## Developer（1） {#p9-r9}
 
 <details class="result-card" id="aws-l704">
-<summary>应用补丁发布　·　工作产物</summary>
+<summary>已发布的应用补丁版本　·　工作产物</summary>
 
-**用途**　发布修复后的应用版本（Artifact · [patched application release](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/patched-application-release.md)）
+**用途**　交付可识别的应用补丁版本及其变更和验证依据（Artifact · [patched application release](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/patched-application-release.md)）
 
-- **工作依据与内容**　依据优先缺陷、已知问题、技术债及安全依赖更新，汇合回归与集成结果和发布说明。
+- **工作依据与内容**　依据优先缺陷、已知问题、技术债及安全依赖更新，确定本版包含的缺陷修复、小幅改进和依赖更新。按正常发布标准检验，汇合回归与集成结果和发布说明。
 - **完成条件**　修复清单逐项关联问题编号，列明依赖升级，附测试覆盖证据。发布版本说明和变更记录，保留回退方案及实际部署记录。
-- **使用与交接**　客户取得修复，客服更新已知问题并处理相关工单，安全合规人员收集证据，可靠性工程师核实运行影响。
+- **使用与交接**　发布记录说明交付了哪一版。客服核实受影响的客户实际使用的版本和原问题是否解决，再更新已知问题并处理工单。安全合规人员收集依赖修补证据，可靠性工程师核实运行影响。
 - **加速路径**　发布补丁时必须具备。
 
 主责　[开发人员](./developer.md#aws-9-iterate)　·　[流程表第 704 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L704)

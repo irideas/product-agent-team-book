@@ -54,14 +54,14 @@
 <details class="result-card" id="aws-l605">
 <summary>事件通报的批准与送达　·　结果</summary>
 
-**用途**　确认事件沟通内容与范围（Outcome · [approved incident comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)）
+**用途**　核实事件通报事前获准，客户在约定时限内收到准确内容（Outcome · [approved incident comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)）
 
 - **工作依据与内容**　事件响应已经开始，根据通报时已知的影响范围、原因和缓解办法拟稿，确认需触发的监管或法律通知。
 - **完成条件**　保留草稿、核准稿及事前批准记录。原卡对一级严重事件明确要求先取得产品赞助人的批准。以送达记录确认客户在服务协议时限内收到准确通报，列明监管与法律通知的办理状态。
 - **使用与交接**　客户获知影响和应对措施，后续复盘可对照当时掌握的事实和实际告知时间。
 - **加速路径**　发生影响客户的事件时必需，其余可省。
 
-**结果的判断范围**　要查明的是“重大事件的对外口径获得发送前批准”。可核对获准的文稿和决定，另查实际送达。单凭这一结果，尚不能认定“获批瞬间消息已送达”。
+**结果的判断范围**　按这张原卡，一级严重事件的通报要同时满足两个条件。先核实谁有权批准，对照核准稿、批准时间与实际发出的内容，确认发送前已获产品赞助人批准。再按受影响客户核对送达记录、收到的内容和时间，确认通报准确且符合服务级别协议（SLA）规定的时限。只有批准记录，不能证明客户已收到；只有送达记录，也不能证明通报事先获准、内容准确。
 
 主责　[产品赞助人](./product-sponsor.md#aws-8-operate)　·　[流程表第 605 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L605)
 

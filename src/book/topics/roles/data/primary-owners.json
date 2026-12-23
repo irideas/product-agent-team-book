@@ -2495,7 +2495,7 @@
       "Product Sponsor",
       "Product Sponsor",
       "approved incident comms",
-      "确认事件沟通内容与范围",
+      "核实事件通报事前获准，客户在约定时限内收到准确内容",
       "phases/8-operate/outcomes/approved-incident-comms.md"
     ],
     [
@@ -2648,7 +2648,7 @@
       "Developer",
       "Developer",
       "patched application release",
-      "发布修复后的应用版本",
+      "交付可识别的应用补丁版本及其变更和验证依据",
       "phases/9-iterate/artifacts/patched-application-release.md"
     ],
     [

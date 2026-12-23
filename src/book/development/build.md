@@ -118,7 +118,7 @@ Build 交付的是实现及其实际组合：相互兼容的组件、构建制�
 
 Chief（团队负责人）组织各专业检查增量能否[共同使用](./lifecycle.md#joint)，向 Verify 说明实际运行了哪个版本、使用了什么配置和依赖、观察到什么、哪些条件尚未试过。若 Personal Agent（个人智能体）受托追查遗漏的旧入口，可以指出哪些原承诺尚未覆盖，不能把隔离环境里的成功转述成外部服务已履行。工作结果与采用后的收益仍需分别观察。
 
-## 专业案例　重复请求与支付结果的一致性 {#example-build}
+## 教学推演　重复请求与支付结果的一致性 {#example-build}
 
 顾客付款后网页没有回应，便又按了一次按钮。第一笔付款可能没有发出，也可能已扣款，只是回复没能送达。把支付按钮、订单服务和银行返回的结果接起来，才能判断重试该做什么。若界面只会让顾客重新付款，订单页即使显示正常，也还缺一项必要的保护。
 
@@ -132,7 +132,7 @@ Chief（团队负责人）组织各专业检查增量能否[共同使用](./life
 
 先查[过渡期承诺支持哪些组合](./delivery.md#compatibility-window)，再核对集成报告中每次测试对应的[构建、配置和环境](./fields.md#configuration)。要判断[这次增量是否可用](#basis-work-build)，得看新客户端连到旧服务时重试会不会重复扣款。**没测过的组合，结果未知，不能据此宣称不支持。** 若承诺覆盖它，交给 [Verify](./verify.md#phase-verify) 时就要指出这项[尚未排除的回归风险](../evolution/professional-autonomy.md#regression-duty)，说明还需在该组合上模拟回执丢失并重试。
 
-AWS 流程表同时列出 [QA / Tester（质量与测试人员）](../organization/team.md#role-qa-tester) 和 [Developer（开发人员）](../organization/team.md#role-developer)。[集成测试结果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md)进一步明确，QA / Tester 对这份结果负主责，Developer 参与测试和排查。
+AWS 流程表同时列出 [QA / Tester（质量与测试专业）](../organization/team.md#role-qa-tester) 和 [Developer（开发人员）](../organization/team.md#role-developer)。[集成测试结果卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/integration-test-results.md)进一步明确，QA / Tester 对这份结果负主责，Developer 参与测试和排查。
 
 例如，Developer 根据调用记录定位接口差异，交出修复和复现条件。QA / Tester 对照预期与实测结果，说明哪些新旧组合仍未覆盖。Chief 据此组织补测，或提出缩小本轮交付范围。即使交期迫近，Chief 也不能把专业人员标明的“未测”改成“通过”。
 
