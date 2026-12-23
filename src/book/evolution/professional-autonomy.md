@@ -104,7 +104,7 @@ L1 升至 L2，先需要当期需求承诺、真实客户端清单、变更依�
 
 若没有安全的人工替代，先停受影响的工作。记录里的等级改变后，接替者仍需要具备实际处置条件。
 
-拟恢复时，先查旧承诺、例外和受影响对象，重现导致漏判的条件，证明修复在当前版本仍有效，再按现行授权恢复允许的部分。若换人以后仍能识别同一个新风险，能支持对[团队接续](../organization/team.md#succession)的判断。若另一产品采用后也能控制自己的失效条件，才进一步支持[工程方法可复用](../development/engineering.md#transfer)。两者都无法替本次受影响的用户证明[实际补救完成](./service.md#outstanding)。
+拟恢复时，先查旧承诺、例外和受影响对象，重现导致漏判的条件，证明修复在当前版本仍有效，再按现行授权恢复允许的部分。若换人以后仍能识别同一个新风险，能支持对[团队接续](../organization/team.md#succession)的判断。若另一产品采用后也能控制自己的失效条件，才进一步支持[工程方法可复用](../topics/engineering/assets.md#independent-adoption)。两者都无法替本次受影响的用户证明[实际补救完成](./service.md#outstanding)。
 
 [Presentation 105 · 渠道失联后，补救责任仍在](../presentations/team-development/index.md#slide-64)
 

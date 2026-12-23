@@ -11,7 +11,7 @@
 
 一次变更可能需要组合多个实践，同一种实践也可以支持不同阶段的活动。例如，接口兼容性核验贯穿 Design、Build、Verify 和 Launch，运行中的异常又可能促使团队重新核验。
 
-本书按 Web 软件产品研发中的专业问题归纳出八组、30 项实践。编号只供查阅，团队按实际依赖组合使用。分类借鉴 [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) 的软件工程知识领域、[AWS AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases) 对产品过程与专业贡献的描述，以及 [OMG Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF) 对可组合实践的定义；具体划分属于本书。从[产品开发生命周期（PDLC）](./index.md#cycle-stages)可以查每个阶段的工作目的，从下列分组可以查具体做法。章末用[旧客户端的支持承诺](#practice-composition)说明怎样组合这些实践。怎样让不同实践使用相同的对象和判断依据，见[共同概念与完整方法的形成](./engineering.md#method-composition-foundation)。
+本书按 Web 软件产品研发中的专业问题归纳出八组、30 项实践。编号只供查阅，团队按实际依赖组合使用。分类借鉴 [SWEBOK](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics) 的软件工程知识领域、[AWS AI-PDLC 样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/README.md#the-9-phases) 对产品过程与专业贡献的描述，以及 [OMG Essence 1.2](https://www.omg.org/spec/Essence/1.2/PDF) 对可组合实践的定义；具体划分属于本书。从[产品开发生命周期（PDLC）](./index.md#cycle-stages)可以查每个阶段的工作目的，从下列分组可以查具体做法。章末用[旧客户端的支持承诺](#practice-composition)说明怎样组合这些实践。怎样让不同实践使用相同的对象和判断依据，见[多种实践怎样认出同一候选](./engineering.md#method-composition-foundation)。要把做法交给其他团队复用，还需说明[组合方法时怎样保留必要的依赖](../topics/engineering/assets.md#method-dependencies)。
 
 每项实践的做法和例子后可转到[跨阶段成果查阅](../lookup/practices.md#practice-reference)。例如，同一份集成测试结果，既可用于判断新旧接口能否共用，也能说明哪组制品经过检验。关联由本书按专业用途整理。项目采用哪些成果、需要什么证据，取决于具体承诺和风险。AWS 样例本身按[阶段与角色](../lookup/roles.md#role-matrix)组织工作。
 
@@ -148,7 +148,7 @@
 <summary>跨阶段查阅　·　需求澄清与基线维护</summary>
 
 - **定义**　[需求文档](../topics/roles/define.md#aws-l173)、[获准采用的需求](../topics/roles/define.md#aws-l174)、[可测试的接受条件](../topics/roles/define.md#aws-l175)、[需求追溯矩阵](../topics/roles/define.md#aws-l177)、[变更影响分析](../topics/roles/define.md#aws-l181)、[非功能需求文档](../topics/roles/define.md#aws-l184)、[测试与需求覆盖关系](../topics/roles/define.md#aws-l192)、[受影响群体清单](../topics/roles/define.md#aws-l194)、[相关方研讨结果](../topics/roles/define.md#aws-l196)、[跨专业需求确认](../topics/roles/define.md#aws-l199)
-- **设计**　[设计对需求的覆盖核对](../topics/roles/design.md#aws-l267)、[更新后的需求追踪矩阵](../topics/roles/design.md#aws-l268)、[业务规则目录](../topics/roles/design.md#aws-l270)
+- **设计**　[设计对需求的覆盖核对](../topics/roles/design.md#aws-l267)、[更新后的需求追溯矩阵](../topics/roles/design.md#aws-l268)、[业务规则目录](../topics/roles/design.md#aws-l270)
 - **计划**　[可承接的交付工作项](../topics/roles/plan.md#aws-l326)
 - **实现**　[澄清后的需求](../topics/roles/build.md#aws-l412)、[变更影响报告](../topics/roles/build.md#aws-l413)、[需求问题记录](../topics/roles/build.md#aws-l415)、[变更决策材料](../topics/roles/build.md#aws-l423)
 
@@ -204,7 +204,7 @@
 
 - **发现**　[可行性初评](../topics/roles/discover.md#aws-l124)
 - **定义**　[解决方案建议](../topics/roles/define.md#aws-l178)、[技术可行性结论](../topics/roles/define.md#aws-l183)、[非功能需求文档](../topics/roles/define.md#aws-l184)、[依赖清单](../topics/roles/define.md#aws-l185)
-- **设计**　[自研、采购、合作或复用决定](../topics/roles/design.md#aws-l242)、[管理层对架构的批准](../topics/roles/design.md#aws-l244)、[技术选项评估](../topics/roles/design.md#aws-l249)、[架构文档](../topics/roles/design.md#aws-l250)、[架构决定日志](../topics/roles/design.md#aws-l251)、[设计评议决定日志](../topics/roles/design.md#aws-l276)
+- **设计**　[自研、采购、合作或复用决定](../topics/roles/design.md#aws-l242)、[管理层对架构的批准](../topics/roles/design.md#aws-l244)、[技术选项评估](../topics/roles/design.md#aws-l249)、[架构文档](../topics/roles/design.md#aws-l250)、[架构决策日志](../topics/roles/design.md#aws-l251)、[设计评议决策日志](../topics/roles/design.md#aws-l276)
 - **计划**　[技术支撑待办事项](../topics/roles/plan.md#aws-l327)
 - **实现**　[架构进展报告](../topics/roles/build.md#aws-l416)、[技术阻碍得到解决](../topics/roles/build.md#aws-l417)、[技术影响分析](../topics/roles/build.md#aws-l418)、[设计指导讨论记录](../topics/roles/build.md#aws-l419)、[架构符合性发现](../topics/roles/build.md#aws-l420)、[已更新的架构决定记录](../topics/roles/build.md#aws-l421)
 - **验证**　[架构验证报告](../topics/roles/verify.md#aws-l496)、[架构风险报告](../topics/roles/verify.md#aws-l497)
@@ -342,7 +342,7 @@
 <summary>跨阶段查阅　·　软件配置与变更控制</summary>
 
 - **定义**　[需求追溯矩阵](../topics/roles/define.md#aws-l177)
-- **设计**　[更新后的需求追踪矩阵](../topics/roles/design.md#aws-l268)
+- **设计**　[更新后的需求追溯矩阵](../topics/roles/design.md#aws-l268)
 - **计划**　[功能开关计划](../topics/roles/plan.md#aws-l329)、[已配置可用的环境](../topics/roles/plan.md#aws-l330)、[可运行的持续集成与交付流水线](../topics/roles/plan.md#aws-l331)、[变更记录评议办法](../topics/roles/plan.md#aws-l351)
 - **实现**　[范围变更决定](../topics/roles/build.md#aws-l394)、[已合入主干的代码](../topics/roles/build.md#aws-l406)、[集成测试结果](../topics/roles/build.md#aws-l411)、[变更影响报告](../topics/roles/build.md#aws-l413)、[变更决策材料](../topics/roles/build.md#aws-l423)、[经过评议的变更记录](../topics/roles/build.md#aws-l428)
 - **验证**　[回归测试结果](../topics/roles/verify.md#aws-l487)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)
@@ -407,7 +407,7 @@
 <summary>跨阶段查阅　·　发布准备与受控开放</summary>
 
 - **计划**　[功能开关计划](../topics/roles/plan.md#aws-l329)、[部署操作手册](../topics/roles/plan.md#aws-l344)
-- **验证**　[面向开放的综合就绪评估](../topics/roles/verify.md#aws-l472)、[首批开放人群获批](../topics/roles/verify.md#aws-l473)、[开放日期承诺](../topics/roles/verify.md#aws-l474)、[已知问题与风险接受决定](../topics/roles/verify.md#aws-l475)、[迁移手册演练结果](../topics/roles/verify.md#aws-l480)、[生产就绪评议签认](../topics/roles/verify.md#aws-l481)、[分功能测试就绪评估](../topics/roles/verify.md#aws-l482)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)、[开放准备进展材料](../topics/roles/verify.md#aws-l499)
+- **验证**　[面向开放的综合就绪评估](../topics/roles/verify.md#aws-l472)、[首批开放人群获批](../topics/roles/verify.md#aws-l473)、[开放日期承诺](../topics/roles/verify.md#aws-l474)、[已知问题与风险接受决定](../topics/roles/verify.md#aws-l475)、[迁移手册演练结果](../topics/roles/verify.md#aws-l480)、[生产就绪评议签认](../topics/roles/verify.md#aws-l481)、[功能就绪评估](../topics/roles/verify.md#aws-l482)、[经确认的预发布环境](../topics/roles/verify.md#aws-l488)、[稳定的构建部署流水线](../topics/roles/verify.md#aws-l489)、[开放准备进展材料](../topics/roles/verify.md#aws-l499)
 - **开放**　[发布当天的实时状态](../topics/roles/launch.md#aws-l538)、[继续或回退决定](../topics/roles/launch.md#aws-l539)、[回退安全性确认](../topics/roles/launch.md#aws-l542)、[发布期间的架构信号](../topics/roles/launch.md#aws-l543)、[发布现场执行安排](../topics/roles/launch.md#aws-l544)、[开放决策材料](../topics/roles/launch.md#aws-l546)、[是否开放的决定](../topics/roles/launch.md#aws-l547)、[生产部署记录](../topics/roles/launch.md#aws-l551)、[生产环境验证](../topics/roles/launch.md#aws-l552)、[发布窗口趋于稳定](../topics/roles/launch.md#aws-l553)
 - **运行**　[常态运行交接](../topics/roles/operate.md#aws-l639)
 - **迭代**　[弃用与退出计划](../topics/roles/iterate.md#aws-l703)、[应用补丁发布](../topics/roles/iterate.md#aws-l704)
@@ -510,7 +510,7 @@
 - **定义**　[受影响群体清单](../topics/roles/define.md#aws-l194)、[市场进入计划草案](../topics/roles/define.md#aws-l198)
 - **验证**　[面向市场和分析师的预先说明](../topics/roles/verify.md#aws-l476)
 - **开放**　[董事会与投资人发布说明](../topics/roles/launch.md#aws-l536)、[内部发布通告](../topics/roles/launch.md#aws-l537)、[分析师意见与媒体报道](../topics/roles/launch.md#aws-l540)、[发布沟通执行记录](../topics/roles/launch.md#aws-l545)、[市场推广材料](../topics/roles/launch.md#aws-l556)、[对外发布公告](../topics/roles/launch.md#aws-l557)、[销售及支持人员的培训结果](../topics/roles/launch.md#aws-l559)、[发布邮件与通知](../topics/roles/launch.md#aws-l560)、[演示环境与样例](../topics/roles/launch.md#aws-l561)、[业务流程切换](../topics/roles/launch.md#aws-l564)、[正式运行的客户支持流程](../topics/roles/launch.md#aws-l565)
-- **运行**　[实际完成激活的客户](../topics/roles/operate.md#aws-l621)、[客户健康评分与风险名单](../topics/roles/operate.md#aws-l622)
+- **运行**　[客户启用记录](../topics/roles/operate.md#aws-l621)、[客户健康评分与风险名单](../topics/roles/operate.md#aws-l622)
 - **迭代**　[功能采用指标](../topics/roles/iterate.md#aws-l696)、[净推荐值与客户健康评分](../topics/roles/iterate.md#aws-l707)
 
 </details>
@@ -550,7 +550,7 @@
 
 - **发现**　[初始项目说明](../topics/roles/discover.md#aws-l135)、[领导层对问题与目标的共识](../topics/roles/discover.md#aws-l136)、[获批预算与投入承诺](../topics/roles/discover.md#aws-l138)、[发现阶段的去留决定](../topics/roles/discover.md#aws-l139)
 - **定义**　[获批的投入理由](../topics/roles/define.md#aws-l167)、[签署生效的产品章程](../topics/roles/define.md#aws-l168)、[获准采用的需求](../topics/roles/define.md#aws-l174)、[跨专业需求确认](../topics/roles/define.md#aws-l199)、[定义阶段出口决定](../topics/roles/define.md#aws-l200)
-- **设计**　[管理层对架构的批准](../topics/roles/design.md#aws-l244)、[范围与预算确认或变更请求](../topics/roles/design.md#aws-l245)、[风险处置决定获核准](../topics/roles/design.md#aws-l246)、[指导委员会阶段决定](../topics/roles/design.md#aws-l248)、[架构决定日志](../topics/roles/design.md#aws-l251)、[设计评议决定日志](../topics/roles/design.md#aws-l276)
+- **设计**　[管理层对架构的批准](../topics/roles/design.md#aws-l244)、[范围与预算确认或变更请求](../topics/roles/design.md#aws-l245)、[风险处置决定获核准](../topics/roles/design.md#aws-l246)、[指导委员会阶段决定](../topics/roles/design.md#aws-l248)、[架构决策日志](../topics/roles/design.md#aws-l251)、[设计评议决策日志](../topics/roles/design.md#aws-l276)
 - **计划**　[资源承诺获批](../topics/roles/plan.md#aws-l318)、[项目组合优先次序决定](../topics/roles/plan.md#aws-l320)、[进度与预算基线承诺](../topics/roles/plan.md#aws-l321)、[升级处理规则](../topics/roles/plan.md#aws-l323)、[收益计划获批](../topics/roles/plan.md#aws-l346)
 - **实现**　[范围变更决定](../topics/roles/build.md#aws-l394)、[商业论证复核或重估](../topics/roles/build.md#aws-l395)、[增量接受决定](../topics/roles/build.md#aws-l398)
 - **验证**　[已知问题与风险接受决定](../topics/roles/verify.md#aws-l475)、[合规放行或暂缓决定](../topics/roles/verify.md#aws-l483)、[用户验收或试用签认](../topics/roles/verify.md#aws-l484)

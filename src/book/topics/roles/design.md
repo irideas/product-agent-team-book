@@ -1,6 +1,6 @@
 # Design 的专业主责 {#roles-design}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Design 阶段正文](../../development/design.md#phase-design)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Design 阶段正文](../../development/design.md#phase-design)
 
 由有效需求发展专业方案，形成体验、架构、数据和接口等工作成果。本阶段共 35 项成果。
 
@@ -22,7 +22,7 @@
 - **使用与交接**　组合负责人和其他赞助人重新配置投入，产品负责人和业务分析师调整范围与收益计划，项目经理更新后续计划基准。
 - **加速路径**　小组在工作讨论中已确认一致时可省单独成果。
 
-原卡列举的输入　[获批的投入理由](./define.md#aws-l167)、[更新后的投资回报模型](./design.md#aws-l271)、[更新后的需求追踪矩阵](./design.md#aws-l268)、[范围与预算确认或变更请求](./design.md#aws-l245)、[技术选项评估](./design.md#aws-l249)。
+原卡列举的输入　[获批的投入理由](./define.md#aws-l167)、[更新后的投资回报模型](./design.md#aws-l271)、[更新后的需求追溯矩阵](./design.md#aws-l268)、[范围与预算确认或变更请求](./design.md#aws-l245)、[技术选项评估](./design.md#aws-l249)。
 
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　共同承担　[产品负责人](./product-owner.md#aws-3-design)、[业务分析师](./business-analyst.md#aws-3-design)　·　[流程表第 243 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L243)
 
@@ -147,7 +147,7 @@
 
 原卡列举的输入　[需求文档](./define.md#aws-l173)、[非功能需求文档](./define.md#aws-l184)、[适用法规清单](./define.md#aws-l186)、[安全控制要求](./define.md#aws-l187)、[架构文档](./design.md#aws-l250)、[交互与界面设计规格](./design.md#aws-l260)、[接口规格](./design.md#aws-l254)、[威胁模型](./design.md#aws-l255)。
 
-原卡列举的后续成果　[更新后的需求追踪矩阵](./design.md#aws-l268)。
+原卡列举的后续成果　[更新后的需求追溯矩阵](./design.md#aws-l268)。
 
 主责　[业务分析师](./business-analyst.md#aws-3-design)　·　共同承担　[安全与合规专业](./security-compliance.md#aws-3-design)　·　[流程表第 267 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L267)
 
@@ -170,14 +170,14 @@
 
 </details>
 <details class="result-card" id="aws-l268">
-<summary>更新后的需求追踪矩阵　·　工作产物</summary>
+<summary>更新后的需求追溯矩阵　·　工作产物</summary>
 
 **用途**　同步需求、设计和验证之间的追踪（Artifact · [updated traceability matrix](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-traceability-matrix.md)）
 
 - **工作依据与内容**　在原矩阵上结合架构、设计与接口规格、覆盖核对结果和正在形成的测试设计，补上从要求到实现与验证的路径。
 - **完成条件**　每项要求指向具体设计资料和章节，写明对应组件、接口或界面，并关联可供实施的测试设计。涉安全要求链接威胁模型条目，覆盖缺口标明严重程度。
 - **使用与交接**　安全人员支持审计和数据保护影响评估，架构师核实完整性，项目经理分析实施中变更，测试人员校准覆盖。
-- **加速路径**　追踪矩阵本身可省时可省此更新。
+- **加速路径**　追溯矩阵本身可省时可省此更新。
 
 原卡列举的输入　[需求追溯矩阵](./define.md#aws-l177)、[架构文档](./design.md#aws-l250)、[交互与界面设计规格](./design.md#aws-l260)、[接口规格](./design.md#aws-l254)、[设计对需求的覆盖核对](./design.md#aws-l267)、[与设计对应的测试设计](./design.md#aws-l272)。
 
@@ -434,17 +434,17 @@
 
 原卡列举的输入　[解决方案建议](./define.md#aws-l178)、[非功能需求文档](./define.md#aws-l184)、[技术可行性结论](./define.md#aws-l183)。
 
-原卡列举的后续成果　[自研、采购、合作或复用决定](./design.md#aws-l242)、[架构文档](./design.md#aws-l250)、[架构决定日志](./design.md#aws-l251)、[供应商评估表](./design.md#aws-l269)、[安全控制要求](./define.md#aws-l187)。
+原卡列举的后续成果　[自研、采购、合作或复用决定](./design.md#aws-l242)、[架构文档](./design.md#aws-l250)、[架构决策日志](./design.md#aws-l251)、[供应商评估表](./design.md#aws-l269)、[安全控制要求](./define.md#aws-l187)。
 
 主责　[架构师](./architect.md#aws-3-design)　·　[流程表第 249 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L249)
 
 </details>
 <details class="result-card" id="aws-l251">
-<summary>架构决定日志　·　结果</summary>
+<summary>架构决策日志　·　结果</summary>
 
 **用途**　记录决策及其理由、状态（Outcome · [decision log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log.md)）
 
-- **工作依据与内容**　架构师开始记录解决方案时，为每项重要架构选择保留独立的决定记录。
+- **工作依据与内容**　架构师开始记录解决方案时，为每项重要架构选择保留独立的架构决定记录（ADR）。日志把各项选择及其状态联系起来，便于查明哪一项决定仍适用于当前实现。
 - **完成条件**　每份记录说明背景、决定及后果。旧决定被替代时注明状态并保留原件，从架构文档能找到日志。
 - **使用与交接**　开发和维护人员能沿每项重要选择追溯采用原因，识别当前适用决定和历史取舍。
 - **加速路径**　必需。首轮产品也要能解释设计缘由。
@@ -557,7 +557,7 @@
 
 </details>
 <details class="result-card" id="aws-l276">
-<summary>设计评议决定日志　·　结果</summary>
+<summary>设计评议决策日志　·　结果</summary>
 
 **用途**　记录各项设计评审的结论和依据（Outcome · [decision log from design reviews](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log-from-design-reviews.md)）
 

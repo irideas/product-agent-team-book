@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-11)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md)
 
-把一个已准备好的版本可靠地交到指定环境和人群，并在异常时能够回退。样例的主责从部署预案开始，在检验阶段关注流水线和就绪状态，集中于正式发布、判定材料与上线观察；组织发布和决定是否放行是不同责任。
+<!-- joint:role-overview-11 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -38,7 +38,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/release-manager.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 按预案在预发布环境部署，与测试人员检查关键路径并解决流水线不稳定的问题。参与生产就绪评议，将演练结果和限制交项目经理与赞助人，作为商定开放日期的依据。
 

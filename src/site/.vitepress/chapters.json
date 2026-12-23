@@ -20,7 +20,8 @@
         ],
         "compact": true
       }
-    ]
+    ],
+    "intro": "引言说明为什么需要研究自主产品开发。总纲帮助读者从一项实际问题选择顺读、深入专题或核对依据。"
   },
   {
     "id": "part-foundation",
@@ -35,8 +36,7 @@
           {
             "text": "产品定义与开发体系",
             "link": "/development/basis",
-            "id": "development-basis",
-            "lead": true
+            "id": "development-basis"
           },
           {
             "text": "产品模型与有效约定",
@@ -167,7 +167,8 @@
           {
             "text": "跨阶段的专业判断",
             "link": "/development/fields",
-            "id": "disciplines"
+            "id": "disciplines",
+            "lead": true
           }
         ]
       },
@@ -207,7 +208,7 @@
             "id": "phase-build"
           },
           {
-            "text": "Verify　核实开放条件",
+            "text": "Verify　验证与确认",
             "link": "/development/verify",
             "id": "phase-verify"
           }
@@ -235,7 +236,7 @@
         ]
       }
     ],
-    "intro": "先看每个阶段要解决什么问题，结果交给谁。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)\n\n[查看各阶段的目的与结果](#routes)。各章的“专业案例”说明哪些条件会改变判断。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。"
+    "intro": "从[跨阶段的专业判断](../development/fields.md#discipline-routes)进入，先辨明一次改变影响哪些工作。遇到反证，沿着依据去找[哪项工作需要重做](../development/verify.md#return-paths)，有时要越过好几个阶段。　[查术语 · 产品与阶段](../lookup/terms.md#terms-product)\n\n[查看各阶段的目的与结果](#routes)。各章的“专业案例”说明哪些条件会改变判断。折叠的“应用示例”可跳过，也可从 [Discover 的会议室预订](../development/discover.md#booking-discover) 展开，沿“下一例”读到 Iterate。章末的 AWS 索引供查原始出处。"
   },
   {
     "text": "持续履行与自主性",
@@ -292,12 +293,14 @@
             "link": "/conclusion",
             "id": "conclusion",
             "note": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。",
-            "label": "可靠委托与持续研发的条件"
+            "label": "可靠委托与持续研发的条件",
+            "lead": true
           }
         ],
         "compact": true
       }
-    ]
+    ],
+    "intro": "对照引言中的工作困难，讨论专业方法能改变什么，哪些效果仍待研究。"
   },
   {
     "text": "专题集",
@@ -353,6 +356,18 @@
             "hub": true
           },
           {
+            "text": "工程体系建设、交付与维护",
+            "link": "/topics/engineering/assets",
+            "id": "eng-assets",
+            "note": "从共用能力建设到项目采用，说明谁维护方法、资产和实际使用条件。"
+          },
+          {
+            "text": "专业方法与技能工程",
+            "link": "/topics/engineering/methods",
+            "id": "eng-methods",
+            "note": "把专业判断编成可复用方法，评价技能在目标工作中的贡献。"
+          },
+          {
             "text": "架构与系统行为设计",
             "link": "/topics/engineering/design",
             "id": "eng-design",
@@ -377,30 +392,6 @@
             "note": "从有效约定独立推导预期，定位故障并解释性能差异。"
           },
           {
-            "text": "库存导出中的增量组合与独立验证",
-            "link": "/topics/engineering/combination",
-            "id": "eng-combination",
-            "note": "辨认代码、配置与环境的组合，判定哪些旧证据仍可沿用。"
-          },
-          {
-            "text": "工程约束、防复发与 Lint",
-            "link": "/topics/engineering/governance",
-            "id": "eng-governance",
-            "note": "从实际缺陷选择可执行的约束，处理例外和规则演进。"
-          },
-          {
-            "text": "专业方法与技能工程",
-            "link": "/topics/engineering/methods",
-            "id": "eng-methods",
-            "note": "把专业判断编成可复用方法，评价技能在目标工作中的贡献。"
-          },
-          {
-            "text": "工程体系建设、交付与维护",
-            "link": "/topics/engineering/assets",
-            "id": "eng-assets",
-            "note": "从共用能力建设到项目采用，说明谁维护方法、资产和实际使用条件。"
-          },
-          {
             "link": "/topics/engineering/work-management",
             "id": "eng-work-management",
             "text": "研发活动与工作管理",
@@ -419,16 +410,29 @@
             "note": "怎样识别权威原件、适用版本和维护者，使接任者取得有效依据。"
           },
           {
+            "text": "工程配置、版本与制品交付",
+            "link": "/topics/work-environment/configuration",
+            "id": "configuration-delivery",
+            "note": "查明某一修订、构建及环境的关系，识别实际交付与生效范围。"
+          },
+          {
             "link": "/topics/work-environment",
             "id": "topic-work-environment",
             "text": "工作环境与工程设施",
             "note": "怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。"
           },
           {
-            "text": "工程配置、版本与制品交付",
-            "link": "/topics/work-environment/configuration",
-            "id": "configuration-delivery",
-            "note": "查明某一修订、构建及环境的关系，识别实际交付与生效范围。"
+            "text": "工程约束、防复发与 Lint",
+            "link": "/topics/engineering/governance",
+            "id": "eng-governance",
+            "note": "从实际缺陷选择可执行的约束，处理例外和规则演进。"
+          },
+          {
+            "text": "库存导出中的增量组合与独立验证",
+            "link": "/topics/engineering/combination",
+            "id": "eng-combination",
+            "note": "同一软件版号，配置改变后，旧报告还能证明什么？用合成条件对照 P14、P16 和 P17。",
+            "kind": "case"
           }
         ],
         "purpose": "从共用工程能力的建设进入，也可直接选择一类设计、测试或治理问题。方法要长期使用，还要解决依据、环境、配置和资产维护。若已在具体产品中选择方法，可对照[项目怎样按风险采用](../development/engineering.md#tailoring)。"
@@ -567,7 +571,8 @@
             "id": "models",
             "note": "按类型与问题域查对象身份、关联条件和具体例证。"
           }
-        ]
+        ],
+        "purpose": "查一个词在书中的确切含义，或核实一条关系涉及哪些对象。"
       },
       {
         "id": "role-guide",
@@ -576,61 +581,23 @@
           {
             "id": "role-reference",
             "link": "/lookup/roles",
-            "text": "主责矩阵与阶段成果",
-            "note": "按阶段和角色定位 286 项成果，核对主要负责者、工作依据、完成条件和下游用途。",
+            "text": "专业角色与成果",
+            "hub": true
+          },
+          {
+            "text": "主责矩阵",
+            "link": "/lookup/roles",
+            "anchor": true,
+            "id": "role-matrix",
+            "note": "比较主责分布。选中数字可直达该专业在这个阶段主责的成果。"
+          },
+          {
+            "text": "十四个专业角色的全生命周期职责",
+            "link": "/topics/roles/overview",
+            "id": "role-overviews",
+            "label": "角色职责",
+            "note": "从一种专业出发，查它在各阶段承担、参与和交接的工作。",
             "pages": [
-              {
-                "text": "十四个专业角色的全生命周期职责",
-                "link": "/topics/roles/overview",
-                "id": "role-overviews"
-              },
-              {
-                "text": "Discover 的专业主责",
-                "link": "/topics/roles/discover",
-                "id": "roles-discover"
-              },
-              {
-                "text": "Define 的专业主责",
-                "link": "/topics/roles/define",
-                "id": "roles-define"
-              },
-              {
-                "text": "Design 的专业主责",
-                "link": "/topics/roles/design",
-                "id": "roles-design"
-              },
-              {
-                "text": "Plan 的专业主责",
-                "link": "/topics/roles/plan",
-                "id": "roles-plan"
-              },
-              {
-                "text": "Build 的专业主责",
-                "link": "/topics/roles/build",
-                "id": "roles-build"
-              },
-              {
-                "text": "Verify 的专业主责",
-                "link": "/topics/roles/verify",
-                "id": "roles-verify"
-              },
-              {
-                "text": "Launch 的专业主责",
-                "link": "/topics/roles/launch",
-                "id": "roles-launch"
-              },
-              {
-                "text": "Operate 的专业主责",
-                "link": "/topics/roles/operate",
-                "id": "roles-operate"
-              },
-              {
-                "text": "Iterate 的专业主责",
-                "link": "/topics/roles/iterate",
-                "id": "roles-iterate"
-              }
-            ],
-            "profiles": [
               {
                 "text": "产品赞助人的跨阶段工作",
                 "link": "/topics/roles/product-sponsor",
@@ -702,9 +669,63 @@
                 "id": "role-path-14"
               }
             ]
+          },
+          {
+            "text": "阶段成果",
+            "link": "/lookup/roles",
+            "anchor": true,
+            "id": "role-phases",
+            "note": "从一个阶段出发，查各项工作需要的依据、完成条件和后续用途。",
+            "pages": [
+              {
+                "text": "Discover 的专业主责",
+                "link": "/topics/roles/discover",
+                "id": "roles-discover"
+              },
+              {
+                "text": "Define 的专业主责",
+                "link": "/topics/roles/define",
+                "id": "roles-define"
+              },
+              {
+                "text": "Design 的专业主责",
+                "link": "/topics/roles/design",
+                "id": "roles-design"
+              },
+              {
+                "text": "Plan 的专业主责",
+                "link": "/topics/roles/plan",
+                "id": "roles-plan"
+              },
+              {
+                "text": "Build 的专业主责",
+                "link": "/topics/roles/build",
+                "id": "roles-build"
+              },
+              {
+                "text": "Verify 的专业主责",
+                "link": "/topics/roles/verify",
+                "id": "roles-verify"
+              },
+              {
+                "text": "Launch 的专业主责",
+                "link": "/topics/roles/launch",
+                "id": "roles-launch"
+              },
+              {
+                "text": "Operate 的专业主责",
+                "link": "/topics/roles/operate",
+                "id": "roles-operate"
+              },
+              {
+                "text": "Iterate 的专业主责",
+                "link": "/topics/roles/iterate",
+                "id": "roles-iterate"
+              }
+            ]
           }
         ],
-        "extra": "- [十四种角色的职责](../topics/roles/overview.md#role-overviews)　先了解专业贡献，再看该角色在不同阶段怎样与其他专业协作。"
+        "purpose": "按阶段和角色定位 286 项成果，核对主要负责者、工作依据、完成条件和下游用途。"
       },
       {
         "id": "practice-guide",
@@ -713,10 +734,11 @@
           {
             "id": "practice-reference",
             "link": "/lookup/practices",
-            "text": "实践与关联成果",
-            "note": "从要解决的问题查八组 30 项实践，追到关联成果及主线中的具体做法。"
+            "text": "专业实践与关联成果",
+            "hub": true
           }
-        ]
+        ],
+        "purpose": "从要解决的问题查八组 30 项实践，追到关联成果及主线中的具体做法。"
       },
       {
         "id": "professional-guide",
@@ -734,7 +756,8 @@
             "id": "scope",
             "note": "要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。"
           }
-        ]
+        ],
+        "purpose": "先找到原件及修订，再判断哪些结论适用于手头的工作。"
       }
     ]
   },

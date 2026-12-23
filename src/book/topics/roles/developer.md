@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-9)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/developer.md)
 
-把有效的产品规格和设计落实为可运行、可维护的实现。主责集中在 Build，包括代码、集成与最小可行产品；前期贡献投入估算，后期核实迁移预案、准备发布演示，并交付修复版本，帮助下游辨认某种行为究竟出自哪一版实现。
+<!-- joint:role-overview-9 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -48,7 +48,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/developer.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 用接近实际形态的数据与可靠性工程师演练迁移，核实指标事件能否正确采集。与测试人员复现验收缺陷，处理安全和界面偏差，将修复版本及迁移限制交发布人员。
 

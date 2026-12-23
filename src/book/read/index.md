@@ -12,6 +12,8 @@
 
 主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[查阅](../lookup/index.md#reading-aids)用于核对术语、模型、专业角色与成果、实践及原始依据。[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。
 
+例如，改了库存导出的配置，还能沿用旧测试结论吗？先看[项目怎样按风险采用工程方法](../development/engineering.md#tailoring)，再从[旧程序按列读取的案例](../topics/engineering/combination.md#comparison)找会改变业务含义的条件。若要安排回归工作，可查[实践 17 关联的成果](../lookup/practices.md#aws-p17)，据此找出还缺哪些依据。
+
 - **理解全书的主张**　从[引言](../introduction.md#intro-foundation)中的协作失效读到[三项研究](#studies)，再看一项产品承诺怎样贯穿[完整生命周期](../development/index.md#development-cycle)。
 - **把构想发展为一项委托**　先比较[投入与收益](../topics/value.md#topic-value)，再用[共同履责方法](../topics/owner.md#owner-delegation-choice)区分可以委托的调查和自己保留的取舍。
 - **组织团队接手工作**　辨认[必须取得的上游成果](../development/lifecycle.md#result-relations)，按[能力与任职条件](../organization/team.md#staffing)配备成员，落实[受阻时的处置](../topics/engineering/work-management.md#work-intervention)。
@@ -98,11 +100,11 @@
 
 **[Build　交付可用增量](../development/build.md#phase-build)**　开发人员将设计落实到能与既有功能共同运行的版本中。质量人员查明各部分组合后的实际行为。交给下一方的版本要附上配置、测试结果和未覆盖的情形。
 
-**[Verify　核实开放条件](../development/verify.md#phase-verify)**　质量、业务和运行人员分别核实产品是否符合要求、用户能否完成任务、发生偏差时能否得到处置。团队说明所能支持的用途、人群与剩余风险，供有权者决定开放范围。
+**[Verify　验证与确认](../development/verify.md#phase-verify)**　逐项核实适用要求，另看目标用户能否在预期条件下办成事。结合运行接手能力和剩余风险，判断要改要求、改实现、补证，还是有依据建议接受或限定开放。
 
 ### 开放、运行与改进 {#route-improvement}
 
-**[Launch　开放服务与初期稳定](../development/launch.md#phase-launch)**　发布负责人按授权开放服务。团队核对实际受影响的人群，依据现场表现建议继续、限制或回退，在权限内执行或交有权者决定。初期稳定后，日常值守人员接手未结事项。
+**[Launch　开放服务与初期稳定](../development/launch.md#phase-launch)**　发布经理按授权开放服务。团队核对实际受影响的人群，依据现场表现建议继续、限制或回退，在权限内执行或交有权者决定。初期稳定后，日常值守人员接手未结事项。
 
 **[Operate　维持服务与价值](../development/operate.md#phase-operate)**　运行和支持人员处置故障，追查受影响的用户是否得到补救。业务和工程人员将实际使用结果、持续成本和仍未解决的困难交给 Product Owner。
 

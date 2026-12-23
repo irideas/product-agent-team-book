@@ -80,9 +80,9 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 [Verify](../development/verify.md#phase-verify) 中，质量岗位交出的是对一个确定组合、适用人群与实际用途的意见。它能证明本服务正确显示已知状态，却可能还不能证明外方已接收。运行岗位另须说明异常怎样发现、谁能接手、如何恢复。**准确指出不能开放的原因，质量岗位就可能已经完成了委托。** 例如[支付中断时，值守人员查不到扣款结果](../development/verify.md#basis-work-verify)。Chief 应说明哪些渠道依赖这项查询，安排能取得交易记录的 Worker 查明如何恢复。即使团队接受了这份报告，也不能据此开放受影响的渠道。
 
-[Launch](../development/launch.md#phase-launch) 中，发布负责人据有效决定组织开放，运行人员观察真实入口。若只有一个地区能取得外方登记，团队可提出分区开放，若已委任 Delegate，由其说明延期和继续使用旧办法影响谁，获授权者据此决定。即使只开放具备条件的地区，执行者仍要确认路由确实把其他地区留在原安排中。权限、操作成功和受影响人群三者要对得上。
+[Launch](../development/launch.md#phase-launch) 中，发布经理据有效决定组织开放，运行人员观察真实入口。若只有一个地区能取得外方登记，团队可提出分区开放，若已委任 Delegate，由其说明延期和继续使用旧办法影响谁，获授权者据此决定。即使只开放具备条件的地区，执行者仍要确认路由确实把其他地区留在原安排中。权限、操作成功和受影响人群三者要对得上。
 
-[AWS 的角色与成果原件](../lookup/sources.md#responsibility-sources)展示了一个容易误判的分工。发布负责人参与生产就绪签认，其智能体助手可以汇集材料、监看信号，却没有因此获得签认和决定客户回退的权力。换一家机构，须从实际采用的规则确认谁有权处置，不能把样例改写成普遍的人工作业要求。
+[AWS 的角色与成果原件](../lookup/sources.md#responsibility-sources)展示了一个容易误判的分工。发布经理参与生产就绪签认，其智能体助手可以汇集材料、监看信号，却没有因此获得签认和决定客户回退的权力。换一家机构，须从实际采用的规则确认谁有权处置，不能把样例改写成普遍的人工作业要求。
 
 两组都由有权者逐次批准发布，Agent 负责操作。第一组由专业成员判断是否适合切换，第二组由 Agent 独立发现配置差异并提出暂缓建议。两组的操作权限相同，区别在于[谁负责形成发布建议](../evolution/professional-autonomy.md#release-advice)。
 
@@ -116,7 +116,7 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 [Iterate](../development/iterate.md#phase-iterate) 时，两侧据同一事件作不同修正。若现行方法没有处理迟到回执，维护方要修订方法，并让采用者判断哪些旧意见受影响。若方法明确、资料可取，承担者却混淆受理与完成，团队应改进分工和训练。若两者都正确，人们依旧赶不上外部办理期限，Product Owner 就该重议原目标及合作条件。三种原因可以同时存在，不能用一份复盘证明它们都已解决。
 
-沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。
+沿[工程方法跨产品复用](../topics/engineering/assets.md#independent-adoption)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。
 
 团队承接了取件服务，就要把“撤权后不得继续取件”落实到开发和测试条件。共用的权限测试若只覆盖新申请，还须补查撤权前已签发的下载地址。下一章从[项目采用工程体系](../development/engineering.md#first-adoption)说明怎样选择现成方法、辨认缺口并落实保护。判断要保护哪些权利时，可回看[产品模型与有效约定](../development/product.md#product)。
 

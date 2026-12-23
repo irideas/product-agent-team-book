@@ -9,20 +9,22 @@ import {createMarkdownRenderer} from 'vitepress'
 const file = path => readFileSync(path,'utf8')
 const root = 'build/review/site/'
 const catalogue = JSON.parse(file('build/stage/.vitepress/chapters.json'))
-const chapters = catalogue.flatMap(topic=>topic.items.flatMap(group=>group.items.map(ch=>({...ch,channel:topic.id}))))
-// The joint reference owns both routes into the same nine card sets.
-const roleTopic = chapters.findIndex(ch=>ch.id==='role-reference')
-if (roleTopic < 0) throw Error('Missing joint reference')
-const cardData = JSON.parse(file('build/stage/topics/roles/data/primary-owners.json'))
-const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'reference-channel'}))
-if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
-const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'reference-channel'}))
-chapters.splice(roleTopic+1,0,guide,...profiles,...details)
-// Other topic chapters follow their parent in the offline edition.
-for (const entry of [...chapters]) {
-  if (entry.id === 'role-reference' || !entry.pages?.length) continue
-  chapters.splice(chapters.indexOf(entry)+1,0,...entry.pages.map(p=>({...p,channel:entry.channel})))
+// A section can point into an existing page. Include its children but read each page once.
+const chapters = []
+const children = new Map()
+for (const topic of catalogue) for (const group of topic.items) for (const entry of group.items) {
+  if (!entry.anchor) chapters.push({...entry,channel:topic.id})
+  if (!entry.pages) continue
+  const pages = entry.pages.map(p=>({...p,channel:topic.id}))
+  chapters.push(...pages)
+  children.set(entry.id,pages)
 }
+if (new Set(chapters.map(ch=>ch.link)).size !== chapters.length) throw Error('Duplicate reading page')
+const cardData = JSON.parse(file('build/stage/topics/roles/data/primary-owners.json'))
+const profiles = children.get('role-overviews')
+const details = children.get('role-phases')
+if (profiles?.length!==cardData.roles.length || details?.length!==cardData.phases.length ||
+    details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check reference routes')
 // Keep the generated matrix, role headings and links to the original cards in sync.
 const matrixText = file('build/stage/lookup/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
@@ -194,7 +196,10 @@ for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
 if(/<img [^>]*src="(?!data:image|site\/lecture\/\d+\.webp")/.test(content))throw Error('inline assets')
 console.log(pages.size+' pages, '+checked+' internal links verified')
 const title=file('build/stage/index.md').split('\n')[0].slice(2)
-const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题</a><a href="#reading-aids">查阅</a><a href="#practice-resources">资源</a><a href="#talk-web">prezi</a><a href="https://github.com/irideas/product-agent-team-book">github</a></nav><main>'+content+'</main>'+footer.replace('/lookup/changes.html','site/lookup/changes.html')+'</html>'
+// Native offline disclosures stay operable without JavaScript. Identify the target
+// even near the end of a chapter, where it cannot scroll to the top.
+const targetCard = 'details.result-card:target>summary{outline:2px solid currentColor;outline-offset:2px;background:#e6f4ff}details.result-card:target{scroll-margin-block-start:1em}'
+const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>'+targetCard+'pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题</a><a href="#reading-aids">查阅</a><a href="#practice-resources">资源</a><a href="#talk-web">prezi</a><a href="https://github.com/irideas/product-agent-team-book">github</a></nav><main>'+content+'</main>'+footer.replace('/lookup/changes.html','site/lookup/changes.html')+'</html>'
 const figures = chapters.flatMap(ch => [...file(source(ch)).matchAll(/^!\[.*?\]\([^)]*\.svg\)/gm)])
 if (!figures.length || page.includes('<script') || page.split('data:image/svg+xml;base64,').length - 1 !== figures.length) throw Error('offline reader')
 writeFileSync('build/review/book.html',page)

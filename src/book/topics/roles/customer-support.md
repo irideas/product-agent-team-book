@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-14)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/customer-support.md)
 
-让客户知道怎样开始、遇事得到帮助，并把使用困难带回团队。在 Define 设计支持流程，在 Verify 招募试用者，在 Launch 确认支持流程可以实际使用。运行期间处理请求，跟踪客户的使用状况与续约意向，向产品团队提供后续改进的依据。
+<!-- joint:role-overview-14 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -40,7 +40,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/customer-support.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与市场人员招募试用者并帮助他们进入使用环境，实际受理求助。向测试人员提供可复现的异常，向产品负责人说明任务受阻情况，与技术写作者修正指引，供正式启用支持流程。
 
@@ -62,7 +62,7 @@
 
 跟踪客户能否完成首次关键任务，维护已知问题清单，分流工单并追踪到解决。故障交可靠性工程师，可复现缺陷交开发人员，分类记录供业务分析使用。与销售人员核对续约意向和成交记录。维护这些记录的助手无权代为谈判或承诺。
 
-**主责成果**　[实际完成激活的客户](./operate.md#aws-l621)、[客户健康评分与风险名单](./operate.md#aws-l622)、[续约与增购商机](./operate.md#aws-l623)、[续约与增购签约结果](./operate.md#aws-l624)、[已分诊的工单队列](./operate.md#aws-l626)、[客户问题解决记录](./operate.md#aws-l627)、[已知问题清单](./operate.md#aws-l628)、[升级处理工单](./operate.md#aws-l629)、[带分类标签的工单数据集](./operate.md#aws-l635)。
+**主责成果**　[客户启用记录](./operate.md#aws-l621)、[客户健康评分与风险名单](./operate.md#aws-l622)、[续约与增购商机](./operate.md#aws-l623)、[续约与增购签约结果](./operate.md#aws-l624)、[已分诊的工单队列](./operate.md#aws-l626)、[客户问题解决记录](./operate.md#aws-l627)、[已知问题清单](./operate.md#aws-l628)、[升级处理工单](./operate.md#aws-l629)、[带分类标签的工单数据集](./operate.md#aws-l635)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/customer-support.md)　·　[本阶段各专业成果](./operate.md#roles-operate)
 

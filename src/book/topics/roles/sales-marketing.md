@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-13)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)
 
-把竞争、市场和价格证据带入产品判断，再将实际可交付价值准确传给适用受众。主责见于机会研究和市场进入规划，以 Launch 的定位传播、营销材料和销售准备最集中；在 Operate 分析客户选择或放弃产品的原因，供团队调整产品方向。
+<!-- joint:role-overview-13 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -42,7 +42,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/sales-marketing.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与客户支持招募并帮助试用者开始使用，核对人群与产品负责人选定的范围。配合赞助人准备对外沟通，与技术写作者校准说法。试用者到位仅说明可以开始验证，不能推断已经接受产品。
 

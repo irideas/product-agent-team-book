@@ -63,6 +63,18 @@
 
 固定提交号能帮助识别来源，不会自动生成基线批准。开发人员固定了一组构件以便比较，不能据此认定该组合已经成为正式认可的发行基线。与此同时，一组有效配置基线描述应当采用的组合以及控制关系，也不等于所有实际运行实例已经切换到这组对象。
 
+### 同一格式编号能证明哪些兼容性 {#session-format-status}
+
+以 DeepSeek Harness 的会话格式为例。判断一份历史会话能否继续使用，需要分清三项依据。
+
+- **源码写入格式**由所查版本的 `SESSION_FORMAT_VERSION` 指定。
+- **兼容基线**记录项目已经确认的格式及读写约束。
+- **发布依据**来自可查的产品发布及其对应版本实际写入的格式。登记滞后时，不能仅据登记缺失断言某个版本从未发布。
+
+[9 月 18 日的记录](https://github.com/deepseek-ai/deepseek-harness/blob/0112eaf3a81b46c1a61d87ec7a0d4928314483b2/docs/session-format-status.md)已把兼容基线定为 V4，发布登记仍为 V3。[10 月 3 日的记录](https://github.com/deepseek-ai/deepseek-harness/blob/7c2242847134da2ec1d5d3a324d0856576a54178/docs/session-format-status.md)中两者均为 V4。[10 月 8 日的说明](https://github.com/deepseek-ai/deepseek-harness/blob/5c5b51257a42784d81babad9bb8abd5ccf9523fb/docs/session-format-status.md)仍登记 V4，同时明确了结构变化保留 V4 的条件，须满足既有读取程序的兼容规则并留有相应评议记录。接手人即使看到相同的格式编号，也要按适用的判据核对具体读写组合。现场安装了哪个版本、实际写出了什么内容，还需从运行环境和会话记录查明。
+
+这三份记录分别描述当时的条件。追查哪些旧约束仍在生效，可对照[部分替代的决定依据](../decisions.md#dsh-evidence)。
+
 ### 实际组合 {#actual-combination}
 
 一项专业判断所针对的实际对象，往往需要通过多个能够共同作用的组成项辨认。

@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-12)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)
 
-把版本所提供的能力、使用条件和限制写成受众能用的资料。主责见于检验、发布和运行：核对文档与实际行为，交出功能说明或用户指南，并持续维护面向客户的知识；写作不只是最后润色。
+<!-- joint:role-overview-12 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -36,7 +36,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/technical-writer.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与测试人员按文档操作待发布版本，辨认缺失步骤、术语偏差及说明与行为的冲突。向开发、设计和支持人员核清原因，修正资料或报告产品缺陷，让发布团队知道哪些操作已实际走通。
 

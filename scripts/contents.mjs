@@ -17,9 +17,9 @@ const end = '<!-- chapters:end -->'
 const links = new Set()
 const parts = [start]
 for (const topic of selected) {
-  const lead = topic.items[0]?.items.find(ch => ch.lead)
+  const lead = topic.items.flatMap(group => group.items).find(ch => ch.lead)
   if (main) {
-    const heading = lead ? '['+lead.text+'](..'+lead.link+(lead.link.endsWith('/')?'index':'')+'.md#'+lead.id+')' : topic.text
+    const heading = lead ? '['+topic.text+'](..'+lead.link+(lead.link.endsWith('/')?'index':'')+'.md#'+lead.id+')' : topic.text
     parts.push('### '+heading+' {#'+topic.id+'}')
     if (lead) links.add(lead.link)
   }
@@ -33,13 +33,14 @@ for (const topic of selected) {
     else parts.push((main?'#### ':'## ')+group.text+' {#'+group.id+'}')
     if (group.purpose) parts.push(group.purpose)
     const rows = group.items.filter(ch => !ch.lead && !ch.hub).map(ch => {
-      if (links.has(ch.link)) throw Error('Duplicate chapter: '+ch.link)
-      links.add(ch.link)
       const href = ch.id === 'overview' ? '#overview' : '..'+ch.link+(ch.link.endsWith('/')?'index':'')+'.md#'+ch.id
-      return '- ['+(ch.label || ch.text)+']('+href+')'+(ch.note ? '　'+ch.note : '')
+      const key = ch.anchor ? href : ch.link
+      if (links.has(key)) throw Error('Duplicate chapter: '+key)
+      links.add(key)
+      return (ch.kind === 'case' ? '- **综合案例**　' : '- ')+'['+(ch.label || ch.text)+']('+href+')'+(ch.note ? '　'+ch.note : '')
     })
     if (group.extra) rows.push(group.extra)
-    parts.push(rows.join('\n'))
+    if (rows.length) parts.push(rows.join('\n'))
   }
 }
 if (main) {
@@ -49,7 +50,14 @@ if (main) {
     const hub = g.items.find(ch => ch.hub)
     return '- **['+g.text+'](..'+hub.link+'.md#'+hub.id+')**　'+g.mapNote
   }).join('\n'))
-  parts.push('## 查阅与资源 {#book-reference-map}', '[查阅](../lookup/index.md#reading-aids)　·　[术语与模型](../lookup/index.md#references-guide)　·　[专业角色与成果](../lookup/roles.md#role-reference)　·　[专业实践](../lookup/practices.md#practice-reference)　·　[专业依据](../lookup/index.md#professional-guide)', '[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。[Presentation](../presentations/team-development/index.md#talk-web)提供逐页内容、PDF 和 PPTX。')
+  const reference = topics.find(t=>t.id==='reference-channel')
+  const directory = reference.items[0].items[0]
+  const routes = reference.items.map(group=>{
+    const main = group.items.find(ch=>ch.hub)
+    const target = main ? main.link+'.md#'+main.id : directory.link+'index.md#'+(group.items.includes(directory)?directory.id:group.id)
+    return '['+group.text+'](..'+target+')'
+  })
+  parts.push('## 查阅与资源 {#book-reference-map}',routes.join('　·　'),'[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 协作技能。[Presentation](../presentations/team-development/index.md#talk-web)提供逐页内容、PDF 和 PPTX。')
 }
 parts.push(end)
 const a = source.indexOf(start), b = source.indexOf(end)

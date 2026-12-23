@@ -2,9 +2,9 @@
 
 已知成果名称时，可通过全书搜索直接打开对应成果卡。若要比较某一阶段由哪些专业负责，可在[九阶段主责矩阵](#role-matrix)选角色与阶段的交点。例如，打开[业务分析师在 Define 的主责](../topics/roles/define.md#p2-r3)，可对照[获批需求](../topics/roles/define.md#aws-l174)与[跨专业需求确认](../topics/roles/define.md#aws-l199)。前者要有权采用，后者说明各执行方能承接的部分与例外。
 
-**想了解谁会用到这些成果？** 从[十四种角色的职责](../topics/roles/overview.md#role-overviews)进入相应的跨阶段工作。按问题找关联成果，见[专业实践](./practices.md#practice-reference)。要把分工用于自己的团队，先读[专业责任和交付约定](../topics/roles.md#aws-deliverables)及[一次导出的协作推演](../topics/roles.md#role-dependencies)。
+按专业查[角色职责](#role-paths)，按开发进程查[阶段成果](#role-phases)。按问题找关联成果，见[专业实践](./practices.md#practice-reference)。要把分工用于自己的团队，先读[专业责任和交付约定](../topics/roles.md#aws-deliverables)及[一次导出的协作推演](../topics/roles.md#role-dependencies)。
 
-## 九阶段主责分布 {#role-matrix}
+## 主责矩阵 {#role-matrix}
 
 从左侧角色名读职责与贡献，从阶段名查该阶段全部成果。数字直达明细，色阶到 8 项为止。0 表示该格没有主责卡，仍可有专业参与。窄屏可横向滚动，也可[按角色](#role-paths)或[按阶段](#role-phases)直接查找。
 
@@ -12,11 +12,15 @@
 
 图　AWS AI-PDLC 固定版本（[原始资料](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060)）的主责分布。总计 286 张卡片（233 张 Artifact、53 张 Outcome）：285 张归入相应专业角色，1 张为跨角色共同签认。 卡数不表示编制、工作量或批准权限。[为什么角色表只有 284 项？](#role-counts)
 
-## 按角色查跨阶段工作 {#role-paths}
+## 角色职责 {#role-paths}
+
+先看[十四种专业角色分别承担什么](../topics/roles/overview.md#role-overviews)，或按下列名称直接查一个角色。比如，业务分析师可以指出接受条件无法检验，不能仅凭这一贡献批准需求。要判断谁有权决定，还要查[实际岗位与授权](../topics/team.md#team-mandate)。
 
 <!-- joint:profiles -->
 
-## 按阶段查成果 {#role-phases}
+## 阶段成果 {#role-phases}
+
+括号内为该阶段的成果卡数。同一工作可以同时形成产物和结果。以设计阶段为例，架构师比较方案，接手的开发人员还需要知道为什么采用当前设计。查[技术选项评估](../topics/roles/design.md#aws-l249)可知方案依据，查[架构决策日志](../topics/roles/design.md#aws-l251)才能追到所作选择和替代关系。回到[设计取舍](../development/design.md#phase-design)可看这两类依据怎样用于实施。
 
 <!-- joint:phases -->
 

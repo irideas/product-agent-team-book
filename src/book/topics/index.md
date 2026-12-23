@@ -4,7 +4,7 @@
 
 需要区分团队的长期责任和一次项目的工作范围，可先看[团队组织与任职](./team.md#team-scope)。
 
-查专业分工可从[十四角色中文导读](./roles/overview.md#role-overviews)进入，查具体成果可直接用[九阶段主责分布表](../lookup/roles.md#role-matrix)。
+需要安排多人共同交付时，先看[专业角色如何共同支持一次导出](./roles.md#role-dependencies)。要核对样例的角色名称或某项成果由谁主导，可直接在查阅中选[角色职责](./roles/overview.md#role-overviews)或[九阶段主责矩阵](../lookup/roles.md#role-matrix)。
 
 换人后接续工作需要厘清决定、依据和实际工作条件。先看[谁有权决定与哪些约束仍然适用](./decisions.md#decision-effect)，再在[研发信息治理](./workspace.md#governance-authority)中找回依据，查清[工作环境与工程设施](./work-environment.md#facilities-recovery)中哪些资料和操作条件能够恢复。
 
@@ -19,9 +19,9 @@
 
 **按案例深入阅读**
 
-[校准凭据申请的撤回](./work-management.md#certificate-work)从一次工作安排进入[业务规则和在途事实](./workspace.md#withdrawal-use)。[库存导出](./work-environment/configuration.md#compare-scope)说明怎样查明旧报告仍能支持哪些判断。
+[校准凭据申请的撤回](./work-management.md#certificate-work)从一次工作安排进入[业务规则和在途事实](./workspace.md#withdrawal-use)。[库存导出综合案例](./engineering/combination.md#eng-combination)说明一项增量怎样交给旧系统使用。只想判断配置变化影响哪些旧证据，可直接[对照两套组合](./work-environment/configuration.md#compare-scope)。
 
-[比较新建与改造的投入](./value.md#value-choice-16)和[考察持续使用及收益](./value/operation.md#economics-7)沿用仪器校准案例。另有[企业资料交付的共同契约](./prototype/contract.md#delivery-contract)及[原型到实际实现的衔接](./prototype/implementation.md#impl-work)。
+[比较新建与改造的投入](./value.md#value-choice-14)和[考察持续使用及收益](./value/operation.md#economics-7)沿用仪器校准案例。另有[企业资料交付的共同契约](./prototype/contract.md#delivery-contract)及[原型到实际实现的衔接](./prototype/implementation.md#impl-work)。
 
 [自定义状态从定义到实现](./prototype.md#status-sources)说明一项业务要求怎样贯穿研发。[工作依赖与中断接续](./work-management.md#work-dependencies)和[例外干预](./autonomy.md#autonomy-intervention)分别讨论工作何时能继续、人何时还来得及接管。
 

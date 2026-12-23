@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-7)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md)
 
-让服务在可控条件下运行，并使故障可观察、可处置。主要责任从计划中的环境、交付通路和服务目标开始，经过生产就绪核查与发布支持，集中到运行时的观测、恢复与容量管理。
+<!-- joint:role-overview-7 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -44,7 +44,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/site-reliability-engineer.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与测试人员检验受扰后的恢复和压力下的表现，核实迁移步骤与业务指标采集。召集架构师和发布经理评议生产运行条件，说明仍未验证的风险。准备评议材料的助手不能自行签认。
 

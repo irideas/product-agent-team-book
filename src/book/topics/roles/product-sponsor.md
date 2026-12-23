@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-1)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)
 
-把产品投入放回组织战略和资源选择中，判断哪些机会值得支持、哪些需要收窄或停止。样例中，产品赞助人在九个阶段均有主责成果：早期确认投资依据，设计阶段按授权审批架构治理事项，决定自研或采购以及如何应对重大风险，计划阶段确认资源与投入承诺，发布后再根据实际表现调整投入。架构的技术判断由相应专业人员承担。
+<!-- joint:role-overview-1 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -52,7 +52,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/product-sponsor.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 综合项目经理的准备情况、发布经理的窗口与安全专业的限制，同产品负责人确定首批对象和可接受的剩余风险。对外沟通依照这些条件安排，承诺日期仍须有实际开放依据。
 

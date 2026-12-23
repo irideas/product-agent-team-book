@@ -35,10 +35,10 @@ const short: Record<string,string> = {
   introduction:'引言',
   'phase-discover':'Discover 判断机会', 'phase-define':'Define 明确承诺',
   'phase-design':'Design 选择方案', 'phase-plan':'Plan 落实条件',
-  'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
+  'phase-build':'Build 实现增量', 'phase-verify':'Verify 验证与确认',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'eng-testing':'行为测试与诊断', 'eng-combination':'库存导出与独立验证',
+  'eng-testing':'行为测试与诊断', 'eng-combination':'库存导出',
   'eng-governance':'工程约束与 Lint', 'eng-assets':'体系建设与交付',
   'topic-decisions':'研发决策与知识管理', 'topic-workspace':'信息治理与工程文档',
   'configuration-delivery':'配置、版本与交付', 'topic-autonomy':'自主与监督',
@@ -54,52 +54,72 @@ const short: Record<string,string> = {
 const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
 const body = chapters.filter(t => !auxiliary.has(t.id))
 const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
+const directory = sequence.find(ch => ch.id === 'overview')!
+function chapterStart(topic: typeof chapters[number]) {
+  const entries = topic.items.flatMap(g => g.items)
+  const lead = entries.find(ch => 'lead' in ch && ch.lead)
+  if (auxiliary.has(topic.id)) return entries[0].link
+  return lead?.link ?? directory.link + '#' + topic.id
+}
+type Destination = {text:string, link:string, id:string, anchor?:boolean, label?:string}
+const routeLink = (ch: Destination) => ch.anchor ? ch.link+'.html#'+ch.id : ch.link
+function groupLink(topic: typeof chapters[number], group: typeof topic.items[number]) {
+  const hub = group.items.find(ch => 'hub' in ch && ch.hub)
+  if (hub) return hub.link
+  if (topic.id === 'reference-channel') return chapterStart(topic)+'#'+group.id
+}
 function sidebar(tree: typeof chapters) {
-  return tree.map(topic => ({
-    text: topic.text, link: topic.items[0]?.id.startsWith('browse-') ? topic.items[0].items[0].link : topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length>1,
-    items: topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
+  return tree.map(topic => {
+    const entry = { text: topic.text, link: chapterStart(topic) }
+    const items = topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
       if (group.id.startsWith('browse-')) return []
       const links = group.items.filter(ch => !('lead' in ch && ch.lead) && !('hub' in ch && ch.hub)).map(ch => ({
-        link: ch.link, text: short[ch.id] ?? ch.text,
-        ...(ch.id === 'role-reference' && 'pages' in ch
-          ? { collapsed: true, items: ch.pages.map((p,i)=>i ? p : {...p, text:'十四种专业角色', collapsed:true,
-            items:ch.profiles.map(role=>({...role,text:role.text.replace(/的跨阶段工作$/, '')}))}) }
-          : 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
+        link: routeLink(ch), text: ('kind' in ch && ch.kind === 'case' ? '综合案例 · ' : '') + (short[ch.id] ?? ('label' in ch ? ch.label : ch.text)),
+        ...('pages' in ch && ch.pages ? { collapsed: true, items: ch.pages.map(page => ({
+          link:page.link, text:page.text.replace(/的跨阶段工作$/, '').replace(/ 的专业主责$/, '')
+        })) } : {})
       }))
-      if ('compact' in group && group.compact) return links
+      if (!auxiliary.has(topic.id) || ('compact' in group && group.compact)) return links
       return [{
         text: short[group.id] ?? group.text,
-        link: group.items.find(ch => 'hub' in ch && ch.hub)?.link,
-        collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
-        items: links
+        link: groupLink(topic, group),
+        ...(links.length ? {collapsed:tree.length>1 && !['opening','opportunity'].includes(group.id),items:links} : {})
       }]
     })
-  }))
+    return items.length ? { ...entry, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length > 1, items } : entry
+  })
 }
 const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
 
-// A section's lead is its real parent page. Logical groups have no route.
+// A main chapter can open on its own page or at its introduction on the map.
 type Crumb = {text:string, link:string}
 const parents = new Map<string,Crumb[]>()
-const directory = sequence.find(ch=>ch.id==='overview')!
+const channels = new Map<string,string>()
 const rootCrumb = {text:'主线',link:directory.link+'#contents'}
-const crumb = ({text,link}:Crumb) => ({text,link:link.endsWith('/') ? link : link+'.html'})
+const crumb = ({text,link}:Crumb) => ({text,link:link.endsWith('/') || link.includes('#') ? link : link+'.html'})
 for (const topic of chapters) {
   const entries = topic.items.flatMap(group=>group.items)
   const main = !auxiliary.has(topic.id)
-  const parent = main ? entries.find(ch=>'lead' in ch && ch.lead) : entries[0]
-  for (const ch of entries) {
+  const start = chapterStart(topic)
+  for (const group of topic.items) for (const ch of group.items) {
     const ancestors:Crumb[] = main && ch!==directory ? [rootCrumb] : []
-    if (parent && parent!==ch) ancestors.push(crumb(main ? parent : {link:parent.link,text:topic.text}))
-    const group = topic.items.find(g => g.items.some(item => item.link === ch.link))
-    const hub = group?.items.find(item => 'hub' in item && item.hub)
-    if (hub && ch !== hub) ancestors.push(crumb(hub))
-    parents.set(ch.link, ancestors)
-    if ('profiles' in ch && ch.profiles && 'pages' in ch && ch.pages?.length) {
-      for (const profile of ch.profiles) parents.set(profile.link, [...ancestors, crumb(ch), crumb(ch.pages[0])])
+    if (ch !== directory && start.split('#')[0] !== ch.link) {
+      ancestors.push(crumb({text:topic.text,link:start}))
     }
-    if ('pages' in ch) for (const detail of ch.pages ?? []) {
-      parents.set(detail.link, [...ancestors,crumb(ch)])
+    const home = groupLink(topic, group)
+    const linkedSection = 'anchor' in ch && ch.anchor
+    if (!main && home && (home !== ch.link || linkedSection) && !group.id.startsWith('browse-')) {
+      ancestors.push(crumb({text:group.text,link:home}))
+    }
+    // The matrix and the phase selector share a page. Neither owns that page.
+    if (!linkedSection) {
+      parents.set(ch.link,ancestors)
+      channels.set(ch.link,topic.id)
+    }
+    if ('pages' in ch && ch.pages) for (const detail of ch.pages) {
+      const section = crumb({text:'label' in ch ? ch.label : ch.text,link:routeLink(ch)})
+      parents.set(detail.link,[...ancestors,section])
+      channels.set(detail.link,topic.id)
     }
   }
 }
@@ -113,9 +133,8 @@ export default defineConfig({
   outDir: '../review/site',
   transformPageData(page) {
     const route = '/' + page.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
-    const topic = chapters.find(t=>t.items.some(g=>g.items.some(ch=>ch.link===route ||
-      ('pages' in ch && ch.pages?.some(p=>p.link===route)) || ('profiles' in ch && ch.profiles?.some(p=>p.link===route)))))
-    page.frontmatter.bookArea = topic ? (auxiliary.has(topic.id) ? topic.id : 'main') : ''
+    const channel = channels.get(route)
+    page.frontmatter.bookArea = channel ? (auxiliary.has(channel) ? channel : 'main') : ''
     page.frontmatter.parents = parents.get(route) ?? []
     const i = sequence.findIndex(ch => ch.link.slice(1) + (ch.link.endsWith('/') ? 'index' : '') + '.md' === page.relativePath)
     const adjacent = (n: number) => i>=0 && sequence[n] ? {text: sequence[n].text, link:sequence[n].link} : false

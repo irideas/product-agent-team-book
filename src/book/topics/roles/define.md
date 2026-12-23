@@ -1,6 +1,6 @@
 # Define 的专业主责 {#roles-define}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Define 阶段正文](../../development/define.md#phase-define)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Define 阶段正文](../../development/define.md#phase-define)
 
 明确目标、范围、业务规则、需求与接受条件，使设计拥有可依赖的产品约定。本阶段共 34 项成果。
 
@@ -252,7 +252,7 @@
 
 原卡列举的输入　[需求文档](./define.md#aws-l173)、[可测试的接受条件](./define.md#aws-l175)、[非功能需求文档](./define.md#aws-l184)、[适用法规清单](./define.md#aws-l186)、[测试与需求覆盖关系](./define.md#aws-l192)、[控制与测试覆盖关系](./define.md#aws-l188)。
 
-原卡列举的后续成果　[更新后的需求追踪矩阵](./design.md#aws-l268)。
+原卡列举的后续成果　[更新后的需求追溯矩阵](./design.md#aws-l268)。
 
 主责　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 177 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L177)
 

@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-3)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)
 
-把问题、流程、规则和预期收益整理成各专业可共同使用的依据。九阶段皆有主责，以需求定义最密集；随后维持需求与设计、测试和变更的对应，运行后用实际结果检视收益。它为产品取舍提供证据，也帮助开发和测试对同一行为得出一致判断。
+<!-- joint:role-overview-3 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -32,7 +32,7 @@
 
 沿用户旅程核对设计能否实现业务规则，与安全专业分别检查业务要求和控制措施。评价采购方案时，业务分析师看功能适配，架构师看技术适配。用实际选项修订回报估计，向产品方说明取舍，把规则目录和需求与设计的对应关系交给计划人员。
 
-**主责成果**　[设计对需求的覆盖核对](./design.md#aws-l267)、[更新后的需求追踪矩阵](./design.md#aws-l268)、[供应商评估表](./design.md#aws-l269)、[业务规则目录](./design.md#aws-l270)、[更新后的投资回报模型](./design.md#aws-l271)。
+**主责成果**　[设计对需求的覆盖核对](./design.md#aws-l267)、[更新后的需求追溯矩阵](./design.md#aws-l268)、[供应商评估表](./design.md#aws-l269)、[业务规则目录](./design.md#aws-l270)、[更新后的投资回报模型](./design.md#aws-l271)。
 
 **共同承担**　[设计与商业价值的一致性复核](./design.md#aws-l243)。
 
@@ -58,7 +58,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/business-analyst.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与测试人员协调业务用户按实际流程验收，记录结果和未满足条件。再与开发及可靠性工程师核对指标是否已有数据、基线和责任人。业务验收由有权者签认，收益能否测量则另供赞助人判断开放风险。
 

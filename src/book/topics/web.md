@@ -100,7 +100,7 @@ Web 软件的核心复杂性之一，是浏览器和服务端可以分开部署�
 
 - **预约 X1** 标识被操作的业务对象。原时段重新分配后，新的预约 X2 有自己的身份。
 - **取消请求 K** 标识针对 X1 的一次操作。接口要约定如何辨认同一次操作、在什么范围和期限内去重、怎样取回已发生的结果。
-- **HTTP 调用** 传输这项请求。网络重试可以有新的调用记录，仍对应 K。响应 [202](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3) 表示已接受处理，处理尚未完成。[409](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.10) 表示与目标资源的当前状态冲突。两者都不能单独证明 X1 当前有效。
+- **HTTP 调用** 传输这项请求。网络重试可以有新的调用记录，仍对应 K。响应 [202](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3) 表示已接受处理，处理尚未完成。[409](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.5.10) 表示与目标资源的当前状态冲突。两者都不能单独证明 X1 当前有效。旧网页若把成功类响应一律显示为已办结，服务改用 202 时就可能误报，见[接口、数据与版本兼容性核验](../development/practices.md#practice-10)。若误报已经影响用户，应沿[通知对应的预约](./operations.md#reservation-remedy)查明谁需要补救。
 
 [RFC 9110 的幂等语义](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)关注重复相同请求对服务器的预期效果。具体服务还要安排结果保留。例如 [Stripe API v1](https://docs.stripe.com/api/idempotent_requests) 在端点开始执行后保留幂等键对应的首次结果，重试时比对参数。键保存至少 24 小时后可能被移除，移除后再使用会发起新请求。执行前部分参数校验失败或并发冲突则不保存该结果。预约服务要根据自身风险确定期限和重试办法。
 

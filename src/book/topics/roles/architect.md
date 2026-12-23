@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-5)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/architect.md)
 
-决定系统如何分工、交换信息并在明确约束下达到质量目标，使各部件合起来仍能兑现产品承诺。九阶段都有主责，设计、规划与实现尤为集中；前期提供可行性和依赖依据，后期用实际运行发现更新架构选择。
+<!-- joint:role-overview-5 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -30,7 +30,7 @@
 
 比较方案并记录理由，说明组件如何协作、数据怎样组织、接口如何交换信息。与安全专业分析威胁，与设计师、开发人员核对实现条件。技术意见供自研或采购决定使用，重大风险及投资由有权者裁定。
 
-**主责成果**　[技术选项评估](./design.md#aws-l249)、[架构文档](./design.md#aws-l250)、[架构决定日志](./design.md#aws-l251)、[系统集成关系图](./design.md#aws-l252)、[数据模型](./design.md#aws-l253)、[接口规格](./design.md#aws-l254)。
+**主责成果**　[技术选项评估](./design.md#aws-l249)、[架构文档](./design.md#aws-l250)、[架构决策日志](./design.md#aws-l251)、[系统集成关系图](./design.md#aws-l252)、[数据模型](./design.md#aws-l253)、[接口规格](./design.md#aws-l254)。
 
 **共同承担**　[自研、采购、合作或复用决定](./design.md#aws-l242)、[管理层对架构的批准](./design.md#aws-l244)、[威胁模型](./design.md#aws-l255)、[获准采用的安全模式](./design.md#aws-l256)、[设计安全与合规批准](./design.md#aws-l257)、[供实施使用的设计资料](./design.md#aws-l266)、[供应商评估表](./design.md#aws-l269)。
 
@@ -54,7 +54,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/architect.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 用检验环境的实际配置核对组件和接口，与测试、可靠性工程师解释性能和故障恢复结果。向生产就绪评议提供架构偏差、剩余风险与适用边界，注明哪些结论还不能推及生产环境。
 

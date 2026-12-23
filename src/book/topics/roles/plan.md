@@ -1,6 +1,6 @@
 # Plan 的专业主责 {#roles-plan}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Plan 阶段正文](../../development/plan.md#phase-plan)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Plan 阶段正文](../../development/plan.md#phase-plan)
 
 确定资源、人员、工作依赖与实施条件，支持团队可靠开展开发活动。本阶段共 34 项成果。
 

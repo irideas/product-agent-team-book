@@ -1,8 +1,8 @@
 # Verify 的专业主责 {#roles-verify}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Verify 阶段正文](../../development/verify.md#phase-verify)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Verify 阶段正文](../../development/verify.md#phase-verify)
 
-根据有效要求和实际候选，形成专业结论、缺陷信息及风险判断。本阶段共 29 项成果。
+根据适用要求、预期用途和实际候选，形成验证与确认的专业结论，说明缺陷及剩余风险。本阶段共 29 项成果。
 
 把需求追溯到受检版本、测试条件和业务结果。技术符合、业务用户能够完成任务、运行方能够接手，各自需要直接依据。
 
@@ -322,12 +322,12 @@
 
 </details>
 <details class="result-card" id="aws-l482">
-<summary>分功能测试就绪评估　·　工作产物</summary>
+<summary>功能就绪评估　·　工作产物</summary>
 
 **用途**　形成跨专业准备度判断（Artifact · [readiness assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/readiness-assessment.md)）
 
 - **工作依据与内容**　对照测试计划、需求与控制覆盖关系，汇总回归、性能、无障碍和安全结果、用户验收缺陷处置及自动化套件状态。
-- **完成条件**　逐功能报告覆盖和通过率，按严重度列未结缺陷、状态和责任人。说明需求覆盖完成度、空白、剩余风险和修复后复测情况，明确建议就绪、有条件就绪或未就绪。
+- **完成条件**　按现有测试结果逐项判断功能能否交付，报告覆盖和通过率，按严重度列未结缺陷、状态和责任人。说明需求覆盖完成度、空白、剩余风险和修复后复测情况，明确建议就绪、有条件就绪或未就绪。
 - **使用与交接**　综合评估和用户验收签认采用此依据，产品负责人取舍未就绪功能，发布经理确定发布组合。
 - **加速路径**　可用完成定义清单加测试方同意推进的意见。
 

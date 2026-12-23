@@ -2,7 +2,7 @@
 
 > **本章要点**　职务名称只能指出要承担的工作。还要查当前由谁履行、能否胜任、获准决定什么，以及复核依据是否真正独立。
 
-## 概览：角色、岗位、任职与权限 {#posts-overview}
+## 一次调价中，谁能作哪一种判断 {#posts-overview}
 
 Product Owner 确定产品面向的使用者、价值目标和需要承担的承诺。Product Agent Team 对承接范围内的专业工作及综合结果负责：研究承诺能否兑现，形成方案，将其落实为可使用的成果，并说明实际条件与剩余风险。若同一成员同时参与两侧工作，其专业职责及具体决定权仍须按实际组织安排和授权分别明确。
 
@@ -28,7 +28,7 @@ Delegate 是 Product Owner 一侧的岗位类别，个人或小组受任后，�
 
 多名成员可以组成 Delegate 小组共同履责。仍以调价为例，一人查合同，另一人跟踪扣费结果。小组要明确谁对外代表、谁能决定什么、谁跟进异议。个人取得的特别授权不会自动扩展给全组。
 
-[详述：角色、岗位、任职与权限](#posts)解释任职依据、兼岗限制和标准用语。[跨阶段应用](./responsibility.md#post-work)说明质量责任怎样从设计延续到实现。
+[岗位组合、兼任与独立判断](#posts)解释任职依据、兼岗限制和标准用语。[跨阶段应用](./responsibility.md#post-work)说明质量责任怎样从设计延续到实现。
 
 ## 团队的共同责任 {#team-duty}
 
@@ -215,7 +215,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 **判断者独立、证据来源独立、结果本身成立**，要分别查。两位复核者可以独立推理，却共同依赖一份转录错误的摘要。若另有权威原据证明结果正确，业务事实仍然成立。若放行还明确要求两条独立来源，该摘要的两个副本就不能满足要求。后来找到了这份摘要所据的原始登记，可以核对转录是否准确，但登记和它的转录仍只提供一条事实来源。来源记录缺失时，独立性待查。若只规定由不同人员独立作判断，就应核实他们实际怎样判断，不擅自增加第二事实源的要求。
 
-## 详述：角色、岗位、任职与权限 {#posts}
+## 岗位组合、兼任与独立判断 {#posts}
 
 明确谁在团队中承担专业工作，先要区分四个概念。
 
@@ -273,7 +273,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 按阶段读，能看到一项工作需要哪些人。反过来沿专业责任读，才能发现一份早期意见在什么地方会被用错。设想订阅服务要改价。决定值不值得做、保证旧合同按原价结算、出现争议后找回事实，分别需要哪些贡献？
 
-下面按协作关系重组 [AWS 固定版角色卡](../lookup/sources.md#role-cards)的十四种 Role。各阶段链接按角色卡里的成果分工归类。**主责**表示在该阶段至少有一项成果由这个 Role 对结果负责（A）。**协作**表示在该阶段有承担具体工作的记录（R），但未列 A。两者都不能单独证明业务批准权。阶段章末的索引另按流程总表列出参与方，不从排列次序推定 A 或 R。已列主责的阶段还可能参与其他成果。原卡不穷列咨询与知会，未列阶段仍可能需要专业意见。各角色的应用、反例和交接方式是本书结合调价场景的分析。读者可以对照[各角色的原始说明](../lookup/sources.md#role-cards)。
+下面按协作关系重组 [AWS 固定版角色卡](../lookup/sources.md#role-cards)的十四种 Role。各阶段链接按专业贡献归类。**主责**以成果卡的主要负责者为准，表示该角色在此阶段至少有一项主责成果（A）。**协作**依据角色责任表，表示本阶段有承担具体工作的记录（R），但没有主责成果。两者都不能单独证明业务批准权。阶段章末的索引另按流程总表列出参与方，不从排列次序推定 A 或 R。已列主责的阶段还可能参与其他成果。原卡不穷列咨询与知会，未列阶段仍可能需要专业意见。各角色的应用、反例和交接方式是本书结合调价场景的分析。读者可以对照[各角色的原始说明](../lookup/sources.md#role-cards)。
 
 例如，Build 的 MVP 成果卡把开发人员列为主要负责者。团队要把各项工作组合成可用的最小产品，产品负责人还要依据目标判断是否接受这一增量。前者不能代替后者。查一张成果卡时看卡内的 Primary owner，查专业分工时看角色说明里的 A 与 R，查谁能作出实际决定时回到产品适用的权源。见[两种统计口径的差异](../lookup/roles.md#shared-sign-off)。
 
@@ -305,7 +305,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
-#### Sales & Marketing（销售与市场） {#role-sales-marketing}
+#### Sales & Marketing（销售与市场专业） {#role-sales-marketing}
 
 辨别目标人群为何选择或放弃服务。把竞争和价格依据交给 Product Owner，将获准的供应范围转成可说明的定价、培训和上市信息。若试点只覆盖一地，宣传承诺全国可用会改变履约风险，应在公告前纠正。
 
@@ -315,7 +315,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 ### 设计决策与实现约束 {#role-group-ui-ux-designer}
 
-#### UI/UX Designer（界面与体验设计师） {#role-ui-ux-designer}
+#### UI/UX Designer（界面与用户体验设计师） {#role-ui-ux-designer}
 
 研究人的实际操作和信息需要。把入口、选择、错误恢复和辅助技术的需要交给实现与验证人员。若视力正常的人能分辨价格变动，屏幕阅读器却没有读出更新，视觉一致的结论仍在，团队还须重新判断使用屏幕阅读器的人能否完成操作。
 
@@ -331,7 +331,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
-#### Security & Compliance（安全与合规） {#role-security-compliance}
+#### Security & Compliance（安全与合规专业） {#role-security-compliance}
 
 从处理目的、适用义务和风险提出控制要求，查设计与上线证据，运行后追踪控制是否仍然有效。例如为计费保留的联系方式能否再用于推广，须另查用途和依据。记录可读不等于获准再用。
 
@@ -349,7 +349,9 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 ### 交付条件与专业核验 {#role-group-project-manager}
 
-#### Project Manager (Delivery)（项目经理） {#role-project-manager}
+#### Project Manager（项目经理） {#role-project-manager}
+
+AWS 流程表用 Project Manager (Delivery) 指出这里的项目经理负责交付协调。下列阶段索引保留原表写法，查阅矩阵沿用角色卡的 Project Manager。两者指同一专业角色。
 
 管理交付范围、进度、费用、风险和跨队依赖。把一项承诺落实到具体工作，明确由谁负责、可用哪些资源，汇集就绪状态，交付后跟踪遗留依赖。外方没有承诺提供核账接口时，排期不能使依赖成立，须调整交付范围或顺序。
 
@@ -357,19 +359,19 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 主责　[Discover](../development/discover.md#phase-discover)、[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)、[Iterate](../development/iterate.md#phase-iterate)。
 
-#### QA / Tester（质量与测试） {#role-qa-tester}
+#### QA / Tester（质量与测试专业） {#role-qa-tester}
 
 按业务风险设计能揭露错误的验证。发现机会时虽无该角色主责的成果，团队仍可及早质疑成功指标是否排除了失败者。从定义阶段的要求覆盖，经过自动回归、用户验收，直到首批现场核实，始终要能说明预期从何而来。智能体能汇集用户验收意见，不因此取得签认权。
 
-测试人员应能从合同独立推导边界金额，选出能暴露舍入错误的输入，向 Chief 和发布负责人说明哪些组合已核实、哪些用户仍有风险。
+测试人员应能从合同独立推导边界金额，选出能暴露舍入错误的输入，向 Chief 和发布经理说明哪些组合已核实、哪些用户仍有风险。
 
 主责　[Define](../development/define.md#phase-define)、[Design](../development/design.md#phase-design)、[Plan](../development/plan.md#phase-plan)、[Build](../development/build.md#phase-build)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Iterate](../development/iterate.md#phase-iterate)。
 
-#### Release Manager（发布负责人） {#role-release-manager}
+#### Release Manager（发布经理） {#role-release-manager}
 
 组织投放、验证环境、跨团队切换和回退。计划时明确暂停条件，验证时核预发布环境，开放时协调批次。能把程序退回旧版本，未必能撤销已记账的费用。影响用户的决定另查授权和补救条件。
 
-发布负责人要能推演新旧计费程序并存时怎样暂停切换。把每批适用对象、停止信号和可恢复的状态交给值班人员，明确哪些异常需要业务人员另行补救。
+发布经理要能推演新旧计费程序并存时怎样暂停切换。把每批适用对象、停止信号和可恢复的状态交给值班人员，明确哪些异常需要业务人员另行补救。
 
 主责　[Plan](../development/plan.md#phase-plan)、[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)。
 
@@ -391,7 +393,7 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 
 主责　[Verify](../development/verify.md#phase-verify)、[Launch](../development/launch.md#phase-launch)、[Operate](../development/operate.md#phase-operate)。
 
-#### Customer Support / Success（客户支持与客户成功） {#role-customer-support}
+#### Customer Support / Success（客户支持与客户成功专业） {#role-customer-support}
 
 安排启用、处理个案、跟踪持续使用和流失风险，再把可查的反馈送回产品选择。用户已收到退款但没有回复，实际到账和满意程度应分开记录。维护续约记录不授予重新议价或签约的权力。
 
@@ -414,6 +416,8 @@ Chief 对团队的专业协作和综合结果负责。业务人员修订例外�
 **从交付到下一轮。** 顾客到店却没取到货。支持人员需要知道当时哪家店确认过备货、通知是何时发出的、现在谁能安排补救。若交来的只是“验证通过”，就连应由谁继续处理也难判断。运行中找回的错配可能要求修订[共同方法](../development/engineering.md#transfer)，也可能只需纠正一处配置。沿下游工作实际使用的专业成果追查这些差异，区分问题源于规范缺失、能力不足、未履职，还是授权条件不成立。
 
 **职业能力、岗位责任与自主分工。** 高水平的发布人员可能承担跨团队风险取舍，身边的 Agent 却只负责收集证据。反过来，一个范围极窄的回归活动可以在无人即时接手时受到可靠保护，团队却仍缺少能识别跨产品风险的人。前者要查岗位职责和承担者的经验，后者要查[具体活动中的工作分配](../evolution/autonomy.md#activity-scope)。二者都不能替组织授予风险豁免权。
+
+若要判断组合起来的团队能否在正常工期内履行承诺，还要考察关键工作能否并行、专业意见发生分歧时由谁处理，以及关键成员缺席后谁能继续工作。见[团队整体能力](../topics/competence.md#competence-team)。
 
 ## 从任职到可靠接续 {#handoff}
 
@@ -447,7 +451,7 @@ Chief 先在权限内安排临时承担者，约定谁可以继续发出操作�
 
 接着读[跨阶段的职责与交接](./responsibility.md#responsibility)，从形成推荐追到换人以后谁能解除暂停。
 
-**回到研发工作**　[Design　形成可实施的方案](../development/design.md#phase-design) · [Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Verify　核实开放条件](../development/verify.md#phase-verify) · [Operate　维持服务与价值](../development/operate.md#phase-operate)
+**回到研发工作**　[Design　形成可实施的方案](../development/design.md#phase-design) · [Plan　落实执行与服务条件](../development/plan.md#phase-plan) · [Verify　验证与确认](../development/verify.md#phase-verify) · [Operate　维持服务与价值](../development/operate.md#phase-operate)
 
 <details>
 <summary>Presentation · 本章相关页</summary>

@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-10)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)
 
-把产品要求和风险变成可以判定的预期与证据。定义时核对需求与测试覆盖，设计和计划时准备检验办法，实现时观察集成表现，主责在 Verify 最集中；发布时在正式环境核对可用性，迭代时留下可复查的缺陷报告。
+<!-- joint:role-overview-10 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -50,11 +50,11 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/qa-tester.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 分别报告性能、无障碍和回归结果，结合安全、恢复、文档与预发布环境的检验说明剩余风险。与开发人员分析用户验收缺陷，向产品负责人提供实际表现。助手可整理试用证据，签认由具备相应权限的人完成。
 
-**主责成果**　[分功能测试就绪评估](./verify.md#aws-l482)、[用户验收或试用签认](./verify.md#aws-l484)、[性能测试报告](./verify.md#aws-l485)、[无障碍审查报告](./verify.md#aws-l486)、[回归测试结果](./verify.md#aws-l487)、[已分类处置的用户验收缺陷](./verify.md#aws-l493)。
+**主责成果**　[功能就绪评估](./verify.md#aws-l482)、[用户验收或试用签认](./verify.md#aws-l484)、[性能测试报告](./verify.md#aws-l485)、[无障碍审查报告](./verify.md#aws-l486)、[回归测试结果](./verify.md#aws-l487)、[已分类处置的用户验收缺陷](./verify.md#aws-l493)。
 
 **共同承担**　[安全测试报告](./verify.md#aws-l478)、[韧性测试结果](./verify.md#aws-l479)、[经确认的预发布环境](./verify.md#aws-l488)、[实测核对过的文档](./verify.md#aws-l490)。
 

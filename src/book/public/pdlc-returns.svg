@@ -41,7 +41,7 @@
 <rect x="860" y="211" width="288" height="89" rx="9" fill="#EAF5FF" stroke="none" stroke-width="1.5"/>
 <text x="876" y="246" fill="#125F9F" font-size="17" font-weight="700" text-anchor="start">06</text>
 <text x="918" y="246" fill="#125F9F" font-size="24" font-weight="700" text-anchor="start">Verify</text>
-<text x="877" y="280" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">可开放范围的建议</text>
+<text x="877" y="280" fill="#172E44" font-size="20" font-weight="400" text-anchor="start">符合性与使用结果</text>
 <text x="42" y="369" fill="#172E44" font-size="22" font-weight="700" text-anchor="start">实际使用</text>
 <rect x="180" y="318" width="288" height="89" rx="9" fill="#EAF5FF" stroke="none" stroke-width="1.5"/>
 <text x="196" y="353" fill="#125F9F" font-size="17" font-weight="700" text-anchor="start">07</text>

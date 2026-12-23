@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-6)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/security-compliance.md)
 
-把数据保护、适用约束和防护要求变成可实施的控制及证据。九阶段皆有主责，定义和运行较集中：先辨认规则及受影响数据，中段安排保护与验证，上线后继续检查权限、监测事件并保留审计依据。
+<!-- joint:role-overview-6 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -50,13 +50,13 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/security-compliance.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 与测试人员检验控制的实际作用，解释发现的风险和修复要求。对照适用义务向发布经理提交合规结论，并向产品负责人和赞助人说明剩余风险。准备证据的助手无权自行签署或接受风险。
 
 **主责成果**　[安全测试报告](./verify.md#aws-l478)、[合规放行或暂缓决定](./verify.md#aws-l483)。
 
-**共同承担**　[已知问题与风险接受决定](./verify.md#aws-l475)、[分功能测试就绪评估](./verify.md#aws-l482)。
+**共同承担**　[已知问题与风险接受决定](./verify.md#aws-l475)、[功能就绪评估](./verify.md#aws-l482)。
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/security-compliance.md)　·　[本阶段各专业成果](./verify.md#roles-verify)
 

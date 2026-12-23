@@ -1,6 +1,6 @@
 # Operate 的专业主责 {#roles-operate}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Operate 阶段正文](../../development/operate.md#phase-operate)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Operate 阶段正文](../../development/operate.md#phase-operate)
 
 维持服务，处理真实使用与运行问题，收集使用效果、风险和反馈。本阶段共 37 项成果。
 
@@ -407,11 +407,11 @@
 ## Customer Support / Success（9） {#p8-r14}
 
 <details class="result-card" id="aws-l621">
-<summary>实际完成激活的客户　·　工作产物</summary>
+<summary>客户启用记录　·　工作产物</summary>
 
 **用途**　确认客户开始使用并进入服务（Artifact · [activated customers](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/activated-customers.md)）
 
-- **工作依据与内容**　从销售转交信息、画像、使用旅程、激活事件、用户指南和支持记录，识别客户首次获得实际价值的节点。
+- **工作依据与内容**　从销售转交信息、画像、使用旅程、激活事件、用户指南和支持记录，识别客户首次获得实际价值的节点。原卡以 activated customers 命名。这里作为工作产物供人查阅的是客户的启用记录，仍须据实际使用判断客户是否受益。
 - **完成条件**　按用户类型或套餐定义激活标准，分组报告获得首次价值所需时间。逐客户记录已提供的引导，列出受阻客户及原因，写明客户成功团队如何接手、产品方如何收到反馈。
 - **使用与交接**　客户成功团队安排介入，业务分析师跟踪收益，产品负责人处理入门障碍，财务评估增购前景。
 - **加速路径**　可先列出实际登录并使用产品的人。

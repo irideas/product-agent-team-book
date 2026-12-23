@@ -1,6 +1,6 @@
 # Build 的专业主责 {#roles-build}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Build 阶段正文](../../development/build.md#phase-build)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Build 阶段正文](../../development/build.md#phase-build)
 
 落实方案、形成可运行增量及其工程证据，供后续专业判断。本阶段共 37 项成果。
 
@@ -216,7 +216,7 @@
 <details class="result-card" id="aws-l421">
 <summary>已更新的架构决定记录　·　工作产物</summary>
 
-**用途**　更新已作出的架构决策记录（Artifact · [updated ADRs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/updated-adrs.md)）
+**用途**　更新已作出的架构决定记录（Artifact · [updated ADRs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/updated-adrs.md)）
 
 - **工作依据与内容**　从设计评议、指导讨论、符合性发现与技术影响出发，结合架构和集成关系，复查被测试或生产反馈动摇的决定。关联相关决定和替代旧决定的新记录。
 - **完成条件**　每份记录有标题、状态和日期，说明何种背景迫使团队选择、比较过哪些方案及其取舍、采用方案的正负后果，列出作者和批准者。

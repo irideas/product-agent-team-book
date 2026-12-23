@@ -16,20 +16,36 @@ def join_views(stage):
     source = stage / "topics/roles"
     dest = stage / "lookup"
     facts = json.loads((source / "data/primary-owners.json").read_text())
-    people = re.findall(r"^## (.+?)（(.+?)） \{#role-overview-\d+\}$",
-                        (source / "overview.md").read_text(), re.M)
+    # The Presentation uses the same first paragraph in each overview section.
+    sections = (source / "overview.md").read_text().split("\n## ")[1:]
+    people, summaries = [], []
+    for i, section in enumerate(sections, 1):
+        heading, _, content = section.partition("\n\n")
+        match = re.fullmatch(r"(.+?)（(.+?)） \{#role-overview-(\d+)\}", heading)
+        summary = content.partition("\n\n")[0].strip()
+        if not match or int(match[3]) != i or not summary or summary.startswith("["):
+            raise ValueError(f"Missing or misplaced role summary {i}")
+        people.append((match[1], match[2]))
+        summaries.append(summary)
     if [name for name, _ in people] != facts["roles"]:
         raise ValueError("Role names disagree with original classifications")
     tree = json.loads((stage / ".vitepress/chapters.json").read_text())
-    entry, = (c for t in tree for g in t["items"] for c in g["items"] if c["id"] == "role-reference")
+    group, = (g for t in tree if t["id"] == "reference-channel" for g in t["items"] if g["id"] == "role-guide")
+    sections = {c["id"]:c for c in group["items"]}
+    paths = sections["role-overviews"]["pages"]
+    stages = sections["role-phases"]["pages"]
+    if len(paths) != len(people):
+        raise ValueError("Role profiles disagree with the overview")
     phases = facts["phases"]
+    if [page["id"] for page in stages] != ["roles-"+phase.lower() for phase in phases]:
+        raise ValueError("Phase routes disagree with the original cards")
     counts = Counter((row[3], row[0]) for row in facts["rows"])
     totals = Counter(row[0] for row in facts["rows"])
     cells = ['<div class="responsibility-map" role="region" tabindex="0" aria-label="专业角色与阶段主责，窄屏可横向滚动">',
              '<table><caption><span>各专业角色主责的成果卡数</span></caption><thead><tr><th scope="col">专业角色</th>']
     phase_links, profiles = [], []
     for j, phase in enumerate(phases, 1):
-        path = f'../topics/roles/{phase.lower()}'
+        path = ".." + stages[j-1]["link"]
         cells.append(f'<th scope="col"><a href="{path}.html#roles-{phase.lower()}">{phase}</a></th>')
         phase_links.append(f'[{phase}（{totals[j]}）]({path}.md#roles-{phase.lower()})')
     cells.append('<th scope="col">合计</th></tr></thead><tbody>')
@@ -38,9 +54,12 @@ def join_views(stage):
         caption = re.sub(r'(设计师|客户成功专业)$', r'<span style="white-space:nowrap">\1</span>', escape(title))
         label = f'{escape(name)}<small>{caption}</small>'
         if name != "All roles":
-            p = entry["profiles"][i-1]
-            if p["id"] != f"role-path-{i}":
+            p = paths[i-1]
+            if p["id"] != f"role-path-{i}" or p["text"] != title + "的跨阶段工作":
                 raise ValueError("Unexpected profile order")
+            profile = stage / (p["link"].lstrip("/") + ".md")
+            rendered = insert(profile.read_text(), f"role-overview-{i}", summaries[i-1])
+            profile.write_text(rendered)
             profiles.append(f'[{title}](..{p["link"]}.md#{p["id"]})')
             label = f'<a href="../topics/roles/overview.html#role-overview-{i}">{label}</a>'
         cells.append(f'<tr><th scope="row">{label}</th>')
@@ -49,7 +68,7 @@ def join_views(stage):
             n = counts[name, j]
             total += n
             value = (f'<a class="heat-{min(n,8)}" aria-label="{title} · {phase} · {n} 项主责" '
-                     f'href="../topics/roles/{phase.lower()}.html#p{j}-r{i}">{n}</a>') if n else "0"
+                     f'href="..{stages[j-1]["link"]}.html#p{j}-r{i}">{n}</a>') if n else "0"
             cells.append(f'<td>{value}</td>')
         cells.append(f'<td>{total}</td></tr>')
     cells.append('<tr><th scope="row">合计</th>')

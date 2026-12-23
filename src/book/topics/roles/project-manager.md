@@ -2,7 +2,7 @@
 
 [返回十四角色导读](./overview.md#role-overview-8)　·　[主责分布表](../../lookup/roles.md#role-matrix)　·　[AWS 角色原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)
 
-把相互依赖的专业工作组织到实际可用的人员、时间和资源上，并跟进阻塞与变更。九阶段都有主责，计划和实现最密集；协调检验、发布与后续复盘时，不以日程或状态汇总替代各专业判断。
+<!-- joint:role-overview-8 -->
 
 以下按阶段说明这个专业与谁协作、成果供谁使用。主责（A）以原成果卡的主要负责者为准；共同承担（R）依原角色责任表。原卡列出的相关方（Stakeholder）、参与讨论或接收成果，并不自动等同 R 或拥有批准权，实际职责和决定权另依组织安排。
 
@@ -28,7 +28,7 @@
 
 为设计评议、供应方选取和专业协作安排时间与资源。分别记录架构、体验和安全人员的意见及最终决定。若预算与实际范围有差异，向产品方和赞助人提出变更需要，让计划采用最新依据。
 
-**主责成果**　[设计阶段计划](./design.md#aws-l274)、[供应商选型过程记录](./design.md#aws-l275)、[设计评议决定日志](./design.md#aws-l276)。
+**主责成果**　[设计阶段计划](./design.md#aws-l274)、[供应商选型过程记录](./design.md#aws-l275)、[设计评议决策日志](./design.md#aws-l276)。
 
 **共同承担**　[范围与预算确认或变更请求](./design.md#aws-l245)。
 
@@ -54,7 +54,7 @@
 
 [阶段分工原文](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/project-manager.md)　·　[本阶段各专业成果](./build.md#roles-build)
 
-## Verify · 验证结果 {#aws-6-verify}
+## Verify · 验证与确认 {#aws-6-verify}
 
 协调业务验收、测试、安全、可靠性和文档等工作的先后次序，组织缺陷分级与跟进。向赞助人、产品负责人和发布经理分别呈现已满足条件、证据缺口和阻碍，保留各专业独立结论。
 

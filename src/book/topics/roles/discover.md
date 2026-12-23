@@ -1,6 +1,6 @@
 # Discover 的专业主责 {#roles-discover}
 
-[返回主责分布表](../../lookup/roles.md#role-matrix)　·　[十四角色中文导读](./overview.md#role-overviews)　·　[Discover 阶段正文](../../development/discover.md#phase-discover)
+[阶段成果](../../lookup/roles.md#role-phases)　·　[主责矩阵](../../lookup/roles.md#role-matrix)　·　[角色职责](./overview.md#role-overviews)　·　[Discover 阶段正文](../../development/discover.md#phase-discover)
 
 识别值得投入的产品机会，形成问题与价值证据，并为后续产品定义提供依据。本阶段共 21 项成果。
 

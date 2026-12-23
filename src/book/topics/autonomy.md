@@ -34,7 +34,7 @@
 
 ## 从主动监督到例外接管 {#autonomy-intervention}
 
-[正文的 L0 至 L4](../evolution/autonomy.md#activity-levels)描述一项活动的分工。人仍需补做正常个案的关键推理时，Agent 提供局部辅助。Agent 能完成正常工作以后，如果还得靠人主动发现漏报，就需要保留主动监督。要改为只由人接管例外，系统必须能识别边界，接手者也要有时间和条件干预。
+[主线的 L0 至 L4](../evolution/autonomy.md#activity-levels)描述一项活动的分工。人仍需补做正常个案的关键推理时，Agent 提供局部辅助。Agent 能完成正常工作以后，如果还得靠人主动发现漏报，就需要保留主动监督。要改为只由人接管例外，系统必须能识别边界，接手者也要有时间和条件干预。
 
 ![新旧记录冲突要能追查依据，下一批开始前要有权干预，服务恢复后仍须处理未完成事项。](../public/exception-handover.svg)
 
@@ -52,4 +52,4 @@
 
 [Google SRE 的 Moira 实践](https://sre.google/workbook/eliminating-toil/)把需求调查、方法选择、分步迁移和人工异常处理放在一起讨论。它提供了重新设计工作的工程经验，不能用来推算 Agent 的成功率。[Bainbridge 对自动化工作的研究](https://doi.org/10.1016/0005-1098(83)90046-8)提醒设计者关注留给操作者的困难任务及保持判断能力所需的实践机会。上面的时间和分工都是本书的教学假设。
 
-还可以对照 [NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) 中关于角色、采用条件、实际测量和风险处置的说明。该框架用于组织风险管理，本书的五种分工和具体接管时限由各自的工作条件决定。
+还可以对照 [NIST AI RMF 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) 中关于角色、采用条件、实际测量和风险处置的说明。该框架用于组织风险管理。本书用 L0 至 L4 描述五种分工方式。旧客户端案例展示其中几种分工如何在同一轮研发中并存，接管时限取决于实际工作条件。
