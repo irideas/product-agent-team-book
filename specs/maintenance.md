@@ -41,6 +41,12 @@ Delegate 小组先形成可依赖的产品意图、需求及变更决定，再�
 
 采用后的章设计在[章级设计目录](chapter-designs/README.md)按主题维护。保留有长远价值的判据、专业依据及例外。Git 保留修订历史，面向读者的实际变化按[工程约定](engineering.md#站点构建标识)进入变更记录。工作记录另存于获准空间，交接时区分源提交、已发布成果和待决定事项。不得把人员沟通、临时计划或内部资料放进公开规格。
 
+### 从实践修订设计与资料
+
+章设计和资料说明应区分已采用的范围、为解释问题而设的变体和尚待研究的方案。新发现如果推翻了原有规则，先修正主要依据和受影响的判断，再同步依赖它的示例、说明与资料。若定义仍然成立，只是某个版本的随件不可用，应修复实际交付源，保留适用的专业知识。
+
+涉及历史更正或多处迁移时，在获准的工作空间保留足以还原取舍的原始依据、适用范围、理由和承接位置。以会改变读者判断的知识为单位，不要求逐行填表。公开规格只保留长期适用的要求、必要理由和可公开的来源。
+
 ## 维护方法的来源
 
 借鉴 [Rust Book 写作规则](https://github.com/rust-lang/book/blob/main/style-guide.md)与[贡献约定](https://github.com/rust-lang/book/blob/main/CONTRIBUTING.md)分开维护写作与工程安排的做法。参考 OpenStax 的[专业评议](https://help.openstax.org/s/article/What-is-the-author-and-reviewer-process-for-OpenStax-books)及[勘误处理](https://help.openstax.org/s/article/What-happens-after-I-submit-an-errata-request)区分纠错和实质修订。本书按实际影响安排维护，不套用其他项目的发版日历或审批程序。
