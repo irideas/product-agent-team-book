@@ -1,0 +1,32 @@
+[
+  {
+    "id": "resolve-continuous-intent",
+    "title": "识别连续意图与行动授权",
+    "source": "topics/personal-agent#topic-personal-agent",
+    "label": "确认本次能继续做什么",
+    "who": "用户、个人助手或接手人",
+    "scene": "目标经历补充或更正，需要辨明哪些行动仍获准。",
+    "result": "有效目标、允许动作、保留决定和受影响的旧成果。",
+    "version": "0.2.0"
+  },
+  {
+    "id": "prepare-professional-delegation",
+    "title": "准备并交接专业委托",
+    "source": "topics/owner#topic-owner",
+    "label": "把产品需要交给专业团队",
+    "who": "产品负责人或受任且获权的 Delegate",
+    "scene": "已有目标和边界，需要团队独立研究、设计或实施。",
+    "result": "可承接的工作说明、尚未解决的异议及真实接手状态。",
+    "version": "0.2.0"
+  },
+  {
+    "id": "resume-blocked-work",
+    "title": "接续受阻工作与推进异常处置",
+    "source": "topics/work-management#topic-work-management",
+    "label": "判断工作卡在哪里，怎样接续",
+    "who": "Chief、受任代理人或实际责任者",
+    "scene": "工作停滞、环境中断，或外部请求已发但结果未知。",
+    "result": "实际阻碍、可继续范围、解除主体与恢复依据。",
+    "version": "0.2.0"
+  }
+]

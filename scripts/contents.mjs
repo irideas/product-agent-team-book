@@ -1,15 +1,14 @@
 import './models.mjs'
-// Keep the Markdown legible on GitHub as well as in the web and offline editions.
-// After editing the tree, run node scripts/contents.mjs --write.
+// Generated directories are projected only into build/stage.
 import { readFileSync, writeFileSync } from 'node:fs'
-const topics = JSON.parse(readFileSync('docs/.vitepress/chapters.json', 'utf8'))
-const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
+const topics = JSON.parse(readFileSync('build/stage/.vitepress/chapters.json', 'utf8'))
+const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
 for (const [path, selected] of [
- ['docs/read/index.md', topics.filter(t => !auxiliary.has(t.id))],
- ['docs/topics/index.md', topics.filter(t => t.id === 'topic-channel')],
- ['docs/lookup/index.md', topics.filter(t => t.id === 'reference-channel')]
+ ['build/stage/read/index.md', topics.filter(t => !auxiliary.has(t.id))],
+ ['build/stage/topics/index.md', topics.filter(t => t.id === 'topic-channel')],
+ ['build/stage/lookup/index.md', topics.filter(t => t.id === 'reference-channel')]
 ]) {
-const main = path === 'docs/read/index.md'
+const main = path === 'build/stage/read/index.md'
 const source = readFileSync(path, 'utf8').replaceAll('\r\n', '\n')
 const start = '<!-- chapters:start -->'
 const end = '<!-- chapters:end -->'
@@ -42,7 +41,7 @@ if (main) {
   parts.push('## 专题集 {#topic-map}', '按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。')
   const groups = topics.find(t => t.id === 'topic-channel').items.filter(g => !g.id.startsWith('browse-'))
   parts.push(groups.map(g => '- **['+g.text+'](../topics/index.md#'+g.id+')**　'+g.mapNote).join('\n'))
-  parts.push('查术语、模型和原始出处，请用[资料库](../lookup/index.md#reading-aids)。[演示文稿](../talks/web.md#talk-web)提供逐页讲稿和同版 PDF、PPTX。')
+  parts.push('[资源](../resources/index.md#practice-resources)提供可采用的技能包。需要辨明概念或查证出处时，请查[术语与模型](../lookup/index.md#reading-aids)或[专业依据](../lookup/references.md#professional-references)。[Presentations](../presentations/index.md#presentations)提供逐页内容、PDF 和 PPTX。')
 }
 parts.push(end)
 const a = source.indexOf(start), b = source.indexOf(end)

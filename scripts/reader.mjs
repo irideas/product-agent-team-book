@@ -1,18 +1,18 @@
 import './contents.mjs'
 import { publication, withChanges } from './edition.mjs'
-import { labelTables } from '../docs/.vitepress/table-labels.mjs'
-import {readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync, cpSync} from 'node:fs'
+import { labelTables } from '../src/site/.vitepress/table-labels.mjs'
+import {readFileSync, writeFileSync, readdirSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {createMarkdownRenderer} from 'vitepress'
 
 const file = path => readFileSync(path,'utf8')
-const root = 'docs/.vitepress/dist/'
-const catalogue = JSON.parse(file('docs/.vitepress/chapters.json'))
+const root = 'build/review/site/'
+const catalogue = JSON.parse(file('build/stage/.vitepress/chapters.json'))
 const chapters = catalogue.flatMap(topic=>topic.items.flatMap(group=>group.items.map(ch=>({...ch,channel:topic.id}))))
 // The nine detail pages belong to the reference topic, outside the main reading order.
 const roleTopic = chapters.findIndex(ch=>ch.id==='topic-roles')
 if (roleTopic < 0) throw Error('Missing role topic')
-const cardData = JSON.parse(file('docs/topics/roles/data/primary-owners.json'))
+const cardData = JSON.parse(file('build/stage/topics/roles/data/primary-owners.json'))
 const [guide,...details] = chapters[roleTopic].pages.map(p=>({...p,channel:'topic-channel'}))
 if (details.length!==cardData.phases.length || details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check phase detail routes')
 const profiles = chapters[roleTopic].profiles.map(p=>({...p,channel:'topic-channel'}))
@@ -23,13 +23,13 @@ for (const entry of [...chapters]) {
   chapters.splice(chapters.indexOf(entry)+1,0,...entry.pages.map(p=>({...p,channel:entry.channel})))
 }
 // Keep the authored matrix, role headings and links to the original cards in sync.
-const matrixText = file('docs/topics/roles.md')
+const matrixText = file('build/stage/topics/roles.md')
 const {rows,roles,matrix,sourceBase} = cardData
 if (new Set(rows.map(r=>r[6])).size!==286 || rows.length!==286 ||
     rows.filter(r=>r[1]==='Artifact').length!==233 || rows.filter(r=>r[1]==='Outcome').length!==53 ||
     rows.filter(r=>r[3]==='All roles').length!==1) throw Error('Unexpected AWS sample scope')
 for (const [j,ch] of details.entries()) {
-  const parts = file('docs'+ch.link+'.md').split(/^## /m).slice(1)
+  const parts = file('build/stage'+ch.link+'.md').split(/^## /m).slice(1)
   for (const [i,name] of [...roles,'All roles'].entries()) {
     const id = 'p'+(j+1)+'-r'+(i+1)
     const cards = rows.filter(r=>r[0]===j+1 && r[3]===name)
@@ -44,10 +44,11 @@ for (const [j,ch] of details.entries()) {
     for (const row of cards) if (!part.includes(row[5]+'（'+row[1]+' · ['+row[4]+']('+sourceBase+row[6]+')')) throw Error(row[6])
   }
 }
-const auxiliary = new Set(['topic-channel','reference-channel','talk-channel'])
-const reader = await createMarkdownRenderer(process.cwd()+'/docs')
+const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
+chapters.push({link:'/resources/archive/',id:'resource-archive',channel:'resources-channel'})
+const reader = await createMarkdownRenderer(process.cwd()+'/build/stage')
 labelTables(reader)
-const source = ch => 'docs/'+ch.link.slice(1)+(ch.link.endsWith('/')?'index':'')+'.md'
+const source = ch => 'build/stage/'+ch.link.slice(1)+(ch.link.endsWith('/')?'index':'')+'.md'
 const location = ch => ch.link+(ch.link.endsWith('/')?'index':'')+'.html'
 const inSequence = ch => ch && !auxiliary.has(ch.channel)
 // Use the timestamp embedded in this build's server-rendered publication record.
@@ -65,26 +66,28 @@ for (const path of readdirSync(root, { recursive:true }).filter(path=>path.endsW
 const pages = new Map(chapters.map(ch=>[location(ch),file(root+location(ch).slice(1))]))
 pages.set('/index.html',file(root+'index.html'))
 const url = 'https://book.invalid'
-const downloads = new Set(JSON.parse(file('resources/catalog.json')).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip'))
+pages.set('/talks/web.html',file(root+'talks/web.html'))
+const downloads = new Set(['artifacts/resources/legacy-0.1/catalog.json','src/resources/catalog.json']
+  .flatMap(p=>JSON.parse(file(p)).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip')))
 downloads.add('/downloads/lecture.pptx')
-for(const path of downloads){
-  if (!readFileSync(root+path.slice(1)).equals(readFileSync(path.endsWith('.pptx')?'production/lecture.pptx':'docs/public'+path))) throw Error(path)
+for (const path of downloads) {
+  if (!readFileSync(root+path.slice(1)).equals(readFileSync('build/stage/public'+path))) throw Error(path)
 }
 const pdf = '/team-development.pdf'
 const pdfFile = readFileSync(root+pdf.slice(1))
-const manuscript = file('docs/talks/web.md').replaceAll('\r','')
+const manuscript = file('artifacts/presentations/team-development/c4d2210/web.md').replaceAll('\r','')
 const digest = createHash('sha256').update(manuscript).digest('hex')
 const sheetCount = [...manuscript.matchAll(/^### \d+　/gm)].length
-if (!sheetCount || !pdfFile.equals(readFileSync('docs/public'+pdf)) ||
+if (!sheetCount || !pdfFile.equals(readFileSync('build/stage/public'+pdf)) ||
     !pdfFile.includes('source-'+digest+'-pages-'+sheetCount) ||
-    !pdfFile.subarray(0,5).equals(Buffer.from('%PDF-'))) throw Error('Rebuild PDF with scripts/talk.py')
-const deck = createHash('sha256').update(readFileSync('production/lecture.pptx')).digest('hex')
+    !pdfFile.subarray(0,5).equals(Buffer.from('%PDF-'))) throw Error('Rebuild PDF with scripts/presentation.py')
+const deck = createHash('sha256').update(readFileSync('build/stage/public/downloads/lecture.pptx')).digest('hex')
 const imageDigest = createHash('sha256')
 for (let n=1; n<=sheetCount; n++) {
   const no = String(n).padStart(2,'0')
   const path = 'lecture/'+no+'.webp'
   const data = readFileSync(root+path)
-  if(!data.equals(readFileSync('docs/public/'+path)) ||
+  if(!data.equals(readFileSync('build/stage/public/'+path)) ||
      !manuscript.includes('](../public/'+path+')') ||
      !manuscript.includes('{#slide-'+no+'}') ||
      !manuscript.includes('[PDF 第 '+n+' 页]('+pdf+'#page='+n+')')) throw Error(path)
@@ -99,7 +102,7 @@ for (const [, no, id] of manuscript.matchAll(/^### (\d+)　.+ \{#(slide-\d+)\}$/
 }
 if (pageForSlide.size !== sheetCount) throw Error('Lecture headings')
 for (const [path, html] of pages) {
-  for (const [, id, no] of html.matchAll(/<a\b[^>]*href="[^"]*talks\/web\.html#(slide-\d+)"[^>]*>宣讲\s+(\d+)\s*·/g)) {
+  for (const [, id, no] of html.matchAll(/<a\b[^>]*href="[^"]*presentations\/team-development\/(?:index\.html)?#(slide-\d+)"[^>]*>Presentation\s+(\d+)\s*·/g)) {
     if (pageForSlide.get(id) !== Number(no)) throw Error(path+' stale lecture page: '+id)
   }
 }
@@ -149,7 +152,7 @@ const content = chapters.map((ch,i)=>{
   body = body.replaceAll('href="/team-development.pdf', 'href="site/team-development.pdf')
   for (const [,path,name] of body.matchAll(/src="((?:\.\.?\/)+public\/([\w-]+\.svg))"/g)){
     const svg = readFileSync(root+name)
-    if(!html.includes('/'+name) || !svg.equals(readFileSync('docs/public/'+name)))throw Error(name)
+    if(!html.includes('/'+name) || !svg.equals(readFileSync('build/stage/public/'+name)))throw Error(name)
     if(/<script|<foreignObject|\son\w+=|\shref=/i.test(svg))throw Error('unsafe graphic')
     body = body.replace('src="'+path+'"','src="data:image/svg+xml;base64,'+svg.toString('base64')+'"')
   }
@@ -165,22 +168,19 @@ for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
 }
 if(/<img [^>]*src="(?!data:image|site\/lecture\/\d+\.webp")/.test(content))throw Error('inline assets')
 console.log(pages.size+' pages, '+checked+' internal links verified')
-const title=file('docs/index.md').split('\n')[0].slice(2)
-const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('docs/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线章节</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题集</a><a href="#reading-aids">资料库</a><a href="#talk-web">演示文稿</a></nav><main>'+content+'</main></html>'
+const title=file('build/stage/index.md').split('\n')[0].slice(2)
+const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线章节</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题集</a><a href="#reading-aids">术语与模型</a><a href="#professional-references">专业依据</a><a href="#practice-resources">资源</a><a href="#presentations">Presentations</a></nav><main>'+content+'</main></html>'
 const figures = chapters.flatMap(ch => [...file(source(ch)).matchAll(/^!\[.*?\]\([^)]*\.svg\)/gm)])
 if (!figures.length || page.includes('<script') || page.split('data:image/svg+xml;base64,').length - 1 !== figures.length) throw Error('offline reader')
-if (existsSync('review-dist')) renameSync('review-dist','review-dist.previous-'+Date.now())
-mkdirSync('review-dist')
-cpSync(root,'review-dist/site',{recursive:true})
-writeFileSync('review-dist/book.html',page)
+writeFileSync('build/review/book.html',page)
 // Progressive enhancement. Older viewers retain the continuous reading copy.
 const chapterStyle = '@supports selector(section:has(:target)){main>section{display:none}main>section:has(:target),main:not(:has(:target))>section:first-child{display:block}}'
-writeFileSync('review-dist/chapters.html',page.replace('</style>',chapterStyle+'</style>'))
-const paths=readdirSync('review-dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='SHA256SUMS').map(f=>(f.parentPath+'/'+f.name).replaceAll('\\','/').replace(/^review-dist\//,'')).sort()
+writeFileSync('build/review/chapters.html',page.replace('</style>',chapterStyle+'</style>'))
+const paths=readdirSync('build/review',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='SHA256SUMS').map(f=>(f.parentPath+'/'+f.name).replaceAll('\\','/').replace(/^build\/review\//,'')).sort()
 const manifest = paths.map(p=>{
-  const data=readFileSync('review-dist/'+p)
+  const data=readFileSync('build/review/'+p)
   if((/\.pdf$/i.test(p) && p!=='site'+pdf)||(/\.(zip|pptx)$/i.test(p) && !downloads.has(p.replace(/^site\//,'/')))||/\.map$|(?:^|\/)\./i.test(p)||/libfile_|libdir_|Sentinel_|\/workspace\/|\/Users\/|[A-Z]:\\Users\\/i.test(data.toString()))throw Error('unexpected content '+p)
   return createHash('sha256').update(data).digest('hex')+'  '+p
 }).join('\n')+'\n'
-writeFileSync('review-dist/SHA256SUMS',manifest)
+writeFileSync('build/review/SHA256SUMS',manifest)
 console.log(paths.length, 'files checked, including',manifest.split('\n')[0])

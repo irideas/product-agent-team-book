@@ -1,0 +1,44 @@
+.book-shell .vp-doc .skill-browser {
+  display: grid;
+  grid-template-columns: minmax(11rem, 13rem) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-block: 1.5rem;
+  border-block: 1px solid var(--vp-c-divider);
+  padding-block: 1.3rem;
+}
+.book-shell .skill-browser [hidden] { display: none !important; }
+.skill-browser .skill-tree { position: sticky; top: 8rem; }
+.skill-tree summary { cursor: pointer; font-weight: 600; padding: .5rem; }
+.book-shell .skill-tree a, .skill-tree span {
+  display: block; padding: .5rem; font-size: .92rem;
+  overflow-wrap: anywhere; line-height: 1.6; text-decoration: none;
+}
+.skill-tree span { padding-bottom: 0; color: var(--vp-c-text-2); }
+.skill-tree a.nested { margin-left: 1rem; border-left: 1px solid var(--vp-c-divider); }
+.skill-tree a[aria-current=true], .skill-tools button[aria-pressed=true] {
+  background: var(--vp-c-brand-soft); font-weight: 600; color: var(--book-link);
+}
+.skill-tools {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .35rem;
+  padding-bottom: .65rem; font-size: .9rem; scroll-margin-top: 9rem;
+}
+.skill-tools strong { flex: auto; overflow-wrap: anywhere; }
+.skill-tools button { padding: .45rem .75rem; border-radius: .4rem; }
+.skill-tools button:hover { color: var(--book-link); }
+.skill-tools output { color: var(--vp-c-text-2); }
+.skill-tools button:focus-visible, .skill-tree :focus-visible { outline: 2px solid var(--book-link); }
+.book-shell .vp-doc .skill-file h3 { margin-top: .6em; }
+.book-shell .vp-doc .skill-original {
+  padding: 1rem; white-space: pre-wrap; background: var(--vp-c-bg-soft);
+  line-height: 1.8; overflow-wrap: anywhere;
+}
+.book-shell .vp-doc .skill-original code { background: none; padding: 0; white-space: pre-wrap; }
+.book-shell .vp-doc .skill-browser > * { min-width: 0; }
+.book-shell .vp-doc .skill-tree details { border: 0; padding: 0; }
+.book-shell .VPDoc:not(.has-sidebar):has(.skill-browser) :is(.content,.content-container) { max-width: 67rem; }
+@media (max-width: 790px) {
+  .book-shell .vp-doc .skill-browser { display: block; }
+  .skill-browser .skill-tree { position: static; margin-bottom: .7rem; }
+  .skill-tools strong { flex-basis: 100%; }
+}

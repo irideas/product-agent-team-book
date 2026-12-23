@@ -1,0 +1,164 @@
+<script setup>
+import { bindFiles } from './skill-files.js'
+let releaseFiles
+function bindSkillPage() {
+  releaseFiles?.()
+  releaseFiles = bindFiles()
+}
+import BookChannels from './BookChannels.vue'
+import DefaultTheme from 'vitepress/theme-without-fonts'
+import { useData } from 'vitepress'
+import { onMounted, ref, watch, nextTick, onUnmounted } from 'vue'
+
+const { Layout } = DefaultTheme
+const { page, frontmatter } = useData()
+const collapsed = ref(false)
+const mounted = ref(false)
+// VitePress remounts the chapter on Back. Reopen only the disclosure
+// from which the reader followed a result, without changing history URLs.
+const cardOrigins = new Map()
+let returningTo
+function rememberCard(event) {
+  if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+  // The router changes the history entry in its window-level click listener.
+  const a = event.target.closest?.('.vp-doc details a[href*="#aws-l"]')
+  if (!a || a.target || a.origin !== location.origin || a.pathname === location.pathname) return
+  const key = window.navigation?.currentEntry?.key || location.href + ':' + window.scrollY
+  cardOrigins.set(key, a.href)
+  if (cardOrigins.size > 64) cardOrigins.delete(cardOrigins.keys().next().value)
+}
+function rememberReturn(event) {
+  const key = window.navigation?.currentEntry?.key || location.href + ':' + event.state?.scrollPosition
+  returningTo = cardOrigins.get(key)
+}
+function restoreCard() {
+  oldBookmark()
+  if (!returningTo) return
+  const link = [...document.querySelectorAll('.vp-doc details a[href*="#aws-l"]')]
+    .find(a => a.href === returningTo)
+  returningTo = undefined
+  if (!link) return
+  link.closest('details').open = true
+  requestAnimationFrame(() => {
+    if (!link.isConnected) return
+    link.focus({ preventScroll: true })
+    link.scrollIntoView({ block: 'center', inline: 'nearest' })
+  })
+}
+function oldBookmark() {
+  if (!location.hash) return
+  const link = document.getElementById(location.hash.slice(1))
+  if (link?.matches('details.result-card, details[id^="aws-p"]')) link.open = true
+  if (page.value.relativePath === 'index.md' && link?.matches('a.book-legacy')) location.replace(link.href)
+}
+onMounted(() => {
+  mounted.value = true
+  bindSkillPage()
+  oldBookmark()
+  window.addEventListener('hashchange',oldBookmark)
+  window.addEventListener('popstate',rememberReturn)
+})
+onUnmounted(() => {
+  releaseFiles?.()
+  window.removeEventListener('hashchange',oldBookmark)
+  window.removeEventListener('popstate',rememberReturn)
+})
+watch(() => page.value.relativePath, () => {
+  preview.value?.close()
+  collapsed.value = false
+  nextTick(restoreCard)
+  nextTick(bindSkillPage)
+})
+
+const preview = ref(null)
+const canvas = ref(null)
+const diagram = ref(null)
+const width = ref(0)
+let opener
+async function enlarge(event) {
+  const trigger = event.target.closest?.('.book-diagram .figure-open, .book-diagram img')
+  if (!trigger || !preview.value?.showModal) return
+  const group = trigger.closest('.book-diagram')
+  const img = group.querySelector('img')
+  // For a tall figure the button below it may be outside the viewport.
+  opener = trigger
+  if (trigger === img) img.tabIndex = -1
+  opener.focus({ preventScroll: true })
+  diagram.value = { src: img.currentSrc || img.src, alt: img.alt }
+  width.value = Math.max(1080, Math.ceil(img.clientWidth * 1.5))
+  await nextTick()
+  preview.value.showModal()
+  canvas.value.scrollTo(0, 0)
+}
+function scale(factor) {
+  width.value = Math.max(240, Math.min(3600, Math.round((width.value || canvas.value.clientWidth) * factor)))
+}
+function restore() {
+  if (opener?.isConnected) opener.focus({ preventScroll: true })
+  opener = null
+  diagram.value = null
+}
+
+function closeOutline(event) {
+  const panel = event.currentTarget
+  if (panel.open) {
+    panel.open = false
+    panel.querySelector('summary').focus()
+  }
+}
+</script>
+
+<template>
+  <div class="book-shell" @pointerdown.capture="rememberCard" @keydown.enter.capture="rememberCard" @click="enlarge" :class="{ 'book-focused': collapsed, 'book-mounted': mounted }">
+    <Layout>
+      <template #nav-bar-content-before>
+        <button v-if="!page.isNotFound && frontmatter.sidebar !== false" type="button" class="book-toggle"
+                aria-controls="VPSidebarNav" :aria-expanded="!collapsed"
+                @click="collapsed = !collapsed">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"
+               stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="1.5" y="2.5" width="17" height="15" rx="2"/>
+            <path d="M7 3v14m6-10-3 3 3 3"/>
+          </svg>
+          {{ collapsed ? '展开目录' : '收起目录' }}
+        </button>
+        <BookChannels />
+      </template>
+      <template #nav-screen-content-before><BookChannels /></template>
+      <template #doc-before>
+        <nav v-if="frontmatter.parents?.length" aria-label="页面位置" class="book-path">
+          <ol>
+            <li v-for="p in frontmatter.parents" :key="p.link"><a :href="p.link">{{ p.text }}</a></li>
+          </ol>
+        </nav>
+        <details v-if="page.headers.length && frontmatter.outline !== false"
+                 :key="page.relativePath" class="chapter-jump" @keydown.esc="closeOutline">
+          <summary>{{ frontmatter.outline?.label || '本章导航' }}<span aria-hidden="true">{{ page.headers.length }} 节</span></summary>
+          <nav :aria-label="frontmatter.outline?.label || '本章导航'">
+            <ul>
+              <li v-for="section in page.headers" :key="section.link">
+                <a :href="section.link">{{ section.title }}</a>
+                <ul v-if="section.children.length && frontmatter.outline?.level !== 2">
+                  <li v-for="child in section.children" :key="child.link">
+                    <a :href="child.link">{{ child.title }}</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </template>
+    </Layout>
+    <dialog ref="preview" class="figure-dialog" :aria-label="diagram?.alt || '放大图示'" @close="restore">
+      <div class="figure-tools">
+        <button type="button" @click="scale(.8)" :disabled="width === 240">缩小</button>
+        <button type="button" @click="scale(1.25)" :disabled="width === 3600">放大</button>
+        <button type="button" @click="width = 0">适应宽度</button>
+        <button type="button" autofocus @click="preview.close()">关闭</button>
+      </div>
+      <div ref="canvas" class="figure-canvas" tabindex="0" role="region" aria-label="图示，可用方向键滚动">
+        <img v-if="diagram" :src="diagram.src" :alt="diagram.alt" :style="{width: width ? width + 'px' : '100%'}" />
+      </div>
+    </dialog>
+  </div>
+</template>

@@ -27,16 +27,16 @@ jobs:
           test "$(node --version)" = v24.24.0
           test "$(npm --version)" = 11.21.3
           npm ci --ignore-scripts --no-fund --no-audit
-          python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('docs/public').glob('*.svg')]"
+          python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(p) for p in Path('src/book/public').glob('*.svg')]"
           npm run build
-          (cd review-dist && sha256sum --check SHA256SUMS)
+          (cd build/review && sha256sum --check SHA256SUMS)
           git diff --exit-code HEAD
       - name: Package only the verified site
         shell: bash
         run: |
           set -euo pipefail
-          sed -n 's|^\([0-9a-f]\{64\}  \)site/|\1|p' review-dist/SHA256SUMS | LC_ALL=C sort -k2 > "$RUNNER_TEMP/dist.sha256"
-          tar --format=ustar --owner=0 --group=0 --numeric-owner -cf "$RUNNER_TEMP/artifact.tar" -C review-dist/site .
+          sed -n 's|^\([0-9a-f]\{64\}  \)site/|\1|p' build/review/SHA256SUMS | LC_ALL=C sort -k2 > "$RUNNER_TEMP/dist.sha256"
+          tar --format=ustar --owner=0 --group=0 --numeric-owner -cf "$RUNNER_TEMP/artifact.tar" -C build/review/site .
           python3 scripts/pages.py check "$RUNNER_TEMP/artifact.tar" "$RUNNER_TEMP/dist.sha256"
       - name: Store the reviewed files without deploying
         id: upload

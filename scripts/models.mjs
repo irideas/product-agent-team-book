@@ -1,21 +1,21 @@
 // The glossary owns the display name and first defining sentence.
-// production/models.txt adds only classification, constraints and a chapter reference.
+// src/book/lookup/models.txt adds only classification, constraints and a chapter reference.
 import { readFileSync, writeFileSync } from 'node:fs'
 const read = file => readFileSync(file,'utf8').replaceAll('\r\n','\n')
 const domains = { product:'产品与工作', organization:'组织与授权', engineering:'工程信息与环境', service:'交付、运行与自主' }
 const terms = new Map()
 let section
-for (const line of read('docs/lookup/terms.md').split('\n')) {
+for (const line of read('build/stage/lookup/terms.md').split('\n')) {
   if (line.startsWith('##')) section = line.match(/\{#([\w-]+)\}/)?.[1]
   const m = line.match(/^- \*\*([^（*]+)（([^）]+)）\*\* (.+?。)/)
   if (!m) continue
   if (terms.has(m[1])) throw Error('Repeated entry: '+m[1])
   terms.set(m[1], {name:m[2], definition:m[3], section})
 }
-const records = read('docs/topics/team.md').split('\n')
-const delivery = read('docs/development/delivery.md').split('\n')
-const operations = read('docs/topics/operations.md').split('\n')
-const requirements = read('docs/development/requirements.md').split('\n')
+const records = read('build/stage/topics/team.md').split('\n')
+const delivery = read('build/stage/development/delivery.md').split('\n')
+const operations = read('build/stage/topics/operations.md').split('\n')
+const requirements = read('build/stage/development/requirements.md').split('\n')
 // Reuse the chapter rows. Missing or duplicate definitions must be resolved in the chapter.
 function fields(source, key) {
   const matches = source.filter(row => row.startsWith('| '+key+' | '))
@@ -72,7 +72,7 @@ function detail(term) {
 const groups = new Map()
 const seen = new Set()
 let group
-for (const row of read('production/models.txt').trim().split('\n')) {
+for (const row of read('src/book/lookup/models.txt').trim().split('\n')) {
   if (row.startsWith('@')) {
     const [key,label] = row.slice(1).split('|')
     groups.set(key, group = {label, sections:new Map()})
@@ -100,7 +100,7 @@ for (const [id,{label,sections}] of groups) {
     rows.push('### '+domains[d]+' {#'+id+'-'+d+'}\n',...items.map(s=>s+'\n'))
   }
 }
-const file = 'docs/lookup/models.md'
+const file = 'build/stage/lookup/models.md'
 const text = read(file)
 const boundary = '<!-- models:start -->'
 const header = text.split(boundary)[0]

@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "file": "resume-blocked-work-0.2.0.zip",
+  "sha256": "01a7a0e16b5a070be798086d9156503f5bf8b54967a0598475d2715a221db832",
+  "bytes": 12733,
+  "inputs": {
+    "README.md": "b403a8009c857fc1866b2f6bbe68488d99d1faea3a2af247a38dc1dfe99a3a1d",
+    "SKILL.md": "858fa68e8dd0a0685ed9e53b0f88b22d3c8e5a8c923f16ea349c745bade64c91",
+    "assets/handoff.md": "8d8d2a1f670ea2ae07f76989ccb492fa12730ff074d98042740a1a9d49c37b13",
+    "references/example.md": "755cfaa871e9a372d1ff80cc1fa5ed79b67c9cf7b8434ac8b736040620177d16"
+  }
+}

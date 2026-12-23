@@ -1,2 +1,5 @@
 * text=auto eol=lf
-docs/public/team-development.pdf binary
+*.pdf binary
+*.zip binary
+*.pptx binary
+*.webp binary

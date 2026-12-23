@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "file": "resolve-continuous-intent-0.2.0.zip",
+  "sha256": "39facbab22bb0a962a91359af33712a87402c64a106db7c9ec0e3861fcfb61ef",
+  "bytes": 11377,
+  "inputs": {
+    "README.md": "bc488a7ba1ff059a20ec7b26877c5f3c9a4c671492c24e7cb50aaed89a143bf5",
+    "SKILL.md": "be6befaec019fc1ae5edac301f1a88f28908d77eb6328c06584558b697c6b643",
+    "assets/handoff.md": "976489d75e04eb54a271876312f9ba8e90756c369e0ef9ad1b878f3fc6328006",
+    "references/example.md": "e377168cf353d587dcbeb8a66fd47af50587b7dc7830a90e89e7383b955c372a"
+  }
+}

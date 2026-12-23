@@ -1,0 +1,15 @@
+{
+  "source": "c4d22100110a6ca584d7d502a1dd720e6d2c0c53",
+  "files": {
+    "catalog.json": "51a869b55cfb1612fb5cf6159b1ed1119d9c9a497532316d7e5d075fd9d9296f",
+    "decision-knowledge-0.1.zip": "99d5e3ac90277c891289754d3313ea029263bcccec19ee7444bfeac2bc14cb80",
+    "investment-0.1.zip": "b2b277d90322b28abda905303a561d73ef50585e026a265d2f6df5e13ccc62af",
+    "lint-adoption-0.1.zip": "4280a7ca516836b954331e0adbe4283fd274a3b73f9ce647b6dc9f62b931e1e3",
+    "prepare-professional-delegation-0.1.zip": "151b06a7b240320f7dfb4aa49d5efbc75375537bdce2dfcadc33e42a12223e24",
+    "prototype-handoff-0.1.zip": "2a25bb03ac0784952aede9522759404d784eab1e1f4f428cd78033ca1532490e",
+    "query-terms-0.1.zip": "268d3712378d751aede8c13c21129d673215103a906bc6a3f0aab9853f3605ad",
+    "resolve-continuous-intent-0.1.zip": "243d5af653ad8ea624a448398f7e900cbb6882992ecefeb57343cb9ddfb3fed8",
+    "resume-blocked-work-0.1.zip": "be73c10a69201f055ea7f34c442df27a3afa46b353f86d60885fdcd9f478444c",
+    "versioned-reading-0.1.zip": "c9a3203264da67ca0df0abb3f11f06ca08e5f910dd69f5af243675af73f7c351"
+  }
+}
