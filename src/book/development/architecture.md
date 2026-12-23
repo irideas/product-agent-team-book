@@ -136,3 +136,5 @@
 架构图、原型和代码各有可以证明的范围。比较[研究所用原型与可演进实现](../topics/prototype/implementation.md#impl-prototype)时，应分别交代选定的体验、它依赖的技术条件，以及下一位专业成员可从何处继续。
 
 [回到通用工程体系](./engineering.md#system)　·　[回看需求交接](./requirements.md#requirements-handoff)　·　[继续读交付与运行](./delivery.md#delivery)　·　[返回全书目录](../read/index.md#contents)
+
+**项目采用**　[技能包 · 系统行为设计与架构关系建模](../resources/design-system-behavior/index.md#skill-design-system-behavior)。设计系统在并发和重试下应有的行为时，可据此形成责任划分、状态变化、接口语义、设计取舍和交接条件。

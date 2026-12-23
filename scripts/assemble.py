@@ -62,8 +62,9 @@ def history():
         chapter, anchor = item["source"].split("#")
         lines.extend([f"### {item['title']} {{#archive-kit-{name}}}", item["use"]+item["limits"],
                       f"[对应书章](../../{chapter}.md#{anchor})　·　[原件 0.1（ZIP）](/downloads/{path.name})"])
-        if any(i["id"]==name for i in skills.ITEMS):
-            lines.append(f"[阅读现行技能](../../{skills.CHANNEL}/{name}/index.md#skill-{name})")
+        successor = {"lint-adoption":"design-and-adopt-lint-rule", "query-terms":"clarify-product-requirements"}.get(name,name)
+        if any(i["id"]==successor for i in skills.ITEMS):
+            lines.append(f"[阅读现行技能](../../{skills.CHANNEL}/{successor}/index.md#skill-{successor})")
     lines.extend(["## Presentations {#archive-resource-slides}", "[查看 Presentation](../../presentations/index.md#presentations)"])
     write("resources/archive/index.md", "---\nsearch: false\n---\n"+"\n\n".join(lines))
 

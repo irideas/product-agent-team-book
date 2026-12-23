@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "file": "design-and-adopt-lint-rule-0.1.0.zip",
+  "sha256": "f40753cc10ca330af6294b5fb8b3976b0fa67917f762dbeb1331987036285c2d",
+  "bytes": 36950,
+  "inputs": {
+    "README.md": "93bf602dbf57816331e8d985dc42e6d20fc639afbe212f93ffe20cb2c4649284",
+    "SKILL.md": "654a97d0f937a471e36ad4d021e2f4ed1daef520d3268639d92a45b48cd88abf",
+    "assets/rule-adoption-record.md": "903361b75b8ce319aa62c7ec326e6f24a43942e2b638800d579b909c9832152b",
+    "references/rule-design-guide.md": "f4bebb3edc8db6ca7924987008d82c1a78f108632824bdf0663d5d4aa817d784"
+  }
+}

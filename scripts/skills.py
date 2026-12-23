@@ -4,6 +4,7 @@ import html
 import io
 import json
 import re
+import posixpath
 import shutil
 import sys
 from pathlib import Path
@@ -25,7 +26,7 @@ def bundle(item, create=False):
     source = BASE / "skills" / name
     files = {p.relative_to(source).as_posix(): p.read_bytes()
              for p in sorted(source.rglob("*"), key=lambda f: f.as_posix()) if p.is_file()}
-    if set(ORDER) != files.keys() or any(not n.endswith(".md") for n in files):
+    if set(item.get("files", ORDER)) != files.keys() or any(not n.endswith(".md") for n in files):
         raise ValueError(f"Review package contents for {name}")
     metadata = files["SKILL.md"].decode().split("---",2)[1]
     if f'name: {name}\n' not in metadata or f'version: "{version}"' not in metadata:
@@ -61,7 +62,7 @@ def bundle(item, create=False):
 
 
 def viewer(item, files):
-    names = ORDER
+    names = item.get("files", ORDER)
     ids = {p: f'{item["id"]}-file-{i}' for i,p in enumerate(names)}
     tree, panes = [], []
     parent = ""
@@ -78,7 +79,8 @@ def viewer(item, files):
             raise ValueError(f"Review active markup: {name}")
         preview = re.sub(r"\A---\n[\s\S]*?\n---\n", "", raw)
         for path,ref in ids.items():
-            preview = preview.replace("]("+path+")", "](#"+ref+")")
+            relative = posixpath.relpath(path, posixpath.dirname(name) or ".")
+            preview = preview.replace("]("+relative+")", "](#"+ref+")")
         lines = []
         for i,line in enumerate(preview.splitlines()):
             if line.startswith("#"):
@@ -98,11 +100,22 @@ def write(stage):
     hub = stage / CHANNEL
     hub.mkdir(exist_ok=True)
     lines = ["# 资源 {#practice-resources}",
-             "这里提供书中专业方法的配套实现。选择当前要完成的工作，取得能独立使用的技能包。打开详情即可查看完整指令、交接底稿和使用示范，按项目需要取用。",
-             "## 与个人智能体协作和接续工作 {#skills-collaboration}",
-             "同一项工作可能需要澄清、交接或恢复。请从当前要解决的问题开始，三个技能包互不依赖。"]
-    entries = [dict(text="资源",link="/"+CHANNEL+"/",id="practice-resources")]
+             "选择当前要完成的工作。每项技能可独立使用，打开详情可阅读完整文件、复制原文并取得整包。请先核对方法所需的事实、权限和工作条件。"]
+    sections = {
+        "协作与接续": ("skills-collaboration", "与个人智能体协作和接续工作", "确认行动范围、向团队交接委托、排除阻碍各有不同的工作前提。"),
+        "工程决定与约束": ("skills-engineering", "维护工程决定与约束", "先弄清哪些工程决定对当前范围仍有效。适合静态判断的部分，才考虑如何转为检查规则。"),
+        "产品定义与系统设计": ("skills-design", "澄清产品需求与设计系统行为", "需求澄清确定使用者应获得的结果。系统设计说明哪些参与方和系统需要怎样配合才能实现这些结果。")
+    }
+    groups = {}
     for item in ITEMS:
+        group = item.get("group", "协作与接续")
+        heading, desc, purpose = sections[group]
+        if group not in groups:
+            groups[group] = []
+            lines.extend([f"## {desc} {{#{heading}}}", purpose])
+        entries = groups[group]
+        if group == "协作与接续" and not entries:
+            entries.append(dict(text="资源",link="/"+CHANNEL+"/",id="practice-resources"))
         archive, record, files = bundle(item)
         shutil.copyfile(archive, stage/"public/downloads"/archive.name)
         name, title = item["id"], item["title"]
@@ -118,10 +131,10 @@ def write(stage):
                 "可按文件操作，也可将完整目录交给支持 Agent Skills 和相对路径的宿主。仅使用项目允许读取的输入。技能不授予操作权限，未证明在特定宿主中自动触发或产生实际收益。",
                 viewer(item,files),
                 f"## 带回项目 {{#adopt-{name}}}",
-                f"[下载完整技能包（ZIP，{record['bytes']:,} 字节）](/downloads/{archive.name})。保留目录结构，先读 README.md，再根据实际工作调整底稿。",
+                f"[下载完整技能包（ZIP，{record['bytes']:,} 字节）](/downloads/{archive.name})。保留目录结构，先读 README.md，再根据项目条件采用所需随件。",
                 f"SHA-256　`{record['sha256']}`",
                 "读者可在自己的项目内部使用、复制、修改和组合随书原创资料。此授权不包括对外再分发或再许可。第三方资料遵循各自许可。",
-                "[选择其他技能包](../index.md#skills-collaboration)"]
+                f"[选择其他技能包](../index.md#{heading})"]
         (folder/"index.md").write_text("\n\n".join(body)+"\n")
     lines.extend(["## 原版随件与其他入口 {#resource-history}",
                   "[按原名查找 0.1 版文件及适用说明](./archive/index.md#resource-archive)。原版附件保留其版本、用途与权利边界。"])
@@ -137,7 +150,8 @@ def write(stage):
     lines.append('<span id="resource-slides"></span>\n\n[前往 Presentations](../presentations/index.md#presentations)')
     (hub/"index.md").write_text("\n\n".join(lines)+"\n")
     return dict(text="资源",id="resources-channel",items=[
-        dict(text="协作与接续",id="skill-guides",compact=True,items=entries)])
+        dict(text=group, id="skill-guides" if i == 0 else sections[group][0]+"-nav",
+             compact=True,items=items) for i,(group,items) in enumerate(groups.items())])
 
 
 if __name__ == "__main__" and sys.argv[1:] == ["--package"]:

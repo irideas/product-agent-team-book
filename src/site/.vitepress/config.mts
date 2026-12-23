@@ -94,7 +94,7 @@ export default defineConfig({
       labelTables(md)
       // Preserve links from existing source, including the PDF-bound lecture.
       md.core.ruler.before('normalize','book-overview-links',state=>{
-        state.src = withChanges(state.src).replace(/\]\(\.\.\/index\.md#(?!(?:practice-resources|skills-collaboration|presentations)\b)/g,'](../read/index.md#')
+        state.src = withChanges(state.src).replace(/\]\(\.\.\/index\.md#(?!(?:practice-resources|skills-[a-z-]+|presentations)\b)/g,'](../read/index.md#')
       })
       // Relative paths in the repository, site-root paths in the published HTML.
       const linkOpen = md.renderer.rules.link_open

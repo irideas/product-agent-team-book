@@ -244,3 +244,5 @@ DSH 2026-06-20 拒绝静默截去中断轮次尾部的提案也是一项长期�
 实际工作中，可从[共同履责](./owner.md#topic-owner)追到决定的形成，从[工程信息治理](./workspace.md#governance-use)追到具体条款的使用，再从[配置与交付](./work-environment/configuration.md#configuration-delivery)追到真实运行的组合。若出现反证，先定位受影响的承诺，再决定需要修正记录、改变设计，还是重新作出范围选择。
 
 **原版随件**　[研发决定与知识维护](../resources/archive/index.md#archive-kit-decision-knowledge)。按需选用授权、提案、决定与长期知识四份模板。甲场地试点示范如何处理部分替代和范围变动。
+
+**项目采用**　[技能包 · 研发决定与长期工程知识维护](../resources/decision-knowledge/index.md#skill-decision-knowledge)。确定一条旧决定现在对谁仍然有效时，可据此形成授权依据、提案、决定或长期知识记录，以及仍需保护的范围。

@@ -28,5 +28,76 @@
     "scene": "工作停滞、环境中断，或外部请求已发但结果未知。",
     "result": "实际阻碍、可继续范围、解除主体与恢复依据。",
     "version": "0.2.0"
+  },
+  {
+    "id": "decision-knowledge",
+    "title": "研发决定与长期工程知识维护",
+    "source": "topics/decisions#topic-decisions",
+    "label": "确定一条旧决定现在对谁仍然有效",
+    "who": "产品负责人、架构师及接续维护者",
+    "scene": "新设计只替代原要求的一部分，仍有用户依赖旧约定。",
+    "result": "授权依据、提案、决定或长期知识记录，以及仍需保护的范围。",
+    "version": "0.2.0",
+    "group": "工程决定与约束",
+    "files": [
+      "SKILL.md",
+      "README.md",
+      "guide.md",
+      "A-authority.md",
+      "B-proposal.md",
+      "C-decision.md",
+      "D-knowledge.md"
+    ]
+  },
+  {
+    "id": "design-and-adopt-lint-rule",
+    "title": "工程 Lint 规则定义、设计与采用",
+    "source": "topics/engineering/governance#eng-governance",
+    "label": "把已采用的工程约束落实到静态检查",
+    "who": "负责工程约束的开发与质量人员",
+    "scene": "违规总数不变，新的模块依赖却绕过了现有检查。",
+    "result": "违规条件、合法近邻、存量差分办法、接入位置与例外处理约定。",
+    "version": "0.1.0",
+    "group": "工程决定与约束",
+    "files": [
+      "SKILL.md",
+      "README.md",
+      "assets/rule-adoption-record.md",
+      "references/rule-design-guide.md"
+    ]
+  },
+  {
+    "id": "clarify-product-requirements",
+    "title": "澄清产品需求并形成专业交件",
+    "source": "development/requirements#requirements",
+    "label": "把使用困难写成可判断的要求",
+    "who": "业务分析师、产品负责人及需求参与者",
+    "scene": "团队同意提供查询，但查询对象、资格和成功条件仍有歧义。",
+    "result": "可追溯的需求条款、适用条件、独立接受依据和待决问题。",
+    "version": "0.1.0",
+    "group": "产品定义与系统设计",
+    "files": [
+      "SKILL.md",
+      "README.md",
+      "assets/query-terms.md"
+    ]
+  },
+  {
+    "id": "design-system-behavior",
+    "title": "系统行为设计与架构关系建模",
+    "source": "development/architecture#architecture",
+    "label": "设计系统在并发和重试下应有的行为",
+    "who": "架构师、开发人员及系统设计者",
+    "scene": "已有有效要求，需要在跨系统操作中保护正确的业务对象。",
+    "result": "责任划分、状态变化、接口语义、设计取舍和交接条件。",
+    "version": "0.1.0",
+    "group": "产品定义与系统设计",
+    "files": [
+      "SKILL.md",
+      "README.md",
+      "references/design-choices.md",
+      "references/reservation-design-example.md",
+      "references/sources.md"
+    ]
   }
 ]

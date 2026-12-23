@@ -167,3 +167,5 @@ OpenSpec 用能力组织持续维护的行为规格，以要求和场景表达�
 [返回通用工程体系总论](../engineering.md#engineering-fields)
 
 **原版随件**　[工程 Lint 规则的设计与采用](../../resources/archive/index.md#archive-kit-lint-adoption)。从已采用的模块边界出发，用 TypeScript 依赖例辨认合法例外、新旧违规与持续维护责任。
+
+**项目采用**　[技能包 · 工程 Lint 规则定义、设计与采用](../../resources/design-and-adopt-lint-rule/index.md#skill-design-and-adopt-lint-rule)。把已采用的工程约束落实到静态检查时，可据此形成违规条件、合法近邻、存量差分办法、接入位置与例外处理约定。

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "file": "decision-knowledge-0.2.0.zip",
+  "sha256": "df4839efea2ab755a2a0dfc97e45d522ea87180a8e116badabca95e5a7d5dba9",
+  "bytes": 32065,
+  "inputs": {
+    "A-authority.md": "16e17fc3325a3faf51812b53ee90dde33b558309e103b69a60f1cd130b0264f1",
+    "B-proposal.md": "aa91d04f1d89adea68d5d902f332162ffac0509670897c2746dc00b981c4e657",
+    "C-decision.md": "3e249cf63122fc33ba449aa10f91a830b3837d12569546f9d0519c58f9f3467c",
+    "D-knowledge.md": "c45a52896432c9243ea69fb595fc57c4e39ae03eadde642e7c4c995c0b7bf378",
+    "README.md": "dfd3923f5d9b6f5f1931057126d0284dd509375e0685c2f7dde0a44eec5cbece",
+    "SKILL.md": "3b0a67e2c8e31873dfffb17315b3cbd52bf583d0afbf98d37a0c92bcede27b3b",
+    "guide.md": "a8d11065b9a49aff5d300ef029678fac5db1df0460d6841bf04a32580c6a2f5b"
+  }
+}
