@@ -1,0 +1,12 @@
+{
+  "id": "dots-collaboration-improvement",
+  "published": "2026-12-23",
+  "file": "dots-collaboration-improvement.zip",
+  "sha256": "b98c8d0148b787adba26932b63b8d72edadbaac7d47703faa1767db0425a1fab",
+  "bytes": 15133,
+  "inputs": {
+    "README.md": "58b0519b5314896dfcf3f5694b55e6e1ad54b306f7d02a3d58a6931c067ce378",
+    "SKILL.md": "bd2e8f8c5f0667560b5121306f13371cc8769dbea19afc4f8c63864d451f6136",
+    "references/scenarios.md": "1b43c3981775808ca981f892e96e174e2e76b7190e7b84e8d178e86fa2ebb522"
+  }
+}

@@ -54,7 +54,7 @@
 
 ### 与全书其他知识的关系
 
-本专题集以可复用通用工程能力及其独立建设为主，不是一部涵盖软件工程全部知识的教科书。产品目标、业务需求与体验、Web 产品设计、具体服务运行等内容有各自的正文或产品实践专题。针对具体产品，团队要按现状、目标和风险选用工程能力。参见主线[通用工程体系与项目采用](../development/engineering.md#system)。[团队组织与任职](./team.md#topic-team)研究专业工作由谁承担以及相应能力、权责与委任；[产品定义、设计与实现](./prototype.md#topic-prototype)研究具体产品如何运用这些知识。需要把相关方法用于协作时，见[资源中的技能包](../resources/index.md#practice-resources)。
+本专题集以可复用通用工程能力及其独立建设为主，不是一部涵盖软件工程全部知识的教科书。产品目标、业务需求与体验、Web 产品设计、具体服务运行等内容有各自的正文或产品实践专题。针对具体产品，团队要按现状、目标和风险选用工程能力。参见主线[通用工程体系与项目采用](../development/engineering.md#system)。[团队组织与任职](./team.md#topic-team)研究专业工作由谁承担以及相应能力、权责与委任；[产品定义、设计与实现](./prototype.md#topic-prototype)研究具体产品如何运用这些知识。建设者与采用者如何共同处理项目差异，见[工程资产的项目采用](./engineering/assets.md#assets-project)。
 
 ## 按采用条件查阅 {#engineering-adoption}
 

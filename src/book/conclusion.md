@@ -80,4 +80,4 @@ Product Agent Team 承担专业研发。团队以 Chief、Worker 两类岗位组
 
 **当人作出一项重要选择后，团队能把它落实到用户的实际体验中，在条件改变时带回新的证据，在成员更换后继续履行仍然有效的承诺，这份委托才值得长期维持。**
 
-[选择协作技能](./resources/index.md#practice-resources)　·　[回读引言](./introduction.md#introduction)　·　[主线章节](./read/index.md#contents)　·　[按专业问题查阅](./read/index.md#by-question)
+[ChatGPT Dots 协作案例](./resources/index.md#practice-resources)　·　[回读引言](./introduction.md#introduction)　·　[主线章节](./read/index.md#contents)　·　[按专业问题查阅](./read/index.md#by-question)

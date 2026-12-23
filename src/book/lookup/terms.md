@@ -291,7 +291,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 见[工程体系](../development/basis.md#basis-system)。
 
-- **Professional Practice（专业实践，简称 Practice）** 针对一类反复出现的专业问题，为实现明确目标，在可说明的适用条件下反复采用、可以检验效果和改进的工作方式。书中[专业实践](../development/practices.md#practices)说明做法，[资源](../resources/index.md#practice-resources)提供可独立采用的配套实现。
+- **Professional Practice（专业实践，简称 Practice）** 针对一类反复出现的专业问题，为实现明确目标，在可说明的适用条件下反复采用、可以检验效果和改进的工作方式。书中[专业实践](../development/practices.md#practices)说明做法，[资源](../resources/index.md#practice-resources)则用两个 ChatGPT Dots 技能包示范协作方法怎样用于具体工作。专业实践可以由人直接采用，也可以借助工具实施。
 - **Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。
 - **Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。
 

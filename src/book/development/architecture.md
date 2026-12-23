@@ -139,4 +139,4 @@
 
 [回到通用工程体系](./engineering.md#system)　·　[回看需求交接](./requirements.md#requirements-handoff)　·　[继续读交付与运行](./delivery.md#delivery)　·　[返回全书目录](../read/index.md#contents)
 
-**项目采用**　[技能包 · 系统行为设计与架构关系建模](../resources/design-system-behavior/index.md#skill-design-system-behavior)。设计系统在并发和重试下应有的行为时，可据此形成责任划分、状态变化、接口语义、设计取舍和交接条件。
+**设计交接时**，让实现者和评价者分别说明同一请求在超时后重试会怎样。谁识别原请求，在哪一步改变状态，何处可查实际结果，哪些并发条件可能破坏承诺？若图只画出服务调用，尚需补足接口契约、状态变化和取舍理由，才能据此实现并独立评价。

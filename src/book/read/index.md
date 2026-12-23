@@ -10,13 +10,13 @@
 
 ## 按阅读目的选择起点 {#reading-purposes}
 
-主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[资源](../resources/index.md#practice-resources)提供可带回项目采用的技能包和随件。[专业查阅](../lookup/index.md#reading-aids)用于查术语、模型及参考来源。
+主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[资源](../resources/index.md#practice-resources)提供两个 ChatGPT Dots 技能案例，分别用于日常人机协作和受任代表的产品工作。[专业查阅](../lookup/index.md#reading-aids)用于查术语、模型及参考来源。
 
 - **理解全书的主张**　从[引言](../introduction.md#intro-foundation)中的协作失效读到[三项研究](#studies)，再看一项产品承诺怎样贯穿[完整生命周期](../development/index.md#development-cycle)。
 - **把构想发展为一项委托**　先比较[投入与收益](../topics/value.md#topic-value)，再用[共同履责方法](../topics/owner.md#owner-delegation-choice)区分可以委托的调查和自己保留的取舍。
 - **组织团队接手工作**　辨认[必须取得的上游成果](../development/lifecycle.md#result-relations)，按[能力与任职条件](../organization/team.md#staffing)配备成员，落实[受阻时的处置](../topics/engineering/work-management.md#work-intervention)。
 - **承担一项专业工作**　从[角色导读](../topics/roles/overview.md#role-overviews)找到相应阶段，再沿[判断之间的依赖](../development/fields.md#discipline-routes)查明要交付什么、谁会使用以及适用限制。
-- **建设或采用共用方法**　对照[工程体系的构成](../topics/engineering.md#engineering-fields)与[项目采用](../development/engineering.md#first-adoption)，从[资源](../resources/index.md#practice-resources)选择可用技能，判断在自己的环境中还缺哪些条件。
+- **建设或采用共用方法**　对照[工程体系的构成](../topics/engineering.md#engineering-fields)与[项目采用](../development/engineering.md#first-adoption)，从要保护的性质出发，判断[哪些方法适合本项目](../topics/engineering/assets.md#local-fit)，以及如何在实际工作中持续使用。
 - **向他人讲解并讨论取舍**　通过[同版讲稿与投影](../presentations/team-development/index.md#talk-contents)选择论题。沿每页出处回到原章，把实际经历、教学假设和仍需实践回答的问题分开。
 
 ## 产品价值与委托的条件 {#purpose}

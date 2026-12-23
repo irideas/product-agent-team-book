@@ -5,24 +5,15 @@ import skills from '../resource-view.json'
 import './resources.css'
 
 const { page } = useData()
-const groups = [...new Set(skills.map(x=>x.group))]
 const desktop = ref(false)
 function resize() { desktop.value=window.innerWidth>=850 }
-const group = ref(''), query = ref(''), current = ref(null), source = ref(null)
-const modal = ref(), heading = ref(), paper = ref(), fileMenu = ref(), topics = ref(), search = ref()
-const raw = ref(false), feedback = ref(''), problem = ref(''), original = ref()
-const visible = computed(()=> skills.filter(x=>
-  (!group.value || x.group===group.value) &&
-  query.value.trim().toLowerCase().split(/\s+/).every(q=>
-    [x.title,x.id,x.label,x.scene,x.who,x.result,x.keywords].join(' ').toLowerCase().includes(q))))
+const current = ref(null), source = ref(null)
+const modal = ref(), heading = ref(), paper = ref(), fileMenu = ref(), shelf = ref()
+const info = ref(false), raw = ref(false), feedback = ref(''), problem = ref(''), original = ref()
 const folder = f => f.path.split('/').slice(0,-1).join('/')
 const folders = computed(()=>[...new Set(current.value.documents.map(folder))])
 const article = computed(()=>'/'+current.value.source.replace('#','.html#'))
 let trigger, listY=0, basePath
-function choose(value) {
-  group.value=value
-  if(topics.value && !desktop.value) topics.value.open=false
-}
 function locate(anchor) {
   const item=skills.find(x=>anchor==='skill-'+x.id || anchor==='adopt-'+x.id ||
     anchor.startsWith(x.id+'-file-'))
@@ -30,12 +21,13 @@ function locate(anchor) {
   return skills.find(x=>location.pathname.endsWith('/'+x.id+'/'))
 }
 function setFile(doc) {
+  info.value=false
   source.value=doc
   raw.value=false
   feedback.value=''
   problem.value=''
   if(fileMenu.value && !desktop.value) fileMenu.value.open=false
-  if(paper.value) paper.value.scrollTop=0
+  if(paper.value) paper.value.scrollTo(0,0)
 }
 function fileLink(doc) {
   setFile(doc)
@@ -49,6 +41,7 @@ function readLink(e) {
   if(doc) { e.preventDefault(); e.stopPropagation(); fileLink(doc) }
 }
 async function open(item, anchor='') {
+  info.value=false
   current.value=item
   const doc=item.documents.find(d=>anchor===d.id || anchor.startsWith(d.id+'-'))
   setFile(doc || item.documents[0])
@@ -68,7 +61,7 @@ function restore() {
   current.value=null
   source.value=null
   nextTick(()=>{
-    const back=trigger?.isConnected ? trigger : search.value
+    const back=trigger?.isConnected ? trigger : shelf.value
     back?.focus({preventScroll:true})
     window.scrollTo({top:listY,behavior:'instant'})
   })
@@ -77,10 +70,8 @@ function dismiss() {
   if(history.state?.fromCatalogue) history.back()
   else {
     // A direct link has no catalogue entry to return to.
-    if(basePath!=='/resources/') { location.replace('/resources/#'+current.value.topic); return }
-    const item=current.value
-    choose(item.group)
-    history.replaceState({},'',basePath+'#'+item.topic)
+    if(basePath!=='/resources/') { location.replace('/resources/'); return }
+    history.replaceState({},'',basePath)
     restore()
   }
 }
@@ -91,8 +82,6 @@ function follow(e) {
   if(e?.type==='popstate' && (current.value || e.state?.fromCatalogue)) e.stopImmediatePropagation()
   if(item) { open(item,hash); return }
   if(current.value) restore()
-  const theme=skills.find(x=>x.topic===hash)
-  if(theme && !trigger) choose(theme.group)
 }
 function enter() {
   basePath=location.pathname
@@ -128,43 +117,31 @@ async function copy() {
 
 <template>
   <main class="resource-hub" aria-label="资源">
-    <details class="resource-topics" ref="topics" :open="desktop">
-      <summary>{{ group || '全部技能' }} · 选择主题</summary>
-      <nav aria-label="资源主题">
-        <h2>工作主题</h2>
-        <button v-for="g in ['',...groups]" :key="g" :aria-pressed="group===g" @click="choose(g)">
-          {{ g || '全部技能' }} <span>{{ skills.filter(x=>!g||x.group===g).length }}</span>
-        </button>
-      </nav>
-    </details>
     <section class="shelf">
-      <header><div><h1>资源</h1><p>按工作目的选择技能，先阅读原件，再按需取用。</p></div>
-        <input ref="search" aria-label="搜索技能" type="search" placeholder="搜索技能、任务或 ID" v-model="query" />
-      </header>
-      <p v-if="!visible.length" role="status">当前主题没有匹配的技能。<button @click="choose('');query=''">查看全部</button></p>
-      <template v-for="g in groups" :key="g">
-        <section v-if="visible.some(x=>x.group===g)">
-          <h2>{{ g }}</h2>
-          <div class="skill-list">
-            <article v-for="item in visible.filter(x=>x.group===g)" :key="item.id">
-              <header><svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" fill="none" stroke-width="1.7" aria-hidden="true">
-                <path :d="['M2 4h14v10H8l-4 4v-4H2zM18 9h4v10h-3v3l-4-3H9v-3','M5 2h10l4 4v16H5zM14 2v6h5M8 14l3 3 5-6','M8 2h8v6H8zM2 16h7v6H2zM15 16h7v6h-7zM12 8v4M5 16v-4h14v4'][groups.indexOf(g)]"/>
-              </svg><span>v{{ item.version }}</span></header>
-              <h3>{{ item.title }}</h3>
-              <code>{{ item.id }}</code>
-              <p>{{ item.scene }}</p>
-              <p><strong>交付</strong>　{{ item.result }}</p>
-              <button :aria-label="'查看技能 · '+item.title" aria-haspopup="dialog" @click="inspect(item,$event)">查看技能 <span aria-hidden="true">→</span></button>
-            </article>
-          </div>
-        </section>
-      </template>
+      <h1 ref="shelf" tabindex="-1">资源</h1>
+      <p class="shelf-intro">两个用于 ChatGPT Dots 的协作技能。日常交流可以直接选用第一项，承担产品委托时再看第二项。两者都能独立使用。</p>
+      <div class="skill-list">
+        <article v-for="item in skills" :key="item.id">
+          <header>
+            <svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+              <path v-if="item.id==='dots-collaboration-improvement'" d="M2 4h14v10H8l-4 4v-4H2zM19 9h3v10h-3v3l-4-3H9v-2M6 8h6M6 11h4"/>
+              <path v-else d="M4 3h16v18H4zM8 7h8M8 11h5M8 15l2.5 2.5L16 12"/>
+            </svg>
+            <span>发布日期 <time :datetime="item.published">{{ item.published }}</time></span>
+          </header>
+          <h2>{{ item.title }}</h2>
+          <p>{{ item.scene }}</p>
+          <p>{{ item.result }}</p>
+          <p class="boundary">{{ item.limit }}</p>
+          <button :aria-label="'查看技能 · '+item.title" aria-haspopup="dialog" @click="inspect(item,$event)">查看技能 <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
     </section>
     <dialog ref="modal" aria-labelledby="skill-title" @cancel.prevent="dismiss" class="package-dialog">
       <template v-if="current">
         <header>
           <div><h2 id="skill-title" ref="heading" tabindex="-1">{{ current.title }}</h2>
-            <span>{{ current.id }} · v{{ current.version }}</span></div>
+            <span>{{ current.id }} <time :datetime="current.published">发布日期 {{ current.published }}</time></span></div>
           <button class="exit" @click="dismiss" aria-label="关闭技能详情">关闭 ×</button>
         </header>
         <div class="package-body">
@@ -181,7 +158,7 @@ async function copy() {
                   </button>
                 </component>
               </template>
-              <a :href="article">查看书中方法 ↗</a>
+              <a :href="article">查看书中方法 →</a>
             </nav>
           </details>
           <div class="file-view">
@@ -195,7 +172,6 @@ async function copy() {
             <section class="paper" ref="paper" tabindex="0" aria-label="文件内容" @click="readLink">
               <pre v-if="raw" ref="original">{{ source.raw }}</pre>
               <template v-else>
-                <p class="purpose">{{ current.who }} · {{ current.label }}<br>{{ current.result }}</p>
                 <details v-if="source.metadata" class="package-meta" :key="source.id">
                   <summary>技能元数据</summary><pre>{{ source.metadata }}</pre>
                 </details>
@@ -205,9 +181,8 @@ async function copy() {
           </div>
         </div>
         <footer>
-          <div><button @click="fileLink(current.documents.find(d=>d.path==='README.md'))">采用条件与许可</button>
-            <a :href="article">对应书章</a>
-            <small>限自有项目内部使用、复制、修改和组合。未授予对外再分发或再许可。第三方依原许可。未证明跨宿主效果。</small>
+          <div><button :aria-expanded="info" @click="info=!info">来源与许可</button>
+            <small v-if="info">{{ current.basis }} 读者可在自己的项目内部使用、复制、修改和组合随书原创资料。未授予对外再分发或再许可，第三方资料依原许可。本站不安装技能，未验证宿主运行效果。</small>
           </div>
           <a class="get-package" download :href="'/downloads/'+current.filename" :title="'SHA-256 '+current.sha">下载 ZIP · {{ (current.size/1024).toFixed(1) }} KB</a>
         </footer>

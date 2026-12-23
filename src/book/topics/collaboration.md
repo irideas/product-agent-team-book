@@ -34,7 +34,7 @@
 
 ## 配套资源与其他专题 {#collaboration-resources}
 
-已经遇到具体工作困难的读者，可以选择[协作技能资源](../resources/index.md#skills-collaboration)辅助实际处理：连续意见改变工作时识别有效意图和许可，产品需要交给团队时准备专业委托，工作停滞时恢复已获准的工作。技能提供可独立采用的方法、底稿及使用示范，不设立岗位、不授予权限，也不保证宿主拥有持续运行的能力。
+在 ChatGPT Dots 中，多轮意见容易互相覆盖时，可用[Dots 协作改善](../resources/dots-collaboration-improvement/index.md#skill-dots-collaboration-improvement)辨明哪些决定仍然有效。若 Dot 已受任为产品负责人的代表，可用[Delegate 专业协作](../resources/dots-delegate-collaboration/index.md#skill-dots-delegate-collaboration)研究需由负责人取舍的问题，向专业团队说明目的并接续工作。两者可独立使用。任职、访问与决定权仍须有相应依据。
 
 进一步了解实际任职、团队承责及换任，进入[团队组织与任职](./team.md#team-mandate)。进一步研究决定的效力、原件管理及真实工作条件，分别进入[研发决策](./decisions.md#decision-effect)、[研发信息治理](./workspace.md#governance-authority)及[工作环境与工程设施](./work-environment.md#facilities-recovery)。产品的实际研发工作可沿[产品开发生命周期](../development/index.md#cycle-stages)深入阅读。
 

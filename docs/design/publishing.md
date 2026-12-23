@@ -8,7 +8,7 @@
 |---|---|
 | `src/book/` 书稿及 `public/` 图源 | 术语表维护名称、含义和适用范围。专业篇章维护详细字段与解释。`lookup/models.txt` 提供映射，`scripts/models.mjs` 取定义和字段生成查阅内容。不得在生成页平行改义。 |
 | `src/site/.vitepress/` | `chapters.json` 维护书的层级、顺序与入口。配置、`BookChannels.vue`、`BookLayout.vue` 和离线读本共同使用归属。收录路由、是否列入目录与是否进入连续阅读是三个决定。 |
-| `src/resources/` | `catalog.json` 选定当前项及版本，`skills/<id>/` 为真实文件。`scripts/skills.py` 以包内路径和字节核对固定 ZIP、输入和输出摘要。详情文件、复制原文和取件都服从同一选择。 |
+| `src/resources/` | `catalog.json` 选定技能标识、实际刊发日期和包内文件，`skills/<id>/` 为真实文件。`scripts/skills.py` 以包内路径和字节核对固定 ZIP、输入和输出摘要。详情文件、复制原文和取件都服从同一选择。 |
 | `src/presentations/team-development/` | `presentation.txt` 是唯一演示编辑源。`scripts/presentation.py` 还取所引章名、角色资料和共用图。页序变化保留主题锚，站内引用显示当版页码。 |
 | `artifacts/` | `resources/<id>/<version>/` 保留选定包和清单。`presentations/team-development/current.json` 选择整版逐页稿、投影图、PDF 和 PPTX。清单给出确切字节依据，不凭名称选“最新”。 |
 | `CHANGELOG.md` | `scripts/edition.mjs` 与读本组装使用同次构建身份，记录页采用真实源提交和读者摘要。本地预览不生成正式号。 |
@@ -23,6 +23,6 @@
 
 ## 同一版如何成立
 
-普通文字修正只更新使用它的页面。改了演示实际引用的标题、图、角色数据、解释或页序时，重新选定完整演示组。仅变更页眉短名不改变演示身份。技能原件变化须用新版本，展示顺序变化不改包。文件摘要能识别字节变化，不能判断共用图的含义是否仍适用。
+普通文字修正只更新使用它的页面。改了演示实际引用的标题、图、角色数据、解释或页序时，重新选定完整演示组。仅变更页眉短名不改变演示身份。技能随书刊发。`artifacts/resources/<id>/<id>.zip` 和同目录 `manifest.json` 由稳定标识定位，文件及包摘要随书源提交固定。首次刊发或原件变化时记录这份内容的实际发布日期。仅调展示顺序或更新其他书章，不重制包、不改发布日期。文件摘要能识别字节变化，不能判断共用图的含义是否仍适用。
 
 正式构建固定北京时间与提交。Actions 运行及尝试、归档标识和内容清单用于工程追溯。部署选经确认的同一构建产物，不能现场再生成。临时归档过期不影响已发布站点和入库制品的身份，但会影响能否从同一产物再次部署。

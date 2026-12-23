@@ -8,7 +8,7 @@
 
 **[开始阅读　引言](./introduction.md#introduction)**
 
-[总纲与全书地图](./read/index.md#overview)　·　[专题集](./topics/index.md#specials)　·　[资源](./resources/index.md#practice-resources)　·　[专业查阅](./lookup/index.md#reading-aids)　·　[Presentation](./presentations/team-development/index.md#talk-web)
+[总纲与全书地图](./read/index.md#overview)　·　[专题集](./topics/index.md#specials)　·　[资源 · ChatGPT Dots 协作技能](./resources/index.md#practice-resources)　·　[专业查阅](./lookup/index.md#reading-aids)　·　[Presentation](./presentations/team-development/index.md#talk-web)
 
 </div>
 

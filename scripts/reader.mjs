@@ -70,7 +70,7 @@ for (const path of ['lookup/changes.html','presentations/index.html']) pages.set
 pages.set('/index.html',file(root+'index.html'))
 const url = 'https://book.invalid'
 pages.set('/talks/web.html',file(root+'talks/web.html'))
-const downloads = new Set(JSON.parse(file('src/resources/catalog.json')).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip'))
+const downloads = new Set(JSON.parse(file('src/resources/catalog.json')).map(x=>'/downloads/'+x.id+'.zip'))
 downloads.add('/downloads/lecture.pptx')
 for (const path of downloads) {
   if (!readFileSync(root+path.slice(1)).equals(readFileSync('build/stage/public'+path))) throw Error(path)

@@ -1,17 +1,10 @@
-# 资源的原件
+# 两个 ChatGPT Dots 协作技能
 
-[在线入口](https://product-agent-team.irideas.pro/resources/)按工作目的组织。内容涵盖与个人智能体协作、工程决定与约束、产品定义与系统设计。按需要单独选择，无先后安装要求。
+[站点资源页](https://product-agent-team.irideas.pro/resources/)提供原文阅读和整包下载。两项都可独立使用，本站不安装技能。
 
-| 需要完成的工作 | 可独立采用的原件 | 专业依据 |
-| --- | --- | --- |
-| 从连续反馈中恢复行动范围 | [识别连续意图与行动授权](skills/resolve-continuous-intent/) | [个人智能体协作](../book/topics/personal-agent.md) |
-| 准备委托并明确接手事实 | [准备并交接专业委托](skills/prepare-professional-delegation/) | [负责人与代理人](../book/topics/owner.md) |
-| 从已知状态接续、保留未结责任 | [接续受阻工作](skills/resume-blocked-work/) | [工作管理](../book/topics/work-management.md) |
-| 确定一条旧决定现在对谁仍然有效 | [研发决定与长期工程知识维护](skills/decision-knowledge/) | [对应书章](../book/topics/decisions.md#topic-decisions) |
-| 把已采用的工程约束落实到静态检查 | [工程 Lint 规则定义、设计与采用](skills/design-and-adopt-lint-rule/) | [对应书章](../book/topics/engineering/governance.md#eng-governance) |
-| 把使用困难写成可判断的要求 | [澄清产品需求并形成专业交件](skills/clarify-product-requirements/) | [对应书章](../book/development/requirements.md#requirements) |
-| 设计系统在并发和重试下应有的行为 | [系统行为设计与架构关系建模](skills/design-system-behavior/) | [对应书章](../book/development/architecture.md#architecture) |
+- [Dots 协作改善](skills/dots-collaboration-improvement/SKILL.md)处理连续反馈、事实核对和交付说明。[使用条件与来源](skills/dots-collaboration-improvement/README.md)及[场景](skills/dots-collaboration-improvement/references/scenarios.md)随包提供。对应[Personal Agent 协作](../book/topics/personal-agent.md#collaboration-method)。
+- [Delegate 专业协作](skills/dots-delegate-collaboration/SKILL.md)在实际受任时用于研究产品问题、准备取舍、委托团队及继续履责。原件为单文件，结合本书[产品责任与委任](../book/topics/owner.md#owner-methods)研究及实际协作经验编写。
 
-每项的 `SKILL.md` 说明工作方法，`README.md` 说明采用条件与许可。随件提供必要底稿、来源或使用示范。[当前清单](catalog.json)维护入口与选版，按标识和版本在[固定制品目录](../../artifacts/resources/)取完整 ZIP 与摘要。当前可采用项以清单为准，书中的教学材料归所属专业篇章。
+[清单](catalog.json)指定稳定标识、发布日期、用途、来源与文件。按[出版操作](../../docs/operations/publishing.md)制作[固定包和摘要](../../artifacts/resources/)，正常构建统一生成在线与离线内容。书的其他改动不改变技能发布日期。
 
-变更原件时按[资源规格](../../docs/specs/resources.md)界定实际用途，并按[出版操作](../../docs/operations/publishing.md)制作相应版本。
+读者可以在自己的项目内部使用、复制、修改和组合随书原创资源。此项授权不包括对外再分发或再许可。第三方材料依各自许可。

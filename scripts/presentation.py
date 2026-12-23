@@ -254,7 +254,9 @@ for a in pages:
             end=tx(55,193,left,196,a['claim'],29,1,ink,limit=21)
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
-    tx(56,671,550,31,('专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '专业查阅' if a['ref'].startswith('lookup/') else '主线')+'   /   '+a['name'],17,1,blue,a['url'],limit=13)
+    channel = ('专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '专业查阅' if a['ref'].startswith('lookup/') else '主线')
+    label = a['name'] if channel == a['name'] else channel + '   /   ' + a['name']
+    tx(56,671,550,31,label,17,1,blue,a['url'],limit=13)
     x=548 if key==3 else 632
     for label,url in a['links'].items():
         tx(x,671,min(380,1030-x),30,label,16,0,blue,url,limit=14)

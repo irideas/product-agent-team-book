@@ -430,4 +430,4 @@ OpenSpec 用 Capability 组织长期维护的系统行为规格。产品团队�
 
 [Presentation 62 · 把同一条规则写进设计、实现和测试](../presentations/team-development/index.md#slide-35)
 
-**项目采用**　[技能包 · 澄清产品需求并形成专业交件](../resources/clarify-product-requirements/index.md#skill-clarify-product-requirements)。把使用困难写成可判断的要求时，可据此形成可追溯的需求条款、适用条件、独立接受依据和待决问题。
+**交给下一专业时**，应当能从条款找到原始需要、适用对象、业务依据和独立接受条件。例如，“能查到原申请”应说明谁有权查、按哪个标识查，以及预约尚未成立时应显示什么。尚未决定的可见范围会限制界面设计与测试数据准备，应当一同说明。

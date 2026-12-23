@@ -7,11 +7,13 @@
 - 四组专题各有独立总论，可从实际问题进入相关专业篇目。主线沿产品承诺说明各阶段的依据、责任和成果怎样接续。
 - 区分申请、预约、取消请求与原预约的实际效力。补清工作交接、岗位换任、授权和接受的适用条件。
 - 补充工程体系建设、开发技术与专业能力，说明如何维护长期决定、区分运行诊断与已有性能资料分析。演示文稿同步采用修订图例和章节。
+- 资源页集中展示两个 ChatGPT Dots 协作技能。可在详情阅读、复制原文和下载完整包。工程方法回到相应章节，撤下原七份下载。
 
 ## 提交变更
 
 ### 2026-12-23
 
+- 19:40:12 · [`ee2e220`](https://github.com/irideas/product-agent-team-book/commit/ee2e220d876de33fe24f8cb6810dc0b05cd466c8)　厘清申请与预约、工作交接、评议与接受的差别，修正模型、工程知识与演示对应图。
 - 19:21:45 · [`c8a9efc`](https://github.com/irideas/product-agent-team-book/commit/c8a9efc8a71497a5b45a673f1e73da795c5fc500)　按产品承诺串联主线，重组四组专题及其独立阅读入口，补充团队胜任和开发技术，统一术语、模型与图注。
 - 18:50:31 · [`fe14bd0`](https://github.com/irideas/product-agent-team-book/commit/fe14bd0cf1cc527e5aaf0cc9e5af0c2cd5c84efe)　在资源页提供七项技能的搜索、原文阅读及同版取用。撤下旧资源归档与九份下载，相关专业案例及模型归入相应章节。
 - 18:39:39 · [`4aaa25b`](https://github.com/irideas/product-agent-team-book/commit/4aaa25b61d10d0a2389a00aeb5939fa16874138e)　统一站点与离线读本的章节入口，分清术语、模型和参考资料的查阅路径。

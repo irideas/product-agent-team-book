@@ -1,110 +1,30 @@
 [
   {
-    "id": "resolve-continuous-intent",
-    "title": "识别连续意图与行动授权",
-    "source": "topics/personal-agent#topic-personal-agent",
-    "label": "确认本次能继续做什么",
-    "who": "用户、个人助手或接手人",
-    "scene": "目标经历补充或更正，需要辨明哪些行动仍获准。",
-    "result": "有效目标、允许动作、保留决定和受影响的旧成果。",
-    "version": "0.2.0",
-    "keywords": "意图 授权 反馈"
-  },
-  {
-    "id": "prepare-professional-delegation",
-    "title": "准备并交接专业委托",
-    "source": "topics/owner#topic-owner",
-    "label": "把产品需要交给专业团队",
-    "who": "产品负责人或受任且获权的 Delegate",
-    "scene": "已有目标和边界，需要团队独立研究、设计或实施。",
-    "result": "可承接的工作说明、尚未解决的异议及真实接手状态。",
-    "version": "0.2.0",
-    "keywords": "委托 交接 工作分工"
-  },
-  {
-    "id": "resume-blocked-work",
-    "title": "接续受阻工作与推进异常处置",
-    "source": "topics/work-management#topic-work-management",
-    "label": "判断工作卡在哪里，怎样接续",
-    "who": "Chief、受任代理人或实际责任者",
-    "scene": "工作停滞、环境中断，或外部请求已发但结果未知。",
-    "result": "实际阻碍、可继续范围、解除主体与恢复依据。",
-    "version": "0.2.0",
-    "keywords": "受阻 异常 推进"
-  },
-  {
-    "id": "decision-knowledge",
-    "title": "研发决定与长期工程知识维护",
-    "source": "topics/decisions#topic-decisions",
-    "label": "确定一条旧决定现在对谁仍然有效",
-    "who": "产品负责人、架构师及接续维护者",
-    "scene": "新设计只替代原要求的一部分，仍有用户依赖旧约定。",
-    "result": "授权依据、提案、决定或长期知识记录，以及仍需保护的范围。",
-    "version": "0.2.0",
-    "group": "工程决定与约束",
+    "id": "dots-collaboration-improvement",
+    "title": "Dots 协作改善",
+    "scene": "同一份文稿改了几轮，你只想调整其中一节，助手却重写了整篇。怎样让它听懂这次要改什么，也记得哪些决定仍然有效？",
+    "result": "帮助 Dot 找回原要求和已采用的决定，主动查清事实，只在答案会改变结果时追问。交付时说明改了什么、还缺什么，让下一次交流能从已有成果继续。",
+    "limit": "适合日常沟通与持续协作，简单明确的事直接办。",
+    "basis": "本书结合持续协作中的实际问题，改编 Dots 协作改善技能的工作方法。形成依据及适用条件见 README.md。",
+    "source": "topics/personal-agent#collaboration-method",
     "files": [
       "SKILL.md",
       "README.md",
-      "guide.md",
-      "A-authority.md",
-      "B-proposal.md",
-      "C-decision.md",
-      "D-knowledge.md"
+      "references/scenarios.md"
     ],
-    "keywords": "Agent Notes 决策 权源"
+    "published": "2026-12-23"
   },
   {
-    "id": "design-and-adopt-lint-rule",
-    "title": "工程 Lint 规则定义、设计与采用",
-    "source": "topics/engineering/governance#eng-governance",
-    "label": "把已采用的工程约束落实到静态检查",
-    "who": "负责工程约束的开发与质量人员",
-    "scene": "违规总数不变，新的模块依赖却绕过了现有检查。",
-    "result": "违规条件、合法近邻、存量差分办法、接入位置与例外处理约定。",
-    "version": "0.1.0",
-    "group": "工程决定与约束",
+    "id": "dots-delegate-collaboration",
+    "title": "Delegate 专业协作",
+    "scene": "产品构想还不够明确，团队对做法又有分歧。受任代表该先查什么、让谁参与、把哪些选择交回负责人？",
+    "result": "帮助受任的 Dot 比较方案、说明取舍，形成专业团队能接手的委托。工作受阻时，找出受影响的承诺，推动有权处理的人接续，并向负责人说明实际结果。",
+    "limit": "仅适用于明确受任的产品负责人一侧代表，不代替 Chief 组织团队内部工作。",
+    "basis": "本书依据产品责任与委任、团队权责及协作接续的研究和实际协作经验编写。须有相应委任及行动权限。",
+    "source": "topics/owner#owner-methods",
     "files": [
-      "SKILL.md",
-      "README.md",
-      "assets/rule-adoption-record.md",
-      "references/rule-design-guide.md"
+      "SKILL.md"
     ],
-    "keywords": "Lint 静态检查 TypeScript"
-  },
-  {
-    "id": "clarify-product-requirements",
-    "title": "澄清产品需求并形成专业交件",
-    "source": "development/requirements#requirements",
-    "label": "把使用困难写成可判断的要求",
-    "who": "业务分析师、产品负责人及需求参与者",
-    "scene": "团队同意提供查询，但查询对象、资格和成功条件仍有歧义。",
-    "result": "可追溯的需求条款、适用条件、独立接受依据和待决问题。",
-    "version": "0.1.0",
-    "group": "产品定义与系统设计",
-    "files": [
-      "SKILL.md",
-      "README.md",
-      "assets/query-terms.md"
-    ],
-    "keywords": "需求分析 规格 交付物"
-  },
-  {
-    "id": "design-system-behavior",
-    "title": "系统行为设计与架构关系建模",
-    "source": "development/architecture#architecture",
-    "label": "设计系统在并发和重试下应有的行为",
-    "who": "架构师、开发人员及系统设计者",
-    "scene": "已有有效要求，需要在跨系统操作中保护正确的业务对象。",
-    "result": "责任划分、状态变化、接口语义、设计取舍和交接条件。",
-    "version": "0.1.0",
-    "group": "产品定义与系统设计",
-    "files": [
-      "SKILL.md",
-      "README.md",
-      "references/design-choices.md",
-      "references/reservation-design-example.md",
-      "references/sources.md"
-    ],
-    "keywords": "架构 设计 并发 行为"
+    "published": "2026-12-23"
   }
 ]

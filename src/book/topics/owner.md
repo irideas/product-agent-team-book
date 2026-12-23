@@ -269,24 +269,24 @@ Human Owner 此时要判断改试用对象是否仍在原决定内。如果原�
 
 [Personal Agent 协作](./personal-agent.md#shared-understanding)解释日常共同理解怎样形成和纠正。[通用工作规范的 24 条要求](../organization/working-agreements.md#working-agreements)适用于共同工作的基本行为。[Delegate 岗位的 22 项要求](../organization/delegate.md#delegate)说明受任者须具备和承担的专业工作。这里把这些要求用于一个连续产品选择，组织与权源的进一步定义见[产品责任与专业组织](../organization/index.md#organization)和[团队组织与任职](./team.md#team-mandate)。
 
-以下三种专项能力可以分别采用。具备条件的人可直接运用相应方法，无需先安装工具。同一例中可按实际困难选择，而非每项委托都必须依序执行。
+同一产品选择可能遇到以下三类问题。每类问题需要的事实和交件不同，负责人也可以直接采用这些做法。
 
-**[连续意图与行动授权识别](../resources/resolve-continuous-intent/index.md#skill-resolve-continuous-intent)**
+**辨明连续反馈中的要求与行动授权**
 
 - 什么时候用：负责人随后将重点从接手人用错版本改为复核者误退；试用对象或访问许可可能改变。
 - 提供哪些实际输入：原目标、有效试用决定、最新反馈、专业反证、已有结果和相关许可。
 - 交出什么：仍有效的目的和要求、需要修改的调查、尚未确定的试用对象、当前允许的行动，以及已经采用旧判断的实际成员或成果。若原许可无法取得，不应据一份摘要推定已能扩大试用。
 
-**[专业委托准备与交接](../resources/prepare-professional-delegation/index.md#skill-prepare-professional-delegation)**
+**准备并交接专业委托**
 
 - 什么时候用：已有目标和真实边界，需要专业团队独立研究两种复核入口并形成下一项产品选择的依据。
 - 提供哪些实际输入：产品需要保护的存量权益、已确认适用条款和真实版本、专业研究所需的合法数据、可用环境、授权范围及接收团队。
 - 交出什么：专业工作目的、成果的使用者及实际用途、明确的工作范围和前置、接手人实际取得材料并能够开始的工作、团队提出的局限。若目标仍未成熟，先形成发现研究的委托，不把候选办法转写成正式规格。
 
-**[受阻工作接续与异常推进](../resources/resume-blocked-work/index.md#skill-resume-blocked-work)**
+**接续受阻工作并处理异常**
 
 - 什么时候用：甲队无法取得适用的旧版样本，原试用环境的使用期将结束。
 - 提供哪些实际输入：原委托、已经形成的候选及其适用范围、实际访问结果、有效许可、工作承担者、已开始的动作和真实环境条件。
 - 交出什么：区分历史原因调查受阻与候选存量验证受阻，保留可继续的部分；明确资料权利人、Chief、受任 Delegate 各自能处置的行动和再决策时点。恢复需要由实际受阻的承担者取回材料、继续专业工作，或由有权者作出其他有效安排。不能以消息送达或成功打开环境代替恢复专业结果。
 
-以上为[协作技能资源](../resources/index.md#skills-collaboration)当前公开的0.2.0方法及其使用示范，现阶段状态为 documented（已有方法文档）。技能包提供方法、实际输入及必要底稿；应在宿主可取得的资料及许可范围内使用，优先把有用结果留在原有工作记录中。它们不会授予岗位、访问权及产品决定权，不自带通知、调度或团队控制能力，也不证明某个宿主已经安装并实际使用成功。
+在 ChatGPT Dots 中，[Dots 协作改善](../resources/dots-collaboration-improvement/index.md#skill-dots-collaboration-improvement)可帮助双方处理多轮更正、核实事实并说明交件。Dot 确已受任时，[Delegate 专业协作](../resources/dots-delegate-collaboration/index.md#skill-dots-delegate-collaboration)进一步支持负责人一侧的方案研究、委托和持续履责。两项技能互不依赖，使用者应在真实权限内取用资料、保留工作结果。取得技能不会授予岗位或决定权，也不代表宿主已具备通知、调度及持续运行的条件。

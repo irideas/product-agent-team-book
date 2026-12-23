@@ -29,7 +29,7 @@ if ($LASTEXITCODE) { throw '离线读本生成失败' }
 
 ## 只有独立制品变更时
 
-**技能。** 在 `src/resources/catalog.json` 和实际 `SKILL.md` 中对齐标识、版本。按真实文件填写清单，现行打包脚本只接收 Markdown 文件。用 `npm run package:skills` 制作包（Windows 可用 `python scripts/skills.py --package`）。同版冲突先查原件和随件，不覆盖旧包。到独立位置解包，离开作者目录按说明完成一项适用工作，对照原文件、相对引用、许可及专业输出。记录所用条件和未覆盖的宿主。再正常构建，核实页面、包和实际文件一致。
+**技能。** 在 `src/resources/catalog.json` 和 `SKILL.md` 中对齐稳定标识，列出实际 Markdown 文件。包随书刊发，无独立版本号。首次发布或包内容变更，按北京时间填入本次刊发日期；改期须在发布前校正。用 `npm run package:skills`（Windows 可用 `python scripts/skills.py --package`）更新固定包及清单。对照包内路径、字节及许可，在独立目录按实际用途走查代表场景，说明未验证的宿主条件。正常构建后从读者入口对照原文、下载与离线内容。旧包退出当前发布范围，不为其建立别名。
 
 **Presentation。** 在 Linux 制作环境备好 Noto Sans CJK SC、librsvg、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。先完成组装及目录生成，备妥 `build/stage/` 中所引章、角色和图。用干净的 `build/presentation/` 位置执行 `npm run make:presentation`。
 
