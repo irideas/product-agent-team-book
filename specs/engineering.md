@@ -1,4 +1,6 @@
-# 工程采用与维护
+<a id="工程采用与维护"></a>
+
+# 出版工程与维护
 
 ## 工程体系的适用范围
 
@@ -8,15 +10,25 @@
 
 - `specs/` 保存产品与项目范围、内容设计和工程约定。[README](../README.md) 提供读者和维护者入口。
 - `docs/` 保存公开书源、主题、站点配置和静态资源。
-- `production/` 保存宣讲文字源和生成的可编辑投影。
+- `production/` 保存模型查阅映射、宣讲文字源和生成的可编辑投影。
 - `scripts/` 实现目录、离线阅读、宣讲生成和发布校验。
 - `package.json`、`package-lock.json` 和 `.github/workflows/` 固定构建依赖与交付方式。
 
 VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，但仓库本身公开。私人材料、未公开的研究和过程记录只在获准的资料空间维护。隐藏导航、禁止搜索引擎索引和 npm 的 private 标志都不能保护私人信息。
 
-[模型对象清单](../docs/lookup/models.md)沿用[术语表](../docs/lookup/terms.md)条目的中英文名称及首句。首句应能独立解释词义。分类、约束和正文落点在 [production/models.txt](../production/models.txt) 中维护。清单中的字段和记录范围直接取自团队组织与任职、需求与规格、交付及运行专题的正文表格，由 [scripts/models.mjs](../scripts/models.mjs) 按行名引用。修改字段时先改原表，变更行名时同步更新映射。更新后运行 `node scripts/contents.mjs --write`，一并提交生成的清单和目录。稳定锚由英文名派生，更名须保留旧入口。
+<a id="model-source"></a>
+
+### 模型对象的来源
+
+[模型对象清单](../docs/lookup/models.md)对列入模型的词条沿用[术语表](../docs/lookup/terms.md)条目的中英文名称及首句。首句应能独立解释词义。分类、约束和正文落点在 [production/models.txt](../production/models.txt) 中维护。清单中的字段和记录范围直接取自[团队组织与任职](../docs/topics/team.md)、[需求与规格](../docs/development/requirements.md)、[交付](../docs/development/delivery.md)和[运行](../docs/topics/operations.md)的正文表格，由 [scripts/models.mjs](../scripts/models.mjs) 按行名引用。修改字段时先改原表，变更行名时同步更新映射。更新后运行 `node scripts/contents.mjs --write`，一并提交生成的清单和目录。稳定锚由英文名派生，更名须保留旧入口。
+
+<a id="navigation-source"></a>
+
+### 读序、导航与旧入口
 
 主线与专题地图、各频道目录、面包屑和顺读关系共用 `docs/.vitepress/chapters.json`。章题用 `text`，选读链接可用 `label` 补充用途，侧栏短名在 `config.mts` 中维护。站点 `title` 保留正式书名，仅用 `themeConfig.siteTitle` 设置页眉短名。
+
+目录配置派生侧栏、真实父页和顺读关系。主题组件 `BookLayout.vue` 和 `BookChannels.vue` 呈现导航。改变归属、章题或顺序时，同步处理相应 H1、短名、专题组锚点和语义链接，运行 `node scripts/contents.mjs --write` 并阅读生成区。保留旧 URL 与稳定锚点，迁移须使旧入口到达相同知识。检查站点和 `scripts/reader.mjs` 生成的离线读序，避免页尾误入其他频道。展示规则见[标题与导航](editorial.md#navigation)。
 
 ## 信息服务和工作环境
 
@@ -43,6 +55,12 @@ VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，�
 
 再运行站点构建。阅读脚本比较讲稿、页数、PPTX、逐页图与 PDF 内记录的摘要，核对站内链接。它不重新生成宣讲，也不能判断某项源稿更改是否已反映在成品中。需按实际改动核读投影、文字与图。
 
+改变专业含义时，除直接读取的文件外，还须查投影及讲解是否使用原判断。改变页序要保留主题的稳定定位，更新正文和网页引用的实际页码。核对来源页的真实类别、标题和段落，保证页脚、网页参阅名和图例指向相同知识。若源脚本写错归属，修正应落在生成逻辑。参见[跨制品对照](cases/README.md#publication)。
+
+### 实际阅读与出版校对
+
+站点和离线阅读制品从同版书源生成。按变化选择读者入口，沿实际的顺读、专题下钻、查阅返回或演示文稿引用读到目标。涉及版式与交互时，用可取得的桌面和窄窗环境检查文字回流、键盘可达与焦点、图示放大、表格及定位后的标题可见性。记录实际端与未测范围，浏览器窄视口不能充当手机实机，自动检查不能证明真人读屏体验。正确的链接也可能指向错误的专业判断。
+
 ### 同一制品的构建与发布
 
 在 `main` 指定完整提交号触发构建。工作流以 `review-dist/site/` 打包，核对制品内容和清单后，再向[部署工作流](../.github/workflows/pages.yml)提供同一提交号、构建运行号、制品 ID、归档及站点文件清单的 SHA-256。部署使用已核对的原制品。发布后从正式域名读取受影响的页面、资源或 PDF，核对实际版本。单独的工程规格修订无需部署书站。
@@ -51,7 +69,7 @@ VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，�
 
 ### 站点构建标识
 
-正式工作流在生成静态站时读取一次时间，按北京时间显示在全站公共页脚。页脚指向 `/lookup/changes.html`。该页从根目录 `CHANGELOG.md` 取得历史正文，页首只显示构建时间与链接到完整提交的短编号。页面保存 UTC 时刻及完整提交，构建摘要同时记录构建时间、提交和运行编号。制品上传完成后，工作流在摘要中记录真实制品 ID、归档摘要与文件清单摘要。由部署运行的输入可以追溯到同一制品。
+主线章节、专题集、参考资料与演示文稿的公共页脚统一使用 `Build YYYY.MM.DD HH:mm`。本地构建显示“本地预览”。正式工作流在生成静态站时读取一次时间，按北京时间显示在全站公共页脚。页脚指向 `/lookup/changes.html`。该页从根目录 `CHANGELOG.md` 取得历史正文，页首只显示构建时间与链接到完整提交的短编号。页面保存 UTC 时刻及完整提交，构建摘要同时记录构建时间、提交和运行编号。制品上传完成后，工作流在摘要中记录真实制品 ID、归档摘要与文件清单摘要。由部署运行的输入可以追溯到同一制品。
 
 重部署原制品保留其标识。仅修改规格或推送源文件不会改变已部署页面。站点构建标识独立于宣讲制品，不触发 PDF 或投影片重制。
 
@@ -65,3 +83,4 @@ VitePress 以 `docs/` 为发布源。根目录的规格不会随书站发布，�
 
 - [Pro Git 源仓库](https://github.com/progit/progit2)、[Rust Book 源仓库](https://github.com/rust-lang/book)：借鉴书源、工程配置及生成制品各自承担的实际角色，不复制其规模和工具。
 - [GitHub Pages 工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)：本项目实际发布方式以仓库配置为准。保留此前确定的制品识别机制，不扩充其它服务。
+- [VitePress 1.6.4 Sidebar源文件](https://github.com/vuejs/vitepress/blob/v1.6.4/docs/en/reference/default-theme-sidebar.md)，具体工程实现遵从项目实际版本、已采用主题与生成配置。

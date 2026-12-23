@@ -21,7 +21,7 @@
 
 ## 仓库维护
 
-[产品规格与项目范围](specs/product.md)　·　[内容设计与写作出版规范](specs/content-design.md)　·　[工程采用与维护](specs/engineering.md)
+[正式规格索引](specs/README.md)　·　[产品规格与项目范围](specs/product.md)　·　[章级设计与评审](specs/chapter-design.md)　·　[出版工程](specs/engineering.md)
 
 各章 Markdown 是内容源，篇章顺序见 docs/.vitepress/chapters.json。VitePress 1.6.4 使用 Node 24.24.0 和 npm 11.21.3。执行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`，从输出的本地 HTTP 入口进入。
 
