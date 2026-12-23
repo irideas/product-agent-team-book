@@ -1,6 +1,6 @@
 # 出版工程设计
 
-本设计落实[出版与持续交付](../specs/delivery.md)，以[迁移前的公开源 c4d2210](https://github.com/irideas/product-agent-team-book/tree/c4d22100110a6ca584d7d502a1dd720e6d2c0c53)说明输入。路径代表采用本设计时的目标位置。实现和实际发行分别由对应源修订和发布事实证明。
+本设计落实[出版与持续交付](../specs/delivery.md)，以[迁移前的公开源 c4d2210](https://github.com/irideas/product-agent-team-book/tree/c4d22100110a6ca584d7d502a1dd720e6d2c0c53)说明输入。迁移对照中的旧路径只用于定位原件。实现和实际发行分别由对应源修订和发布事实证明。
 
 ## 1. 为什么重建工程结构
 
@@ -146,3 +146,7 @@ src/site/.vitepress/config.mts 旧有对 ../../scripts/edition.mjs、chapters.js
 ### 一次变更影响到哪里
 
 换一个不供 Presentation 使用的章节措辞，只需更新书页与受影响的检索、离线结果。改共享图义或题名时，先确定引用页、页脚、参考表及角色附页是否受影响，再决定是否重制固定组。改技能内容时，依据原件及实际随件重新制作对应包，更新摘要和使用说明。不重制其他资源。菜单重排只改变导航、面包屑和兼容投影。无法指出受影响内容的纯路径变化不能作为全量重制理由。
+
+## 当前 Presentation 的选择
+
+`artifacts/presentations/team-development/current.json` 的 edition 指向一个固定目录。组装与阅读器共用这一选择。目录的 manifest.json 记录生成时的输入摘要及正式输出，输入中组装后的 Markdown 保留当时视图，不意味着每次普通正文修订都要重制。历史版保留其原始身份，网站仅投影所选组的讲稿、PDF、PPTX 和逐页图。

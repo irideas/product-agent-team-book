@@ -8,7 +8,7 @@
 
 **Personal Agent（个人智能体）** 是持续协助个人理解和推进工作的智能体。长期协作有一项特别的价值。人今天说出一个愿望，Personal Agent 可以把它同过去的选择、当时的限制和今天的新事实放在一起，让人发现自己原来没看见的可能。如果把过去的选择当作今天不可改变的约束，Personal Agent 也可能忽视新机会。
 
-**Delegate（代理人岗位）是本书设计的 Product Owner 一侧的岗位（Post）。** 它不是 Agent 的品类，也不是 Product Agent Team（产品智能体团队）内部的岗位。Personal Agent 是可以受任的协作者。Human Owner（人类负责人）可以自己组织团队，也可以委任 Personal Agent 承担部分产品责任。
+**Delegate 是 Product Owner 一侧的代理人岗位类别。** 在特定产品上设置的代理人岗位（Post）才有具体职责范围。 它不是 Agent 的品类，也不是 Product Agent Team（产品智能体团队）内部的岗位。Personal Agent 是可以受任的协作者。Human Owner（人类负责人）可以自己组织团队，也可以委任 Personal Agent 承担部分产品责任。
 
 区分[角色与岗位](./team.md#posts-overview)能看清这项安排。
 

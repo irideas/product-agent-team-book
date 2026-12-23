@@ -27,7 +27,7 @@ product|Requirement Expression|同一要求可以有多处表达，生效范围�
 product|Adoption|关联决定、选定条款、产品或项目、生效期间和适用条件。采用一个方案不使同一文件的备选方案生效。|topics/prototype#design-use
 product|Supersession|逐条追溯时，分别定位新旧决定各一条适用规定（ContentLocation），给出两者重合的范围与生效条件。范围以外的旧约定继续有效。处置在途事项还要查原业务事件及时间。|topics/prototype#requirement-supersession
 product|Responsibility for Work|已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。工作项的主责不代替[团队对产品或项目的持续责任](#model-team)。|topics/team#team-activity
-organization|Product Owner|实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。|topics/team#team-mandate
+organization|Product Owner|这里以个人承担产品责任为例，实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。|topics/team#team-mandate
 organization|memberOf|单有成员身份不说明实际任职。|topics/team#team-posts
 organization|Membership|Member（成员）沿用该主体原有身份。一个人兼任同一角色的两个岗位时，仍须分别记录任职。|topics/team#team-posts
 organization|holds / heldBy|每次任职对应一个主体、一个岗位、有效期间和依据。同一岗位可[先后换任或按规则共同任职](../topics/team.md#team-succession)。|topics/team#team-posts
@@ -38,7 +38,7 @@ engineering|Usage|逐条追溯时，把一次实际活动与一处固定条款�
 service|Acceptance|定位决定、工作项和受评组合，说明接受目的及限制。接收不合格报告与接受产品增量是两项判断。|development/lifecycle#acceptance
 service|Release Authorization|许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。|development/delivery#operational-transfer
 @value|定位值与组合值
-product|Execution Record|例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/work-management#execution-and-work
+product|Execution Record|本栏表示原生执行记录的定位值。例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/work-management#execution-and-work
 organization|Action|这里用组合值描述动作的定义。实际行动及其效果从相应的业务记录和专业活动查明。|topics/team#team-actions
 organization|Actor|每次指认取 `Ref<Person>` 或 `Ref<Agent>`。机构名称不能代替实际行权者。|topics/team#team-activity
 engineering|Content Location|例如仓库、完整提交、路径和必要片段，或文档标识与固定版本。主分支名会随修改而变化。|topics/workspace#governance-use

@@ -8,4 +8,4 @@
 
 [PDF 投影版](/team-development.pdf)　·　<a href="/downloads/lecture.pptx" download="team-development.pptx">同版 PPTX</a>
 
-投影保留原版示例与页码。书中概念可查[术语与模型](../lookup/index.md#reading-aids)，专业出处见[专业依据](../lookup/references.md#professional-references)。
+本版结合交付委托、岗位类别和七项资源说明专业方法，保留既有页码。书中概念可查[术语与模型](../lookup/index.md#reading-aids)，专业出处见[专业依据](../lookup/references.md#professional-references)。

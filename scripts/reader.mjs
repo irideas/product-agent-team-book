@@ -75,7 +75,8 @@ for (const path of downloads) {
 }
 const pdf = '/team-development.pdf'
 const pdfFile = readFileSync(root+pdf.slice(1))
-const manuscript = file('artifacts/presentations/team-development/c4d2210/web.md').replaceAll('\r','')
+const editionRoot = 'artifacts/presentations/team-development/'
+const manuscript = file(editionRoot+JSON.parse(file(editionRoot+'current.json')).edition+'/web.md').replaceAll('\r','')
 const digest = createHash('sha256').update(manuscript).digest('hex')
 const sheetCount = [...manuscript.matchAll(/^### \d+　/gm)].length
 if (!sheetCount || !pdfFile.equals(readFileSync('build/stage/public'+pdf)) ||
@@ -97,7 +98,7 @@ if (!pdfFile.includes('deck-'+deck+' assets-'+imageDigest.digest('hex'))) throw 
 // Stable slide IDs survive reordering. The printed page number follows the current PDF.
 const pageForSlide = new Map()
 for (const [, no, id] of manuscript.matchAll(/^### (\d+)　.+ \{#(slide-\d+)\}$/gm)) {
-  if (pageForSlide.has(id) || Number(no) !== pageForSlide.size + 1) throw Error('Lecture sequence: '+id)
+  if (pageForSlide.has(id) || Number(no) !== pageForSlide.size + 1) throw Error('Presentation sequence: '+id)
   pageForSlide.set(id, Number(no))
 }
 if (pageForSlide.size !== sheetCount) throw Error('Lecture headings')

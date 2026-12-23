@@ -8,7 +8,7 @@
 
 ## Personal Agent 担任 Delegate 的条件 {#fit}
 
-[协作设计](./collaboration.md#arrangements)比较三种分工。人可以直接组织团队，也可以让 Personal Agent 提供资料和建议。**Delegate（代理人岗位）是 Product Owner 一侧的岗位（Post）。** Personal Agent 受任后，在授权范围内组织和推动产品工作，持续跟进结果。**Chief（团队负责人）** 决定如何组织专业研究与执行。Delegate 要让可能改变方向的证据到达有权决定的人。Chief 有责任指出哪些假设经不起专业检验。两方都可以提出不同意见，谁有权作出哪项决定要另有依据。
+[协作设计](./collaboration.md#arrangements)比较三种分工。人可以直接组织团队，也可以让 Personal Agent 提供资料和建议。**Delegate 是 Product Owner 一侧的代理人岗位类别。** 任职针对具体岗位（Post）。 Personal Agent 受任后，在授权范围内组织和推动产品工作，持续跟进结果。**Chief（团队负责人）** 决定如何组织专业研究与执行。Delegate 要让可能改变方向的证据到达有权决定的人。Chief 有责任指出哪些假设经不起专业检验。两方都可以提出不同意见，谁有权作出哪项决定要另有依据。
 
 选择分工时，可以从四个角度设计人与智能体的结合。
 

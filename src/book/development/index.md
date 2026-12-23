@@ -66,7 +66,7 @@
 
 ## 专业角色对产品成果的贡献 {#cycle-roles}
 
-在 Discover，Product Owner 准备商业论证。到 Define，Product Sponsor 对获批的商业论证负主要责任。
+在 AWS 样例中，Product Owner（产品负责人）在 Discover 准备投入论证（Business Case）。到 Define，Product Sponsor（产品赞助人）对获批的投入论证负主要责任。两处都须按实际权源确定谁能作出投入承诺。
 
 [阶段主责分布表](../topics/roles.md#role-matrix)列出每项成果的主要负责者和原卡依据。
 

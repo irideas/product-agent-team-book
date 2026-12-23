@@ -27,7 +27,7 @@
 <text x="764" y="255" font-size="20" font-weight="500" fill="#122a45">移交未完责任</text>
 <path d="M548 283V338H332V284" fill="none" stroke="#00665d" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#back)"/>
 <text x="440" y="378" font-size="22" font-weight="700" fill="#00665d">确认保护已恢复、在途事项有安排、恢复许可有效</text>
-<text x="440" y="438" font-size="22" font-weight="500" fill="#142f49">实线从左向右举例说明状态变化，并非每次都要经过暂停。</text>
+<text x="440" y="438" font-size="22" font-weight="500" fill="#142f49">实线展示一次执行经过。暂停行权不代表授权已终止。</text>
 <text x="440" y="477" font-size="21" font-weight="500" fill="#142f49">虚线仅表示可以回到原范围。许可已终止时，不能沿虚线返回。</text>
 <rect x="42" y="510" width="796" height="55" rx="12" fill="#e1edfb"/>
 <text x="440" y="545" font-size="20" font-weight="500" fill="#142f49">只获准观察时，不能正式提交。暂停提交时，仍可进行获准的只读调查。</text>

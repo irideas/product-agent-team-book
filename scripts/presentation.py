@@ -188,7 +188,7 @@ for a in pages:
     box(53,37,8,19,'F18B44')
     tx(73,32,720,28,f'{section:02}   /   '+group if num>2 else '个人智能体与产品开发',19,1,blue)
     tag='出版记录' if key==131 else '实践回顾' if key in [8,93,4,5,94,95,96,110,112,121] else '教学推演' if key in [136,137,139,140,141,142,143,12,13,113,125,126,127,128,129,130,134,74,76] or (group in sections_list[4:9] and key not in [17,36,42,43,118,120,132,122,64,67,68]) else '专业查阅' if group=='专业角色与专题查阅' else '随书 Presentation'
-    tx(1109,32,120,27,tag,18,1,orange if tag=='实践回顾' else mute)
+    tx(1046,32,190,27,tag,18,1,orange if tag=='实践回顾' else mute)
     if key==1:
         tx(56,128,1170,101,title,66,1,limit=52)
         tx(62,277,770,145,a['claim'],35,1,blue)
@@ -254,7 +254,7 @@ for a in pages:
             end=tx(55,193,left,196,a['claim'],29,1,ink,limit=21)
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
-    tx(56,671,550,31,('专题' if a['ref'].startswith('topics/') else '原版随件' if a['ref'].startswith('resources/') else '专业查阅' if a['ref'].startswith('lookup/') else '主线')+'   /   '+a['name'],17,1,blue,a['url'],limit=13)
+    tx(56,671,550,31,('专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '专业查阅' if a['ref'].startswith('lookup/') else '主线')+'   /   '+a['name'],17,1,blue,a['url'],limit=13)
     x=548 if key==3 else 632
     for label,url in a['links'].items():
         tx(x,671,min(380,1030-x),30,label,16,0,blue,url,limit=14)

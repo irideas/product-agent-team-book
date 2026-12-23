@@ -123,7 +123,7 @@ NASA 的[产品验证与确认解释](https://www.nasa.gov/reference/2-0-fundame
 
 ![核实原票失效后，按原因分别回到 Build 修正调用、Design 改选方案，或 Define 重议承诺。](../public/return-paths.svg)
 
-负责查证的 Worker（专业工作承担者）交出证据和未决问题，Chief（团队负责人）组织各专业判断哪些结论仍有效。若 Human Owner（人类负责人）与受任的 Delegate（代理人岗位）共同履行 Product Owner（产品负责人）的职责，Delegate 要查明哪些旅客会受影响，比较替代方案的代价。遇到由 Human Owner 保留的取舍，须把证据和建议交给本人决定。若已经有旅客受损，[运行方要先保护受影响的人](./operate.md#phase-operate)，不能等到下一轮决定以后才补救。
+负责查证的 Worker（专业工作承担者）交出证据和未决问题，Chief（团队负责人）组织各专业判断哪些结论仍有效。若 Human Owner（人类负责人）与受任于 Delegate 类岗位的个人智能体共同履行 Product Owner（产品负责人）的职责，Delegate 要查明哪些旅客会受影响，比较替代方案的代价。遇到由 Human Owner 保留的取舍，须把证据和建议交给本人决定。若已经有旅客受损，[运行方要先保护受影响的人](./operate.md#phase-operate)，不能等到下一轮决定以后才补救。
 
 ## 技术表现、用户所得与运行准备 {#basis-work-verify}
 

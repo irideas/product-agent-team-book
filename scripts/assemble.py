@@ -7,7 +7,8 @@ import skills
 
 STAGE = Path("build/stage")
 PUBLIC = STAGE / "public"
-EDITION = Path("artifacts/presentations/team-development/c4d2210")
+PRESENTATION = Path("artifacts/presentations/team-development")
+EDITION = PRESENTATION / json.loads((PRESENTATION/"current.json").read_text())["edition"]
 LEGACY = skills.ARCHIVE / "legacy-0.1"
 
 
@@ -29,9 +30,7 @@ def presentations():
     shutil.copyfile(EDITION/"presentation.pdf", PUBLIC/"team-development.pdf")
     shutil.copyfile(EDITION/"presentation.pptx", PUBLIC/"downloads/lecture.pptx")
     raw = (EDITION/"web.md").read_text()
-    content = raw.replace("../resources/index.md#practice-resources","../resources/archive/index.md#resource-archive").replace("宣讲", "Presentation").replace("随书实践资料", "原版随件")
-    intro = "本版保留 144 页原投影及页码。原版随件仍可按旧链接取得。现行[资源](../resources/index.md#practice-resources)按工作目的选择。"
-    content = content.replace("\n\n", "\n\n"+intro+"\n\n",1)
+    content = raw
     write("talks/web.md", "---\nsearch: false\n---\n"+content)
     write("presentations/team-development/index.md", content.replace("](../", "](../../"))
     numbers = {anchor:int(n) for n,anchor in re.findall(r"^### (\d+)　.+ \{#(slide-\d+)\}$",raw,re.M)}

@@ -42,6 +42,8 @@ Build 交付的是实现及其实际组合：相互兼容的组件、构建制�
 
 **Definition of Done（完成定义）** 规定一项增量必须满足的质量条件。[本批接受决定及其记录](./lifecycle.md#completion-and-acceptance)另有完成条件。代码已合入，只说明共同代码发生变化。要交付可用改变，还要能在实际组合里从入口完成任务，并说明对[已有用户和约定](./product.md#change)的影响。测试结果、关键观测、实际构建与配置、使用说明和限制，使下游能够重现判断。交出增量和允许正式使用，需要分别判断。
 
+使用完成定义时先说清对象。修复是否生效、证据能否支持判断、约定记录是否完整要分别说明。测试报告如实记载了失败，也可能满足报告的完成定义。若该项失败违反增量的接受条件，完整报告仍不能证明增量可接受。
+
 在 Amazon Web Services（AWS）的[增量接受示例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/accepted-increments.md)中，Product Owner（产品负责人）负主责，与 [Project Manager (Delivery)（项目经理）](../organization/team.md#role-project-manager)按接受条件共同确认哪些工作可以接纳，哪些要说明原因、退回待办。在自己的项目中，先查明谁有权接受这项交付。
 
 **能独立兑现的部分，才可以单独接纳。** 如果顾客可以单独查询自提地点，且这项服务已经满足约定，就可以先接纳它。若要接纳的是“下单后为你保留最后一件货”，只交出下单页面还不够。让两位顾客同时下单，核对仓库把货锁给了谁、两人各自看到了什么。若只有一笔库存锁定记录，两人却都收到成功提示，这项承诺就没有兑现。

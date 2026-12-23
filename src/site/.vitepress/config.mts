@@ -145,7 +145,7 @@ export default defineConfig({
   ],
   themeConfig: {
     aside: false, sidebarMenuLabel: '目录', outlineTitle: '本章导航',
-    siteTitle: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
+    siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
       '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),

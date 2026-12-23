@@ -18,13 +18,15 @@
 
 [通用工作规范](../organization/working-agreements.md#working-agreements)适用于不同领域的协作。[Delegate 岗位职责与工作要求](../organization/delegate.md#delegate)适用于受任承担产品责任的具体工作。
 
-- **Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指承担这些职责的个人或组织安排。
+- **Product Owner（产品负责人）** 指持续判断产品价值、推动实现并对结果负责的职责，也指承担这些职责的个人或组织安排。 人类负责人可以直接承担，也可与 Personal Agent 共同履责。AWS 的同名专业角色描述工作分工，不能据此推定某个产品的正式决定权。
 - **Human Owner（人类负责人）** 可以直接履责，提供关键背景，作出保留给本人的决定。
 - **Personal Agent（个人智能体）** 持续协助个人理解和推进工作。只提供分析和建议不会产生代表权。
 
 本书重点研究 Human Owner 与 Personal Agent 共同履责的安排。
 
-**Delegate（代理人岗位）** 是本书为 Product Owner 一侧设计的[岗位（Post）](#terms-team)，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
+**Delegate（代理人岗位类别）** 属于 Product Owner 一侧。具体[岗位（Post）](#terms-team)要落实服务对象、职责及权源，不属于 Product Agent Team 的内部岗位，也不指某一类 Agent。文中“Delegate 组织工作”指实际任职者履责。受任的 Personal Agent 可以在授权范围内组织团队、跟进结果并带回异议。多名成员可以组成 Delegate 小组共同履责，对外代表、决定权和跟进责任要分别明确。Human Owner 保留的决定和 Chief 的专业判断仍由各自承担。
+
+**Leader（小组负责人）** 可承担 Delegate 小组内部的协调工作。该分工不新增岗位类别或对外代表权，也不替代 Chief 在研发团队中的专业判断。
 
 - **Mandate（持续委任）** 规定代理人岗位为谁、就哪一产品承担哪些持续职责。一般的工作委托未必形成这项委任。可对照[一次调查与持续负责](../organization/team.md#accepting-work)。
 - **actedOnBehalfOf（代表行为）** 在 W3C PROV-DM 中说明一个主体代表另一个主体开展了工作。
@@ -40,29 +42,31 @@
 
 从[产品承诺与专业分工](../organization/index.md#organization-promise)理解组织关系。要区分岗位、任职和权限，先看[团队章概览](../organization/team.md#posts-overview)。要追查谁在任、何时可以兼岗，见[详述与 W3C 组织本体的用语](../organization/team.md#posts)。
 
-- **Role（角色）** 描述一类专业工作的职责、活动和预期成果。同一种专业职责可以由多个岗位承担。
+- **Role（角色）** 独立于具体组织、岗位和任职者的一类专业职责、活动和成果的抽象定义。岗位可引用同一专业角色的确定版本，角色名称不决定谁在任或有权行动。
 - **Post（岗位）** 是负责人一侧或团队为持续承担职责设置的位置。岗位可以暂时空缺。
 - **PostCategory（岗位类别）** 区分岗位归属及共同职责和职权。参见[三类岗位及各自的归属](./models.md#model-postcategory)。
-- **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任和独立性要求。
+- **Member（成员）** 指人或智能体在特定组织中的成员身份。主体沿用原有身份。同一成员可以兼岗，仍须满足相应的胜任、负荷、授权和独立性要求。
 - **memberOf（组织归属）** 说明人或智能体是哪个组织的成员，无须由此指明专业角色。
 - **Membership（成员关系）** 在组织本体的语境中关联实际主体、组织和所承担的角色。知道成员属于团队，还不足以辨认他具体担任哪个岗位、何时在任。
 - **holds / heldBy（任职关系）** 把具体任职者与所担任的岗位关联起来。W3C ORG 用这两个方向描述组织中的任职。本书另说明任职依据、期间和分工，并将这一关系用于个人保留的代理人岗位。见[两个岗位采用同一专业角色](../topics/team.md#team-posts)及[换任与共同履责](../topics/team.md#team-succession)。
+- **postIn（岗位所属组织）** W3C ORG 用它指明岗位所在的实际组织。本书的 belongsTo 指向组织时可作这一对应。个人保留代理人岗位属于本书的扩展，不据此认定个人是组织。
 - **Actor（行动主体）** 指实际行事的人或智能体，记录时引用 Person 或 Agent 原有的身份。
-- **Decision Rights（决策权）** 说明针对特定事项由谁在何种条件下作决定。
-- **Delegation（委授）** 是在可委授的范围内交付明确职责或权限的行为。查[实际权源](../topics/decisions.md#decision-rights)时要分清授予者本有何权、可否下授及行权边界。
-- **Authority（权限）** 说明依据当前适用的组织规则、任职和业务授权可以作出哪些决定或采取哪些行动。查[常态职权与具体授权](../topics/team.md#team-mandate)时须分清来源、对象及条件。
+- **Decision Rights（决策权）** 对一类或一次选择，明确谁可作出有约束力的决定、哪些同意不可缺、谁能在规定范围内阻止或改变决定。
+- **Delegation（委授）** 有权主体在可委授范围内，使另一主体承担职责或行使确定职权。可以只授予某项决策权，需明确保留事项、适用条件以及监督和答责关系。查[实际权源](../topics/decisions.md#decision-rights)时要分清授予者本有何权、可否下授及行权边界。
+- **Authority（权限）** 依组织制度、约定和有效授权取得的业务职权，可涉及决定、代表、派工、资源使用、实际操作与监督纠正。取得工具访问许可不证明具有业务权限。查[常态职权与具体授权](../topics/team.md#team-mandate)时须分清来源、对象及条件。
 - **Action（业务动作）** 说明可以对什么对象或关系采取哪一类行动，以及成立时会产生什么业务效果。见[动作与行权条件](../topics/team.md#team-actions)。动作定义不表明实际发生过。
 
 - **Person（个人）** 是实际参与工作或作出决定的自然人。
 - **Agent（智能体）** 能在给定范围内根据已有信息作出判断并采取行动。它是否获准执行某个操作，还要看具体授权。
 
-- **Responsibility（责任）** 说明应当承担哪些工作及结果。
-- **Accountability（答责）** 说明谁有义务解释结果、推动改进。
+- **Responsibility（责任）** 应承担的工作、应满足的结果和义务，以及发生异常时须采取的行动。
+- **Accountability（答责）** 就明确的决定、履职或结果，向特定有权主体说明依据和实际效果、接受审查并承担相应纠正义务。
 
 AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组织另行确定决定权。
 
-- **Role Profile（角色说明）** 记录专业职责、目标、所需技能、成果与依赖。
-- **Skills Profile（技能要求）** 列明一组技能及其适用要求。
+- **Role Profile（角色说明）** 说明一类专业工作的动机、目的、职责、活动、成果、依赖及适用前提，可引用技能要求。
+- **Role Family（角色族）** 为查找、比较、复用知识和培养能力而组织的相近角色分组，不表示岗位类别、汇报关系或额外权限。
+- **Skills Profile（技能要求）** 为承担特定职责所需的技能组合、熟练程度及适用前提。应与实际岗位范围、成员胜任证据分别判断。
 
 任职者需要用实际工作表现说明自己具备相应能力。
 
@@ -82,11 +86,11 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 - **Chief（团队负责人）** 是承担团队统筹职责的岗位类别。任职者组织专业判断，处理相互矛盾的意见，对各项成果能否共同使用负责。
 - **Worker（专业工作承担者）** 是承担具体专业工作的岗位类别。任职者对分工范围内的判断和交件负责，可依据专业事实提出异议。
 
-Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工作的团队设一个 Chief 岗位和至少一个 Worker 岗位。任职人数还取决于空缺和兼任情况。成员有效任职后承担该类别的共同组织职责，行使相应职权。具体岗位可以配置不同的专业角色，任职者还要具备相应的专业能力。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。
+Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工作的团队设一个 Chief 岗位和至少一个 Worker 岗位。任职人数还取决于空缺和兼任情况。成员有效任职后承担该类别的共同组织职责，行使相应职权。具体岗位可以配置不同的专业角色，任职者还要具备相应的专业能力。本书采用 AWS 样例中的十四种专业角色，说明产品开发九阶段的主要专业工作。团队按需设岗，还要根据具体产品、行业和适用法规补齐相应职责。 常态职权仅在团队有效承担、规则适用、成员在任且分工允许的范围内成立。跨组织写入、对外承诺和开放服务应另查相应权源。
 
 见[组织与任职](../organization/team.md#posts)、[十四种专业角色辨析](../organization/team.md#aws-roles)、[活动与岗位](../organization/responsibility.md#post-work)、[换任后的实际判断](../organization/responsibility.md#continuing-responsibility)及[标准的原义](./sources.md#responsibility-sources)。
 
-**Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。见[从任职到可靠接续](../organization/team.md#handoff)。
+**Handoff（交接）** 是把工作和必要依据交给下一位承担者。接替者应当能查清未完事项，并据此作出下一项判断。交出一份方案可以让开发人员开始工作，设计人员仍须解释设计选择。若解释和修正方案的责任也要转交，还须确认谁从何时起接下哪些事项、凭什么行动。岗位换任时要交清未完工作、有效依据、限制及下一步责任。转移责任须有有效任职、授权和实际承接。见[从任职到可靠接续](../organization/team.md#handoff)。
 
 ### 专业角色中英对照 {#terms-roles}
 
@@ -121,24 +125,40 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **Need（需要）** 是要处理的问题或可以把握的机会。
 - **Solution（解决办法）** 是在一定情境下满足需要的具体方式。
-- **Initiative（改变举措）** 说明为推动改变而采取的行动。
+- **Initiative（改变举措）** 围绕特定问题或预期改变提出、可作为整体审议与承担的工作，可以跨产品。举措可以还在提议中，也可以已经开展。方案、投入、委托及预期结果分别确定。
+- **Product Change（产品改变）** 相对于确定的产品参照状态，在指定范围拟发生或已发生的具体差异。要求不变也可能改变实现，规格修订也未必改变了实际服务。
 - **Project（项目）** 是为取得特定成果而组织的临时工作，有明确的结束条件。
 
 持续委任、任职与授权可在同一决定中明确。任何一项单独成立，都不足以证明其余两项成立。具体行权还要满足适用的任职、授权及现场条件。参见[持续委任与实际授权](../topics/team.md#team-mandate)。
 
 见[产品、团队与项目](../development/product.md#initiation)和[受托承办](../organization/team.md#accepting-work)。
 
-- **Business Case（投入论证）** 解释为什么值得付出代价。
+- **Product Vision（产品愿景）** 长期为谁改善什么处境，所坚持的方向、价值和边界。
+- **Product Strategy（产品战略）** 为实现愿景和组织目标，选择服务对象、优先问题、创造价值的途径、相对替代方案的优势以及放弃的范围。
+- **Product Scope（产品范围）** 针对确定对象和目的选择的能力、特性、情境、程度、质量和排除范围。
+- **Product Roadmap（产品路线图）** 根据现有依据说明先后拟追求的产品结果、优先关系、依赖和可能的改变。具体交付承诺另查实际决定。
+- **Value Hypothesis（价值假设）** 关于给谁带来什么改变、通过何种机制并在什么条件下产生可观察价值的可反驳解释。机会（Opportunity）可来自有依据的困难、未满足需要、风险或改善可能，尚不表示已选定目标。
+- **Business Case（投入论证）** 对拟议改变的价值、成本、风险、备选方案和投入依据形成的系统判断。
+- **Benefit（收益）** 相对于明确比较依据实际取得的改善，须与预测及已经交出的成果区分。
+- **Commitment（承诺）** 由有权主体确定并需实际履行的义务。意向或假设本身不构成承诺。
 - **Product Charter（产品章程）** 在 Amazon Web Services（AWS）样例中明确产品范围、决策权和经费使用权。
 - **Project Charter（项目章程）** 按项目管理协会（PMI）的定义，由有权者签发，正式授权项目并赋予项目经理调动组织资源的权力。
 
 具体效力取决于签发和采用它的组织。见[投入与实际开工](../development/lifecycle.md#commitments)。
 
 - **Product Goal（产品目标）** 指将要达到的产品状态或使用结果。
+- **Business Capability（业务能力）** 组织在特定情境中持续取得某种业务结果的能力，可由多个产品、制度、外部协作及人的活动共同支持。
 - **Product Capability（产品能力）** 说明在什么条件下，产品能让谁完成什么事。
-- **Feature（功能特征）** 是使用者能辨认其用途的一组相关行为。
-- **Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。
+- **Feature（产品特性）** 相关方能辨认、可带来价值且由一组相关要求共同支持的产品特征，可体现为功能、质量或可选特性。
+- **MVP（Minimum Viable Product，最小可行产品）** 为解决选定用户的实际问题、取得有意义的反馈或价值而形成的最小连贯可用产品。
+- **MVP Scope（最小可行产品范围）** 这次要形成的能力、必要质量和明确排除的内容。范围说明可以先确定，产品是否可用须凭实际结果判断。
+- **Requirement（需求或要求）** 说明业务、产品、系统或软件应满足的结果、行为、质量或限制。同一项要求可有[多份规格表达](../development/requirements.md#effective-expression)，各自适用的人群和生效时间由有权方决定。 需求陈述直接表达要求。业务、相关方、解决方案和过渡需求各有用途。候选要求尚不产生履行义务。
 - **Requirement Expression（需求表达）** 把一项可追踪的要求定位到特定规格修订中的条款。具体效力见[新旧约定的适用范围](../topics/prototype.md#requirement-supersession)。
+- **User Story（用户故事）** 从受益角色表达所需行为或质量及其价值，供进一步讨论。
+- **Use Case（用例）** 描述参与者为达成目标与系统发生的可观察交互及结果。
+- **Scenario（场景）** 具有次序的一段交互或事件情形。同一要求可以有不同表达，不必按每种写法拆成几项需求。
+- **Concept Model（概念模型）** 侧重概念含义及语义结构。
+- **Domain Model（领域模型）** 侧重领域现象、业务对象、规则、过程和变化。同一份图文可以兼具这两种用途。
 - **Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
 
 - **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
@@ -157,7 +177,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 ## 工程实践与运行证据 {#terms-practice}
 
-- **Cycle（研发轮次）** 围绕某项改变组织，可以跨多个阶段。
+- **Cycle（研发轮次）** 围绕一组需要共同评价的产品结果，从获准开展研发到按实际结果结束或终止的一段经历。一轮可以跨多个阶段、增量及发布。见[责任边界](../development/lifecycle.md#cycle-boundaries)。
 - **Service（服务）** 按适用范围和条件持续为使用者提供约定的能力。
 - **Business Rule（业务规则）** 规定如何判明事实，以及哪些条件下允许、必须或禁止某项行动。
 - **Business Fact（业务事实）** 在明确的业务语境和时点，有依据确认成立的具体情况。
@@ -165,7 +185,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Domain Event（领域事件）** 在领域中需要辨明的已发生事件。事件发生、业务生效、系统得知和消息送达可能在不同时刻。见[从业务规则推导行为](../development/requirements.md#rules-to-behaviour)。
 - **Reservation（预约）** 在本书会议室示例中指有权分配方确认成立的一笔资源使用承诺。申请只是提出请求，提交回执和日历会议也不能证明预约已成立。撤销后仍可按原身份查清历史。
 - **Incident（服务事件）** 指需要处置的服务中断或质量下降等异常情况。
-- **Release Authorization（开放许可）** 确定执行方有权在什么条件下向哪些用户开放服务。
+- **Release Authorization（开放许可）** 确定执行方有权在什么条件下向哪些用户开放服务。 本书在服务开放语境使用这个词。仅准许分发制品，不能据以开放服务。
 - **Runtime Configuration（运行配置）** 说明实际处理请求的实例加载了哪些设置。
 - **Release（发布）** 使确定的版本或制品可供获取。软件发行记录标明这次发布包含的内容。需要跨多次发布追踪同一版产品时，用 **Product Version（产品版本）** 辨认它。
 - **Deployment（部署）** 将制品和配置安装到指定环境。
@@ -173,8 +193,8 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 [部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
 
-- **Responsibility for Work（工作主责）** 标明谁对一项已承接工作及其结果负责。
-- **Execution Record（执行记录）** 标明某项工具执行及其实际经过。参见[执行与工作项](../topics/work-management.md#execution-and-work)。
+- **Responsibility for Work（工作主责）** 标明直接对某项工作及其结果负责的承担者。尚未承接时可提出人选或暂缺，正式承接的范围内须明确一个主责方。主责岗位、实际执行者另行辨明。
+- **Execution Record（执行记录）** 由工具原生保存一次执行的实际经过。活动中引用其原生定位，同一项工作可能有多次执行记录。参见[执行与工作项](../topics/work-management.md#execution-and-work)。
 - **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。
 - **Decision（决定）** 是有权主体就明确事项作出的选择，效力取决于对象、范围与条件。可查[决定、采用和运行事实](../topics/decisions.md#decision-effect)。
 - **Proposal（提案）** 提出可供研究的改变或方案。
@@ -188,7 +208,9 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Engineering System（工程体系）** 规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。
 - **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 - **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
-- **Work Issue（工作项）** 记录需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。此处英文只标识本书关系示例中的工作项，另见[看板与服务语境](../topics/work-management.md#work-definition)。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Work Issue（工作项）** 围绕可辨认结果承担、需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。此处英文只标识本书关系示例中的工作项，另见[看板与服务语境](../topics/work-management.md#work-definition)。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Workflow（工作流）** 规定各项活动之间的依赖、分支等组织方式。
+- **Run（一次执行）** 工作流在具体输入和时点下的实际运行。一次成功重跑不会消除先前执行已经产生的业务效果。
 
 **AWS 产品团队样例**是本书采用的九阶段参照。样例中的 Outcome 有时是组织决定所需的一组材料。用它判断某次开放是否获准，仍要找到有效决定。见[索引范围与正文用法](./sources.md#discipline-sources)。
 
@@ -197,8 +219,19 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
 
-- **Specification（规格）** 围绕一个确定对象组织要求与适用条件。
+- **Specification（规格）** 按一定准则系统表达某个对象的要求或已经实现的性质。描述现状的规格不能自动成为未来必须满足的要求。
 - **Requirements Specification（需求规格）** 针对明确对象和适用范围，按一定准则组织并表达的一组需求。应能据此确定哪些要求共同适用、各自含义和责任边界，以及如何判断对象是否满足要求。草案也可构成需求规格，采用哪一版、何时对谁生效须另查[采用依据](../development/requirements.md#effective-expression)。
+
+### 需求的组合与效力 {#terms-requirement-versions}
+
+- **Requirement Revision（需求修订）** 某项要求在一次修订中的确定内容。要追溯其表达，还须定位载有该内容的规格版本和条款。不同规格中出现同义表述，不必据此新建要求。
+- **Requirements Configuration（需求配置）** 为具体目的选定的要求修订、相关规则、定义等内容组合；候选配置可以复原但未必已获批准。
+- **Requirements Baseline（需求基线）** 经适当专业处理和有权采用、为明确用途固定的需求配置及适用条件；它可以还原，后续改变受控。
+- **Current Specification（现行规格）** 在某个对象、范围、时间及判断用途中实际有效的共同要求。它可能是多项基线、有效例外及采用关系共同形成的内容，不等于仓库最新版。
+- **Change Proposal（变更提案）** 说明拟改变的问题、动机、范围、备选及影响，请有权者取舍。
+- **Delta Specification（差异规格）** 以确定的原依据为起点，准确表示拟改变的规定及条件。
+
+差异规格写明改变的内容，哪些条款已经取代旧版须另查有效决定。[对照同一业务规则的修订和采用](../development/requirements.md#requirements-configuration)。
 - **Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。
 
 见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
@@ -210,11 +243,12 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **Content Location（内容定位）** 指明一份确定内容在来源中的位置。
 - **Usage（取用）** 在这里指一次具体活动实际利用了某项输入。
-- **Configuration Item（配置项）** 是需要辨认和控制变化的对象。
+- **Configuration Item（配置项）** 项目为具体工程目的选定、需要独立识别并控制变化的对象。文件是否作为配置项取决于控制需要，不能由文件存在直接推断。
 - **Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
 
 - **Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。
 - **Decision Log（决策日志）** 按议题组织决定人、时间、选择、依据、适用范围和后续状态。条目可直接记录小型决定，也可索引单项决定的原件。见[四种载体的取舍](../topics/decisions.md#decision-log)。
+- **Decision Record（决定记录）** 保存一次具体选择、依据、作出者和适用条件，必要时记录其后续变化。其所在的日志可以同时索引其他选择。
 - **形式规格** 用具有明确数学语义的语言描述所选行为或性质。[TLA+ 与 TLC](../topics/engineering/formal.md#formal-language)分别是规格语言和模型检查工具。检查结论受模型、配置与所选性质限制。
 - **Lint** 对源代码、配置等结构化内容作静态分析，识别可机械判定的违规。详见[规则及覆盖范围](../topics/engineering/governance.md#governance-lint)。
 - **PSTACK** 指 Cursor 的工程实践与技能集合。[Open Pstack](../topics/engineering/methods.md#method-port)是社区移植，取用时要区分上游版本、内容取舍和宿主适配。
@@ -225,7 +259,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **Verification（验证）** 判断需求、设计或实际产品等对象是否符合适用的规定要求。就需求而言，需判断表达是否明确、要求是否相容、能否供后续工作使用。
 - **Validation（确认）** 判断需求、设计或实际产品等在预期使用情境中能否满足真实需要。规格表达清楚也可能选错目标。参见 [Verify 中的两类判断](../development/verify.md#phase-verify)。
-- **Confirmation Testing（确认测试）** 专指核实某个缺陷已修复。
+- **Confirmation Testing（修复确认测试）** 针对一项已知缺陷核实修复效果。它与判断产品是否满足真实需要的确认任务有不同目的。
 
 见[Verify 的专业任务](../development/verify.md#phase-verify)。
 
@@ -235,6 +269,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Service Level Agreement（服务水平协议，SLA）** 约定向适用的使用方提供怎样的服务，也可规定未履行约定时的处理方式。
 - **Recovery Time Objective（恢复时间目标，RTO）** 规定中断后应在多长时间内恢复服务。
 - **Recovery Point Objective（恢复点目标，RPO）** 规定数据需要恢复到的时间点。
+- **Maximum Tolerable Downtime（最大可容忍中断时间，MTD）** 业务能够承受的最长中断。安排恢复时须为服务恢复后的核对、补录和办理留出时间。RPO 指数据恢复点，不是另一段须累加的耗时。
 
 恢复目标用于设计和安排投入。事故中的实际恢复情况与[受影响事项的补救](../topics/operations.md#operations-recovery)须分别确认。
 
@@ -242,21 +277,21 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。
 - **项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。
-- **工程实践** 是团队据此开展的实际专业工作。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
+- **产品开发实践** 在具体产品中采用工程体系、组织实际工作并据使用结果改进。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
 
 - **Principle（原则）** 说明作取舍时应保护的价值。
 - **Policy（政策）** 规定组织的治理边界。
 - **Standard（标准）** 为同类对象提供共同遵循的规定。
 - **Norm（规范）** 明确适用主体应遵守的行为要求。
 
-- **Method（方法）** 组织多项实践以达到特定目标。
-- **Technique（技术）** 提供解决具体问题的手段。
+- **Method（方法）** 系统地取得某种认识或结论的路径。
+- **Technique（技术手段）** 完成具体专业操作所用的手段。
 - **Procedure（规程）** 规定适用条件下的操作与例外处理。
 - **Guideline（指南）** 说明可以选用的做法及条件。
 
 见[工程体系](../development/basis.md#basis-system)。
 
-- **Practice（专业实践）** 针对一类反复出现的专业问题，为实现明确目标，在可说明的适用条件下反复采用、可以检验效果和改进的工作方式。书中[专业实践](../development/practices.md#practices)说明做法，[资源](../resources/index.md#practice-resources)提供可独立采用的配套实现。
+- **Professional Practice（专业实践，简称 Practice）** 针对一类反复出现的专业问题，为实现明确目标，在可说明的适用条件下反复采用、可以检验效果和改进的工作方式。书中[专业实践](../development/practices.md#practices)说明做法，[资源](../resources/index.md#practice-resources)提供可独立采用的配套实现。
 - **Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。
 - **Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。
 
@@ -270,8 +305,8 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 同一 PR 可追加提交。要判断评议覆盖哪些改动，应回到当时比较的差异。
 
-- **Build Artifact（构建制品）** 是由指定输入生成的文件或文件集合。
-- **候选制品** 是团队选定用于本轮验证或发布的构建制品。
+- **Build Artifact（构建制品）** 由确定输入经实际构建形成、内容固定且可追溯来源的文件或文件集合。源码修订和发布记录各有自己的身份。
+- **候选制品** 是团队选定用于本轮验证或发布的构建制品。 称为 **Release Candidate（发布候选）** 时，要具体说明已进入拟发布选择的制品、适用配置、依赖和范围。
 
 同一提交也可能因依赖或构建参数不同而生成不同制品。
 
@@ -281,7 +316,9 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 部署到生产环境后，功能开关仍可能只向一组人开放。见[从代码评议到上线决定](../development/fields.md#change-evidence)。
 
 - **Rollback（回退）** 恢复先前选定的组合。
-- **Recovery（恢复）** 要查服务能力和受影响的事项是否得到妥善处理。
+- **Recovery（恢复）** 在运行语境下指受影响的服务重新达到所需能力。根因查明、永久修正及受损业务或数据的补救各有完成依据。
+- **Deprecation（弃用）** 在 HTTP 中提示某资源已弃用或预定弃用。
+- **Sunset（预计停止响应）** 指示预计不再响应的时点。两字段并用时 Sunset 不得早于 Deprecation。通知本身不改变支持承诺，也不证明现场停止响应。见 [RFC 9745](https://www.rfc-editor.org/rfc/rfc9745) 和 [RFC 8594](https://www.rfc-editor.org/rfc/rfc8594)。
 
 回退可以是恢复手段，已发生的外部决定仍须[按原操作核查](../evolution/service.md#outstanding)。
 
@@ -290,7 +327,11 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **WebDX Baseline（浏览器特性支持范围）** 按一组核心浏览器说明平台能力，区别于产品自己采用的配置基线。
 - **Input Method Editor（输入法，IME）** 在文字组合期间可把回车用于选字。[输入行为](../development/fields.md#web-input)要根据完整输入过程判断。
 
-- **Definition of Done（完成条件）** 指某项工作或成果达到约定完成状态的判据。
+- **Definition of Done（完成定义）** 针对指定工作产物或过程结果的一组完成判断规则。单项完成条件只是其中一部分。见[增量与接受记录的区别](../development/lifecycle.md#completion-and-acceptance)。
+- **Acceptance Criteria（接受条件）** 针对确定接收对象和用途，约定在何条件下应观察到什么结果或特性才能支持接受。在正式验收中也称验收标准。满足条件与实际接受分别确认。
+- **Test Basis（测试依据）** 提出测试问题、选择条件所依据的规格、规则、契约或已知失效模式。
+- **Test Oracle（测试判定依据）** 为独立判断实际结果提供预期值、允许范围或应成立的关系。
+- **Coverage Item（覆盖项）** 采用特定测试技术需要辨认和检查的具体对象。设计中包含该项、实际执行到该项以及能够发现错误，分别需要依据。
 - **Entry criteria（进入条件）** 说明开始工作的前提。
 - **Exit signal（出口信号）** 指从什么可观察的情形辨认一项工作如何结束。
 

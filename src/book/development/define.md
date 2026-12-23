@@ -46,7 +46,9 @@ Define 是产品定义阶段。它以上一阶段取得的机会研究、目标�
 
 团队可以把相互关联的内容合并在可维护的产品信息中，也可由不同专业分别维护权威原件。专业角色所提供的结论和有权者作出的产品决定需要清楚区分。
 
-**MVP（Minimum Viable Product，最小可行产品）** 是能够在真实使用情境中检验一个主要结果假设的最小完整产品范围。对会议室预订，首期只覆盖一类用户和一个真正可完成的业务过程，可以合理推迟自动分配、多个楼宇和复杂审批；仍应明确结果准确、权限、基本可用性以及例外处理的要求。界面演示可用于探索交互，但不能用来证明真正的场地分配已经完成。首期被接受的范围、明确不做的内容、成功条件及决定是否继续投入的依据应该互相对应。
+**MVP Scope（最小可行产品范围）** 说明首期为解决选定用户的问题必须形成的能力、必要质量和排除范围。对会议室预订，首期只覆盖一类用户和一个真正可完成的业务过程，可以合理推迟自动分配、多个楼宇和复杂审批；仍应明确结果准确、权限、基本可用性以及例外处理的要求。界面演示可用于探索交互，但不能用来证明真正的场地分配已经完成。首期被接受的范围、明确不做的内容、成功条件及决定是否继续投入的依据应该互相对应。
+
+在 AWS 样例中，[MVP Scope Statement](../topics/roles/define.md#aws-l172) 是供设计与投入判断的范围说明。[MVP](../topics/roles/build.md#aws-l402) 则要形成最小而连贯的可用产品，能解决真实问题、获得有意义的反馈或价值。范围得到批准，产品仍可能尚未形成。一次日常修复或一个增量也未必单独构成 MVP。
 
 ## 商业选择、监管与支持共同限制范围
 
@@ -65,6 +67,8 @@ Define 是产品定义阶段。它以上一阶段取得的机会研究、目标�
 交给设计人员的应是明确的限制。例如只交付按环节汇总的结果，须考虑小样本会不会暴露个人。验证时检查报表、导出和下游接收方，而不只检查页面。运行后若新增关联数据使个人重新可辨，或新增接收者改变了风险，就重开相关判断。
 
 ## 要求、风险控制与接受条件 {#basis-work-define}
+
+差异规格写清相对旧基线改变的条款，变更提案解释为何改变。候选需求配置即使能完整复原，也要查明采用决定、例外和生效时间，才能判断哪组要求构成当前事项的现行规格。
 
 [需求基线](./practices.md#practice-06)记录获准采用的要求及适用版本。一项有效需求应清楚说明服务对象、相关业务条件和需要实现的结果，能够定位其来源、适用范围、依赖与限制，并让下游人员明确如何判断是否满足。需求规格还需能追查与产品目标、业务规则、设计选择和接受依据的关系。多个需求之间应当一致；存在冲突时，应由掌握相应决定权的主体明确选择。重要约定的变化需要保留其原有适用对象、理由和有效时间。
 
@@ -194,7 +198,7 @@ Define 的主要结果是已形成的产品承诺及其适用依据，而不是�
 | 确认并签署产品章程 | [Product Sponsor](../organization/team.md#role-product-sponsor)、[Product Owner](../organization/team.md#role-product-owner) | [正式产品章程](../topics/roles/define.md#aws-l168) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/signed-product-charter.md) · [168](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L168) |
 | 规划产品路线 | [Product Owner](../organization/team.md#role-product-owner) | [产品路线](../topics/roles/define.md#aws-l170) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/product-roadmap.md) · [170](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L170) |
 | 定义成功指标 | [Product Owner](../organization/team.md#role-product-owner)、[Product Sponsor](../organization/team.md#role-product-sponsor) | [指标口径](../topics/roles/define.md#aws-l171) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/kpi-definitions.md) · [171](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L171) |
-| 确定最小范围 | [Product Owner](../organization/team.md#role-product-owner)、[Product Sponsor](../organization/team.md#role-product-sponsor) | [最小可用范围](../topics/roles/define.md#aws-l172) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/mvp-scope-statement.md) · [172](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L172) |
+| 确定最小范围 | [Product Owner](../organization/team.md#role-product-owner)、[Product Sponsor](../organization/team.md#role-product-sponsor) | [最小可行产品范围](../topics/roles/define.md#aws-l172) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/mvp-scope-statement.md) · [172](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L172) |
 | 编写要求 | [Business Analyst](../organization/team.md#role-business-analyst) | [产品要求](../topics/roles/define.md#aws-l173) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/requirements-document.md) · [173](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L173) |
 | 写明接受判据 | [Business Analyst](../organization/team.md#role-business-analyst)、[QA / Tester](../organization/team.md#role-qa-tester) | [可核验条件](../topics/roles/define.md#aws-l175) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/testable-acceptance-criteria.md) · [175](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L175) |
 | 清点与区分数据 | [Business Analyst](../organization/team.md#role-business-analyst)、[Architect](../organization/team.md#role-architect) | [数据清点与分类](../topics/roles/define.md#aws-l176) | [原卡](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/data-inventory-classification.md) · [176](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L176) |

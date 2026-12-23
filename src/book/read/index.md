@@ -41,7 +41,7 @@
 
 - **Product Owner（产品负责人）** 持续判断产品价值，对产品结果负责。
 - **Human Owner（人类负责人）** 可以直接组织团队，也可以只请 Personal Agent 查证事实、比较方案。
-- **Delegate（代理人岗位）** 设在产品负责侧。人与 Personal Agent 共同履责时，受任的 Personal Agent 在约定范围内澄清意图、组织工作并跟进结果。
+- **Delegate（代理人岗位类别）** 属于产品负责侧。人与 Personal Agent 共同履责时，受任的 Personal Agent 在约定范围内澄清意图、组织工作并跟进结果。
 
 小组可以共同承担 Delegate 的职责。谁能代表小组作出承诺，仍须具体授权。
 
