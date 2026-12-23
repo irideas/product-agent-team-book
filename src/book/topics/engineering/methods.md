@@ -1,4 +1,4 @@
-# 专业方法的选择与技能工程 {#eng-methods}
+# 专业方法与技能工程 {#eng-methods}
 
 **专业方法描述如何作出可靠判断。技能包把一部分方法及其依赖交给执行者。岗位能力则体现在成员能否在具体条件下把工作做好。** 选择一种现成做法时，应从工作中最容易失守的判断出发，再决定取用哪些指导、样本、工具和执行条件。
 
@@ -52,7 +52,7 @@
 1. **澄清与计划。** 查清“恢复原件”和“重算”的区别后，将有效选择分解为需要改变的契约、文件、可独立交付的工作和相互依赖。对已经明确的局部格式修正，沿现行规格直接处理即可。
 2. **独立与共享工作。** 一个成员修改下载权限，一个成员编写原件读取逻辑。若两项实现都要改变账单身份，先对齐身份与兼容关系。分离工作树可以隔离文件编辑，无法解决冲突的业务语义。
 3. **不同专业评价。** 规格符合性关注是否恢复了约定的账单。实现质量关注旧版保护、权限和可维护性。可以先写会暴露历史改写的失败例，再实现保护，但测试本身不赋予原规则权威性。
-4. **执行偏差。** 如果反复按现价计算，先从最早读错的输入追查。方法未被发现、读到错误修订、实际费率缺失和新旧要求矛盾，需要不同的补救。执行轨迹有助于还原一次行动，长期取舍理由另见 [Agent Notes](./governance.md#agent-notes)。
+4. **执行偏差。** 如果反复按现价计算，先从最早读错的输入追查。方法未被发现、读到错误修订、实际费率缺失和新旧要求矛盾，需要不同的补救。执行轨迹有助于还原一次行动，长期取舍理由另见 [Agent Notes](../decisions.md#agent-notes)。
 
 ## 从方法形成可独立使用的技能 {#method-package-design}
 
@@ -118,6 +118,23 @@ Google Chrome 的 [Modern Web Guidance 作者库](https://github.com/GoogleChrom
 
 每次选择具体资产时，还要按目标版本确认其适用说明和分发许可。即使方法可借鉴，也不能推定示例、脚本、外部模型与图片具有同一许可。
 
+## 专业手册在执行工具中的用法 {#aws-host-example}
+
+AWS Samples 的 [Claude Code 插件 0.1.0](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/.claude-plugin/plugin.json)把专业手册、导航技能和十四个角色的代理配置一同分发。手册可以独立阅读，以下两条命令则利用特定宿主的执行能力组织工作。
+
+- [`product-ideation-to-planning`](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/commands/product-ideation-to-planning.md) 从已有材料或口述构想出发，准备从 Discover 到 Plan 的成果。它预设不中途提问，采用默认值并把未知项标为待定。遇到足以改变产品方向的歧义，本书的代理人应及时澄清，以免团队沿错误假设继续投入。
+- [`drive-product-phase`](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/commands/drive-product-phase.md) 从现有产品、仓库或材料出发，由产品负责人和项目经理的代理配置协调工作。先辨认哪些成果已经具备、哪些只完成了一部分、哪些仍缺，再向指定阶段或成果推进。
+
+命令中的角色配置描述执行分工。实际成员能否胜任，谁有权采用方案、签认成果，仍取决于具体团队和产品的安排。代理可以准备决定材料，不能据此代替有权者决定。
+
+[看板状态脚本](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/templates/dashboard/update_status.py)按阶段、类别和文件名更新状态，方便读者定位成果。要判断某次交付有无得到接受，须回到实际版本和接受依据。若到期仍无结果，团队还需要可靠的触发和处理安排，不能指望下一次有人打开看板才发现遗漏。
+
+**知识主本、分发内容、环境启用与实际取用**各有依据。上述固定版的[手册主本](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md)有最小可行产品成果卡。对照[插件中导航技能的同级目录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/plugin/skills/ai-pdlc-navigator/content/phases/5-build/artifacts)，能找到集成测试结果卡，找不到对应的 `mvp.md`。这项差异只发生在所比较的源码目录中。
+
+若成员获准从主本读取并实际用了适用版本，分发目录的缺项未必影响判断。若当前环境只能读取旧缓存，成员就要说明哪些条件尚不能核实。调查时应沿着主本修订、实际取得的包、目标环境启用的配置，追到本次工作引用的具体内容。
+
+以上依据固定版本的源码说明宿主如何使用专业知识，未据此判断插件的运行效果。
+
 ## 长期维护技能及其随件 {#methods-maintain}
 
 [《研发规范与实践》的技能目录](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/README.md)把解决专业问题的方法、解释性材料与填写样件组织在一起。以行为测试为例，设计测试的人需要判断用什么输入和观察区分正确与错误，维护测试设施的人则要持续提供可复用的入口与稳定条件。一个团队可以由同一人承担两项工作，仍应允许后续团队只取用其中一项。
@@ -126,4 +143,4 @@ Google Chrome 的 [Modern Web Guidance 作者库](https://github.com/GoogleChrom
 
 例如，[形式化结果判读中的空覆盖说明](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/interpret-formal-verification/references/empty-coverage-readback.md)支持解释为何未见违例仍可能没有有效探索。交付者若只留技能名、删掉帮助辨认这种失败的原始条件，接收者就失去了关键的专业判断。
 
-[返回通用工程体系总论](../engineering.md#engineering-fields)
+[返回通用工程体系](../engineering.md#engineering-fields)

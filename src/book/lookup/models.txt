@@ -11,7 +11,7 @@ organization|Organization|个人设置代理人岗位，无须另设机构。|to
 organization|Team|本例的产品智能体团队（Product Agent Team）归属一款产品，持续承担的范围另据约定。承接专业工作后设一个 Chief 岗位和至少一个 Worker 岗位，岗位数与任职人数分别计算。|topics/team#team-scope
 organization|Role|引用专业目录中的确定版本。架构师的同一项专业定义可供不同团队和岗位采用。|topics/team#team-posts
 organization|Post|更换任职者，岗位标识不变。类别与[岗位归属](#model-postcategory)相互制约。|topics/team#team-posts
-engineering|Engineering System|产品选用确定的版本，分别记录所采用的组成、补充规则和例外。仅有通用版本号无法还原产品的实际选择。|topics/engineering#local-fit
+engineering|Engineering System|产品选用确定的版本，分别记录所采用的组成、补充规则和例外。仅有通用版本号无法还原产品的实际选择。|topics/engineering/assets#local-fit
 engineering|Configuration Item|按受控对象的稳定标识维护，正式规格、源代码和运行配置可各自演进。|topics/workspace#governance-identity
 engineering|Revision|有合并历史时，可追到多个先前版本。一个提交可同时涉及多个配置项，必要时还须指定路径与条款。|topics/workspace#governance-use
 engineering|Work Environment|实际环境沿用设备或服务的标识。追查一次活动，需查当时可用的条件。|topics/work-environment#activity-environment
@@ -24,7 +24,7 @@ service|Reservation|原预约与新预约即使占用相同时段也有不同标
 service|Incident|需要跟进时沿用事件标识，关联实际服务和受影响事项。服务恢复后，个别预约可能仍待补救。|topics/operations#operations-recovery
 @relation|关系与适用条件
 product|Requirement Expression|同一要求可以有多处表达，生效范围可能不同。|development/requirements#requirement-records-scope
-product|Adoption|关联决定、选定条款、产品或项目、生效期间和适用条件。采用一个方案不使同一文件的备选方案生效。|topics/prototype#design-use
+product|Adoption|关联决定、选定条款、产品或项目、生效期间和适用条件。采用一个方案不使同一文件的备选方案生效。|topics/prototype/implementation#design-use
 product|Supersession|逐条追溯时，分别定位新旧决定各一条适用规定（ContentLocation），给出两者重合的范围与生效条件。范围以外的旧约定继续有效。处置在途事项还要查原业务事件及时间。|topics/prototype#requirement-supersession
 product|Responsibility for Work|已承接范围内明确一个直接主责方。团队承担时可再指定本队的一个主责岗位。工作项的主责不代替[团队对产品或项目的持续责任](#model-team)。|topics/team#team-activity
 organization|Product Owner|这里以个人承担产品责任为例，实际负责人和产品之间的责任有期间和依据。负责人可以直接与团队协作。|topics/team#team-mandate
@@ -38,7 +38,7 @@ engineering|Usage|逐条追溯时，把一次实际活动与一处固定条款�
 service|Acceptance|定位决定、工作项和受评组合，说明接受目的及限制。接收不合格报告与接受产品增量是两项判断。|development/lifecycle#acceptance
 service|Release Authorization|许可要落实到明确的候选组合和入口。用户实际能否访问还要看资格和运行条件。|development/delivery#operational-transfer
 @value|定位值与组合值
-product|Execution Record|本栏表示原生执行记录的定位值。例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/work-management#execution-and-work
+product|Execution Record|本栏表示原生执行记录的定位值。例如一次 GitHub Actions 执行用仓库、运行编号和尝试编号定位。专业活动与工具执行可以多对多。|topics/engineering/work-management#execution-and-work
 organization|Action|这里用组合值描述动作的定义。实际行动及其效果从相应的业务记录和专业活动查明。|topics/team#team-actions
 organization|Actor|每次指认取 `Ref<Person>` 或 `Ref<Agent>`。机构名称不能代替实际行权者。|topics/team#team-activity
 engineering|Content Location|例如仓库、完整提交、路径和必要片段，或文档标识与固定版本。主分支名会随修改而变化。|topics/workspace#governance-use

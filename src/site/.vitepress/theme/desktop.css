@@ -458,3 +458,5 @@ html:has(.figure-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .book-links a { font-size: .875rem; gap: .2rem; }
 }
 @media (max-width:440px) { .book-shell .VPNavBarTitle .title span { font-size:.84rem; } }
+
+.book-shell .vp-doc figure.book-illustration .book-figure { margin-block: 0; }

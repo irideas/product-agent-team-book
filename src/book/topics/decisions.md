@@ -202,6 +202,33 @@ DSH 2026-06-20 拒绝静默截去中断轮次尾部的提案也是一项长期�
 
 查阅历史提案时，先还原作者当时要保护的性质，再查后来的有效要求与实际实现。否决理由也能帮助团队识别风险，不能从否决这一种办法推断问题已经解决。
 
+## Agent Notes 与工程决定的延续 {#agent-notes}
+
+[Agent Notes](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.agents/notes/README.zh.md) 是 DeepSeek Harness 用来维护工程选择及其理由的专名。其[维护要求](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.agents/notes/AGENTS.md)提供了一个实例。后续开发者除了找到现行实现，还需要理解当时的问题、比较过的方案、采用条件和后来改变判断的事实。
+
+要为团队选择记录机制，可比较 [RFC、ADR、Agent Notes 与 Decision Log](./decisions.md#decision-media)。[DSH 的实际制度](./decisions.md#dsh-notes)还说明哪些记录值得长期维护，哪些仅保留历史原貌。
+
+例如，预约服务可用同一数据库的事务保护时段互斥，也可由调度服务统一分配。若资源方当时拥有全部写入口并共用一个存储，团队可能为了避免跨服务协调而采用事务设计。新增独立的外部资源方后，原先的写入假设失效了。只留下“已完成预约互斥”会使接手人无法判断能否沿用原设计。
+
+- **提出选择**时记录影响范围、可行替代、取舍与未知条件。保留未采纳方案的理由，有助于条件改变时重新比较。
+- **形成决定**时指向有权者实际采用的范围和依据。提案、采用、实现和正式生效各需相应事实。日常进度和会话记忆不能代替工程决定。
+- **更新实现事实**时记录制品、观察和限制。修复实现并不当然反转原来的架构决定。
+- **部分或全部替代**时说明新旧决定分别适用于哪些对象，保留旧版用户的有效依据，并让受影响的调用方知道哪些判断需要重议。归档保留历史来由，不能替仍在使用的版本撤销责任。
+
+这是维护决策知识的方法。产品团队仍须确定哪些文件、哪些决定具有实际效力，不能仅凭笔记所在目录推断正式授权。详见[产品中的决定与工作记录](../development/engineering.md#records)。
+
+### 限定一项决定实际改变的范围 {#persistence-choice}
+
+[会话持久化案例](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/cases/dsh-session-persistence-decisions/README.md)记录了一项容易误读的改变。第一方持久化只保留 JSONL 实现，维护者需要分别判断三件事。
+
+| 专业问题 | 需要查明的依据 | 这一改变能支持的结论 |
+|---|---|---|
+| 持久化服务由谁定义 | 接口边界和曾经讨论过的合包方案 | 减少实现种类并未决定服务接口要并回会话包 |
+| 随仓库交付哪些权威存储实现 | 实际采用的存储决定和当前实现 | 第一方权威实现收敛到 JSONL |
+| 消费者怎样查询历史会话 | 查询所依赖的派生索引与数据来源 | 保留 SQLite 查询索引与上述改变可以相容 |
+
+若同时删除旧提案被拒绝的理由，接手者就会失去判断服务边界的依据。此时只需要查明同一选择在各修订中的效力，未必需要新写一份记录。[核实和维护](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/maintain-agent-notes/SKILL.md)与[归档](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/archive-agent-note/SKILL.md)分别处理仍在使用的工程选择和退出当前使用后的保存责任。使用其方法前，先核清项目实际的记录约定。
+
 ## 从产品决策到工作接替的完整例子 {#decision-case}
 
 以下续接会议室预约案例，属于明确的教学假设，并非真实项目事故。产品已规定用户必须确认实际的预约安排，正在研究能否由助理代为取消；第一期不允许长期授权或面向真实场地用户直接开放。已经采用的基线 BL2 保留既有预约保护。本例中，Owner 指直接承担产品责任的人，其委任的 Delegate 负责准备、跟进和转达。Owner 保有产品范围及开放权；Chief 在已承接范围拥有符合产品约定的技术设计权；场地试点接收代表获授具体候选的试点接受权。

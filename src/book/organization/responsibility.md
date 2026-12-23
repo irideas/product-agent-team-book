@@ -19,6 +19,8 @@
 
 ![受任情形下，Delegate 把用途与边界交给 Chief，专业成员回传证据与反例。现场结果同时改变产品选择和工程判断，保留决定回到有权者。](../public/responsibility.svg)
 
+*图　专业成果交给下一位使用者，决定权仍受委任和授权范围限制。*
+
 ## Discover：问题研究与投入判断 {#discover-responsibility}
 
 在 [Discover](../development/discover.md#phase-discover) 阶段，Delegate 先明确谁在什么情境下遇到困难，区分已经观察到的现象和对原因的假设，再说明可以调查哪些事项、哪些发现会改变投入方向。此时要求人先确定一个功能，会过早排除其他办法。
@@ -114,7 +116,9 @@ Chief 汇集各项依据，明确哪些请求可以按既有规则恢复，哪�
 
 [Iterate](../development/iterate.md#phase-iterate) 时，两侧据同一事件作不同修正。若现行方法没有处理迟到回执，维护方要修订方法，并让采用者判断哪些旧意见受影响。若方法明确、资料可取，承担者却混淆受理与完成，团队应改进分工和训练。若两者都正确，人们依旧赶不上外部办理期限，Product Owner 就该重议原目标及合作条件。三种原因可以同时存在，不能用一份复盘证明它们都已解决。
 
-沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。下一章[产品定义与开发体系](../development/basis.md#development-basis)说明各专业怎样把同一项承诺落实到规格、设计和运行中。随后，[产品模型与有效约定](../development/product.md#product)进一步区分产品的持续责任与项目的投入范围。
+沿[工程方法跨产品复用](../development/engineering.md#transfer)、[团队胜任](./team.md#performance)和[本产品的实际效果](../evolution/service.md#effects)分别追查，再回到[发现机会](../development/discover.md#phase-discover)。下一轮应能说明，哪些原先依赖的事实已变，哪些承诺仍须履行。
+
+团队承接了取件服务，就要把“撤权后不得继续取件”落实到开发和测试条件。共用的权限测试若只覆盖新申请，还须补查撤权前已签发的下载地址。下一章从[项目采用工程体系](../development/engineering.md#first-adoption)说明怎样选择现成方法、辨认缺口并落实保护。判断要保护哪些权利时，可回看[产品模型与有效约定](../development/product.md#product)。
 
 [Presentation 27 · 专业团队应当能提出异议](../presentations/team-development/index.md#slide-11)　·　[Presentation 32 · 分派专业工作需要明确权限](../presentations/team-development/index.md#slide-15)
 

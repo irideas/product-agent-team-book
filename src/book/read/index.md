@@ -1,6 +1,6 @@
 # 总纲与全书地图 {#overview}
 
-本书研究个人怎样借助 **Personal Agent（个人智能体）** 组织 **Agent Team（智能体团队）** 开发 Web 软件产品。人的想法起初可以很不完整。助手能帮人查证、比较和持续跟进，专业团队则能指出原先没有想到的选择。
+本书研究个人怎样借助 Personal Agent（个人智能体）组织 Agent Team（智能体团队）开发 Web 软件产品。个人提出的构想往往还不完整。助手可以查证背景、比较选择并持续跟进，专业团队则从业务和工程条件出发，提出原先没有考虑的方案。
 
 [引言](../introduction.md#introduction)记述了误解、越权、遗忘和工作中断带来的返工。即使助手准确传达了意图，接手者也可能缺少专业知识、实施方案或必要的权限。个人的协作约定要和专业团队的工程方法、实施条件及决定权相衔接，才能减少反复协调，让产品为用户创造预期价值。
 
@@ -10,11 +10,11 @@
 
 ## 按阅读目的选择起点 {#reading-purposes}
 
-主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[资源](../resources/index.md#practice-resources)提供可直接采用的工作方法和随件。[专业查阅](../lookup/index.md#reading-aids)用于查术语、模型及参考来源。
+主线解释产品责任、工程方法和专业活动怎样共同支持用户取得结果。专题集中讨论一类问题，可以独立阅读。[资源](../resources/index.md#practice-resources)提供可带回项目采用的技能包和随件。[专业查阅](../lookup/index.md#reading-aids)用于查术语、模型及参考来源。
 
 - **理解全书的主张**　从[引言](../introduction.md#intro-foundation)中的协作失效读到[三项研究](#studies)，再看一项产品承诺怎样贯穿[完整生命周期](../development/index.md#development-cycle)。
 - **把构想发展为一项委托**　先比较[投入与收益](../topics/value.md#topic-value)，再用[共同履责方法](../topics/owner.md#owner-delegation-choice)区分可以委托的调查和自己保留的取舍。
-- **组织团队接手工作**　辨认[必须取得的上游成果](../development/lifecycle.md#result-relations)，按[能力与任职条件](../organization/team.md#staffing)配备成员，落实[受阻时的处置](../topics/work-management.md#work-intervention)。
+- **组织团队接手工作**　辨认[必须取得的上游成果](../development/lifecycle.md#result-relations)，按[能力与任职条件](../organization/team.md#staffing)配备成员，落实[受阻时的处置](../topics/engineering/work-management.md#work-intervention)。
 - **承担一项专业工作**　从[角色导读](../topics/roles/overview.md#role-overviews)找到相应阶段，再沿[判断之间的依赖](../development/fields.md#discipline-routes)查明要交付什么、谁会使用以及适用限制。
 - **建设或采用共用方法**　对照[工程体系的构成](../topics/engineering.md#engineering-fields)与[项目采用](../development/engineering.md#first-adoption)，从[资源](../resources/index.md#practice-resources)选择可用技能，判断在自己的环境中还缺哪些条件。
 - **向他人讲解并讨论取舍**　通过[同版讲稿与投影](../presentations/team-development/index.md#talk-contents)选择论题。沿每页出处回到原章，把实际经历、教学假设和仍需实践回答的问题分开。
@@ -68,7 +68,7 @@
 
 *图 1　实线表示工作依赖，虚线表示意见与结果反馈。箭头不授予决定权。*
 
-通用工程体系可以由独立的维护者供多支团队选用。采用方要说明本产品有哪些特殊条件，把实践中发现的差异交回维护者。团队按需设置岗位，成员可以兼岗。[十四种专业角色](../organization/team.md#aws-roles)描述研发所需的主要贡献，具体产品还要补足适用的行业义务。
+通用工程体系可以由独立的维护者供多支团队选用。采用方要说明本产品有哪些特殊条件，把实践中发现的差异交回维护者。在本书研究的组织中，已承接专业工作的团队设一个 Chief 岗位和至少一个 Worker 岗位。满足胜任和独立性条件时，成员可以兼岗。[十四种专业角色](../organization/team.md#aws-roles)描述研发所需的主要贡献，具体产品还要补足适用的行业义务。
 
 ## 产品开发生命周期与专业工作的联系 {#routes}
 

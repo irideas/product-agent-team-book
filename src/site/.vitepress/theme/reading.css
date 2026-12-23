@@ -14,7 +14,9 @@
   width: 100%;
   min-width: 620px;
 }
-.book-figure:has(img[alt*="组织"]) img { min-width: 740px; }
+figure.book-illustration { margin: 1.6rem 0; max-width: 100%; break-inside: avoid; }
+figure.book-illustration figcaption { margin: .35rem auto 0; font-size: .94em; line-height: 1.7; color: var(--vp-c-text-2, #43556b); }
+figure.book-illustration figcaption em { font-style: normal; }
 details summary { cursor: pointer; color: #075e99; font-weight: 600; padding: .5em 0; }
 @media (max-width: 710px) {
   .book-figure::before {

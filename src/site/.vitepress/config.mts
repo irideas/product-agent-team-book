@@ -1,4 +1,5 @@
 import { labelTables } from './table-labels.mjs'
+import { captionFigures } from './figure-captions.mjs'
 import { readFileSync } from 'node:fs'
 import { defineConfig, type DefaultTheme } from 'vitepress'
 
@@ -15,7 +16,12 @@ const short: Record<string,string> = {
   'phase-build':'Build 实现增量', 'phase-verify':'Verify 核实开放条件',
   'phase-launch':'Launch 开放服务', 'phase-operate':'Operate 维持服务',
   'phase-iterate':'Iterate 重议方向',
-  'topic-value':'产品价值与投入', 'topic-engineering':'工程体系建设与演进', 'topic-roles':'PDLC 专业角色',
+  'eng-testing':'行为测试与诊断', 'eng-combination':'库存导出与独立验证',
+  'eng-governance':'工程约束与 Lint', 'eng-assets':'体系建设与交付',
+  'topic-decisions':'研发决策与知识管理', 'topic-workspace':'信息治理与工程文档',
+  'configuration-delivery':'配置、版本与交付', 'topic-autonomy':'自主与监督',
+  'topic-value':'产品价值与投入', 'eng-development':'开发技术与重构', 'eng-work-management':'研发活动与工作管理',
+  'topic-work-management':'产品研发的组织与交付', 'topic-prototype':'业务规则与版本演进', 'value-operation':'收益实现与持续经营', 'delivery-identity':'跨应用产品契约', 'topic-roles':'PDLC 专业角色',
   collaboration:'个人智能体协作设计', 'working-agreements':'通用工作规范', delegate:'Delegate 岗位要求', owner:'产品判断与提问', team:'团队组织与专业角色',
   responsibility:'跨阶段职责交接', product:'产品模型与约定', system:'工程体系的采用与裁剪',
   outcomes:'成果依赖与接收', practices:'专业实践（30 项）', disciplines:'跨阶段专业判断',
@@ -31,13 +37,14 @@ function sidebar(tree: typeof chapters) {
     text: topic.text, link: topic.items[0]?.id.startsWith('browse-') ? topic.items[0].items[0].link : topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length>1,
     items: topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
       if (group.id.startsWith('browse-')) return []
-      const links = group.items.filter(ch => !('lead' in ch && ch.lead)).map(ch => ({
+      const links = group.items.filter(ch => !('lead' in ch && ch.lead) && !('hub' in ch && ch.hub)).map(ch => ({
         link: ch.link, text: short[ch.id] ?? ch.text,
         ...(ch.id !== 'topic-roles' && 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
       }))
       if ('compact' in group && group.compact) return links
       return [{
         text: short[group.id] ?? group.text,
+        link: group.items.find(ch => 'hub' in ch && ch.hub)?.link,
         collapsed: tree.length>1 && !['opening','opportunity'].includes(group.id),
         items: links
       }]
@@ -60,8 +67,8 @@ for (const topic of chapters) {
     const ancestors:Crumb[] = main && ch!==directory ? [rootCrumb] : []
     if (parent && parent!==ch) ancestors.push(crumb(main ? parent : {link:parent.link,text:topic.text}))
     const group = topic.items.find(g => g.items.some(item => item.link === ch.link))
-    if (topic.id === 'topic-channel' && ch !== parent && group && parent)
-      ancestors.push({text:group.text,link:parent.link+'#'+group.id})
+    const hub = group?.items.find(item => 'hub' in item && item.hub)
+    if (hub && ch !== hub) ancestors.push(crumb(hub))
     parents.set(ch.link, ancestors)
     if ('profiles' in ch && ch.profiles && 'pages' in ch && ch.pages?.length) {
       for (const profile of ch.profiles) parents.set(profile.link, [...ancestors, crumb(ch), crumb(ch.pages[0])])
@@ -101,6 +108,7 @@ export default defineConfig({
     headers: { level: [2, 3] },
     config(md) {
       labelTables(md)
+      captionFigures(md)
       // Preserve links from existing source, including the PDF-bound lecture.
       md.core.ruler.before('normalize','book-overview-links',state=>{
         state.src = withChanges(state.src).replace(/\]\(\.\.\/index\.md#(?!(?:practice-resources|skills-[a-z-]+|presentations)\b)/g,'](../read/index.md#')

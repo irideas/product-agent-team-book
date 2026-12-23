@@ -321,6 +321,12 @@
         "text": "人机协作与产品责任",
         "items": [
           {
+            "link": "/topics/collaboration",
+            "id": "topic-collaboration",
+            "text": "人机协作与产品责任",
+            "hub": true
+          },
+          {
             "link": "/topics/personal-agent",
             "id": "topic-personal-agent",
             "text": "Personal Agent 协作",
@@ -341,46 +347,64 @@
         "mapNote": "共用方法的建设、研发决策、信息治理、工程配置和工作条件。",
         "items": [
           {
-            "text": "通用工程体系",
             "link": "/topics/engineering",
             "id": "topic-engineering",
-            "note": "如何从产品经验中提炼共用方法，并依据实际使用结果改进工程资产。",
-            "label": "通用工程体系的建设与演进"
+            "text": "通用工程体系",
+            "hub": true
           },
           {
-            "text": "架构选择与行为设计",
+            "text": "架构与系统行为设计",
             "link": "/topics/engineering/design",
-            "id": "eng-design"
+            "id": "eng-design",
+            "note": "用不同视图说明系统的边界、结构与交互，解释一项行为依赖哪些设计决定。"
           },
           {
-            "text": "并发设计的形式化建模",
+            "text": "形式化建模与验证",
             "link": "/topics/engineering/formal",
-            "id": "eng-formal"
+            "id": "eng-formal",
+            "note": "用有限模型表达并发条件，区分人工推演、模型检查和实现证据。"
+          },
+          {
+            "link": "/topics/engineering/development",
+            "id": "eng-development",
+            "text": "开发技术基线、实现与重构",
+            "note": "从已有代码和运行约束选择技术基线，组织实现、调试和重构。"
           },
           {
             "text": "行为测试、故障诊断与性能",
             "link": "/topics/engineering/testing",
-            "id": "eng-testing"
+            "id": "eng-testing",
+            "note": "从有效约定独立推导预期，定位故障并解释性能差异。"
           },
           {
             "text": "库存导出中的增量组合与独立验证",
             "link": "/topics/engineering/combination",
-            "id": "eng-combination"
+            "id": "eng-combination",
+            "note": "辨认代码、配置与环境的组合，判定哪些旧证据仍可沿用。"
           },
           {
-            "text": "工程基线与防复发机制",
+            "text": "工程约束、防复发与 Lint",
             "link": "/topics/engineering/governance",
-            "id": "eng-governance"
+            "id": "eng-governance",
+            "note": "从实际缺陷选择可执行的约束，处理例外和规则演进。"
           },
           {
-            "text": "专业方法的选择与技能工程",
+            "text": "专业方法与技能工程",
             "link": "/topics/engineering/methods",
-            "id": "eng-methods"
+            "id": "eng-methods",
+            "note": "把专业判断编成可复用方法，评价技能在目标工作中的贡献。"
           },
           {
-            "text": "工程资产的交付、采用与维护",
+            "text": "工程体系建设、交付与维护",
             "link": "/topics/engineering/assets",
-            "id": "eng-assets"
+            "id": "eng-assets",
+            "note": "从共用能力建设到项目采用，说明谁维护方法、资产和实际使用条件。"
+          },
+          {
+            "link": "/topics/engineering/work-management",
+            "id": "eng-work-management",
+            "text": "研发活动与工作管理",
+            "note": "把工作项、实际活动和执行分开，组织依赖、接续与恢复。"
           },
           {
             "text": "研发决策与决策知识管理",
@@ -389,7 +413,7 @@
             "note": "从建议和决定追到适用条款，区分工程取舍、局部替代和实际执行。"
           },
           {
-            "text": "研发信息治理",
+            "text": "研发信息治理与工程文档",
             "link": "/topics/workspace",
             "id": "topic-workspace",
             "note": "怎样识别权威原件、适用版本和维护者，使接任者取得有效依据。"
@@ -401,9 +425,10 @@
             "note": "怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。"
           },
           {
-            "text": "工程配置、版本与实际交付",
+            "text": "工程配置、版本与制品交付",
             "link": "/topics/work-environment/configuration",
-            "id": "configuration-delivery"
+            "id": "configuration-delivery",
+            "note": "查明某一修订、构建及环境的关系，识别实际交付与生效范围。"
           }
         ],
         "purpose": "从共用工程能力的建设进入，也可直接选择一类设计、测试或治理问题。方法要长期使用，还要解决依据、环境、配置和资产维护。若已在具体产品中选择方法，可对照[项目怎样按风险采用](../development/engineering.md#tailoring)。"
@@ -411,8 +436,14 @@
       {
         "text": "团队组织与能力",
         "id": "special-team",
-        "mapNote": "成员任职、跨阶段专业分工与研发自主程度。",
+        "mapNote": "团队承责、任职与授权、角色协作、专业胜任和自主范围。",
         "items": [
+          {
+            "link": "/topics/team-group",
+            "id": "team-hub",
+            "text": "团队组织与能力",
+            "hub": true
+          },
           {
             "text": "团队组织与任职",
             "link": "/topics/team",
@@ -420,7 +451,7 @@
             "note": "从同一项预约服务的建设与改进，看团队怎样承责、成员怎样任职，以及换人后工作如何接续。"
           },
           {
-            "text": "PDLC 专业角色",
+            "text": "专业角色与生命周期分工",
             "link": "/topics/roles",
             "id": "topic-roles",
             "note": "查十四种专业角色在九阶段承担的工作和成果，以及 AWS 样例 286 张原卡的出处。",
@@ -550,9 +581,15 @@
             ]
           },
           {
+            "link": "/topics/competence",
+            "id": "team-competence",
+            "text": "专业能力与团队胜任",
+            "note": "从岗位面对的任务、个人表现和多方协同，判断哪些能力已经具备，哪些仍需补足。"
+          },
+          {
             "link": "/topics/autonomy",
             "id": "topic-autonomy",
-            "text": "研发自主程度",
+            "text": "专业活动的自主与监督",
             "note": "一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。"
           }
         ],
@@ -564,34 +601,43 @@
         "mapNote": "从价值与持续经营到产品定义、Web 实现、工作编排与运行接管。",
         "items": [
           {
+            "link": "/topics/product-development",
+            "id": "topic-product-development",
+            "text": "产品开发实践",
+            "hub": true
+          },
+          {
             "text": "产品价值、战略与投入选择",
             "link": "/topics/value",
             "id": "topic-value",
-            "note": "估算可达市场与现金流，比较产品方案，再从采用、持续成本和收益归因判断下一步投入。"
+            "note": "判断为哪些人改变什么，比较不同产品方向的投入、机会与风险。"
           },
           {
             "text": "产品采用、收益实现与持续经营",
             "id": "value-operation",
-            "link": "/topics/value/operation"
+            "link": "/topics/value/operation",
+            "note": "估算实际采用、持续服务成本和可归因的收益，再选择后续投入。"
           },
           {
-            "text": "产品定义、设计与实现",
+            "text": "产品定义、业务规则与版本演进",
             "link": "/topics/prototype",
             "id": "topic-prototype",
-            "note": "从自定义状态与新旧业务规则，到交付身份、跨应用契约和原型成果的采用。"
+            "note": "辨认新旧接口必须保留的业务含义，处理规则改变时的在途申请。"
           },
           {
-            "text": "交付身份与跨应用契约",
+            "text": "跨应用产品契约与设计一致性",
             "id": "delivery-identity",
-            "link": "/topics/prototype/contract"
+            "link": "/topics/prototype/contract",
+            "note": "让多应用围绕同一业务对象履行承诺，避免取错修订。"
           },
           {
-            "text": "从原型到可接续的实现",
+            "text": "原型研究与工程实现",
             "id": "impl-prototype",
-            "link": "/topics/prototype/implementation"
+            "link": "/topics/prototype/implementation",
+            "note": "区分原型里已选择的行为、模拟条件和适合继续维护的实现。"
           },
           {
-            "text": "Web 软件开发实践",
+            "text": "Web 产品开发实践",
             "link": "/topics/web",
             "id": "topic-web",
             "note": "从用户任务理解交互、访问、兼容、性能与持续运行条件。"
@@ -599,11 +645,11 @@
           {
             "link": "/topics/work-management",
             "id": "topic-work-management",
-            "text": "研发活动与工作管理",
-            "note": "哪些决定和成果能让下一项工作开始，条件变化时如何调整和交接。"
+            "text": "具体产品研发的组织与交付",
+            "note": "从具体承诺推导分工，在条件变化时保护既有服务、组织交付。"
           },
           {
-            "text": "产品运行与服务接管",
+            "text": "产品运行与持续履责",
             "link": "/topics/operations",
             "id": "topic-operations",
             "note": "怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。"

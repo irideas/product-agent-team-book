@@ -1,6 +1,7 @@
 import './contents.mjs'
 import { publication, withChanges } from './edition.mjs'
 import { labelTables } from '../src/site/.vitepress/table-labels.mjs'
+import { captionFigures } from '../src/site/.vitepress/figure-captions.mjs'
 import {readFileSync, writeFileSync, readdirSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {createMarkdownRenderer} from 'vitepress'
@@ -47,6 +48,7 @@ for (const [j,ch] of details.entries()) {
 const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
 const reader = await createMarkdownRenderer(process.cwd()+'/build/stage')
 labelTables(reader)
+captionFigures(reader)
 const source = ch => 'build/stage/'+ch.link.slice(1)+(ch.link.endsWith('/')?'index':'')+'.md'
 const location = ch => ch.link+(ch.link.endsWith('/')?'index':'')+'.html'
 const inSequence = ch => ch && !auxiliary.has(ch.channel)
@@ -138,7 +140,9 @@ const content = chapters.map((ch,i)=>{
   const ids = [...md.matchAll(/\{#([\w-]+)\}/g)].map(m=>m[1])
   if(!ids.includes(ch.id))throw Error(source(ch)+' missing chapter anchor')
   for(const id of ids) if(html.split('id="'+id+'"').length!==2)throw Error('site '+id)
-  let body=reader.render(md)
+  // A legacy URL keeps its local landing point online. In the single-file
+  // edition the original fragment already belongs to the relocated section.
+  let body=reader.render(md).replace(/<(?:a|span) id="[\w-]+" data-relocated><\/(?:a|span)>/g,'')
   for (const role of profiles) {
     const slug=role.link.split('/').pop()
     body=body.replaceAll('href="./'+slug+'.html#aws-', 'href="#'+role.id+'-aws-')

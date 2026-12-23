@@ -4,7 +4,7 @@
 
 人和 Agent 共同工作时，一份产物的用途决定了下一项工作能从哪里开始。例如，一份有充分证据的可行性报告可以支持停止投入的决定。即使报告完全符合研究要求，工程团队也没有因此取得建设委托。[跨专业成果的依赖与接收](./lifecycle.md#result-relations)进一步区分专业意见、有效决定与实际履行。
 
-一项产品要求从 Define 进入 Build，开发人员需要知道它适用的版本和生效范围。进入 Operate 后，运行人员还要查明哪些用户实际用到了这个版本。团队按[研发信息的效力与保存要求](./basis.md#information-authority)把决定、实施记录和使用结果关联起来，才能分清问题出在原来的承诺、实现还是实际开放条件。
+产品定义（Define）确定了要求，还需要设计说明如何兑现。到了实现阶段（Build），开发人员要能辨认适用的要求版本、设计选择及生效范围。投入运行（Operate）后，运行人员还要查明哪些用户实际用到了这个版本。团队按[研发信息的效力与保存要求](./basis.md#information-authority)把决定、实施记录和使用结果关联起来，才能分清问题出在原来的承诺、实现还是实际开放条件。
 
 ## 阶段划分与使用范围 {#cycle-scope}
 
@@ -22,7 +22,7 @@
 
 ### 同一产品的两次改变与一个独立的配置案例 {#cycle-case-paths}
 
-三个教学例各有自己的对象和结果。沿一条线索读，可以看出同一业务事实怎样被不同专业使用。
+先沿首期申请与查询追踪一个完整周期，再看产品增加代办取消时，哪些原有条件仍能沿用。库存导出是另一个产品的合成例，用于研究配置变化。三个例子均为教学推演。
 
 - **首期申请与查询。** 从[出发前需要知道什么](./discover.md#booking-discover)到[四项要求](./define.md#query-requirements)，再看[同一安排的设计](./design.md#booking-design)、[联调条件](./plan.md#booking-plan)、[提交与重试](./build.md#booking-build)、[迟到通知](./verify.md#booking-verify)、[真实入口](./launch.md#booking-launch)、[门禁](./operate.md#booking-operate)和[实际出行](./iterate.md#booking-iterate)。R1、R2 是两笔预约，设施方负责分配和撤销。
 - **后续单次代办取消。** 用户要委托助理改变预约。先查[研究与试点边界](./design.md#design-delegated-change)，再看[试点分工](./plan.md#booking-cancel-plan)、[候选 C7](./build.md#booking-cancel-build)、[报告、C7、C8 的不同决定](./verify.md#booking-cancel-verify)。D7 暂缓开放。[有限开放](./launch.md#booking-cancel-launch)和[暂停后的补救](./operate.md#booking-cancel-operate)另以后来取得许可为假设。

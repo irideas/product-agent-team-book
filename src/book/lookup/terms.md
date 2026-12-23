@@ -73,8 +73,8 @@ AWS 原卡中的 Primary owner 标明某项成果的主要承担者。具体组�
 - **Knowledge（知识）** 包括专业原理、事实和领域规则。
 - **Skill（专业技能）** 是运用知识和方法完成一类专业活动的本领。
 - **Skill package（技能包）** 承载可复用的方法、规范及辅助资源。能调用技能包的成员，仍需在实际工作条件下展现专业技能。见[专业能力知识](../organization/team.md#shared-professional-knowledge)。
-- **Capability（能力）** 指在一定条件下取得所需结果的能力。
-- **Competence（胜任）** 强调在具体职责和质量要求下可靠地履责。见[专业胜任](../organization/team.md#competence)。
+- **Capability（能力）** 指特定主体在一定条件下取得所需结果的能力。成员、团队和产品都可以是这里的主体。
+- **Competence（胜任）** 指在给定的责任范围、工作条件和质量要求下可靠地履责。岗位要求、成员实际作出的贡献与可依靠的支持共同限定判断范围。见[岗位配置](../organization/team.md#competence)与[胜任证据](../topics/competence.md#competence-evidence)。
 
 **Product Sponsor（产品赞助人）** 是 AWS 样例中判断战略适配、投入和投资价值的专业角色。具体授权取决于组织安排。见[专业角色主责分布](../topics/roles.md#role-matrix)。
 
@@ -159,7 +159,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Scenario（场景）** 具有次序的一段交互或事件情形。同一要求可以有不同表达，不必按每种写法拆成几项需求。
 - **Concept Model（概念模型）** 侧重概念含义及语义结构。
 - **Domain Model（领域模型）** 侧重领域现象、业务对象、规则、过程和变化。同一份图文可以兼具这两种用途。
-- **Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。
+- **Baseline（基线）** 在这里指为特定用途正式采用的一组确定版本及其适用条件。候选的最新版本未必属于当前维护基线。见[产品范围](../development/product.md#boundary)与[多版本判断](../development/product.md#agreement)。[开发技术基线](../topics/engineering/development.md#development-baseline)说明实现时共同采用的技术条件，可由一组受控配置和技术约定共同表达。
 
 - **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
 - **Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。
@@ -179,7 +179,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **Cycle（研发轮次）** 围绕一组需要共同评价的产品结果，从获准开展研发到按实际结果结束或终止的一段经历。一轮可以跨多个阶段、增量及发布。见[责任边界](../development/lifecycle.md#cycle-boundaries)。
 - **Service（服务）** 按适用范围和条件持续为使用者提供约定的能力。
-- **Business Rule（业务规则）** 规定如何判明事实，以及哪些条件下允许、必须或禁止某项行动。
+- **Business Rule（业务规则）** 规定如何判明事实，以及哪些条件下允许、必须或禁止某项行动。规则改变时需要辨认[新旧约定各自适用的事项](../topics/prototype.md#requirement-supersession)。
 - **Business Fact（业务事实）** 在明确的业务语境和时点，有依据确认成立的具体情况。
 - **Business Process（业务过程）** 由实际事件触发，参与者通过一系列活动、判断和交互取得可辨认的业务结果。
 - **Domain Event（领域事件）** 在领域中需要辨明的已发生事件。事件发生、业务生效、系统得知和消息送达可能在不同时刻。见[从业务规则推导行为](../development/requirements.md#rules-to-behaviour)。
@@ -194,7 +194,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 [部署与开放记录](../development/delivery.md#deployment-evidence)说明技术组合和可用范围。[用户已经取得的结果](../topics/operations.md#reservation-remedy)还要与具体业务记录核对。
 
 - **Responsibility for Work（工作主责）** 标明直接对某项工作及其结果负责的承担者。尚未承接时可提出人选或暂缺，正式承接的范围内须明确一个主责方。主责岗位、实际执行者另行辨明。
-- **Execution Record（执行记录）** 由工具原生保存一次执行的实际经过。活动中引用其原生定位，同一项工作可能有多次执行记录。参见[执行与工作项](../topics/work-management.md#execution-and-work)。
+- **Execution Record（执行记录）** 由工具原生保存一次执行的实际经过。活动中引用其原生定位，同一项工作可能有多次执行记录。参见[执行与工作项](../topics/engineering/work-management.md#execution-and-work)。
 - **Evidence（证据）** 是与特定对象、时间和适用范围相关的事实依据。
 - **Decision（决定）** 是有权主体就明确事项作出的选择，效力取决于对象、范围与条件。可查[决定、采用和运行事实](../topics/decisions.md#decision-effect)。
 - **Proposal（提案）** 提出可供研究的改变或方案。
@@ -205,10 +205,10 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Acceptance（接受）** 在交付中指接收方或其授权代表依据约定，认可某一对象在一定范围内已满足接受条件、可计入履约。评议可以决定退回，此时已有处置结果，尚未接受该对象。
 - **Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
-- **Engineering System（工程体系）** 规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。
+- **Engineering System（工程体系）** 把专业知识、要求、实践方法、工程资产和实施机制组织起来，规定如何采用、维护和改进。适用于一类产品、由明确主体持续建设并交付给不同团队使用的体系，见[通用工程体系](../topics/engineering.md#engineering-fields)。
 - **Work Environment（工作环境）** 是成员实际开展一项专业活动所需的身份、访问权、资料、工具、资源及依赖条件。具备构建条件的成员仍须另有相应授权才能发布。见[产品研发信息与工作环境](../development/basis.md#basis-information)。
 - **Workspace（工作区）** 指具体工具为一项工作提供的资料入口、协作区域或执行目录。工作区能做什么、谁可以访问，由相应产品及其配置决定。成员打开工作区后，可能还缺少构建依赖或测试服务。见[研发信息与工作条件](../development/basis.md#basis-information)。
-- **Work Issue（工作项）** 围绕可辨认结果承担、需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。此处英文只标识本书关系示例中的工作项，另见[看板与服务语境](../topics/work-management.md#work-definition)。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
+- **Work Issue（工作项）** 围绕可辨认结果承担、需要独立跟进、衔接或持续履责的工作，如调查问题、处理缺陷或落实变更。记录、承接和开工是不同事实。此处英文只标识本书关系示例中的工作项，另见[看板与服务语境](../topics/engineering/work-management.md#work-definition)。GitHub Issues 是记录和跟踪工作项的一种服务。见[实际工作关系](../topics/team.md#team-activity)和[协作服务的用途与记录](../development/basis.md#information-services)。
 - **Workflow（工作流）** 规定各项活动之间的依赖、分支等组织方式。
 - **Run（一次执行）** 工作流在具体输入和时点下的实际运行。一次成功重跑不会消除先前执行已经产生的业务效果。
 
@@ -253,7 +253,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Lint** 对源代码、配置等结构化内容作静态分析，识别可机械判定的违规。详见[规则及覆盖范围](../topics/engineering/governance.md#governance-lint)。
 - **PSTACK** 指 Cursor 的工程实践与技能集合。[Open Pstack](../topics/engineering/methods.md#method-port)是社区移植，取用时要区分上游版本、内容取舍和宿主适配。
 
-- **[Agent Notes](../topics/engineering/governance.md#agent-notes)** 是 DeepSeek Harness 保存工程提案、决定与取舍理由的实践。后续研发还要分清采纳、实现、替代和归档各自的依据。日常进度与会话记忆另行维护。参阅[分类、维护和冻结归档](../topics/decisions.md#dsh-notes)。
+- **[Agent Notes](../topics/decisions.md#agent-notes)** 是 DeepSeek Harness 保存工程提案、决定与取舍理由的实践。后续研发还要分清采纳、实现、替代和归档各自的依据。日常进度与会话记忆另行维护。参阅[分类、维护和冻结归档](../topics/decisions.md#dsh-notes)。
 
 决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
 
@@ -276,7 +276,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 见[交付组合](../development/delivery.md#release-combination)、[服务目标](../development/delivery.md#recovery-capacity)。
 
 - **通用工程体系** 汇集可跨产品采用的专业规范、方法、工程条件和资产。
-- **项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering.md#adoption-effect)。
+- **项目采用** 指团队针对本产品选用、调整和补充这些内容，明确适用范围、版本和生效条件。参见[采用决定与实际生效](../topics/engineering/assets.md#adoption-effect)。
 - **产品开发实践** 在具体产品中采用工程体系、组织实际工作并据使用结果改进。见[两项基础与产品开发实践](../development/basis.md#research-relations)。
 
 - **Principle（原则）** 说明作取舍时应保护的价值。

@@ -27,10 +27,12 @@ for (const topic of selected) {
   for (const group of topic.items) {
     if (group.id.startsWith('browse-')) continue
     if (!group.items.length) throw Error('Empty section: '+group.text)
-    if (main && group.compact) parts.push('<span id="'+group.id+'"></span>')
+    const hub = group.items.find(ch => ch.hub)
+    if (hub) parts.push('## ['+group.text+'](..'+hub.link+'.md#'+hub.id+') {#'+group.id+'}')
+    else if (main && group.compact) parts.push('<span id="'+group.id+'"></span>')
     else parts.push((main?'#### ':'## ')+group.text+' {#'+group.id+'}')
     if (group.purpose) parts.push(group.purpose)
-    const rows = group.items.filter(ch => !ch.lead).map(ch => {
+    const rows = group.items.filter(ch => !ch.lead && !ch.hub).map(ch => {
       if (links.has(ch.link)) throw Error('Duplicate chapter: '+ch.link)
       links.add(ch.link)
       const href = ch.id === 'overview' ? '#overview' : '..'+ch.link+(ch.link.endsWith('/')?'index':'')+'.md#'+ch.id
@@ -43,7 +45,10 @@ for (const topic of selected) {
 if (main) {
   parts.push('## 专题集 {#topic-map}', '按专业问题选读，或进入[专题集目录](../topics/index.md#specials)查看各篇的内容说明。')
   const groups = topics.find(t => t.id === 'topic-channel').items.filter(g => !g.id.startsWith('browse-'))
-  parts.push(groups.map(g => '- **['+g.text+'](../topics/index.md#'+g.id+')**　'+g.mapNote).join('\n'))
+  parts.push(groups.map(g => {
+    const hub = g.items.find(ch => ch.hub)
+    return '- **['+g.text+'](..'+hub.link+'.md#'+hub.id+')**　'+g.mapNote
+  }).join('\n'))
   parts.push('[资源](../resources/index.md#practice-resources)提供可采用的技能包。[专业查阅](../lookup/index.md#reading-aids)提供术语、模型与参考。[Presentation](../presentations/team-development/index.md#talk-web)提供逐页内容、PDF 和 PPTX。')
 }
 parts.push(end)
