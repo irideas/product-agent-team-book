@@ -22,6 +22,8 @@
 - **使用与交接**　每项收益均有人负责并按约定周期衡量和复查。批准只确立衡量安排，实际收益仍待观察。
 - **加速路径**　收益计划本身可省时，此项也可省。
 
+**结果的判断范围**　要查明的是“后续观察与评价办法已获准”。可核对口径、责任人和决定。单凭这一结果，尚不能认定“预期收益已出现”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　[流程表第 346 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L346)
 
 </details>
@@ -34,6 +36,8 @@
 - **完成条件**　每个已配备角色均列明人员和到岗日期，写清环境与基础设施承诺、附条件资源的触发条件，留存产品赞助人对这份承诺的批准。
 - **使用与交接**　团队据实名名单开始入组准备。名单不能证明成员已经能够独立工作。
 - **加速路径**　必需。即使只有一个小组也要知道谁已承诺投入。
+
+**结果的判断范围**　要查明的是“交付需要的资源已获承诺”。可核对投入对象、时段及承诺人。单凭这一结果，尚不能认定“每个成员已能独立履职”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　[流程表第 318 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318)
 
@@ -48,6 +52,8 @@
 - **使用与交接**　周报将实际进展和开支与基线对比。滚动预测不能悄悄改掉比较基准。
 - **加速路径**　可精简到承诺首轮迭代的时间窗口。
 
+**结果的判断范围**　要查明的是“预算与里程碑已成为有效比较基准”。可核对获准的计划版本及变更权限。单凭这一结果，尚不能认定“未来一定按期完成”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　共同承担　[项目经理](./project-manager.md#aws-4-plan)　·　[流程表第 321 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L321)
 
 </details>
@@ -60,6 +66,8 @@
 - **完成条件**　定义严重程度和相应响应时限，按角色说明升级路径，列明不必升级的可承受范围，留存产品赞助人的批准。
 - **使用与交接**　团队知道何时应请赞助人介入，赞助人能辨认需本人处理的事项。
 - **加速路径**　可用一段话说明何时联系谁。
+
+**结果的判断范围**　要查明的是“升级规则获准且责任方知道如何使用”。可核对规则版本、响应时限与确认。单凭这一结果，尚不能认定“异常已被实际发现”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　[流程表第 323 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L323)
 
@@ -74,6 +82,8 @@
 - **使用与交接**　其他团队据此了解工作和联络方式，及时提出可能影响双方的依赖。
 - **加速路径**　小组已达成共同理解时可省。
 
+**结果的判断范围**　要查明的是“启动信息已发给相关方”。可核对正式公告、范围及实际传播。单凭这一结果，尚不能认定“团队已具备全部开工条件”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　[流程表第 324 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L324)
 
 </details>
@@ -86,6 +96,8 @@
 - **完成条件**　逐项写明冲突、选定方案、对每项相关工作的影响和重新讨论的触发条件，记录产品赞助人的决定与日期。
 - **使用与交接**　各项目据此协调计划，避免同时占用同一资源。调整优先级后仍须处理受影响的承诺。
 - **加速路径**　不存在组合层面的争用时可省。
+
+**结果的判断范围**　要查明的是“稀缺资源的优先次序已决定”。可核对受影响范围和分配依据。单凭这一结果，尚不能认定“资源已经到位”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-4-plan)　·　共同承担　[架构师](./architect.md#aws-4-plan)　·　[流程表第 320 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L320)
 

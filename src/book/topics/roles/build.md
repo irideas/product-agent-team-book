@@ -48,6 +48,8 @@
 - **使用与交接**　团队据此执行仍有效的原计划或明确修订的计划，不再沿用已失效的假设。
 - **加速路径**　回顾时可用一句话记录原前提是否仍成立。
 
+**结果的判断范围**　要查明的是“原论证继续适用或已明确调整”。可核对复核依据、适用版本和决定。单凭这一结果，尚不能认定“其他范围变化也已获准”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-5-build)　·　共同承担　[业务分析师](./business-analyst.md#aws-5-build)　·　[流程表第 395 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L395)
 
 </details>
@@ -60,6 +62,8 @@
 - **完成条件**　逐一列明合作方及投入程度，说明参与试用、提供客户背书或联合开发的范围，记录对方期望的回报。
 - **使用与交接**　进入验证阶段后，可据实名名单招募用户验收或试用参与者，仍须确认实际参加情况。
 - **加速路径**　没有外部设计合作方时可省。
+
+**结果的判断范围**　要查明的是“早期参与者已承诺参加”。可核对参与对象和所承诺的范围。单凭这一结果，尚不能认定“用户验收已通过”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-5-build)　·　共同承担　[销售与市场专业](./sales-marketing.md#aws-5-build)　·　[流程表第 396 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L396)
 
@@ -74,6 +78,8 @@
 - **使用与交接**　团队可按明确修订的范围实施，避免实际开发内容在无人决定的情况下偏离原范围。
 - **加速路径**　可由有权的产品负责人决定，在待办事项中留存结论。
 
+**结果的判断范围**　要查明的是“本次范围处置、有效边界及影响方已明确”。可核对变更分析、决定和通知记录。单凭这一结果，尚不能认定“产品已按新范围交付”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-5-build)　·　共同承担　[产品负责人](./product-owner.md#aws-5-build)　·　[流程表第 394 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L394)
 
 </details>
@@ -86,6 +92,8 @@
 - **完成条件**　逐项记录依赖、阻碍、实际解除者和对方后续承诺，能追溯决定人及日期。外部等待对工程进展的限制未超过升级规则规定的时限。
 - **使用与交接**　工程团队据此恢复受阻工作。已发出升级请求仍须与阻碍实际解除区分。
 - **加速路径**　必需。仍须解决妨碍推进的依赖。
+
+**结果的判断范围**　要查明的是“所指外部依赖已解除”。可核对依赖方确认和可继续的依据。单凭这一结果，尚不能认定“所有外部风险消失”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-5-build)　·　共同承担　[项目经理](./project-manager.md#aws-5-build)　·　[流程表第 393 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L393)
 
@@ -102,6 +110,8 @@
 - **完成条件**　接受记录逐项列日期与评议人，拒收项写明理由和回到待办的路径，附相关方演示记录或链接。增量的完成条件与接受记录的完整条件分别成立。
 - **使用与交接**　仅接受项计入已完成范围，拒收项退回待办。通过测试本身不能替代接受决定。
 - **加速路径**　必需。须有人确认本轮最小可行产品已达到约定范围。
+
+**结果的判断范围**　要查明的是“逐项查明哪些增量经检查已获接受”。可核对被接受项、退回项、版本及确认人。单凭这一结果，尚不能认定“完整候选已经获准上线”。
 
 主责　[产品负责人](./product-owner.md#aws-5-build)　·　共同承担　[项目经理](./project-manager.md#aws-5-build)　·　[流程表第 398 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L398)
 
@@ -225,6 +235,8 @@
 - **完成条件**　逐项说明受影响团队和解决办法，链接由此修订的架构决定，记录发现的可复用做法。
 - **使用与交接**　以工程人员实际获得帮助、能够继续工作为信号。只增加一道架构评议未必解除阻碍。
 - **加速路径**　必需。实际阻碍仍须处理。
+
+**结果的判断范围**　要查明的是“指明的技术障碍已排除”。可核对问题、解决依据和受影响者复查。单凭这一结果，尚不能认定“整体交付条件满足”。
 
 主责　[架构师](./architect.md#aws-5-build)　·　[流程表第 417 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L417)
 

@@ -2,13 +2,13 @@
 
 > **本章要点**　先按用途找到相邻概念，再沿段内链接回到做决定的地方。查岗位时要区分职责、任职与权限，查结果时要区分受理、完成和取得。
 
-同一个词可能出现在不同组织制度中。下面用相邻概念的区别说明本书用法，链接回到需要作判断的章节。行业原义和本书设计的区别见[来源与取舍](./sources.md#scope)。
+本表统一全书专业术语的标准名称、定义和适用范围。正文与专题说明这些概念如何用于具体工作。原始资料采用不同口径时，保留其分类并标明差别。见[来源与取舍](./sources.md#scope)。
 
 需要辨认一个对象、查明它属于哪一类或怎样与其他对象关联时，参见[模型对象清单](./models.md#models)。例如，[任职与授权](./models.md#relation-organization)分开说明谁在任、谁能代表负责人作出决定。
 
 - [个人与委托](#terms-owner)　Product Owner、Human Owner、Personal Agent、Delegate、Bot、协作基线
 - [组织与任职](#terms-team)　Agent、Agent Team、Chief、Worker、Role、Post、Member、Membership、holds / heldBy、Action、Handoff。另查[专业角色中英对照](#terms-roles)
-- [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment
+- [产品、工程与交付](#terms-product)　Need、Business Case、Product Goal、PDLC、Prototype、Increment、[成果与交付物](#deliverable)
 - [工程实践与运行证据](#terms-practice)　规格、架构决定、隐私影响、验证与确认、服务目标
 - [版本与回退](#terms-revision)　Revision、Pull Request、commit、构建制品、部署范围、Rollback
 - [浏览器支持与交付](#terms-checks)　Baseline、完成条件、UAT、PRR
@@ -143,12 +143,17 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 - **Product Development Life Cycle（产品开发生命周期，简称 PDLC）** 说明开发一款产品时各项工作怎样相互依赖。
 - **Phase（阶段）** 组织一组有共同目的的研发活动。立项中的投入和授权属于治理决定，可以跨越不同阶段。
-- **Activity（专业活动）** 指研究、设计、实现或评价等有明确专业目的的工作。PDLC 描述其目标、典型做法和成果。具体产品的记录还要区分计划中的活动与实际发生的活动。
-- **Artifact（工作产物）** 是可识别、保存和使用的交件。本书使用 Work Product 泛指工作产物，AWS 样例用 Artifact 作为成果类别之一。
-- **Outcome（结果）** 通常说明哪些变化或决定已经发生。
+- **Activity（专业活动）** 参与者为实现一个明确的专业目的而开展的工作。活动定义描述可重复采用的做法，具体活动说明实际发生的工作。
+- **成果** 泛指本轮工作形成的产物及取得的结果。一次评议可使用多份产物、形成一份记录并作出几项决定。多项活动也可共同支持同一结果。
+- **Artifact（工作产物）** 可以识别、取得、检查或复用的工作对象，包括信息、设计、代码、制品、记录及可操作的环境等。本书也用 Work Product 泛指工作产物。保存在团队内部的中间版本同样可以是产物。
+- **Outcome（过程结果）** 与某项工作目的相关、可以核实的决定或状态。明确作出选择、形成共识、某项能力已具备、原有条件经复核继续成立，都可构成结果。讨论用户成效时，应说明实际使用者获得了什么变化及其依据。
 - **Increment（产品增量）** 是能与原有能力一起使用的改变。
 
-见[阶段与交件](../development/lifecycle.md#phases)。
+### 交付物与委托范围 {#deliverable}
+
+- **Deliverable（交付物）** 交付物指在特定委托中约定向某一方交付、能按要求核实的内容。它可以含一份产物、一组产物，或约定需实现并证明的状态。并非每份中间产物都需要交给 Owner。
+
+产物和过程结果说明工作形成了什么。交付物说明这次对谁承诺交付什么。同一份报告可以是一次调查的交付物，也可以仅供另一次修复作输入。提交与[接受](../development/lifecycle.md#acceptance)各有成立条件。参见[缺陷报告的两次用途](../development/lifecycle.md#commission-deliverable)及 [AWS 阶段目录的用法](../topics/roles.md#aws-deliverables)。
 
 ## 工程实践与运行证据 {#terms-practice}
 
@@ -173,7 +178,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Approval（批准）** 表示有权主体对特定对象作出同意，可能是最终决定，也可能是必要条件之一。参见[批准与接受](../topics/decisions.md#decision-acts)。
 - **Adoption（采用）** 指有权方明确选定哪些内容在约定范围内适用。
 - **Supersession（替代）** 指新决定在指定范围内改变原有约定的效力。
-- **Acceptance（接受）** 指有权方确认具体成果可用于约定目的。
+- **Acceptance（接受）** 在交付中指接收方或其授权代表依据约定，认可某一对象在一定范围内已满足接受条件、可计入履约。评议可以决定退回，此时已有处置结果，尚未接受该对象。
 - **Status（状态）** 说明对象在某一时点的实际状况。[专业成果与下游依赖](../development/basis.md#basis-outcomes)解释同一项决定如何影响多项活动。
 
 - **Engineering System（工程体系）** 规定专业活动采用的规则、方法和资产，以及维护这些依据的方式。
@@ -189,6 +194,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 两者分别见[隐私评估](./sources.md#privacy-basis)和[界面行为与专业依据](./sources.md#web-guidance)。
 
 - **Specification（规格）** 围绕一个确定对象组织要求与适用条件。
+- **Requirements Specification（需求规格）** 针对明确对象和适用范围，按一定准则组织并表达的一组需求。应能据此确定哪些要求共同适用、各自含义和责任边界，以及如何判断对象是否满足要求。草案也可构成需求规格，采用哪一版、何时对谁生效须另查[采用依据](../development/requirements.md#effective-expression)。
 - **Traceability（可追溯性）** 使人能从要求追到设计、验证和实际使用，也能反查发现的问题影响哪项要求。
 
 见[规格对象与用途](../development/requirements.md#specification-views)、[变化后的追溯](../development/requirements.md#trace-change)。
@@ -204,7 +210,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 - **Configuration Management（配置管理）** 维护版本身份、组成、变化及适用状态。
 
 - **Request for Comments（RFC）** 在团队提出变更的语境中指征求意见的提案。
-- **Decision Log（决策记录）** 保存已经作出的选择、依据和适用范围。
+- **Decision Log（决策日志）** 按议题组织决定人、时间、选择、依据、适用范围和后续状态。条目可直接记录小型决定，也可索引单项决定的原件。见[四种载体的取舍](../topics/decisions.md#decision-log)。
 - **形式规格** 用具有明确数学语义的语言描述所选行为或性质。[TLA+ 与 TLC](../topics/engineering/formal.md#formal-language)分别是规格语言和模型检查工具。检查结论受模型、配置与所选性质限制。
 - **Lint** 对源代码、配置等结构化内容作静态分析，识别可机械判定的违规。详见[规则及覆盖范围](../topics/engineering/governance.md#governance-lint)。
 - **PSTACK** 指 Cursor 的工程实践与技能集合。[Open Pstack](../topics/engineering/methods.md#method-port)是社区移植，取用时要区分上游版本、内容取舍和宿主适配。
@@ -213,8 +219,8 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 决定的效力取决于授权和作出决定的事实。见[工作记录](../development/engineering.md#records)。
 
-- **Verification（验证）** 判断实现符合哪些规定要求。
-- **Validation（确认）** 判断预期用户在实际情境中能否满足需要。
+- **Verification（验证）** 判断需求、设计或实际产品等对象是否符合适用的规定要求。就需求而言，需判断表达是否明确、要求是否相容、能否供后续工作使用。
+- **Validation（确认）** 判断需求、设计或实际产品等在预期使用情境中能否满足真实需要。规格表达清楚也可能选错目标。参见 [Verify 中的两类判断](../development/verify.md#phase-verify)。
 - **Confirmation Testing（确认测试）** 专指核实某个缺陷已修复。
 
 见[Verify 的专业任务](../development/verify.md#phase-verify)。
@@ -246,7 +252,7 @@ Chief 和 Worker 是团队内部的岗位类别。本书中，已承接专业工
 
 见[工程体系](../development/basis.md#basis-system)。
 
-- **Practice（实践）** 将一种反复发生的问题与可检验的解决办法联系起来。
+- **Practice（专业实践）** 针对一类反复出现的专业问题，为实现明确目标，在可说明的适用条件下反复采用、可以检验效果和改进的工作方式。书中[专业实践](../development/practices.md#practices)说明做法，[资源](../resources/index.md#practice-resources)提供可独立采用的配套实现。
 - **Regression Testing（回归测试）** 重新检查改变可能破坏的既有行为，判断依据来自仍有效的要求。
 - **Canary Release（小范围先行发布）** 让选定范围先使用改变后的服务，以便观察改变。
 

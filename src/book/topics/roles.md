@@ -40,6 +40,27 @@ AWS 的产品开发生命周期（PDLC）样例用成果卡描述工作产物（
 
 即使原卡只列一个主要负责者，相关专业仍可参与，决定权依具体授权确定。
 
+## 阶段成果与实际交付约定 {#aws-deliverables}
+
+九个阶段说明均以 Deliverables 统称所列交付成果。参见[发现阶段](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/README.md#L17-L22)与[发布阶段](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/README.md#L17-L22)。这里的 Deliverables 是目录的集合名称。233 项 Artifact 和 53 项 Outcome 都有完成条件，实际项目须根据工作目的和委托确定本次对谁承诺交付什么。主责成员负责形成相应成果，接收者按约定判断能否接受，有权决定的人再对权限范围内的事项作出选择。三个职责可以由不同的人承担。
+
+查找 **Artifact** 时关注可取得的对象及可用条件。查找 **Outcome** 时要能提出可核实的命题，找到支持或反驳它的依据。九阶段详情在各项 Outcome 下分别说明这三点和推论边界。这是本书对原卡的应用解释。原表有时用 OUTCOME 统称一行工作产生的成果，以下十项尤其需要同时看原目录和实质内容。
+
+| 进入对应成果卡 | 原分类 | 可取得的产物 | 另须查明的结果 |
+|---|---|---|---|
+| [预期成效假设](./roles/discover.md#aws-l121) | Artifact | 有适用对象、预期行为和反证条件的假设 | 假设已经写清楚。预期行为是否发生仍待实际观察 |
+| [签署版产品章程](./roles/define.md#aws-l168) | Artifact | 载有决定范围、投入和权责的正式文本 | 是否由适当主体签署，授权何时生效，哪些范围受到约束 |
+| [架构决定记录](./roles/design.md#aws-l251) | Outcome | 各项决定的取舍、背景、版本及替代记录 | 关键取舍是否都可追溯。已被替代的决定只解释历史 |
+| [升级规则](./roles/plan.md#aws-l323) | Outcome | 规则正文及批准记录 | 规则是否已生效，相关角色是否知道在什么条件下向谁提出问题 |
+| [最小可用产品](./roles/build.md#aws-l402) | Artifact | 同一版本的可运行产品及其相关材料 | 约定的核心路径是否能由实际使用者独立完成 |
+| [功能就绪评估](./roles/verify.md#aws-l482) | Artifact | 含观察、覆盖、剩余风险和建议的评估报告 | 是否已有足够依据作出专业判断，哪些风险仍须决定人处理 |
+| [放行决策材料](./roles/launch.md#aws-l546) | Outcome | 评议所需的候选、风险、就绪意见和恢复材料 | 是否已具备评议条件。另有[放行决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)说明最终选择 |
+| [正式部署记录](./roles/launch.md#aws-l551) | Artifact | 原文标题指向已发布产品，正文定义的是经签认的部署记录 | 当时什么版本进入哪个环境，之后是否回退，当前入口实际提供什么 |
+| [客户启用记录](./roles/operate.md#aws-l621) | Artifact | 分群记录、启用时间和遇到的困难 | 哪些使用者实际达到约定的启用条件 |
+| [后续投入决定](./roles/iterate.md#aws-l684) | Outcome | 决议、依据、范围与生效条件的记录 | 已选择继续、改变或退出。后续实施情况另查 |
+
+以[变更决策材料](./roles/build.md#aws-l423)为例，评审前已有技术影响、业务影响、备选和建议。评审后可在同一份材料上补记选择、决定人和日期。若批准改变范围，还要确认新边界何时对谁生效、谁已收到变更。材料齐备、决定作出、决定已经生效和产品按新范围交付各有依据。参见[实际交付约定](../development/lifecycle.md#commission-deliverable)。
+
 ## 主责统计的依据 {#role-counts}
 
 Build 的最小可行产品 [MVP](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/mvp.md) 是独立 Artifact，原卡明确写 Developer 为 Primary owner、Product Owner 为 Stakeholder。它综合代码、自动化测试和可观测实现，判断的是首个端到端可用产品是否成立；它不等同原型，也不是完整功能版本。该卡计入 Developer × Build 一次，不能因其由多种工件组成而删掉，也不能给 Product Owner 再计一次。

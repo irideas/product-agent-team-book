@@ -35,6 +35,8 @@
 - **使用与交接**　开放决策者明确残余风险，客户支持能应对具体问题。接受风险不表示缺陷已修。
 - **加速路径**　必需。带已知问题开放仍需明确决定。
 
+**结果的判断范围**　要查明的是“有权者已接受特定遗留风险及缓解办法”。可核对风险项、适用版本、补偿条件和批准。单凭这一结果，尚不能认定“缺陷已修复”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-6-verify)　·　共同承担　[产品负责人](./product-owner.md#aws-6-verify)、[安全与合规专业](./security-compliance.md#aws-6-verify)　·　[流程表第 475 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L475)
 
 </details>
@@ -47,6 +49,8 @@
 - **完成条件**　写清首批人群与选择理由、扩展至下一批的条件、退出和回退方案，记录产品赞助人及产品负责人的批准。
 - **使用与交接**　执行团队明确向谁开放、如何沟通。获批范围不能证明这些人已经获得访问。
 - **加速路径**　可精简为明确列出试用用户。
+
+**结果的判断范围**　要查明的是“初次开放对象和扩展条件已确定”。可核对对象范围、选择理由和退出办法。单凭这一结果，尚不能认定“已向该人群开放”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-6-verify)　·　共同承担　[产品负责人](./product-owner.md#aws-6-verify)　·　[流程表第 473 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L473)
 
@@ -61,6 +65,8 @@
 - **使用与交接**　所有开放当日安排据同一日期协调。日期承诺本身不能代替实际就绪或开放操作。
 - **加速路径**　必需。用明确日期协调收尾。
 
+**结果的判断范围**　要查明的是“有关各方承诺了发布时间”。可核对窗口和适用承诺。单凭这一结果，尚不能认定“已满足放行要求”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-6-verify)　·　共同承担　[发布经理](./release-manager.md#aws-6-verify)　·　[流程表第 474 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L474)
 
 </details>
@@ -73,6 +79,8 @@
 - **完成条件**　记录已听取说明的分析师、媒体和可供引用的客户名单，保留意见及据此作出的表述调整。确认赞助人和销售与市场人员在约定解禁条件下完成说明。
 - **使用与交接**　市场团队可在开放当天接续已有沟通，提前说明不等于准许立即公开。
 - **加速路径**　仅私下试用时可省。
+
+**结果的判断范围**　要查明的是“相关外部人士已获事前说明”。可核对沟通对象、范围与记录。单凭这一结果，尚不能认定“已经公开发布”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-6-verify)　·　共同承担　[销售与市场专业](./sales-marketing.md#aws-6-verify)　·　[流程表第 476 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L476)
 
@@ -177,6 +185,8 @@
 - **使用与交接**　合规人员可向审计人员提供正式记录。合规放行仅回答其职责范围内的问题。
 - **加速路径**　受监管时必需，否则可省。
 
+**结果的判断范围**　要查明的是“合规方已明确签认或拒绝签认”。可核对审查对象、依据、限制和决定。单凭这一结果，尚不能认定“整体发布获准”。
+
 主责　[安全与合规专业](./security-compliance.md#aws-6-verify)　·　[流程表第 483 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L483)
 
 </details>
@@ -218,6 +228,8 @@
 - **完成条件**　记录评议清单结果及未结行动，确认服务目标、手册、值守和可观测性，核实回退与故障应对准备，留存可靠性工程人员、发布经理和架构师的签认。
 - **使用与交接**　服务正式开放时，运行人员能够立即承担运行责任。该判断聚焦运行准备。
 - **加速路径**　可精简为可靠性工程人员和架构师对手册的确认。
+
+**结果的判断范围**　要查明的是“生产运行准备已有专业签认”。可核对就绪意见、恢复办法和遗留事项。单凭这一结果，尚不能认定“实际接管完成”。
 
 主责　[站点可靠性工程师](./site-reliability-engineer.md#aws-6-verify)　·　共同承担　[架构师](./architect.md#aws-6-verify)、[发布经理](./release-manager.md#aws-6-verify)　·　[流程表第 481 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L481)
 
@@ -357,6 +369,8 @@
 - **完成条件**　按条件记录结果，区分缺陷已修复、推迟处理或作为已知问题接受，保留有权的测试方与产品负责人签认。
 - **使用与交接**　产品赞助人据真实用户证据决定首批范围与风险。智能体可以整理证据和准备材料，不能据此取得签认权。
 - **加速路径**　可由有权的产品负责人确认试用结果。
+
+**结果的判断范围**　要查明的是“用户验收或试用有了指定签认”。可核对适用条件、试用结果、遗留问题和签认。单凭这一结果，尚不能认定“所有用户均能使用”。
 
 主责　[质量与测试专业](./qa-tester.md#aws-6-verify)　·　共同承担　[产品负责人](./product-owner.md#aws-6-verify)　·　[流程表第 484 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L484)
 

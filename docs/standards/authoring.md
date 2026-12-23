@@ -79,3 +79,7 @@
 - [Diátaxis](https://diataxis.fr/start-here/)以及[Reference](https://www.diataxis.fr/reference/)：区分理解、查询与实际工作目标，不将四类文档机械映射为本书栏目。
 - [Rust Book 写作规则](https://github.com/rust-lang/book/blob/main/style-guide.md)和[贡献规范](https://github.com/rust-lang/book/blob/main/CONTRIBUTING.md)：实际成熟电子书分别维护语言表达、贡献方式和发布节奏，借鉴分责，不照搬灰度发布。
 - [OpenStax 教材开发方法](https://help.openstax.org/s/article/How-do-you-develop-textbooks)、[勘误处理](https://help.openstax.org/s/article/Errata-correction-process)：实际专业作者、同行专业评议及全稿一致性，与出版及已发行版本维护不同。未套用年度版制或审批数量。
+
+## 定义与实际使用
+
+以[术语表](../../src/book/lookup/terms.md)核对主名、定义和适用范围。从具体任务写出使用条件、相邻判断及其不同后果。评审时改变一个条件，例如保持报告内容不变、换一项委托，读者能否辨认报告在其中承担的交付责任？若不能，须补足正文与专题的推理。依据奥卡姆剃刀原则，已有关系可解释的差异无需另造实体。历史定义有歧义时回查原件和有效更正，再同步真正受影响的正文、图、模型、资源及 Presentation。

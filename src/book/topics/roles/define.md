@@ -37,6 +37,8 @@
 - **使用与交接**　据此跟踪收益，范围变化要重新判断投入理由。
 - **加速路径**　可简化为重新确认初步估算及其依据。
 
+**结果的判断范围**　要查明的是“发起人已采纳投入论证作为比较依据”。可核对获准版本与假设。单凭这一结果，尚不能认定“实际收益已达成”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　[流程表第 167 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L167)
 
 </details>
@@ -50,6 +52,8 @@
 - **使用与交接**　架构、定价、市场和法务据同一商业目标开展工作。
 - **加速路径**　首版不商业化时可省。
 
+**结果的判断范围**　要查明的是“商业及交付模式已有明确选择”。可核对备选、决定和适用范围。单凭这一结果，尚不能认定“该模式已具备交付条件”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　共同承担　[产品负责人](./product-owner.md#aws-2-define)、[架构师](./architect.md#aws-2-define)　·　[流程表第 169 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L169)
 
 </details>
@@ -62,6 +66,8 @@
 - **完成条件**　记录产品赞助人和架构师的参与，明确继续、否决或暂缓及理由，列出设计启动前提，更新当时的风险和依赖。
 - **使用与交接**　决定继续且前提成立时，按已明确的范围、预算和约束开展设计。暂缓也是有效决定，但不授权进入下一阶段。
 - **加速路径**　样例允许明确声明已具备构建条件。具体行动权限仍以实际决定为准。
+
+**结果的判断范围**　要查明的是“已决定继续、否决或暂缓进入详细设计”。可核对决定、适用边界与缺口。单凭这一结果，尚不能认定“详细设计已经完成”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-2-define)　·　共同承担　[架构师](./architect.md#aws-2-define)　·　[流程表第 200 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L200)
 
@@ -261,6 +267,8 @@
 - **使用与交接**　设计据此选择方案，测试和业务验收沿同一基线追查判据。各执行方还要确认承接条件。
 - **加速路径**　可由产品负责人接受待办清单，仍需辨明所接受的版本。
 
+**结果的判断范围**　要查明的是“特定版本的需求已获准采用”。可核对需求版本、异议处理与签认。单凭这一结果，尚不能认定“更新稿也自动生效”。
+
 主责　[业务分析师](./business-analyst.md#aws-2-define)　·　[流程表第 174 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L174)
 
 </details>
@@ -413,6 +421,8 @@
 - **完成条件**　逐项确认数据级别，逐级列明触发的监管要求、处理规则、保留期限和地域限制。安全与合规人员对确认的分类签认。
 - **使用与交接**　架构师据此设计存储、访问和传输路径。
 - **加速路径**　必需。
+
+**结果的判断范围**　要查明的是“有关数据元素的敏感等级已确认”。可核对分类清单、依据和例外。单凭这一结果，尚不能认定“系统已正确实施保护”。
 
 主责　[安全与合规专业](./security-compliance.md#aws-2-define)　·　[流程表第 190 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L190)
 
@@ -578,6 +588,8 @@
 - **完成条件**　逐个必需角色记录确认人和日期、条件及保留意见。每项异议均已解决或有获接受的处理办法，不遗漏必要参与方。
 - **使用与交接**　供定义阶段出口评议识别下游能否承接。该确认不替产品方批准需求，也不要求十四类角色全部签字。
 - **加速路径**　可由产品负责人和技术负责人共同确认。
+
+**结果的判断范围**　要查明的是“本轮所需执行方已确认可承担各自部分”。可核对逐方意见、保留条件、异议处置。单凭这一结果，尚不能认定“所有专业意见均无条件同意”。
 
 共同确认　实际执行的各专业　·　[流程表第 199 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L199)
 

@@ -48,6 +48,8 @@
 - **使用与交接**　下一轮发现工作获得明确委托。若决定停止，则按计划有序退出。
 - **加速路径**　必须决定继续迭代、调整方向、加大投入还是退出。
 
+**结果的判断范围**　要查明的是“后续投入方向已经决定”。可核对真实表现、备选与取舍。单凭这一结果，尚不能认定“新一轮已经交付或停用已执行”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-9-iterate)　·　[流程表第 684 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L684)
 
 </details>
@@ -60,6 +62,8 @@
 - **完成条件**　明确记录接受新预测、调整范围或终止的决定。接受时确定新基线，记下决定引起的范围与投入变化，明确后续按原计划还是新计划推进。
 - **使用与交接**　团队与财务据此采用生效的计划。预测草案本身不改变工作范围。
 - **加速路径**　此前没有正式预测时可省。
+
+**结果的判断范围**　要查明的是“对修订预测及其影响已经作出决定”。可核对原估算、新依据及决定。单凭这一结果，尚不能认定“预测已成为实际表现”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-9-iterate)　·　[流程表第 711 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L711)
 

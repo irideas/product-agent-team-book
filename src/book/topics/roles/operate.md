@@ -61,6 +61,8 @@
 - **使用与交接**　客户获知影响和应对措施，后续复盘可对照当时掌握的事实和实际告知时间。
 - **加速路径**　发生影响客户的事件时必需，其余可省。
 
+**结果的判断范围**　要查明的是“重大事件的对外口径获得发送前批准”。可核对获准的文稿和决定，另查实际送达。单凭这一结果，尚不能认定“获批瞬间消息已送达”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-8-operate)　·　[流程表第 605 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L605)
 
 </details>
@@ -73,6 +75,8 @@
 - **完成条件**　每项决定注明日期及所属评审，指定责任人和后续行动，附带相应预测或计划更新。明确列出延期和上报事项，使产品调整有决定可循。
 - **使用与交接**　各责任人落实变动，后续评审能查清哪些决定已生效、哪些仍待处理。
 - **加速路径**　小组内部即可作出决定时可省独立安排。
+
+**结果的判断范围**　要查明的是“当期经营评议已作出明确取舍”。可核对评议决定、依据与作用范围。单凭这一结果，尚不能认定“取舍已得到实施”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-8-operate)　·　共同承担　[产品负责人](./product-owner.md#aws-8-operate)　·　[流程表第 632 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L632)
 
@@ -361,6 +365,8 @@
 - **完成条件**　各运行领域均指定负责人，会议、报告和升级办法有记录且已执行。归档项目期的风险、假设、问题、依赖、变更控制和治理资料，保留项目经理签认，项目可结束而产品继续运行。
 - **使用与交接**　常态负责人按既定分工接手。项目结束不解除仍在履行的产品责任。
 - **加速路径**　同一小组始终承担运行时可省独立交接。
+
+**结果的判断范围**　要查明的是“常态运行责任已转移且相应安排在运作”。可核对承接者、实际运行依据和交接确认。单凭这一结果，尚不能认定“所有研发义务均已结束”。
 
 主责　[项目经理](./project-manager.md#aws-8-operate)　·　[流程表第 639 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L639)
 

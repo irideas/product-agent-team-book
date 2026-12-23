@@ -37,6 +37,8 @@
 - **使用与交接**　工程团队据获准版本实施。管理层批准针对治理要求，具体技术判断仍由相应专业承担。
 - **加速路径**　没有管理层架构评议层级时可省。
 
+**结果的判断范围**　要查明的是“方案在战略、成本和整体架构上获得认可”。可核对受审方案和有权者意见。单凭这一结果，尚不能认定“代码已符合设计”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　共同承担　[架构师](./architect.md#aws-3-design)　·　[流程表第 244 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L244)
 
 </details>
@@ -49,6 +51,8 @@
 - **完成条件**　逐项记录决定并从总拥有成本、战略控制和投放速度解释取舍。采购项写明供应商锁定与退出考量，保留产品赞助人对决定的核准。
 - **使用与交接**　采购方可据此启动合同工作，研发方可着手内部建设。确定方向与已经签约是两件事。
 - **加速路径**　必需。记录可短，实质选择仍须作出。
+
+**结果的判断范围**　要查明的是“自研、采购、合作或复用已有选择”。可核对选项比较、理由和选定范围。单凭这一结果，尚不能认定“合同已经签订”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　共同承担　[架构师](./architect.md#aws-3-design)　·　[流程表第 242 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L242)
 
@@ -63,6 +67,8 @@
 - **使用与交接**　计划阶段据确认结果安排现实可行的基线。尚待批准的变更请求不能当成已生效的追加预算。
 - **加速路径**　可精简为产品负责人确认范围。
 
+**结果的判断范围**　要查明的是“原范围与预算获确认，或已正式提出变更”。可核对原约、设计影响及处置分支。单凭这一结果，尚不能认定“提出的变更已获准”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　共同承担　[产品负责人](./product-owner.md#aws-3-design)、[项目经理](./project-manager.md#aws-3-design)　·　[流程表第 245 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L245)
 
 </details>
@@ -75,6 +81,8 @@
 - **完成条件**　各项均有分类和接受、缓解、转移或规避的选择，必要时指定缓解负责人和期限。管理层明确接受剩余风险，保留赞助人核准。
 - **使用与交接**　团队据此区别需持续关注、采取措施和已获接受的风险。
 - **加速路径**　必需。决定接受风险也要留下依据。
+
+**结果的判断范围**　要查明的是“具体风险的接受、规避或缓解方式已定”。可核对风险条目、处理决定和条件。单凭这一结果，尚不能认定“风险已经消失”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　共同承担　[安全与合规专业](./security-compliance.md#aws-3-design)　·　[流程表第 246 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L246)
 
@@ -89,6 +97,8 @@
 - **使用与交接**　各方据此执行明确的延续或调整决定，不能凭会议召开推定获准继续。
 - **加速路径**　未设指导委员会时可省。
 
+**结果的判断范围**　要查明的是“重大议题已得到继续或调整方向的意见”。可核对评议决定与遗留事项。单凭这一结果，尚不能认定“每项遗留问题均已解决”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　[流程表第 248 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L248)
 
 </details>
@@ -101,6 +111,8 @@
 - **完成条件**　列明价格、服务水平协议、退出和数据条款，写明供应商安全与合规承诺，指定双方集成及支持联系人。协议已签署或有正式承诺，不能只凭口头意向。
 - **使用与交接**　团队可把对方作为实际合作伙伴安排集成与支持。
 - **加速路径**　没有供应商参与时可省。
+
+**结果的判断范围**　要查明的是“外部合作关系已有相应承诺”。可核对协议、范围及生效条件。单凭这一结果，尚不能认定“外部成果已验收”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-3-design)　·　[流程表第 247 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L247)
 
@@ -336,6 +348,8 @@
 - **使用与交接**　工程人员据此确认界面和交互的有效定义，未结事项仍需按计划处理。
 - **加速路径**　可由产品负责人与设计人员共同确认。
 
+**结果的判断范围**　要查明的是“体验设计已获准作为实施依据”。可核对设计组合、异议及适用签认。单凭这一结果，尚不能认定“完整技术方案已交给开发”。
+
 主责　[界面与用户体验设计师](./ui-ux-designer.md#aws-3-design)　·　共同承担　[产品负责人](./product-owner.md#aws-3-design)　·　[流程表第 265 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L265)
 
 </details>
@@ -435,6 +449,8 @@
 - **使用与交接**　开发和维护人员能沿每项重要选择追溯采用原因，识别当前适用决定和历史取舍。
 - **加速路径**　必需。首轮产品也要能解释设计缘由。
 
+**结果的判断范围**　要查明的是“关键架构取舍及其缘由可以追溯”。可核对架构决定记录、替代关系及来源。单凭这一结果，尚不能认定“每条历史决定都仍有效”。
+
 主责　[架构师](./architect.md#aws-3-design)　·　[流程表第 251 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L251)
 
 </details>
@@ -485,6 +501,8 @@
 - **使用与交接**　开发与可靠性人员据此选择模板和库，明确流水线将执行哪些约束。
 - **加速路径**　可明确采用经认可的平台默认模式。
 
+**结果的判断范围**　要查明的是“适用的安全设计模式已获认可”。可核对所选模式及适用约束。单凭这一结果，尚不能认定“实现已正确采用”。
+
 主责　[安全与合规专业](./security-compliance.md#aws-3-design)　·　共同承担　[架构师](./architect.md#aws-3-design)　·　[流程表第 256 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L256)
 
 </details>
@@ -497,6 +515,8 @@
 - **完成条件**　写明评议对象、批准条件、开放前必须落实的缓解措施，链接审计证据计划，记录安全与合规方签认。
 - **使用与交接**　工程人员可依据通过评议的设计继续实现，开放前仍须落实所附条件。
 - **加速路径**　存在适用法规时必需，否则可精简。
+
+**结果的判断范围**　要查明的是“方案已取得适用的安全与合规批准”。可核对受审设计、条件与签认。单凭这一结果，尚不能认定“正式环境已通过合规判断”。
 
 主责　[安全与合规专业](./security-compliance.md#aws-3-design)　·　共同承担　[架构师](./architect.md#aws-3-design)、[站点可靠性工程师](./site-reliability-engineer.md#aws-3-design)　·　[流程表第 257 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L257)
 
@@ -545,6 +565,8 @@
 - **完成条件**　每项注明唯一编号、日期、负责人和背景，说明比较过的选项及采纳理由，链接受影响成果和后续行动。以统一日志为准，避免结论散落在各次纪要里。
 - **使用与交接**　接任成员与后续阶段可以直接追溯设计选择的理由，区分讨论过程与已作决定。
 - **加速路径**　可由更新后的架构决定记录覆盖。
+
+**结果的判断范围**　要查明的是“评审取舍及责任人已明确并可查”。可核对日期、决定、选项及后果。单凭这一结果，尚不能认定“决定都已落实”。
 
 主责　[项目经理](./project-manager.md#aws-3-design)　·　[流程表第 276 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L276)
 

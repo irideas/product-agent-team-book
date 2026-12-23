@@ -61,6 +61,8 @@
 - **使用与交接**　执行团队按决定行动，客户获得相应消息。作出回退决定后仍要确认实际恢复情况。
 - **加速路径**　必须明确遇到问题时如何取舍。
 
+**结果的判断范围**　要查明的是“已决定继续发布或恢复”。可核对实时证据、决定与责任人。单凭这一结果，尚不能认定“恢复操作已经成功”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-7-launch)　·　共同承担　[发布经理](./release-manager.md#aws-7-launch)　·　[流程表第 539 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L539)
 
 </details>
@@ -74,6 +76,8 @@
 - **使用与交接**　团队可据现场数据决定下一步。看板能反映哪些人，取决于采集范围。
 - **加速路径**　必须有人在开放时观察实际表现。
 
+**结果的判断范围**　要查明的是“发布期间的实际信号可供决定人查看”。可核对可用观测源、时间与覆盖。单凭这一结果，尚不能认定“全部信号都正常”。
+
 主责　[产品赞助人](./product-sponsor.md#aws-7-launch)　·　[流程表第 538 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L538)
 
 </details>
@@ -86,6 +90,8 @@
 - **完成条件**　通过邮件、仪式或奖励实际表达认可，点明贡献团队和个人，留下可复用的简短记录，让团队保持士气进入运行及下一周期。
 - **使用与交接**　后续发布团队可据此沿用有效做法。
 - **加速路径**　小组已自行庆祝时可省去单独安排。
+
+**结果的判断范围**　要查明的是“贡献已获认可，有价值的做法已记下”。可核对相关沟通及经验记录。单凭这一结果，尚不能认定“做法已适用于另一产品”。
 
 主责　[产品赞助人](./product-sponsor.md#aws-7-launch)　·　[流程表第 541 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L541)
 
@@ -102,6 +108,8 @@
 - **完成条件**　记录决定及依据、附带条件和限制，明确各种结果应触发的通知，给出执行部署、延期或取消的明确结论。
 - **使用与交接**　发布团队据此行动。原卡列产品负责人主责，正文写明赞助人、产品负责人及发布经理共同承担决定。实际权限以本项目安排为准。
 - **加速路径**　必须明确决定是否发布。
+
+**结果的判断范围**　要查明的是“对于明确范围已决定发布、暂缓或附条件发布”。可核对决定、对象、条件、权限及时间。单凭这一结果，尚不能认定“部署已经完成”。
 
 主责　[产品负责人](./product-owner.md#aws-7-launch)　·　共同承担　[产品赞助人](./product-sponsor.md#aws-7-launch)、[发布经理](./release-manager.md#aws-7-launch)　·　[流程表第 547 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L547)
 
@@ -145,6 +153,8 @@
 - **使用与交接**　团队据此评估发布效果，结合样本与基线解释变化。
 - **加速路径**　必须具备，作为评估依据。
 
+**结果的判断范围**　要查明的是“获准指标已经能从生产数据实时查看”。可核对看板、数据来源、口径和可访问性。单凭这一结果，尚不能认定“指标已达到目标”。
+
 主责　[业务分析师](./business-analyst.md#aws-7-launch)　·　[流程表第 562 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L562)
 
 </details>
@@ -174,6 +184,8 @@
 - **使用与交接**　产品赞助人据此了解行使回退权的后果。技术确认与现场回退决定分开。
 - **加速路径**　首个版本也必须有回退保障。
 
+**结果的判断范围**　要查明的是“指定条件下的回退安全性得到专业确认”。可核对版本组合、可逆性、限制和签认。单凭这一结果，尚不能认定“已决定执行回退”。
+
 主责　[架构师](./architect.md#aws-7-launch)　·　[流程表第 542 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L542)
 
 </details>
@@ -189,6 +201,8 @@
 - **完成条件**　明确获准范围和限制，列全阻断开放的事项及解决状态，消除阻断。其余待办逐项给出责任人和期限，明确产品能在哪些条件下销售和使用。
 - **使用与交接**　商务与产品团队在许可范围内开展销售和开放服务。
 - **加速路径**　受监管或有合同要求时必须取得，否则原卡允许跳过。
+
+**结果的判断范围**　要查明的是“适用法律与合规要求已取得最终书面意见”。可核对适用条款、范围及正式确认。单凭这一结果，尚不能认定“所有发布条件齐备”。
 
 主责　[安全与合规专业](./security-compliance.md#aws-7-launch)　·　共同承担　[产品负责人](./product-owner.md#aws-7-launch)　·　[流程表第 548 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L548)
 
@@ -247,6 +261,8 @@
 - **完成条件**　列出未结事项及负责人，为每项风险配上缓解措施，取得支持、运行与沟通各方对准备情况的说明，使决策者能明确取舍。
 - **使用与交接**　产品方据此判断能否开放。材料齐全仍需作出决定。
 - **加速路径**　产品负责人和技术负责人可直接沟通作出判断时，可省独立材料。
+
+**结果的判断范围**　要查明的是“放行所需材料已足以提交评议”。可核对确切候选、就绪依据、风险和恢复办法。单凭这一结果，尚不能认定“授权者已经同意发布”。
 
 主责　[项目经理](./project-manager.md#aws-7-launch)　·　[流程表第 546 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L546)
 
@@ -321,6 +337,8 @@
 - **完成条件**　对照目标记录整个窗口内的服务水平，列出每起事件的严重程度和解决状态，写明并确认达到转入常规运行的条件，结束集中保障。
 - **使用与交接**　运行团队接管日常服务，未结事件的状态仍须清楚。
 - **加速路径**　可缩为短期集中保障并安排一名人员值守。
+
+**结果的判断范围**　要查明的是“已达到退出初期保障的稳定条件”。可核对观察区间、稳定判据和异常处置。单凭这一结果，尚不能认定“后续运行责任已被接管”。
 
 主责　[发布经理](./release-manager.md#aws-7-launch)　·　共同承担　[站点可靠性工程师](./site-reliability-engineer.md#aws-7-launch)　·　[流程表第 553 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L553)
 
