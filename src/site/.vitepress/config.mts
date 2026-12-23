@@ -28,8 +28,9 @@ const body = chapters.filter(t => !auxiliary.has(t.id))
 const sequence = body.flatMap(t => t.items.flatMap(g => g.items))
 function sidebar(tree: typeof chapters) {
   return tree.map(topic => ({
-    text: topic.text, link: topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length>1,
+    text: topic.text, link: topic.items[0]?.id.startsWith('browse-') ? topic.items[0].items[0].link : topic.items[0]?.items.find(ch => 'lead' in ch && ch.lead)?.link, collapsed: !['part-opening','part-foundation'].includes(topic.id) && tree.length>1,
     items: topic.items.flatMap<DefaultTheme.SidebarItem>(group => {
+      if (group.id.startsWith('browse-')) return []
       const links = group.items.filter(ch => !('lead' in ch && ch.lead)).map(ch => ({
         link: ch.link, text: short[ch.id] ?? ch.text,
         ...(ch.id !== 'topic-roles' && 'pages' in ch ? { collapsed: true, items: ch.pages } : {})
@@ -49,7 +50,7 @@ const section = (id:string) => sidebar(chapters.filter(t => t.id===id))
 type Crumb = {text:string, link:string}
 const parents = new Map<string,Crumb[]>()
 const directory = sequence.find(ch=>ch.id==='overview')!
-const rootCrumb = {text:'主线章节',link:directory.link+'#contents'}
+const rootCrumb = {text:'主线',link:directory.link+'#contents'}
 const crumb = ({text,link}:Crumb) => ({text,link:link.endsWith('/') ? link : link+'.html'})
 for (const topic of chapters) {
   const entries = topic.items.flatMap(group=>group.items)
@@ -58,6 +59,9 @@ for (const topic of chapters) {
   for (const ch of entries) {
     const ancestors:Crumb[] = main && ch!==directory ? [rootCrumb] : []
     if (parent && parent!==ch) ancestors.push(crumb(main ? parent : {link:parent.link,text:topic.text}))
+    const group = topic.items.find(g => g.items.some(item => item.link === ch.link))
+    if (topic.id === 'topic-channel' && ch !== parent && group && parent)
+      ancestors.push({text:group.text,link:parent.link+'#'+group.id})
     parents.set(ch.link, ancestors)
     if ('profiles' in ch && ch.profiles && 'pages' in ch && ch.pages?.length) {
       for (const profile of ch.profiles) parents.set(profile.link, [...ancestors, crumb(ch), crumb(ch.pages[0])])
@@ -70,20 +74,25 @@ for (const topic of chapters) {
 
 export default defineConfig({
   lang: 'zh-CN', title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
-  description: '产品责任、专业团队与用户实际所得之间的关系',
+  description: '以软件产品开发生命周期为主线，探索 Personal Agent 组织 Agent Team 自主研发的协作条件、工程体系与专业方法。',
   // Leave both the fixed header and the parent trail visible on H1 deep links.
   scrollOffset: 166,
   base: '/', lastUpdated: false, appearance: false,
   outDir: '../review/site',
   transformPageData(page) {
     const route = '/' + page.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    const topic = chapters.find(t=>t.items.some(g=>g.items.some(ch=>ch.link===route ||
+      ('pages' in ch && ch.pages?.some(p=>p.link===route)) || ('profiles' in ch && ch.profiles?.some(p=>p.link===route)))))
+    page.frontmatter.bookArea = topic ? (auxiliary.has(topic.id) ? topic.id : 'main') : ''
     page.frontmatter.parents = parents.get(route) ?? []
     const i = sequence.findIndex(ch => ch.link.slice(1) + (ch.link.endsWith('/') ? 'index' : '') + '.md' === page.relativePath)
     const adjacent = (n: number) => i>=0 && sequence[n] ? {text: sequence[n].text, link:sequence[n].link} : false
     page.frontmatter.prev = adjacent(i-1)
     page.frontmatter.next = adjacent(i+1)
     if (page.relativePath === 'index.md') Object.assign(page.frontmatter,{sidebar:false,outline:false})
-    if (['talks/web.md','presentations/team-development/index.md'].includes(page.relativePath)) page.frontmatter.outline = {level:2,label:'Presentation 目录'}
+    if (/^(talks\/web|presentations\/)/.test(page.relativePath)) Object.assign(page.frontmatter, {
+      bookArea:'presentation-channel', sidebar:false, parents:[], pageClass:'presentation-page', outline:{level:2,label:'Presentation 目录'}
+    })
     // Long essays need in-page navigation. The directory already lists its sections.
     if (page.relativePath.startsWith('resources/')) Object.assign(page.frontmatter,{sidebar:false,outline:false})
     if (page.relativePath === 'topics/index.md') page.frontmatter.outline = false
@@ -149,9 +158,16 @@ export default defineConfig({
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
       '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
-      '/talks/':section('presentation-channel'), '/presentations/':section('presentation-channel'), '/resources/':section('resources-channel'), '/':sidebar(body)
+      '/talks/':[], '/presentations/':[], '/resources/':[], '/':sidebar(body)
     },
-    nav: [{text:'GitHub',link:'https://github.com/irideas/product-agent-team-book'}],
+    bookLinks: [
+      {id:'main',text:'主线',href:sequence[0].link+'.html'},
+      ...['topic-channel','resources-channel','reference-channel','presentation-channel'].map(id=>{
+        const t=chapters.find(e=>e.id===id)!
+        return {id, text:id==='presentation-channel'?'prezi':id==='topic-channel'?'专题':t.text,href:t.items[0].items[0].link}
+      }),
+      {id:'repository',text:'github',href:'https://github.com/irideas/product-agent-team-book'}
+    ],
     search: {provider:'local', options:{translations:{
       button:{buttonText:'搜索全书',buttonAriaLabel:'搜索全书'},
       modal:{displayDetails:'显示正文摘录',resetButtonTitle:'清空搜索',backButtonTitle:'返回',

@@ -60,10 +60,12 @@ if (instant && process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB
   'Build ' + label + ' (Asia/Shanghai) | UTC ' + instant + ' | Run ' + run + ' | Attempt ' + attempt + ' | Commit ' + sha + '\n', {flag:'a'})
 for (const path of readdirSync(root, { recursive:true }).filter(path=>path.endsWith('.html'))) {
   const html = file(root+path)
+  if (html.includes(footer+'</body>')) continue
   if (!html.includes('</body>') || html.includes('<footer class="edition-build"')) throw Error('Unexpected page layout: '+path)
   writeFileSync(root+path, html.replace('</body>',footer+'</body>'))
 }
 const pages = new Map(chapters.map(ch=>[location(ch),file(root+location(ch).slice(1))]))
+for (const path of ['lookup/changes.html','presentations/index.html']) pages.set('/'+path,file(root+path))
 pages.set('/index.html',file(root+'index.html'))
 const url = 'https://book.invalid'
 pages.set('/talks/web.html',file(root+'talks/web.html'))
@@ -147,7 +149,7 @@ const content = chapters.map((ch,i)=>{
   body=body.replace(/href="\.{1,2}\/[^"#]*#([^"]+)"/g,'href="#$1"')
   // Role pages share phase hashes online. Scope those local headings in the single-file reader.
   if (profiles.includes(ch)) body = body.replace(/(id="|href="#)(aws-\d+-[a-z]+)"/g, '$1'+ch.id+'-$2"')
-  body = body.replaceAll('href="#lecture"','href="#talk-web"')
+  body = body.replaceAll('href="#lecture"','href="#talk-web"').replaceAll('href="#presentations"','href="#talk-web"')
   body = body.replace(/<img [^>]*>/g, '<span class="book-figure" tabindex="0" role="group" aria-label="关系图，超出宽度时可横向滚动">$&</span>')
   body = body.replaceAll('href="/downloads/', 'href="site/downloads/')
   body = body.replaceAll('href="/team-development.pdf', 'href="site/team-development.pdf')
@@ -161,16 +163,18 @@ const content = chapters.map((ch,i)=>{
   if (!inSequence(ch)) return '<section>'+body+'</section>'
   return '<section>'+body+'<nav>'+step(chapters[i-1],'上一章')+step(chapters[i+1],'下一章')+'</nav></section>'
 }).join('\n')
+const idCount = new Map()
+for (const [,id] of content.matchAll(/ id="([^"]+)"/g)) idCount.set(id, (idCount.get(id) || 0) + 1)
 for(const [,dest] of content.matchAll(/href="([^"]+)"/g)){
   if(dest.startsWith('site/') && downloads.has(dest.slice(4))) continue
   if(dest.split('#')[0]==='site'+pdf) continue
   if(dest.startsWith('https://')) continue
-  if(!dest.startsWith('#')||content.split('id="'+decodeURIComponent(dest.slice(1))+'"').length!==2)throw Error('offline target '+dest)
+  if(!dest.startsWith('#')||idCount.get(decodeURIComponent(dest.slice(1)))!==1)throw Error('offline target '+dest)
 }
 if(/<img [^>]*src="(?!data:image|site\/lecture\/\d+\.webp")/.test(content))throw Error('inline assets')
 console.log(pages.size+' pages, '+checked+' internal links verified')
 const title=file('build/stage/index.md').split('\n')[0].slice(2)
-const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线章节</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题集</a><a href="#reading-aids">术语与模型</a><a href="#professional-references">专业依据</a><a href="#practice-resources">资源</a><a href="#presentations">Presentations</a></nav><main>'+content+'</main></html>'
+const page = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+title+'</title><style>pre{white-space:pre-wrap;overflow-wrap:anywhere}.skill-tree a{margin-right:1rem}body{max-width:44rem;margin:auto;padding:1.1rem;color:#182f49;font:1.1rem/1.85 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2,h3,h4{line-height:1.4;color:#133c6b;margin-top:1.7em}h1{font-size:clamp(1.65rem,5vw,2.25rem)}h2{font-size:1.55rem}h3{font-size:1.35rem}h4{font-size:1.15rem}table{border-collapse:collapse;font-size:.95em}th,td{vertical-align:top;padding:.6em;border:1px solid #c6d9ec}th{background:#eaf4fc}th:first-child{width:23%}img{width:100%;height:auto}a{color:#1058a8}.header-anchor{display:none}nav{padding:1rem 0;border-bottom:1px solid #cedee7}nav a{margin-right:1.3em}'+file('build/stage/.vitepress/theme/reading.css')+'</style><nav><a href="#introduction">引言</a><a href="#overview">总纲与全书地图</a><a href="#contents">主线</a><a href="#conclusion">结语</a>　│　<a href="#specials">专题</a><a href="#practice-resources">资源</a><a href="#reading-aids">专业查阅</a><a href="#talk-web">prezi</a><a href="https://github.com/irideas/product-agent-team-book">github</a></nav><main>'+content+'</main>'+footer.replace('/lookup/changes.html','site/lookup/changes.html')+'</html>'
 const figures = chapters.flatMap(ch => [...file(source(ch)).matchAll(/^!\[.*?\]\([^)]*\.svg\)/gm)])
 if (!figures.length || page.includes('<script') || page.split('data:image/svg+xml;base64,').length - 1 !== figures.length) throw Error('offline reader')
 writeFileSync('build/review/book.html',page)

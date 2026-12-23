@@ -1,4 +1,4 @@
-# 术语与模型 {#reading-aids}
+# 专业查阅 {#reading-aids}
 
 术语表和模型对象清单解释本书使用的概念与关系。专业资料索引列出原始出处，《来源与取舍》说明采用的条件和限度。
 
@@ -8,7 +8,3 @@
 
 <!-- chapters:start -->
 <!-- chapters:end -->
-
-<span id="resources-guide"></span>
-
-原随书资料的取用位置见[历史资料与去向](../resources/archive/index.md#resource-archive)。

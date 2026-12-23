@@ -332,7 +332,8 @@
             "id": "topic-owner",
             "note": "Product Owner 怎样组织产品工作，如何区分日常协助与代理人岗位的代表权。"
           }
-        ]
+        ],
+        "purpose": "个人助手怎样理解不断变化的意图？产品负责人决定由谁代表自己后，哪些选择仍须亲自作出？前一问题属于日常协作，后一问题涉及委任、授权和持续推进。回到[产品责任与专业组织](../organization/index.md#organization)，可以把两者用于一次具体委托。"
       },
       {
         "text": "通用工程体系",
@@ -344,44 +345,42 @@
             "link": "/topics/engineering",
             "id": "topic-engineering",
             "note": "如何从产品经验中提炼共用方法，并依据实际使用结果改进工程资产。",
-            "label": "通用工程体系的建设与演进",
-            "pages": [
-              {
-                "text": "架构选择与行为设计",
-                "link": "/topics/engineering/design",
-                "id": "eng-design"
-              },
-              {
-                "text": "并发设计的形式化建模",
-                "link": "/topics/engineering/formal",
-                "id": "eng-formal"
-              },
-              {
-                "text": "行为测试、故障诊断与性能",
-                "link": "/topics/engineering/testing",
-                "id": "eng-testing"
-              },
-              {
-                "text": "库存导出中的增量组合与独立验证",
-                "link": "/topics/engineering/combination",
-                "id": "eng-combination"
-              },
-              {
-                "text": "工程基线与防复发机制",
-                "link": "/topics/engineering/governance",
-                "id": "eng-governance"
-              },
-              {
-                "text": "专业方法的选择与技能工程",
-                "link": "/topics/engineering/methods",
-                "id": "eng-methods"
-              },
-              {
-                "text": "工程资产的交付、采用与维护",
-                "link": "/topics/engineering/assets",
-                "id": "eng-assets"
-              }
-            ]
+            "label": "通用工程体系的建设与演进"
+          },
+          {
+            "text": "架构选择与行为设计",
+            "link": "/topics/engineering/design",
+            "id": "eng-design"
+          },
+          {
+            "text": "并发设计的形式化建模",
+            "link": "/topics/engineering/formal",
+            "id": "eng-formal"
+          },
+          {
+            "text": "行为测试、故障诊断与性能",
+            "link": "/topics/engineering/testing",
+            "id": "eng-testing"
+          },
+          {
+            "text": "库存导出中的增量组合与独立验证",
+            "link": "/topics/engineering/combination",
+            "id": "eng-combination"
+          },
+          {
+            "text": "工程基线与防复发机制",
+            "link": "/topics/engineering/governance",
+            "id": "eng-governance"
+          },
+          {
+            "text": "专业方法的选择与技能工程",
+            "link": "/topics/engineering/methods",
+            "id": "eng-methods"
+          },
+          {
+            "text": "工程资产的交付、采用与维护",
+            "link": "/topics/engineering/assets",
+            "id": "eng-assets"
           },
           {
             "text": "研发决策与决策知识管理",
@@ -399,16 +398,15 @@
             "link": "/topics/work-environment",
             "id": "topic-work-environment",
             "text": "工作环境与工程设施",
-            "note": "怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。",
-            "pages": [
-              {
-                "text": "工程配置、版本与实际交付",
-                "link": "/topics/work-environment/configuration",
-                "id": "configuration-delivery"
-              }
-            ]
+            "note": "怎样配置身份、工具、资料与依赖，使承担专业工作的人能实际操作并观察结果。"
+          },
+          {
+            "text": "工程配置、版本与实际交付",
+            "link": "/topics/work-environment/configuration",
+            "id": "configuration-delivery"
           }
-        ]
+        ],
+        "purpose": "从共用工程能力的建设进入，也可直接选择一类设计、测试或治理问题。方法要长期使用，还要解决依据、环境、配置和资产维护。若已在具体产品中选择方法，可对照[项目怎样按风险采用](../development/engineering.md#tailoring)。"
       },
       {
         "text": "团队组织与能力",
@@ -557,7 +555,8 @@
             "text": "研发自主程度",
             "note": "一项专业活动需要哪些能力、授权与保护措施，何时应由人接管。"
           }
-        ]
+        ],
+        "purpose": "岗位确定持续责任，角色说明工作所需的专业贡献。按实际问题选择任职、分工或自主范围，结合[团队配置](../organization/team.md#staffing)判断职责是否有人接手、工作能否独立完成。"
       },
       {
         "text": "产品开发实践",
@@ -568,32 +567,28 @@
             "text": "产品价值、战略与投入选择",
             "link": "/topics/value",
             "id": "topic-value",
-            "note": "估算可达市场与现金流，比较产品方案，再从采用、持续成本和收益归因判断下一步投入。",
-            "pages": [
-              {
-                "text": "产品采用、收益实现与持续经营",
-                "id": "value-operation",
-                "link": "/topics/value/operation"
-              }
-            ]
+            "note": "估算可达市场与现金流，比较产品方案，再从采用、持续成本和收益归因判断下一步投入。"
+          },
+          {
+            "text": "产品采用、收益实现与持续经营",
+            "id": "value-operation",
+            "link": "/topics/value/operation"
           },
           {
             "text": "产品定义、设计与实现",
             "link": "/topics/prototype",
             "id": "topic-prototype",
-            "note": "从自定义状态与新旧业务规则，到交付身份、跨应用契约和原型成果的采用。",
-            "pages": [
-              {
-                "text": "交付身份与跨应用契约",
-                "id": "delivery-identity",
-                "link": "/topics/prototype/contract"
-              },
-              {
-                "text": "从原型到可接续的实现",
-                "id": "impl-prototype",
-                "link": "/topics/prototype/implementation"
-              }
-            ]
+            "note": "从自定义状态与新旧业务规则，到交付身份、跨应用契约和原型成果的采用。"
+          },
+          {
+            "text": "交付身份与跨应用契约",
+            "id": "delivery-identity",
+            "link": "/topics/prototype/contract"
+          },
+          {
+            "text": "从原型到可接续的实现",
+            "id": "impl-prototype",
+            "link": "/topics/prototype/implementation"
           },
           {
             "text": "Web 软件开发实践",
@@ -613,7 +608,8 @@
             "id": "topic-operations",
             "note": "怎样维持服务，处理受影响的用户事项，并据实际效果安排后续研发。"
           }
-        ]
+        ],
+        "purpose": "从投入取舍、设计与实现、工作安排、运行与接管中的具体问题进入。若要判断不同专业何时需要彼此的成果，可回到[九阶段及其依赖](../development/index.md#cycle-stages)。"
       }
     ]
   },
@@ -622,11 +618,11 @@
     "id": "reference-channel",
     "items": [
       {
-        "text": "术语与模型",
+        "text": "专业查阅",
         "id": "browse-references",
         "items": [
           {
-            "text": "术语与模型",
+            "text": "专业查阅",
             "id": "reading-aids",
             "link": "/lookup/"
           }
@@ -634,15 +630,21 @@
         "compact": true
       },
       {
-        "text": "术语与模型",
         "id": "references-guide",
+        "text": "术语",
         "items": [
           {
             "text": "术语表",
             "link": "/lookup/terms",
             "id": "terms",
             "note": "查英文名称、书中含义和容易混淆的概念。"
-          },
+          }
+        ]
+      },
+      {
+        "id": "models-guide",
+        "text": "模型",
+        "items": [
           {
             "text": "模型对象清单",
             "link": "/lookup/models",
@@ -653,7 +655,7 @@
       },
       {
         "id": "professional-guide",
-        "text": "专业依据",
+        "text": "参考",
         "items": [
           {
             "text": "专业资料索引",
@@ -668,18 +670,6 @@
             "note": "要判断某种做法能否沿用时，查本书采用了哪一部分，以及限制从何而来。"
           }
         ]
-      },
-      {
-        "text": "出版记录",
-        "id": "edition-history",
-        "items": [
-          {
-            "text": "变更记录",
-            "link": "/lookup/changes",
-            "id": "changes",
-            "note": "查看当前构建时间、对应提交和历次修改。"
-          }
-        ]
       }
     ]
   },
@@ -692,11 +682,6 @@
         "id": "presentation-guide",
         "compact": true,
         "items": [
-          {
-            "id": "presentations",
-            "link": "/presentations/",
-            "text": "Presentations"
-          },
           {
             "id": "talk-web",
             "link": "/presentations/team-development/",

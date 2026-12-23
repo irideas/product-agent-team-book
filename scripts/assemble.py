@@ -33,6 +33,7 @@ def presentations():
     content = raw
     write("talks/web.md", "---\nsearch: false\n---\n"+content)
     write("presentations/team-development/index.md", content.replace("](../", "](../../"))
+    write("presentations/index.md", '---\nsearch: false\n---\n<span id="presentations"></span><span id="team-development"></span>\n\n'+content)
     numbers = {anchor:int(n) for n,anchor in re.findall(r"^### (\d+)　.+ \{#(slide-\d+)\}$",raw,re.M)}
     if len(numbers) != 144:
         raise ValueError("Wrong Presentation edition")
@@ -76,7 +77,7 @@ if __name__ == "__main__":
             shutil.rmtree(folder)
     shutil.copytree("src/book", STAGE, ignore=shutil.ignore_patterns("materials", "models.txt"))
     shutil.copytree("src/site/.vitepress", STAGE/".vitepress")
-    shutil.copytree("src/presentations/pages", STAGE/"presentations")
+
     (PUBLIC/"downloads").mkdir(exist_ok=True)
     history()
     presentations()

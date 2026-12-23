@@ -1,49 +1,23 @@
 <script setup>
-import { inject, ref, onMounted, onUnmounted, watch } from 'vue'
+import { inject } from 'vue'
 import { useData } from 'vitepress'
 
-const { page } = useData()
+const { frontmatter, theme } = useData()
 const close = inject('close-screen', () => {})
-const sections = [
-  { text: '正文', href: '/introduction.html', matches: /^(introduction\.md|read\/|organization\/|development\/|evolution\/|conclusion\.md)/ },
-  { text: '专题', href: '/topics/', matches: /^topics\// },
-  { text: '资源', href: '/resources/', matches: /^resources\// }
-]
-const more = ref(null)
-const hide = () => { if (more.value) more.value.open = false }
-function outside(e) { if (!more.value?.contains(e.target)) hide() }
-watch(() => page.value.relativePath, hide)
-onMounted(() => document.addEventListener('pointerdown',outside))
-onUnmounted(() => document.removeEventListener('pointerdown',outside))
 </script>
 
 <template>
-  <nav class="book-links" aria-label="书籍内容">
-    <a v-for="entry in sections" :key="entry.href" :href="entry.href"
-       :aria-current="entry.matches.test(page.relativePath) ? 'location' : undefined"
-       @click="close()">{{ entry.text }}</a>
-    <details ref="more" class="book-more" @keydown.esc="hide(); more.querySelector('summary').focus()" @focusout="$event.relatedTarget && !more?.contains($event.relatedTarget) && hide()">
-      <summary>更多</summary>
-      <div @click="hide(); close()">
-        <a href="/lookup/">术语与模型</a>
-        <a href="/lookup/references.html">专业依据</a>
-        <a href="/presentations/">Presentations</a>
-      </div>
-    </details>
+  <nav class="book-links" aria-label="全书导航">
+    <a v-for="entry in theme.bookLinks" :key="entry.id" :href="entry.href"
+       :aria-current="frontmatter.bookArea===entry.id ? 'location' : undefined"
+       :title="entry.text==='prezi' ? '阅读随书演示文稿' : undefined" @click="close()">
+      <svg v-if="entry.text==='prezi'" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+        <path d="M2 4h20M4 4v12h16V4M12 16v3m-4 3 4-3 4 3M9 7v6l6-3z"/>
+      </svg>
+      <svg v-if="entry.id==='repository'" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <rect x="3" y="3" width="18" height="18" rx="3"/><path d="m9 8-4 4 4 4m6-8 4 4-4 4m-2-9-2 10"/>
+      </svg>
+      {{ entry.text }}
+    </a>
   </nav>
 </template>
-
-<style>
-.book-more { position: relative; margin-right: 1rem; }
-.book-more summary { cursor: pointer; font-size: .9375rem; font-weight: 500; line-height: 44px; }
-.book-more > div { display: grid; padding: .35rem 1rem; }
-@media (min-width: 768px) {
-  .book-more > div {
-    position: absolute; top: 100%; right: 0; min-width: 11rem;
-    background: var(--vp-c-bg); box-shadow: var(--vp-shadow-2); border-radius: 8px;
-  }
-}
-@media (max-width: 440px) {
-  .book-shell .VPNavBarTitle .title span { font-size: .84rem; }
-}
-</style>
