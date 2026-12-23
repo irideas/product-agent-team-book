@@ -34,7 +34,9 @@ def join_views(stage):
         phase_links.append(f'[{phase}（{totals[j]}）]({path}.md#roles-{phase.lower()})')
     cells.append('<th scope="col">合计</th></tr></thead><tbody>')
     for i, (name, title) in enumerate([*people, ("All roles", "共同签认")], 1):
-        label = f'{escape(name)}<small>{title}</small>'
+        # Keep occupational names together when a narrow row label wraps.
+        caption = re.sub(r'(设计师|客户成功专业)$', r'<span style="white-space:nowrap">\1</span>', escape(title))
+        label = f'{escape(name)}<small>{caption}</small>'
         if name != "All roles":
             p = entry["profiles"][i-1]
             if p["id"] != f"role-path-{i}":

@@ -6,6 +6,28 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 import chapters from './chapters.json'
 import { withChanges } from '../../../scripts/edition.mjs'
 
+// MiniSearch splits at punctuation. Keep those tokens for exact queries, then
+// expose Chinese phrases inside a longer heading or sentence to prefix search.
+// Index-time only: the reader does not need a segmenter or a second index.
+const segmenter = new Intl.Segmenter('zh', { granularity: 'word' })
+function indexTerms(text: string, field?: string) {
+  const tokens = text.split(/[\n\r\p{Z}\p{P}]+/u)
+  if (field !== 'title' && field !== 'text') return tokens
+  const extra = new Set<string>()
+  for (const [phrase] of text.matchAll(/\p{Script=Han}{4,}/gu)) {
+    let previous = ''
+    for (const { segment, index } of segmenter.segment(phrase)) {
+      if (field === 'title') {
+        if (index && phrase.length - index >= 2) extra.add(phrase.slice(index))
+      } else if (index > previous.length && previous.length >= 2 && segment.length >= 2) {
+        extra.add(previous + segment)
+      }
+      previous = segment
+    }
+  }
+  return tokens.concat([...extra])
+}
+
 // Compact labels belong only to the sidebar. The contents and chapter
 // footer keep the full titles from the same three-level catalogue.
 const short: Record<string,string> = {
@@ -180,6 +202,7 @@ export default defineConfig({
       {id:'repository',text:'github',href:'https://github.com/irideas/product-agent-team-book'}
     ],
     search: {provider:'local', options:{
+      miniSearch: { options: { tokenize: indexTerms } },
       // The search index needs individual headings to reach a card. The book
       // itself keeps native disclosures, with one original fragment per card.
       _render(source, env, md) {

@@ -450,7 +450,7 @@
 <details class="result-card" id="aws-l195">
 <summary>章程草案　·　工作产物</summary>
 
-**用途**　拟定项目目标、边界和治理约定（Artifact · [charter draft](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/charter-draft.md)）
+**用途**　拟定本项产品举措的目标、边界和治理安排，为产品章程的批准准备工作草案（Artifact · [charter draft](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/charter-draft.md)）
 
 - **工作依据与内容**　依据投入理由、战略关系、首版范围、路线图、相关方与治理偏好起草。
 - **完成条件**　指明举措、赞助人、负责人和团队，写出范围、非目标、业务结果、指标、预算和时间边界。提出治理节奏与决定权，记录风险、假设、疑问及签署前已征询的人员。
