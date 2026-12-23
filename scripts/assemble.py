@@ -9,7 +9,7 @@ STAGE = Path("build/stage")
 PUBLIC = STAGE / "public"
 PRESENTATION = Path("artifacts/presentations/team-development")
 EDITION = PRESENTATION / json.loads((PRESENTATION/"current.json").read_text())["edition"]
-LEGACY = skills.ARCHIVE / "legacy-0.1"
+
 
 
 def check(folder):
@@ -45,28 +45,23 @@ def presentations():
             p.write_text(mapped)
 
 
-def history():
-    check(LEGACY)
-    lines = ["# 原版随件与现行去向 {#resource-archive}",
-             "这里保留原版 0.1 的九份文件，供对照旧书和已有项目。使用新技能请前往[资源](../../resources/index.md#practice-resources)。原版的教学资料、工作页和未实施样件仅按原有用途保留。",
-             "读者可以在自己的项目内部使用、复制、修改和组合随书原创资料。此项授权不包括对外再分发或再许可。第三方资料仍遵循各自许可。"]
-    groups = iter(["skills","engineering-tools","worksheets"])
-    previous = None
-    for item in json.loads((LEGACY/"catalog.json").read_text()):
-        if previous != item["group"]:
-            previous = item["group"]
-            lines.append("## "+previous+" {#archive-"+next(groups)+"}")
-        name = item["id"]
-        path = LEGACY/(name+"-0.1.zip")
-        shutil.copy(path,PUBLIC/"downloads")
-        chapter, anchor = item["source"].split("#")
-        lines.extend([f"### {item['title']} {{#archive-kit-{name}}}", item["use"]+item["limits"],
-                      f"[对应书章](../../{chapter}.md#{anchor})　·　[原件 0.1（ZIP）](/downloads/{path.name})"])
-        successor = {"lint-adoption":"design-and-adopt-lint-rule", "query-terms":"clarify-product-requirements"}.get(name,name)
-        if any(i["id"]==successor for i in skills.ITEMS):
-            lines.append(f"[阅读现行技能](../../{skills.CHANNEL}/{successor}/index.md#skill-{successor})")
-    lines.extend(["## Presentations {#archive-resource-slides}", "[查看 Presentation](../../presentations/index.md#presentations)"])
-    write("resources/archive/index.md", "---\nsearch: false\n---\n"+"\n\n".join(lines))
+def model_examples():
+    """Read the teaching sources in the book, without producing a separate download."""
+    root = Path("src/book/materials/versioned-reading")
+    topic = STAGE / "topics/engineering/formal.md"
+    marker = "<!-- versioned-reading:sources -->"
+    source = topic.read_text()
+    if source.count(marker) != 1:
+        raise ValueError("Missing formal modelling source location")
+    blocks = []
+    for stem, label in [("VersionedReading", "在取得时保护"), ("VersionedReadingRace", "先选择、后绑定")]:
+        for suffix in ("tla", "cfg"):
+            path = root / "model" / (stem + "." + suffix)
+            blocks.append(f"<details><summary>{label} · {path.name}</summary>\n\n```text\n{path.read_text().rstrip()}\n```\n\n</details>")
+    for path, title in zip(sorted((root/"diagrams").glob("*.mmd")),
+                            ["结构与职责", "会话状态", "阅读活动", "错误交错时序"], strict=True):
+        blocks.append(f"<details><summary>{title} · Mermaid</summary>\n\n```text\n{path.read_text().rstrip()}\n```\n\n</details>")
+    topic.write_text(source.replace(marker, "\n\n".join(blocks)))
 
 
 if __name__ == "__main__":
@@ -79,7 +74,7 @@ if __name__ == "__main__":
     shutil.copytree("src/site/.vitepress", STAGE/".vitepress")
 
     (PUBLIC/"downloads").mkdir(exist_ok=True)
-    history()
+    model_examples()
     presentations()
     index = STAGE/".vitepress/chapters.json"
     catalog = json.loads(index.read_text())

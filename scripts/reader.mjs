@@ -45,7 +45,6 @@ for (const [j,ch] of details.entries()) {
   }
 }
 const auxiliary = new Set(['topic-channel','reference-channel','presentation-channel','resources-channel'])
-chapters.push({link:'/resources/archive/',id:'resource-archive',channel:'resources-channel'})
 const reader = await createMarkdownRenderer(process.cwd()+'/build/stage')
 labelTables(reader)
 const source = ch => 'build/stage/'+ch.link.slice(1)+(ch.link.endsWith('/')?'index':'')+'.md'
@@ -69,8 +68,7 @@ for (const path of ['lookup/changes.html','presentations/index.html']) pages.set
 pages.set('/index.html',file(root+'index.html'))
 const url = 'https://book.invalid'
 pages.set('/talks/web.html',file(root+'talks/web.html'))
-const downloads = new Set(['artifacts/resources/legacy-0.1/catalog.json','src/resources/catalog.json']
-  .flatMap(p=>JSON.parse(file(p)).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip')))
+const downloads = new Set(JSON.parse(file('src/resources/catalog.json')).map(x=>'/downloads/'+x.id+'-'+x.version+'.zip'))
 downloads.add('/downloads/lecture.pptx')
 for (const path of downloads) {
   if (!readFileSync(root+path.slice(1)).equals(readFileSync('build/stage/public'+path))) throw Error(path)

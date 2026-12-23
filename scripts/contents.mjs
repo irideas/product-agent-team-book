@@ -1,4 +1,6 @@
 import './models.mjs'
+import {createMarkdownRenderer} from 'vitepress'
+import {posix} from 'node:path'
 // Generated directories are projected only into build/stage.
 import { readFileSync, writeFileSync } from 'node:fs'
 const topics = JSON.parse(readFileSync('build/stage/.vitepress/chapters.json', 'utf8'))
@@ -53,4 +55,32 @@ if (result !== source) {
   writeFileSync(path, result)
 }
 
+}
+
+
+// Project only reviewed package members. The reader keeps ordinary Markdown
+// links and the offline volume never depends on the client component.
+if (process.argv.includes('--write')) {
+  const base = 'build/stage/.vitepress/'
+  const packages = JSON.parse(readFileSync(base+'packages.json','utf8'))
+  const md = await createMarkdownRenderer(process.cwd()+'/build/stage')
+  md.set({html:false})
+  for (const item of packages) {
+    const entries = Object.entries(item.originals)
+    item.documents = entries.map(([path,raw],i)=>{
+      const id = item.id+'-file-'+i
+      const text = raw.replace(/^---\n[\s\S]*?\n---\n/,'').replace(/\]\((?!https?:)([^)]+)\)/g,(_,target)=>{
+        const to=posix.join(posix.dirname(path),target)
+        const j=entries.findIndex(([name])=>name===to)
+        if (j<0) throw Error('Unknown member '+item.id+'/'+to)
+        return '](#'+item.id+'-file-'+j+')'
+      })
+      const html=md.render(text).replace(/<a class="header-anchor"[^>]*>.*?<\/a>/g,'')
+        .replace(/(<h[1-6]) id="[^"]+"/g,'$1')
+      const metadata = raw.match(/^---\n([\s\S]*?)\n---\n/)?.[1]
+      return {id,path,raw,html,metadata}
+    })
+    delete item.originals
+  }
+  writeFileSync(base+'resource-view.json', JSON.stringify(packages))
 }

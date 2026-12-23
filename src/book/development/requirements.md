@@ -402,6 +402,4 @@ OpenSpec 用 Capability 组织长期维护的系统行为规格。产品团队�
 
 [Presentation 62 · 把同一条规则写进设计、实现和测试](../presentations/team-development/index.md#slide-35)
 
-**原版随件**　[把查询要求交给不同专业](../resources/index.md#kit-query-terms)。以一笔真实业务事项为单位，交接权利条件、预期、未决承诺和责任。
-
 **项目采用**　[技能包 · 澄清产品需求并形成专业交件](../resources/clarify-product-requirements/index.md#skill-clarify-product-requirements)。把使用困难写成可判断的要求时，可据此形成可追溯的需求条款、适用条件、独立接受依据和待决问题。

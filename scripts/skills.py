@@ -53,7 +53,8 @@ def bundle(item, create=False):
                 raise ValueError(f"Use a new version for {name}")
     record = json.loads(manifest.read_text())
     with ZipFile(archive) as z:
-        if (digest(archive.read_bytes()) != record["sha256"] or
+        if (record["version"] != version or record["file"] != archive.name or archive.stat().st_size != record["bytes"] or
+                digest(archive.read_bytes()) != record["sha256"] or
                 record["inputs"] != {p:digest(b) for p,b in files.items()} or
                 z.namelist() != [name+"/"+rel for rel in files] or
                 any(z.read(name+"/"+rel) != data for rel,data in files.items())):
@@ -107,6 +108,7 @@ def write(stage):
         "产品定义与系统设计": ("skills-design", "澄清产品需求与设计系统行为", "需求澄清确定使用者应获得的结果。系统设计说明哪些参与方和系统需要怎样配合才能实现这些结果。")
     }
     groups = {}
+    packages = []
     for item in ITEMS:
         group = item.get("group", "协作与接续")
         heading, desc, purpose = sections[group]
@@ -119,6 +121,9 @@ def write(stage):
         archive, record, files = bundle(item)
         shutil.copyfile(archive, stage/"public/downloads"/archive.name)
         name, title = item["id"], item["title"]
+        files_in_order = {rel:files[rel].decode("utf-8") for rel in item.get("files", ORDER)}
+        packages.append(dict(**{**item,"group":group}, topic=heading,
+                             filename=archive.name, size=record["bytes"], sha=record["sha256"], originals=files_in_order))
         folder = hub/name
         folder.mkdir()
         entries.append(dict(text=title, link=f"/{CHANNEL}/{name}/", id="skill-"+name))
@@ -136,18 +141,7 @@ def write(stage):
                 "读者可在自己的项目内部使用、复制、修改和组合随书原创资料。此授权不包括对外再分发或再许可。第三方资料遵循各自许可。",
                 f"[选择其他技能包](../index.md#{heading})"]
         (folder/"index.md").write_text("\n\n".join(body)+"\n")
-    lines.extend(["## 原版随件与其他入口 {#resource-history}",
-                  "[按原名查找 0.1 版文件及适用说明](./archive/index.md#resource-archive)。原版附件保留其版本、用途与权利边界。"])
-    old = json.loads((ARCHIVE/"legacy-0.1/catalog.json").read_text())
-    for key,group in zip(["skills","engineering-tools","worksheets"],dict.fromkeys(i["group"] for i in old)):
-        links = []
-        for i in old:
-            if i["group"] != group:
-                continue
-            anchor = "kit-"+i["id"]
-            links.append(f'<a id="{anchor}" href="./archive/index.html#archive-{anchor}">{i["title"]}</a>')
-        lines.append(f'<div class="legacy-resources" id="{key}"><strong>{group} · 0.1</strong>　'+"　·　".join(links)+"</div>")
-    lines.append('<span id="resource-slides"></span>\n\n[前往 Presentations](../presentations/index.md#presentations)')
+    (stage/".vitepress"/"packages.json").write_text(json.dumps(packages,ensure_ascii=False))
     (hub/"index.md").write_text("\n\n".join(lines)+"\n")
     return dict(text="资源",id="resources-channel",items=[
         dict(text=group, id="skill-guides" if i == 0 else sections[group][0]+"-nav",

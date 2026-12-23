@@ -7,7 +7,8 @@
     "who": "用户、个人助手或接手人",
     "scene": "目标经历补充或更正，需要辨明哪些行动仍获准。",
     "result": "有效目标、允许动作、保留决定和受影响的旧成果。",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "keywords": "意图 授权 反馈"
   },
   {
     "id": "prepare-professional-delegation",
@@ -17,7 +18,8 @@
     "who": "产品负责人或受任且获权的 Delegate",
     "scene": "已有目标和边界，需要团队独立研究、设计或实施。",
     "result": "可承接的工作说明、尚未解决的异议及真实接手状态。",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "keywords": "委托 交接 工作分工"
   },
   {
     "id": "resume-blocked-work",
@@ -27,7 +29,8 @@
     "who": "Chief、受任代理人或实际责任者",
     "scene": "工作停滞、环境中断，或外部请求已发但结果未知。",
     "result": "实际阻碍、可继续范围、解除主体与恢复依据。",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "keywords": "受阻 异常 推进"
   },
   {
     "id": "decision-knowledge",
@@ -47,7 +50,8 @@
       "B-proposal.md",
       "C-decision.md",
       "D-knowledge.md"
-    ]
+    ],
+    "keywords": "Agent Notes 决策 权源"
   },
   {
     "id": "design-and-adopt-lint-rule",
@@ -64,7 +68,8 @@
       "README.md",
       "assets/rule-adoption-record.md",
       "references/rule-design-guide.md"
-    ]
+    ],
+    "keywords": "Lint 静态检查 TypeScript"
   },
   {
     "id": "clarify-product-requirements",
@@ -80,7 +85,8 @@
       "SKILL.md",
       "README.md",
       "assets/query-terms.md"
-    ]
+    ],
+    "keywords": "需求分析 规格 交付物"
   },
   {
     "id": "design-system-behavior",
@@ -98,6 +104,7 @@
       "references/design-choices.md",
       "references/reservation-design-example.md",
       "references/sources.md"
-    ]
+    ],
+    "keywords": "架构 设计 并发 行为"
   }
 ]

@@ -1,10 +1,6 @@
 <script setup>
-import { bindFiles } from './skill-files.js'
-let releaseFiles
-function bindSkillPage() {
-  releaseFiles?.()
-  releaseFiles = bindFiles()
-}
+import {defineAsyncComponent} from 'vue'
+const ResourceWorkspace = defineAsyncComponent(() => import('./ResourceWorkspace.vue'))
 import BookChannels from './BookChannels.vue'
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData } from 'vitepress'
@@ -53,13 +49,11 @@ function oldBookmark() {
 }
 onMounted(() => {
   mounted.value = true
-  bindSkillPage()
   oldBookmark()
   window.addEventListener('hashchange',oldBookmark)
   window.addEventListener('popstate',rememberReturn)
 })
 onUnmounted(() => {
-  releaseFiles?.()
   window.removeEventListener('hashchange',oldBookmark)
   window.removeEventListener('popstate',rememberReturn)
 })
@@ -67,7 +61,6 @@ watch(() => page.value.relativePath, () => {
   preview.value?.close()
   collapsed.value = false
   nextTick(restoreCard)
-  nextTick(bindSkillPage)
 })
 
 const preview = ref(null)
@@ -126,6 +119,7 @@ function closeOutline(event) {
       </template>
       <template #nav-screen-content-before><BookChannels /></template>
       <template #doc-before>
+        <ResourceWorkspace v-if="mounted && frontmatter.bookArea === 'resources-channel'" />
         <nav v-if="frontmatter.parents?.length" aria-label="页面位置" class="book-path">
           <ol>
             <li v-for="p in frontmatter.parents" :key="p.link"><a :href="p.link">{{ p.text }}</a></li>

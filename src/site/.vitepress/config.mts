@@ -94,7 +94,7 @@ export default defineConfig({
       bookArea:'presentation-channel', sidebar:false, parents:[], pageClass:'presentation-page', outline:{level:2,label:'Presentation 目录'}
     })
     // Long essays need in-page navigation. The directory already lists its sections.
-    if (page.relativePath.startsWith('resources/')) Object.assign(page.frontmatter,{sidebar:false,outline:false})
+    if (page.relativePath.startsWith('resources/')) Object.assign(page.frontmatter,{sidebar:false,outline:false,parents:[],pageClass:'resource-page'})
     if (page.relativePath === 'topics/index.md') page.frontmatter.outline = false
   },
   markdown: {
