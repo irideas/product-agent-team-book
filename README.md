@@ -1,5 +1,7 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
+> **2.0 研发分支**　当前可阅读的是 [1.0 正式版](https://product-agent-team.irideas.pro/)，[固定源](https://github.com/irideas/product-agent-team-book/tree/v1.0)保留该版交付时的内容。本分支用于研究软件产品研发中的工程方法、团队能力与实际产品结果。下方读路和[变更记录](CHANGELOG.md)仍对应 1.0，尚无 2.0 正式 Build。参与维护请先看[工程文档的适用范围](docs/README.md#版本与适用范围)。
+
 **[从引言开始阅读](https://product-agent-team.irideas.pro/introduction.html)**　·　[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/read/)
 
 个人怎样借助 Personal Agent 组织专业团队，把初步想法做成用户能持续使用的产品？本书以 Web 软件产品为例，讨论产品负责人怎样委托工作、团队怎样组织研发，以及使用结果怎样改变下一轮投入。
