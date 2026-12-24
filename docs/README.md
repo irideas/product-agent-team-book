@@ -18,4 +18,4 @@
 
 规格规定目标，设计说明选定的实现。两者都可能先于上线。确认某项改变是否已经生效，须对照该次源提交、所选制品与公开入口。工程文档随项目公开，私有研究、逐章工作底稿和交接记录另存。
 
-这里按[需求与规格](../src/book/development/requirements.md#requirement-records)区分要求、方案与生效事实，按[项目采用](../src/book/development/engineering.md#engineering-layers)选择可执行的工程做法。采用 [IREB](https://cpre.ireb.org/en/downloads-and-resources/glossary) 对需要与要求的区分，借鉴 [arc42](https://arc42.org/overview/) 对重要设计决定的表达和 [Diátaxis](https://diataxis.fr/start-here/) 按使用目的组织文档的做法。只维护本产品实际需要的内容。
+这里只采用冻结版的方法分工。按[1.0 需求与规格](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/development/requirements.md#requirement-records)区分要求、方案与生效事实，按[1.0 项目采用](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/development/engineering.md#engineering-layers)选择可执行的工程做法。采用 [IREB](https://cpre.ireb.org/en/downloads-and-resources/glossary) 对需要与要求的区分，借鉴 [arc42](https://arc42.org/overview/) 对重要设计决定的表达和 [Diátaxis](https://diataxis.fr/start-here/) 按使用目的组织文档的做法。只维护本产品实际需要的内容。
