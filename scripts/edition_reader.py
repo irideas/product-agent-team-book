@@ -20,8 +20,9 @@ main,header,nav{max-width:49rem;margin:auto;padding:0 1.3rem}
 p,li,td,blockquote{font-size:1.07rem;line-height:1.93}
 h1,h2,h3{text-wrap:balance;line-height:1.5;text-wrap:balance;color:#113944}h1{font-size:clamp(1.6rem,4vw,2.3rem)}
 h2{padding-top:.9em;border-top:1px solid #c0d0ce;margin-top:1.9em}
-a{color:#006465;text-underline-offset:.22em;overflow-wrap:anywhere}
-article{margin:3.2rem 0}article+article{border-top:4px solid #137674;padding-top:2rem}
+.real-case{background:#f6f2ff;border-left:4px solid #9973ce;padding:.25rem 1rem 1rem}
+a{color:#145e98;text-underline-offset:.22em;overflow-wrap:anywhere}
+article{margin:3.2rem 0}article+article{border-top:4px solid #155990;padding-top:2rem}
 blockquote{border-left:4px solid #3a776b;margin:.7em;padding:0 1em}
 .bar{background:#113944;padding:.8rem 1rem;color:white;position:sticky;top:0;z-index:2}
 .bar a{color:white;font-weight:bold}header{padding-top:1.8rem}
@@ -76,15 +77,18 @@ def export(site, review):
     edition = site/'2.0'
     current = json.loads((edition/'build.json').read_text())
     contents = json.loads((src/'contents.json').read_text())
-    contents.append(['同版演示', [['presentation', '能通知大家出发吗？']]])
+    lecture = current['presentation']
+    if lecture is not None:
+        contents.append(['同版宣讲', [['presentation', escape(lecture)]]])
     labels = {key: label for _, rows in contents for key, label in rows}
     nav = ''.join('<h3>'+group+'</h3>'+''.join(f'<a href="#{key}">{label}</a>　' for key, label in rows)
                   for group, rows in contents)
     labels['changes'] = '本版变更记录'
     bar = f'<div class="bar"><a href="#toc">2.0 目录</a>　·　<a href="#changes--{current["anchor"]}">{current["label"]}</a></div>'
-    intro = (f'<header><h1>{TITLE}</h1><p>图表可横向滑动。正文与演示可离线阅读，'
+    intro = (f'<header><h1>{TITLE}</h1><p>图表可横向滑动。本读本可离线阅读，'
              '原始出处及 <a href="'+ORIGIN+'/1.0/">1.0 冻结版</a> 需要联网。'
-             '下载包中的 PDF 可单独打开。</p></header><nav id="toc">'+nav+'</nav>')
+             + ('同版宣讲 PDF 可单独打开。' if lecture is not None else '')
+             + '</p></header><nav id="toc">'+nav+'</nav>')
 
     @lru_cache(None)
     def legacy_targets(file):
@@ -130,8 +134,10 @@ def export(site, review):
             return 'src="data:'+typ+';base64,'+b64encode(path.read_bytes()).decode()+'"'
 
         body = re.sub(r'\bid="([^"]+)"', lambda m:'id="'+key+'--'+m[1]+'"', body)
+        body = re.sub(r'aria-labelledby="([^"]+)"', lambda m: 'aria-labelledby="'+key+'--'+m[1]+'"', body)
         body = re.sub(r'href="([^"]+)"', local_link, body)
         body = re.sub(r'src="([^"]+)"', image, body)
+        body = re.sub(r'<details class="previous-citations".*?</details>', '', body, flags=re.S)
         body = wrap_tables(body)
         body = body.replace('取得离线读本 ZIP', '返回本读本目录')
         anchors = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, re.S)
@@ -140,7 +146,8 @@ def export(site, review):
         return f'<article id="{key}">{body}<p><a href="#toc">返回目录</a></p></article>'
 
     chapters = ''.join(section(key) for key in labels)
-    (review/'presentation.pdf').write_bytes((edition/'downloads/presentation.pdf').read_bytes())
+    if lecture is not None:
+        (review/'presentation.pdf').write_bytes((edition/'downloads/presentation.pdf').read_bytes())
     for file, css, title in [('book', '', '连续阅读'), ('chapters', BY_CHAPTER, '按章阅读')]:
         doc = ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
                '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -153,6 +160,8 @@ def export(site, review):
         (review/(file+'.html')).write_bytes(doc.encode())
         print(file, len(links.refs), 'distinct links,', len(links.ids), 'targets')
     with ZipFile(edition/'downloads/reading.zip', 'w') as archive:
-        for path in [review/'book.html', review/'chapters.html', edition/'downloads/presentation.pdf',
-                     edition/'build.json']:
+        paths = [review/'book.html', review/'chapters.html', edition/'build.json']
+        if lecture is not None:
+            paths.append(review/'presentation.pdf')
+        for path in paths:
             archive.writestr(ZipInfo(path.name), path.read_bytes(), compress_type=ZIP_DEFLATED)

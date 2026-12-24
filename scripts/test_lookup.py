@@ -4,6 +4,8 @@ import re
 import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
+import edition_book
 from pathlib import Path
 
 from edition_book import SOURCE, read_book, selected_cards
@@ -25,11 +27,11 @@ class LookupTest(unittest.TestCase):
         first, second, *_ = [i for i, line in enumerate(rows) if 'id="design-' in line]
         rows[first], rows[second] = rows[second], rows[first]
         roles.write_text("".join(rows))
-        (self.source / "p18.md").rename(self.source / "evaluation.md")
+        (self.source / "p02.md").rename(self.source / "scope.md")
         cards = read_book(self.source)["cards"]
         for fragment in ("design-sponsor", "design-po", "design-pm"):
             self.assertIn(f"./roles.md#{fragment}", cards.split("{#aws-l245}")[1].split("### ")[0])
-        self.assertEqual(cards.count("./evaluation.md#practice-18"), 8)
+        self.assertEqual(cards.count("./scope.md#practice-02"), 14)
 
     def test_duplicate_role(self):
         page = self.source / "roles.md"
@@ -40,12 +42,37 @@ class LookupTest(unittest.TestCase):
     def test_exchange_two_cards_with_the_same_owner(self):
         facts = json.loads((self.refs / "primary-owners.json").read_text())
         text = (self.refs / "results.md").read_text()
-        # L176 is not in this increment. Exchange the ID and flow link of L175
-        # with that real source row while keeping L175's actual URL and class.
+        # Both results belong to the same role and phase. Keep the URLs in place.
         for prefix in ('id="aws-l', '流程表第 ', 'flow.md#L'):
-            text = text.replace(prefix + '175', prefix + '176')
-        with self.assertRaisesRegex(ValueError, "aws-l176.*data-inventory-classification"):
+            text = text.replace(prefix + '175', prefix + 'temp').replace(
+                prefix + '176', prefix + '175').replace(prefix + 'temp', prefix + '176')
+        with self.assertRaisesRegex(ValueError, "aws-l17[56] must identify"):
             selected_cards(text, facts)
+
+    def test_book_without_lecture(self):
+        with patch.object(edition_book, "SOURCE", self.source), patch.object(
+                edition_book, "TALK", self.source / "absent"):
+            (self.source / "publication.json").write_text('{"presentation":null}')
+            self.assertEqual(edition_book.selected_lecture(edition_book.lecture_title(), read_book(self.source)), {})
+            with self.assertRaises(FileNotFoundError):
+                edition_book.selected_lecture("选定宣讲", read_book(self.source))
+
+    def test_changes_after_selection(self):
+        folder = self.source / "sample"
+        (folder / "slides").mkdir(parents=True)
+        (folder / "slides/01.webp").write_bytes(b"example")
+        (folder / "presentation.pdf").write_bytes(b"example")
+        for name, value in (("publication", '{"presentation":"资料"}'), ("lecture", '[[]]'), ("contents", '[]')):
+            (self.source / f"{name}.json").write_text(value)
+        with patch.object(edition_book, "SOURCE", self.source), patch.object(edition_book, "TALK", folder):
+            book = read_book(self.source)
+            (folder / "manifest.json").write_text(json.dumps(edition_book.manifest(book)))
+            self.assertEqual(len(edition_book.selected_lecture("资料", book)), 2)
+            with self.assertRaisesRegex(ValueError, "changed"):
+                edition_book.selected_lecture("资料", dict(book, index="修订"))
+            (folder / "presentation.pdf").write_bytes(b"different")
+            with self.assertRaisesRegex(ValueError, "changed"):
+                edition_book.selected_lecture("资料", book)
 
     def test_unknown_result(self):
         path = self.refs / "practice-links.json"

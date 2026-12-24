@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress'
 import groups from '../contents.json'
+import publication from '../build.json'
 
 const segmenter = new Intl.Segmenter('zh', { granularity: 'word' })
 function indexTerms(text: string, field?: string) {
@@ -26,7 +27,7 @@ export default defineConfig({
     siteTitle: 'Product Agent Team',
     nav: [
       { text:'2.0 正文', link:'/' },
-      { text:'演示文稿', link:'/presentation' },
+      ...(publication.presentation ? [{ text:'宣讲', link:'/presentation' }] : []),
       { text:'1.0 冻结版', link:'https://product-agent-team.irideas.pro/1.0/' }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],

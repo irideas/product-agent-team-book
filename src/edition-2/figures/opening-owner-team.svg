@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 485" role="img" aria-labelledby="t d">
+<title id="t">人可以直接履责，也可以明确委任</title><desc id="d">人保留指定的决定权。受任代理人在有效范围内代表人开展工作，超出范围将问题交回。专业团队交回可行意见与成果。</desc>
+<defs>
+<marker id="end" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#23679c"/></marker>
+<marker id="back" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#a34d12"/></marker>
+<g id="person" fill="none" stroke="#266a9e" stroke-width="3"><circle r="8" cy="-7"/><path d="M-14 14Q-14 3 0 3Q14 3 14 14"/></g>
+<g id="team"><use href="#person" transform="translate(-10 0) scale(.72)"/><use href="#person" transform="translate(10 0) scale(.72)"/></g>
+</defs>
+<rect width="800" height="485" rx="16" fill="#fbfdff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<text x="400" y="40" font-size="25" font-weight="700" fill="#133c61">人可以直接履责，也可以明确委任</text>
+<rect x="30" y="74" width="270" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<use href="#person" x="66" y="103"/>
+<text x="180" y="106" font-size="21" font-weight="700" fill="#104a79">Human Owner</text>
+<text x="165" y="137" font-size="18" font-weight="400" fill="#233f56">意图、投入与保留决定</text>
+<rect x="500" y="74" width="270" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<use href="#team" x="536" y="103"/>
+<text x="650" y="106" font-size="21" font-weight="700" fill="#104a79">Delegate 小组</text>
+<text x="635" y="137" font-size="18" font-weight="400" fill="#233f56">在受任范围内代表人</text>
+<path d="M300 112H491M300 118H491" stroke="#8d4908" stroke-width="2.5"/><path d="M489 107L500 115L489 123Z" fill="#8d4908"/>
+<text x="400" y="97" font-size="18" font-weight="400" fill="#834310">人按约定委任</text>
+<text x="400" y="144" font-size="17" font-weight="400" fill="#233f56">限事项与有效期</text>
+<path d="M570 156V192H166V156" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="400" y="181" font-size="17" font-weight="400" fill="#964607">越界或条件改变时，交回决定</text>
+<rect x="30" y="309" width="740" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<use href="#team" x="66" y="338"/>
+<text x="415" y="341" font-size="21" font-weight="700" fill="#104a79">Product Agent Team</text>
+<text x="400" y="372" font-size="18" font-weight="400" fill="#233f56">Chief 组织方案和计划，Worker 承担具体工作</text>
+<path d="M92 156V309" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="160" y="246" font-size="17" font-weight="400" fill="#17476f">本人直接委托</text>
+<path d="M635 156V309" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="550" y="256" font-size="17" font-weight="400" fill="#17476f">按委任发出委托</text>
+<path d="M707 309V156" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="746" y="238" font-size="17" font-weight="400" fill="#964607">反馈</text>
+<text x="400" y="432" font-size="18" font-weight="400" fill="#233f56">委托专业工作时，还要说明谁能接受结果、谁能改变范围。</text>
+<text x="400" y="465" font-size="16" font-weight="400" fill="#405870">双线为有条件的授权　　实线为委托工作　　虚线为意见与例外回报</text>
+</g></svg>

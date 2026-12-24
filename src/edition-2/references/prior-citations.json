@@ -1,0 +1,46 @@
+{
+  "revision": "3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6",
+  "chapters": {
+    "query": {
+      "opportunity": 5,
+      "decision": 16,
+      "define": 30,
+      "design": 43,
+      "plan": 51,
+      "build": 57,
+      "verify": 70,
+      "launch": 80,
+      "operate": 86,
+      "iterate": 92
+    },
+    "foundations": {
+      "purpose": 3,
+      "research": 17,
+      "life": 29,
+      "map": 35
+    },
+    "p18": {
+      "practice-18": 1
+    },
+    "engineering": {
+      "report": 3,
+      "stock": 9,
+      "stock-recovery": 20,
+      "adopt": 69
+    },
+    "workspace": {
+      "where": 9,
+      "work": 40,
+      "example": 52,
+      "wiki": 68,
+      "choice": 98,
+      "notes": 120,
+      "continuity": 145,
+      "retire": 179,
+      "adopt": 189
+    },
+    "p30": {
+      "practice-30": 1
+    }
+  }
+}

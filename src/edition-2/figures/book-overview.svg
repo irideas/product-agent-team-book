@@ -1,57 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="606" viewBox="0 0 960 606" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
-<title id="title">一个人怎样组织持续研发</title>
-<desc id="desc">用户需要在出发前核实自己的申请。谁决定值得做什么，谁交出专业结果？</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#132f43"/></marker><marker id="feed" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#076e69"/></marker><marker id="right" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#9d472c"/></marker></defs>
-<rect x="0" y="0" width="960" height="606" rx="16" fill="#fbfcfe" stroke="#d6e1e7"/>
-<rect x="30" y="26" width="49" height="38" rx="10" fill="#132f43" stroke="none"/>
-<text x="54" y="53" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">01</text>
-<text x="98" y="55" fill="#132f43" font-size="28" font-weight="750" text-anchor="start">一个人怎样组织持续研发</text>
-<text x="32" y="95" fill="#51677a" font-size="18" font-weight="500" text-anchor="start">用户需要在出发前核实自己的申请。谁决定值得做什么，谁交出专业结果？</text>
-<rect x="58" y="129" width="300" height="138" rx="10" fill="#eaf2ff" stroke="#225399"/>
-<text x="208" y="161" fill="#225399" font-size="21" font-weight="750" text-anchor="middle">Product Owner Team</text>
-<text x="208" y="193" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">Human Owner 与 Delegate 小组</text>
-<text x="208" y="222" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">比较投入，确定承诺</text>
-<text x="208" y="251" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">追踪实际使用与未结义务</text>
-<rect x="602" y="129" width="300" height="138" rx="10" fill="#e5f5f2" stroke="#076e69"/>
-<text x="752" y="161" fill="#076e69" font-size="21" font-weight="750" text-anchor="middle">Product Agent Team</text>
-<text x="752" y="193" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">Chief 与 Worker</text>
-<text x="752" y="222" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">安排专业工作</text>
-<text x="752" y="251" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">交付结果并解释限制</text>
-<path d="M358 172H600" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<text x="480" y="160" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">目标、约束与委托</text>
-<path d="M602 241H360" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<text x="480" y="228" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">可行性、结果与异议</text>
-<path d="M206 267V307" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<path d="M752 267V307" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="66" y="310" width="828" height="60" rx="10" fill="#f1effb" stroke="#614a8f"/>
-<text x="480" y="348" fill="#614a8f" font-size="21" font-weight="650" text-anchor="middle">在本产品采用的组织与工程条件　·　选任成员，落实方法</text>
-<path d="M480 370V404" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="66" y="406" width="828" height="50" rx="10" fill="#132f43" stroke="none"/>
-<text x="112" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">发现</text>
-<text x="204" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">定义</text>
-<text x="158" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="296" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">设计</text>
-<text x="250" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="388" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">计划</text>
-<text x="342" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="480" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">构建</text>
-<text x="434" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="572" y="438" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">验证与确认</text>
-<text x="526" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="664" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">开放</text>
-<text x="618" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="756" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">运行</text>
-<text x="710" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<text x="848" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">迭代</text>
-<text x="802" y="438" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
-<path d="M480 456V486" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
-<rect x="256" y="488" width="448" height="57" rx="10" fill="#fff1e7" stroke="#9d472c"/>
-<text x="480" y="524" fill="#9d472c" font-size="20" font-weight="650" text-anchor="middle">交付与使用　·　组织者能及时决定吗？</text>
-<path d="M256 517H29V222H56" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
-<path d="M704 517H931V222H904" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
-<text x="140" y="508" fill="#076e69" font-size="18" font-weight="500" text-anchor="middle">使用反馈</text>
-<text x="819" y="508" fill="#076e69" font-size="18" font-weight="500" text-anchor="middle">使用反馈</text>
-<text x="480" y="580" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">单线表示工作联系，虚线表示反馈。生命周期允许并行、回返与沿用已有结果。</text>
-<text x="228" y="295" font-size="17" fill="#225399">选择承担方式</text>
-<text x="763" y="295" font-size="17" fill="#076e69">落实工作条件</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 542" role="img" aria-labelledby="t d">
+<title id="t">从一个人的需要到持续可用的服务</title><desc id="d">产品负责团队提出目标并依权限委托。产品智能体团队反馈专业判断。团队能力、采用的方法和工作条件共同支持履约。实际使用结果会改变下一次投入。</desc>
+<defs>
+<marker id="end" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#23679c"/></marker>
+<marker id="back" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#a34d12"/></marker>
+<g id="person" fill="none" stroke="#266a9e" stroke-width="3"><circle r="8" cy="-7"/><path d="M-14 14Q-14 3 0 3Q14 3 14 14"/></g>
+<g id="team"><use href="#person" transform="translate(-10 0) scale(.72)"/><use href="#person" transform="translate(10 0) scale(.72)"/></g>
+</defs>
+<rect width="800" height="542" rx="16" fill="#fbfdff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<text x="400" y="40" font-size="25" font-weight="700" fill="#133c61">从一个人的需要到持续可用的服务</text>
+<rect x="26" y="69" width="300" height="82" rx="13" fill="#fff2e5" stroke="#c87836" stroke-width="1.8"/>
+<use href="#person" x="62" y="98"/>
+<text x="191" y="101" font-size="21" font-weight="700" fill="#743808">使用者的需要</text>
+<text x="176" y="132" font-size="18" font-weight="400" fill="#233f56">谁希望改变什么</text>
+<rect x="26" y="209" width="300" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<use href="#team" x="62" y="238"/>
+<text x="191" y="241" font-size="21" font-weight="700" fill="#104a79">Product Owner Team</text>
+<text x="176" y="272" font-size="18" font-weight="400" fill="#233f56">确定价值、边界与保留决定</text>
+<rect x="460" y="209" width="305" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<use href="#team" x="496" y="238"/>
+<text x="627" y="241" font-size="21" font-weight="700" fill="#104a79">Product Agent Team</text>
+<text x="612" y="272" font-size="18" font-weight="400" fill="#233f56">判断可行性，组织专业交付</text>
+<path d="M176 151V209" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="229" y="186" font-size="17" font-weight="400" fill="#17476f">澄清需要</text>
+<path d="M326 243H460" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="393" y="232" font-size="17" font-weight="400" fill="#233f56">委托工作</text>
+<path d="M460 275H326" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="393" y="300" font-size="17" font-weight="400" fill="#964607">专业反馈</text>
+<rect x="459" y="69" width="306" height="82" rx="13" fill="#fff2e5" stroke="#c87836" stroke-width="1.8"/>
+<text x="612" y="101" font-size="21" font-weight="700" fill="#743808">实际服务</text>
+<text x="612" y="132" font-size="18" font-weight="400" fill="#233f56">能否取得可用结果</text>
+<path d="M613 209V151" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="671" y="186" font-size="17" font-weight="400" fill="#17476f">提供服务</text>
+<path d="M459 110H326" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="392" y="98" font-size="17" font-weight="400" fill="#964607">使用效果</text>
+<rect x="26" y="371" width="739" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<text x="395" y="403" font-size="21" font-weight="700" fill="#104a79">本产品实际采用的组织与工程条件</text>
+<text x="395" y="434" font-size="18" font-weight="400" fill="#233f56">成员胜任且能接责　·　工程方法适用　·　工具、信息和环境可用</text>
+<path d="M176 371V291" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="233" y="337" font-size="17" font-weight="400" fill="#17476f">支持判断</text>
+<path d="M613 371V291" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="668" y="337" font-size="17" font-weight="400" fill="#17476f">支持履行</text>
+<text x="400" y="522" font-size="16" font-weight="400" fill="#405870">框内为工作对象或承担者　　实线为工作联系　　虚线为反馈　　决定权限另有依据</text>
+</g></svg>

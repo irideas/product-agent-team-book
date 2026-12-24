@@ -11,7 +11,7 @@ from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 
-from edition_book import SOURCE, TALK, read_book, manifest, slides
+from edition_book import SOURCE, TALK, read_book, manifest, slides, lecture_title
 
 INK = '#113344'
 TEAL = '#07695f'
@@ -75,11 +75,14 @@ def page(row, number, count):
 
 
 def main():
+    title = lecture_title()
+    if title is None:
+        raise SystemExit("No lecture selected for this edition of the text")
     subprocess.run(['node', 'scripts/edition_figures.cjs'], check=True)
     (TALK / 'slides').mkdir(exist_ok=True, parents=True)
     pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
     pdf = canvas.Canvas(str(TALK/'presentation.pdf'), pagesize=(960, 540), invariant=1)
-    pdf.setTitle('Product Agent Team 2.0 · 能通知同事出发吗？')
+    pdf.setTitle('Product Agent Team 2.0 · ' + title)
     rows = slides()
     for number, row in enumerate(rows, 1):
         im = page(row, number, len(rows))

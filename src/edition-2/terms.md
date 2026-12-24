@@ -1,31 +1,31 @@
-# 术语与正文
+# 判断投入与责任时用到的术语 {#terms}
 
-2.0 把定义放在解释它的专业段落。下面按使用时最容易混淆的问题定位。读到外部资料中的相同英文名称，先确认它表达的关系。
+## 产品与投入 {#product}
 
-## 这是谁的责任 {#people}
+**产品（Product）** 持续为特定使用者解决问题。软件、数据、运行服务和必要的人工支持，往往要在一起才能兑现承诺。**项目（Project）** 是在特定目标、投入和时间约束下组织的工作。一次项目已经结束，仍可能有用户依赖原有服务。参见[谁的问题值得投入](./discovery.md)。
 
-| 查找 | 回到定义与应用 |
-|---|---|
-| Personal Agent | [持续个人协作与委任的成本](./foundations.md#purpose) |
-| Product Owner Team、Product Agent Team | [产品判断和团队整体承责](./teams.md#start) |
-| Delegate、Chief、Worker | [三种岗位类别 PostCategory](./teams.md#categories) |
-| 岗位 Post、成员 Member、任职关系 Membership | [具体的人或智能体在哪段时间担任哪个岗位](./teams.md#posts) |
-| 专业角色 Role | [谁贡献专业判断](./teams.md#contribution)与[样例中的主责和共同承担](./roles.md#budget) |
-| 委任与授权 | [哪些行动确实获准](./teams.md#authority)和[有效决定](./p26.md#practice-26) |
+**产品开发生命周期（PDLC）** 把产品机会、投入、研发、开放和持续改进放在同一个问题中考察。参见[九个阶段各自解决什么问题](./map.md#cycle)。其中发现（Discover）研究问题和机会，定义（Define）明确要提供的结果、边界和判定依据。要区分[调查、设计和建设的委托](./mandate.md)，还得看当时有效的决定。
 
-1.0 曾按 W3C ORG 解释 Membership。本版的同名术语用于任职。仅知某人归属组织并提供专业贡献，不能推出他担任过某一岗位。[对照外部原义与本书用法](./teams.md#sources)。
+## 人、团队与岗位 {#organization}
 
-## 这项工作到哪一步了 {#delivery}
+**个人智能体（Personal Agent）** 能在持续协作中帮助一个人理解、组织和推进工作。担任代理人（Delegate）时，它还要按委任履行相应的产品责任。参见[个人协作的演进](./introduction.md#intro-products)与[代理人的受托工作](./delegate.md)。
 
-- [产品 Product、项目 Project、目标 Goal、计划 Plan 和任务 Task](./foundations.md#life)　产品持续履责与阶段投入如何区分。
-- [工作项 Work Issue 与工作看板](./workspace.md#work)　谁接了哪项工作、依据如何变动。
-- [范围与演进 P02](./p02.md#practice-02)　有哪些既有承诺，怎样选择本次投入。
-- [工作产物 Artifact 与过程结果 Outcome](./terms.md#results)　稿件形成后，实际决定成立了吗？
-- [验证和确认 Verify](./query.md#verify)、[用户评价与成果接收 P18](./p18.md#practice-18)、[开放 Launch](./query.md#launch)　分别能依据什么作判断。
-- [实践改进与责任收尾 P30](./p30.md#practice-30)　项目结束时，未了义务如何继续。
+**产品负责团队（Product Owner Team）** 在本项目由 Human Owner 和 Delegate 小组共同组成。**产品智能体团队（Product Agent Team）** 由 Chief 统筹，Worker 承担具体专业工作。双方有不同的责任，依实际分工协作。[专业样例中的 Product Owner](./roles.md#budget) 是一种角色，名称相近不能用来推定一个团队的权力。
 
-## 成果到底指什么 {#results}
+**岗位类别（PostCategory）** 表达岗位所共有的职责性质，**岗位（Post）** 承载具体组织中的责任。**专业角色（Role）** 说明需要贡献哪些专业判断。**成员（Member）** 是实际参加团队的人或智能体。**任职关系（Membership）** 说明具体主体凭什么依据，在何期间担任何岗。加入团队、任职、授权、具备能力和取得工具权限可以发生在不同时间。参见[成员与任职](./teams.md#membership)及[具体动作的权源](./teams.md#authority)。
 
-工作产物（Artifact）是可以识别、取得、检查或复用的工作对象。过程结果（Outcome）指某项活动要使之成立或保持成立的实际情况。完成预算评估表，说明已经有可以检查的产物。各方是否在授权范围内确认了原预算，或者是否已正式提出变更请求，需另查[实际发生的结果](./roles.md#budget)。后者仍然不能证明新增款项已获批准。
+## 从工作到成果 {#result}
 
-[按阶段查阅样例中的成果](./cards.md)
+**工作项（Work Issue）** 围绕一个能够独立承担和判断结果的问题组织工作。调查、工程设计与后续实施都有可能各自成项。要查清已承接的范围、依赖和接收安排，再据此判断[实际能否开始](./mandate.md#ready)。
+
+**工作产物（Artifact）** 是实际形成、可以识别、取得、检查或复用的工作对象。读者能下载的读本和维护者能取得的版本化源码都是工作产物。**过程结果（Outcome）** 是实际成立的决定或状态，可能包括拒绝接受或未能恢复服务。一个决定的记录也是工作产物。判断决定是否生效，还要查谁有权作出、适用什么对象、何时生效。
+
+交付时，委托双方需要明确要交出什么、谁依据哪些事实接收。一次构建（Build）产生了可取得的制品，仍要分别查明部署了什么、使用者实际取得了什么、哪些承诺已经兑现。参见[本书分版交付的真实案例](./edition-case.md#handoff)和[样例中的成果依据](./cards.md)。
+
+<details class="previous-citations" open><summary>旧书签对照 · 仅供核对早期 2.0 引文</summary>
+
+查看[当时的原稿](https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/terms.md?plain=1#L1)，或依原链接末尾的标记定位原文。
+
+<a id="people" href="https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/terms.md?plain=1#L5">people</a> <a id="delivery" href="https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/terms.md?plain=1#L18">delivery</a> <a id="results" href="https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/terms.md?plain=1#L27">results</a>
+
+</details>

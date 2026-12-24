@@ -1,10 +1,10 @@
 :root {
-  --vp-c-brand-1: #116968;
-  --vp-c-brand-2: #07504e;
-  --vp-c-brand-3: #095752;
+  --vp-c-brand-1: #075e99;
+  --vp-c-brand-2: #174f85;
+  --vp-c-brand-3: #155990;
   --vp-sidebar-width: 260px;
 }
-.dark { --vp-c-brand-1: #7ee7d8; }
+.dark { --vp-c-brand-1: #9bd2ff; }
 body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
 .vp-doc p { font-size: 17px; line-height: 1.93; letter-spacing: .015em; }
 .vp-doc h1 { font-size: clamp(1.72rem, 2.3vw, 2.16rem); line-height: 1.38; letter-spacing: .01em; }
@@ -23,7 +23,7 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
   border-radius: .42rem; background: var(--vp-c-brand-3); padding: 3px 10px;
 }
 .VPSidebarItem.is-active > .item > .link .text { color: white !important; }
-.dark .VPSidebarItem.is-active > .item > .link { background: #07504e; }
+.dark .VPSidebarItem.is-active > .item > .link { background: #174f85; }
 .vp-doc :target { scroll-margin-top: 115px; }
 .vp-doc tr:has(:target) { background: var(--vp-c-brand-soft); }
 .vp-doc img { cursor: zoom-in; background: white; }
@@ -64,3 +64,17 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
   .vp-doc h2 { font-size: 1.23rem; line-height:1.56; }
   .vp-doc h3 { font-size: 1.14rem; }
 }
+
+.vp-doc .real-case { background:#f6f2ff; border-inline-start:4px solid #9973ce; padding:1rem clamp(.75rem,2vw,1.45rem); }
+.dark .vp-doc .real-case { background:#272137; border-color:#c4a4f7; }
+.vp-doc .real-case > h2:first-child { margin-top:0; border:0; padding-top:.25rem; }
+@media (min-width:1280px) {
+  .VPNavBar .content-body .VPNavBarSearch { justify-content:center; }
+}
+
+:root:not(.dark) .VPSidebarItem.is-active > .item > .link { background:#e7f4ff; }
+:root:not(.dark) .VPSidebarItem.is-active > .item > .link .text { color:#104a79 !important; }
+.previous-citations:not(:has(:target)) { display:none; }
+.previous-citations { margin-block:2.5rem 1rem; color:var(--vp-c-text-2); }
+.previous-citations a { display:inline-block; padding-inline:.25rem; }
+.previous-citations a:target { background:#fff3e8; color:#a33e08; outline:2px solid; }

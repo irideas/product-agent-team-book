@@ -74,7 +74,11 @@ def read_book(source=SOURCE):
                 links[key].append(f"[P{number}](./{slug}.md#practice-{number})")
         elif slug == "roles":
             anchors = set()
+            part = None
             for row in text.splitlines():
+                heading = re.search(r'^## (.+?) \{#([\w-]+)\}$', row)
+                if heading:
+                    part = heading.groups()
                 anchor = re.search(r'id="(design-[a-z]+)"', row)
                 if anchor:
                     label = row.split("</span>")[1].split(" · ")[0]
@@ -83,9 +87,10 @@ def read_book(source=SOURCE):
                     anchors.add(anchor[1])
                     for url in REF.findall(row):
                         links[urls[url]].append(f"[{label}](./roles.md#{anchor[1]})")
-        elif slug == "query":
-            for key in used:
-                links[key].append("[界定试做范围](./query.md#define)")
+                elif part:
+                    for url in REF.findall(row):
+                        if url in urls:
+                            links[urls[url]].append(f"[{part[0]}](./roles.md#{part[1]})")
         else:
             for key in used:
                 links.setdefault(key, [])
@@ -116,12 +121,29 @@ def read_book(source=SOURCE):
     return drafts
 
 
+def lecture_title():
+    """A null selection never opens slide sources or the historical PDF."""
+    title = json.loads((SOURCE / 'publication.json').read_text())['presentation']
+    if title is not None and (not isinstance(title, str) or not title.strip() or '\\n' in title):
+        raise ValueError('Expected a lecture title or null')
+    return title
+
+
+def selected_lecture(title, drafts):
+    if title is None:
+        return {}
+    expected = json.loads((TALK/'manifest.json').read_text())
+    if not slides() or manifest(drafts) != expected:
+        raise ValueError('Lecture inputs or outputs changed. Remake and review the lecture.')
+    return expected['files']
+
+
 def slides():
     return json.loads((SOURCE / 'lecture.json').read_text())
 
 
 def manifest(book):
-    inputs = [SOURCE/'lecture.json', SOURCE/'contents.json', Path('scripts/edition_lecture.py'),
+    inputs = [SOURCE/'publication.json', SOURCE/'lecture.json', SOURCE/'contents.json', Path('scripts/edition_lecture.py'),
               Path('scripts/edition_figures.cjs'), *sorted((SOURCE/'figures').glob('*.svg'))]
     sources = {str(p.as_posix()): sha256(p.read_bytes().replace(b'\r\n', b'\n')).hexdigest() for p in inputs}
     # Includes selected, resolved card bodies. Changes to an unrelated 1.0 file don't affect the talk.
@@ -152,9 +174,9 @@ def identity():
                 anchor=f'build-{run}-{attempt}')
 
 
-def presentation():
-    chapters = ['# 能通知大家出发吗？',
-                '2.0 · 合成教学推演。图像、讲解和原文可分别查阅。在 PDF 中点击任意一页可在线打开相应正文。',
+def presentation(title):
+    chapters = ['# '+title,
+                '2.0 · 图像、讲解和原文可分别查阅。在 PDF 中点击任意一页可在线打开相应正文。',
                 '<a href="/2.0/downloads/presentation.pdf" download>取得 PDF</a>　·　'
                 '<a href="/2.0/downloads/reading.zip" download>取得离线读本 ZIP</a>']
     for i, (key, title, ref, question, *items) in enumerate(slides(), 1):
@@ -180,9 +202,8 @@ def empty_generated(folder):
 def stage():
     info = identity()
     drafts = read_book()
-    expected = json.loads((TALK/'manifest.json').read_text())
-    if manifest(drafts) != expected:
-        raise ValueError('Lecture inputs or outputs changed. Remake and review the lecture.')
+    info['presentation'] = lecture_title()
+    files = selected_lecture(info['presentation'], drafts)
     order = json.loads((SOURCE/'contents.json').read_text())
     ids = [slug for _, items in order for slug, _ in items]
     if len(ids) != len(set(ids)) or drafts.keys() != set(ids):
@@ -192,7 +213,7 @@ def stage():
     shutil.copyfile(SOURCE/'contents.json', OUTPUT/'contents.json')
     public = OUTPUT/'public'
     shutil.copytree(SOURCE/'figures', public/'figures')
-    for name in expected['files']:
+    for name in files:
         dest = public/name if '/' in name else public/'downloads'/name
         dest.parent.mkdir(exist_ok=True)
         shutil.copyfile(TALK/name, dest)
@@ -207,7 +228,8 @@ def stage():
     record += '\n\n构建时间只标识制作，不表示何时已开放。'
     drafts['changes'] = ('---\nsearch: false\nsidebar: false\nprev: false\nnext: false\n---\n'
                          + Path('changes/2.0.md').read_text().replace('\n\n','\n\n'+record+'\n\n',1))
-    drafts['presentation'] = presentation()
+    if files:
+        drafts['presentation'] = presentation(info['presentation'])
     # Reserve figure space before navigating to a late fragment on a cold load.
     layout = []
     for figure in sorted((SOURCE/'figures').glob('*.svg')):
@@ -219,7 +241,29 @@ def stage():
     in_use = set()
     for slug, text in drafts.items():
         (OUTPUT/(slug+'.md')).write_bytes(text.replace('](./figures/', '](/figures/').encode())
-    print(label, len(drafts), 'pages', len(expected['files']), 'fixed lecture outputs')
+    print(label, len(drafts), 'pages', len(files), 'fixed lecture outputs')
+
+
+def prior_citations(edition):
+    """Resolve issued fragments against the exact former text, outside the current reading tree."""
+    history = json.loads((SOURCE/'references/prior-citations.json').read_text())
+    repo = 'https://github.com/irideas/product-agent-team-book/blob/' + history['revision']
+    for slug, anchors in history['chapters'].items():
+        path = edition / (slug + '.html')
+        if path.exists():
+            raise ValueError(f'Address {slug} already in use. Resolve previous citations first.')
+        original = f'{repo}/src/edition-2/{slug}.md?plain=1'
+        lines = ''.join(f'<li id="{key}"><a href="{original}#L{num}">{key} · 原稿第 {num} 行</a></li>'
+                        for key, num in anchors.items())
+        html = ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
+                '<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">'
+                '<title>旧版引文 · 2.0</title><style>body{max-width:36em;margin:3rem auto;padding:0 1rem;'
+                'font:18px/1.9 system-ui}a{color:#075e99}li:target{background:#fff3e8;outline:2px solid #a33e08}</style>'
+                '<h1>此章已经退出当前读本</h1><p>原引文属于 2.0 的早期稿件。若从旧 PDF 或书签来，'
+                '选中相应段落可核对当时的文字。历史原稿仅供追溯。</p>'
+                f'<p><a href="/2.0/">阅读当前正文</a> · <a href="{original}">查看早期原稿</a></p>'
+                f'<ul>{lines}</ul></html>')
+        path.write_bytes(html.encode())
 
 
 def finish():
@@ -228,7 +272,20 @@ def finish():
     site = REVIEW / 'site'
     shutil.copytree(OUTPUT/'.vitepress/dist', site/'2.0')
     mount(site)
-    shutil.copyfile(TALK/'manifest.json', REVIEW/'lecture.json')
+    edition = site/'2.0'
+    prior_citations(edition)
+    title = json.loads((edition/'build.json').read_text())['presentation']
+    if title != lecture_title():
+        raise ValueError('Selection changed between preparation and export')
+    if title is not None:
+        for name, digest in selected_lecture(title, read_book()).items():
+            path = edition/name if '/' in name else edition/'downloads'/name
+            if sha256(path.read_bytes()).hexdigest() != digest:
+                raise ValueError('Staged lecture changed: '+name)
+        shutil.copyfile(TALK/'manifest.json', REVIEW/'lecture.json')
+    elif (edition/'slides').exists() or (edition/'downloads/presentation.pdf').exists() or (edition/'presentation.html').exists():
+        raise ValueError('Unselected lecture in current edition')
+    (edition/'downloads').mkdir(exist_ok=True)
     export(site, REVIEW)
     listing = ''.join(f'{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REVIEW).as_posix()}\n'
                       for p in sorted(REVIEW.rglob('*')) if p.is_file())

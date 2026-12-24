@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-个人怎样借助 Personal Agent 判断一个软件产品是否值得投入？把哪些工作交给专业团队，如何决定交付范围，又怎样从用户实际得到的结果判断是否继续？本书以 Web 软件产品为例，研究通用工程体系、团队组织与能力，以及它们在具体产品开发中的采用。
+个人怎样借助 Personal Agent 判断一个软件产品是否值得投入？把哪些工作交给专业团队，如何决定交付范围，又怎样从用户实际得到的结果判断是否继续？本书以电子书自身的开发经历为主要实例，研究通用工程体系、团队组织与能力，以及它们在具体产品开发中的采用。
 
 **[阅读当前公开版](https://product-agent-team.irideas.pro/)**　·　[1.0 冻结读本](https://product-agent-team.irideas.pro/1.0/)　·　[2.0 变更说明](CHANGELOG.md)
 
@@ -20,6 +20,6 @@
 
 从[工程文档及适用版本](docs/README.md#版本与适用范围)确认工作依据，在[工作项](https://github.com/irideas/product-agent-team-book/issues)查看当前问题与交付条件。以下源码与文档链接随开发分支变化。
 
-- [书稿和原图](src/edition-2/)、[阅读顺序](src/edition-2/contents.json)、[站点](src/edition-2/.vitepress/)、[演示编辑源](src/edition-2/lecture.json)和[固定制品选择](artifacts/README.md)分别维护。方法原稿指向固定 AWS 成果，在线和离线读本提供本书相应解读及精确回链。工程文档与研究资料不作为书站正文。
+- [书稿和原图](src/edition-2/)、[阅读顺序](src/edition-2/contents.json)、[站点](src/edition-2/.vitepress/)、[本次宣讲选择](src/edition-2/publication.json)和[固定制品选择](artifacts/README.md)分别维护。方法原稿指向固定 AWS 成果，在线和离线读本提供本书相应解读及精确回链。工程文档与研究资料不作为书站正文。
 - 使用 Node 24.24.0、npm 11.21.3 和 Python 3。完整克隆含冻结版固定交付对象，浅克隆先按出版操作取回。随后在仓库根依次运行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`。Windows 等价步骤及重制条件见[出版操作](docs/operations/publishing.md)。
 - 网站位于 `build/review/site`。保留整个 `build/review` 目录，从 `book.html` 或 `chapters.html` 离线阅读并取得附件。本地结果只供预览。正式出版须选定主干提交的构建制品，并确认读者实际取得的版本。

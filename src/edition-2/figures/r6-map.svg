@@ -1,36 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="593" viewBox="0 0 960 593" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
-<title id="title">从眼下的问题找依据</title>
-<desc id="desc">按需要进入对应正文。左列提出问题，中列提供起点，右列给出继续追问的方向。</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#132f43"/></marker><marker id="feed" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#076e69"/></marker><marker id="right" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#9d472c"/></marker></defs>
-<rect x="0" y="0" width="960" height="593" rx="16" fill="#fbfcfe" stroke="#d6e1e7"/>
-<rect x="30" y="26" width="49" height="38" rx="10" fill="#132f43" stroke="none"/>
-<text x="54" y="53" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">05</text>
-<text x="98" y="55" fill="#132f43" font-size="28" font-weight="750" text-anchor="start">从眼下的问题找依据</text>
-<text x="32" y="95" fill="#51677a" font-size="18" font-weight="500" text-anchor="start">按需要进入对应正文。左列提出问题，中列提供起点，右列给出继续追问的方向。</text>
-<rect x="31" y="129" width="897" height="68" rx="10" fill="#fff1e7" stroke="none"/>
-<text x="60" y="172" fill="#9d472c" font-size="18" font-weight="700" text-anchor="start">01</text>
-<text x="117" y="172" fill="#9d472c" font-size="21" font-weight="750" text-anchor="start">值得继续吗</text>
-<text x="494" y="172" fill="#132f43" font-size="20" font-weight="500" text-anchor="middle">机会与投入</text>
-<text x="778" y="172" fill="#132f43" font-size="19" font-weight="500" text-anchor="middle">何时缩小、退出</text>
-<rect x="31" y="211" width="897" height="68" rx="10" fill="#eaf2ff" stroke="none"/>
-<text x="60" y="254" fill="#225399" font-size="18" font-weight="700" text-anchor="start">02</text>
-<text x="117" y="254" fill="#225399" font-size="21" font-weight="750" text-anchor="start">谁能接手</text>
-<text x="494" y="254" fill="#132f43" font-size="20" font-weight="500" text-anchor="middle">任职与代表权</text>
-<text x="778" y="254" fill="#132f43" font-size="19" font-weight="500" text-anchor="middle">未结义务交给谁</text>
-<rect x="31" y="293" width="897" height="68" rx="10" fill="#f1effb" stroke="none"/>
-<text x="60" y="336" fill="#614a8f" font-size="18" font-weight="700" text-anchor="start">03</text>
-<text x="117" y="336" fill="#614a8f" font-size="21" font-weight="750" text-anchor="start">能自主承担多少</text>
-<text x="494" y="336" fill="#132f43" font-size="20" font-weight="500" text-anchor="middle">专业判断与监督</text>
-<text x="778" y="336" fill="#132f43" font-size="19" font-weight="500" text-anchor="middle">何时由人接管</text>
-<rect x="31" y="375" width="897" height="68" rx="10" fill="#e5f5f2" stroke="none"/>
-<text x="60" y="418" fill="#076e69" font-size="18" font-weight="700" text-anchor="start">04</text>
-<text x="117" y="418" fill="#076e69" font-size="21" font-weight="750" text-anchor="start">方法怎样落到本地</text>
-<text x="494" y="418" fill="#132f43" font-size="20" font-weight="500" text-anchor="middle">适用条件与组合</text>
-<text x="778" y="418" fill="#132f43" font-size="19" font-weight="500" text-anchor="middle">旧依据还能否沿用</text>
-<rect x="31" y="457" width="897" height="68" rx="10" fill="#edf2f6" stroke="none"/>
-<text x="60" y="500" fill="#132f43" font-size="18" font-weight="700" text-anchor="start">05</text>
-<text x="117" y="500" fill="#132f43" font-size="21" font-weight="750" text-anchor="start">现在能交什么</text>
-<text x="494" y="500" fill="#132f43" font-size="20" font-weight="500" text-anchor="middle">接收范围与证据</text>
-<text x="778" y="500" fill="#132f43" font-size="19" font-weight="500" text-anchor="middle">还缺什么开放条件</text>
-<text x="480" y="565" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">用图下文字打开正文。定位顺序不表示业务前置、批准次序或岗位隶属。</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 486" role="img" aria-labelledby="t d">
+<title id="t">带着自己的问题往返查阅</title><desc id="d">从投入、委托、接续三个判断进入对应方法和专业依据。查明事实后再回到原问题。</desc>
+<defs>
+<marker id="end" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#23679c"/></marker>
+<marker id="back" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#a34d12"/></marker>
+<g id="person" fill="none" stroke="#266a9e" stroke-width="3"><circle r="8" cy="-7"/><path d="M-14 14Q-14 3 0 3Q14 3 14 14"/></g>
+<g id="team"><use href="#person" transform="translate(-10 0) scale(.72)"/><use href="#person" transform="translate(10 0) scale(.72)"/></g>
+</defs>
+<rect width="800" height="486" rx="16" fill="#fbfdff"/><g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<text x="400" y="40" font-size="25" font-weight="700" fill="#133c61">带着自己的问题往返查阅</text>
+<rect x="35" y="75" width="286" height="82" rx="13" fill="#fff2e5" stroke="#c87836" stroke-width="1.8"/>
+<text x="178" y="107" font-size="21" font-weight="700" fill="#743808">值得投入吗</text>
+<text x="178" y="138" font-size="18" font-weight="400" fill="#233f56">谁受阻，代价转给谁</text>
+<rect x="476" y="75" width="288" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<text x="620" y="107" font-size="21" font-weight="700" fill="#104a79">发现、投入与效果</text>
+<text x="620" y="138" font-size="18" font-weight="400" fill="#233f56">P01　P03　P04</text>
+<path d="M321 104H476" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="398" y="94" font-size="17" font-weight="400" fill="#233f56">深入查阅</text>
+<path d="M476 139H321" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="398" y="162" font-size="17" font-weight="400" fill="#964607">带回依据</text>
+<rect x="35" y="203" width="286" height="82" rx="13" fill="#fff2e5" stroke="#c87836" stroke-width="1.8"/>
+<text x="178" y="235" font-size="21" font-weight="700" fill="#743808">现在可托付什么</text>
+<text x="178" y="266" font-size="18" font-weight="400" fill="#233f56">谁能改变范围与预算</text>
+<rect x="476" y="203" width="288" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<text x="620" y="235" font-size="21" font-weight="700" fill="#104a79">范围、任职与授权</text>
+<text x="620" y="266" font-size="18" font-weight="400" fill="#233f56">P02　P26　角色与成果</text>
+<path d="M321 232H476" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="398" y="222" font-size="17" font-weight="400" fill="#233f56">深入查阅</text>
+<path d="M476 267H321" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="398" y="290" font-size="17" font-weight="400" fill="#964607">带回依据</text>
+<rect x="35" y="331" width="286" height="82" rx="13" fill="#fff2e5" stroke="#c87836" stroke-width="1.8"/>
+<text x="178" y="363" font-size="21" font-weight="700" fill="#743808">能由别人接办吗</text>
+<text x="178" y="394" font-size="18" font-weight="400" fill="#233f56">原约定还有哪些待履行</text>
+<rect x="476" y="331" width="288" height="82" rx="13" fill="#e8f4ff" stroke="#77acd3" stroke-width="1.8"/>
+<text x="620" y="363" font-size="21" font-weight="700" fill="#104a79">岗位能力与接续</text>
+<text x="620" y="394" font-size="18" font-weight="400" fill="#233f56">P27　本书分版交付案例</text>
+<path d="M321 360H476" stroke="#23679c" stroke-width="2.5" fill="none" marker-end="url(#end)"/>
+<text x="398" y="350" font-size="17" font-weight="400" fill="#233f56">深入查阅</text>
+<path d="M476 395H321" stroke="#a34d12" stroke-width="2.5" fill="none" stroke-dasharray="7 5" marker-end="url(#back)"/>
+<text x="398" y="418" font-size="17" font-weight="400" fill="#964607">带回依据</text>
+<text x="400" y="466" font-size="16" font-weight="400" fill="#405870">实线表示从问题查知识　　虚线表示带回判断依据　　各行可独立进入，读法见图下链接</text>
+</g></svg>
