@@ -54,6 +54,14 @@
 
 本书用 Membership 表达上述任职。外部 [W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships) 的 Membership 关联主体、组织和角色，另以 holds 和 heldBy 表达岗位任职的两个方向。引用外部资料时保留原义。查“谁在此岗”和“此人担任何岗”可以从同一项任职互查。
 
+### 从一个岗位查到实际承担者 {#team-relationships}
+
+![本书主案中，产品负责团队设 Delegate 岗，产品智能体团队设一个 Chief 岗和至少一个 Worker 岗。每岗只属一方一类，岗位与专业角色可多对多。任职把一个人或智能体与一个岗位在有效期间内联系起来。](./figures/team-relationships.svg)
+
+*图中箭头表示沿哪条关系查证。查工作分工走向专业角色，查谁实际承担则要找当时有效的任职。*
+
+换任时，先确定岗位的归属和类别，再找岗位承担的专业工作。岗位暂时空缺，责任仍在。查到多位任职者时，要比对任期是否重叠、这个岗位是否允许共任。Chief 岗在同一时点至多一人在任。反过来，同一成员兼任两岗，只结束其中一项任职时，另一项仍按自己的依据判断。若要由独立于作者的人评议，就须另找适任者。最后再查[谁有权让决定生效](#authority)。
+
 ## 在具体动作前查权源 {#authority}
 
 <small>如从旧宣讲进入，可[对照当时的段落](https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/teams.md?plain=1#L141)。</small>

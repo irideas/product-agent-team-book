@@ -12,7 +12,7 @@
 
 **个人智能体（Personal Agent）** 能在持续协作中帮助一个人理解、组织和推进工作。担任代理人（Delegate）时，它还要按委任履行相应的产品责任。参见[个人协作的演进](./introduction.md#intro-products)与[代理人的受托工作](./delegate.md)。
 
-**产品负责团队（Product Owner Team）** 在本项目由 Human Owner 和 Delegate 小组共同组成。**产品智能体团队（Product Agent Team）** 由 Chief 统筹，Worker 承担具体专业工作。双方有不同的责任，依实际分工协作。[专业样例中的 Product Owner](./roles.md#budget) 是一种角色，名称相近不能用来推定一个团队的权力。
+**产品负责团队（Product Owner Team）** 对方向、价值、范围、重要投入与持续承诺作出或取得有效决定，跟进使用后果。本项目由 Human Owner 与 Delegate 小组[共同履责](./teams.md#teams)。**产品智能体团队（Product Agent Team）** 由 Chief 统筹，Worker 承担具体专业工作。双方有不同的责任，依实际分工协作。[专业样例中的 Product Owner](./roles.md#budget) 是一种角色，名称相近不能用来推定一个团队的权力。
 
 **岗位类别（PostCategory）** 表达岗位所共有的职责性质，**岗位（Post）** 承载具体组织中的责任。**专业角色（Role）** 说明需要贡献哪些专业判断。**成员（Member）** 是实际参加团队的人或智能体。**任职关系（Membership）** 说明具体主体凭什么依据，在何期间担任何岗。加入团队、任职、授权、具备能力和取得工具权限可以发生在不同时间。参见[成员与任职](./teams.md#membership)及[具体动作的权源](./teams.md#authority)。
 
