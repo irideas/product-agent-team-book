@@ -145,6 +145,9 @@ def export(site, review):
         body = re.sub(r'src="([^"]+)"', image, body)
         body = re.sub(r'<details class="previous-citations".*?</details>', '', body, flags=re.S)
         body = wrap_tables(body)
+        # The site offers an archive. Its offline equivalent navigates in this file.
+        body = re.sub(r'<a\b(?=[^>]*\bhref="#toc")[^>]*>',
+                      lambda m: re.sub(r'\sdownload(?:="[^"]*")?(?=\s|>)', '', m[0]), body)
         body = body.replace('取得离线读本 ZIP', '返回本读本目录')
         anchors = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, re.S)
         context = ''.join(f'<a href="#{k}">{re.sub("<[^>]+>", "", t).strip()}</a>　' for k,t in anchors)

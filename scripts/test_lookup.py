@@ -33,29 +33,35 @@ class LookupTest(unittest.TestCase):
             self.assertIn(f"./roles.md#{fragment}", cards.split("{#aws-l245}")[1].split("### ")[0])
         self.assertEqual(cards.count("./scope.md#practice-02"), 14)
 
+    def relocate_owner(self):
+        # A temporary name must not overwrite an actual chapter on POSIX.
+        target = self.source / "relocated-po-in-test.md"
+        self.assertFalse(target.exists())
+        (self.source / "role-product-owner.md").rename(target)
+
     def test_professional_routes_follow_role_and_phase(self):
-        (self.source / "role-product-owner.md").rename(self.source / "value.md")
+        self.relocate_owner()
         book = read_book(self.source)
         table = book["contributions"]
-        self.assertIn("[0 / 3](./value.md#design)", table)
+        self.assertIn("[0 / 3](./relocated-po-in-test.md#design)", table)
         self.assertIn("[9 / 2](./role-business-analyst.md#define)", table)
         def card(n):
             return book["cards"].split("{#aws-l%d}" % n)[1].split("### ")[0]
-        self.assertIn("./value.md#design", card(245))
+        self.assertIn("./relocated-po-in-test.md#design", card(245))
         self.assertIn("./role-product-sponsor.md#design", card(245))
         self.assertIn("./role-business-analyst.md#define", card(184))
         self.assertNotIn("](./role-", card(199))
         self.assertIn("./role-developer.md#build", card(402))
 
     def test_first_role_links_use_this_edition(self):
-        (self.source / "role-product-owner.md").rename(self.source / "value.md")
+        self.relocate_owner()
         cards = read_book(self.source)["cards"]
         self.assertNotRegex(cards, r'/1\.0/topics/roles/[^)]+#aws-\d+-')
         def first(n):
             return cards.split("{#aws-l%d}" % n)[1].split("回到正文")[0]
         self.assertIn("./role-architect.md#define", first(184))
         self.assertIn("./role-business-analyst.md#define", first(184))
-        self.assertIn("./value.md#design", first(245))
+        self.assertIn("./relocated-po-in-test.md#design", first(245))
         self.assertIn("./role-product-sponsor.md#operate", first(605))
         self.assertNotIn("](./role-", first(199))
 

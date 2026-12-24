@@ -12,7 +12,7 @@
 
 ### 为什么同一个作者不能代表同一笔责任
 
-团队却把整书目标放进[一项贯穿多个批次的工作记录](https://github.com/irideas/product-agent-team-book/issues/8)。独立审读者已经能用[第一批](https://github.com/irideas/product-agent-team-book/tree/51f72c7648c14b4ccd7b6f4cc03489c86164f076)区分调查、设计和建设的许可。接着，能否据同一要求判断[配置变化后的证据](https://github.com/irideas/product-agent-team-book/tree/450eccfd99fbf89babf369dcfcc1d286a58d6a2d)，还需要另一份可用的专业解释。到[开放与持续服务](https://github.com/irideas/product-agent-team-book/tree/c993d14b98ac574d123b079ce6494db7c643fcdc)，读者又要从成果卡回到同版角色。回程仍指向旧版，前面已成立的判断就无法替这个入口作证。
+团队却把整书目标放进[一项贯穿多个批次的工作记录](https://github.com/irideas/product-agent-team-book/issues/8)。独立审读者已经能用[第一批](https://github.com/irideas/product-agent-team-book/tree/51f72c7648c14b4ccd7b6f4cc03489c86164f076)区分调查、设计和建设的许可。接着，能否据同一要求判断[配置变化后的证据](https://github.com/irideas/product-agent-team-book/tree/450eccfd99fbf89babf369dcfcc1d286a58d6a2d)，还需要另一份可用的专业解释。到[开放与持续服务](https://github.com/irideas/product-agent-team-book/tree/c993d14b98ac574d123b079ce6494db7c643fcdc)，读者又要从成果卡回到同版角色。卡末尾的回链已能返回本版，但卡首主责和共同承担者的链接仍指向旧版。前面已成立的判断无法替这个入口作证。
 
 三次用到相同仓库和合编者，读者能分别获得的结果、会据此继续的工作和会使结果被退回的事实都不相同。团队保留了不同批次的提交和反馈，却没有在起初就按这些差异界定责任。即便[回程得到修正](https://github.com/irideas/product-agent-team-book/commit/69692bb)，一个刚接任的人仍无法从整书目标判断哪一笔工作已经结束。
 
