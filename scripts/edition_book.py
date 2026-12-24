@@ -67,12 +67,18 @@ def add_professional_routes(refs, facts, cards, drafts, links):
     if set(profiles) != set(roles):
         raise ValueError(f'Missing professional roles {set(roles) - profiles.keys()}')
 
+    # Keep the frozen source intact. Link the responsibility line and the
+    # return path to the same role and phase, even if its article moves.
+    by_card = defaultdict(dict)
     column_names = ['发现','定义','设计','规划','建设','验证与确认','开放','运行','改进']
     table = ['| 专业角色 | ' + ' | '.join(column_names) + ' |',
              '|---|' + '---:|' * len(phases)]
     for role in roles:
         slug, name = profiles[role]
         article = drafts[slug]
+        original = re.search(re.escape(facts["sourceBase"]) + r'roles/([a-z-]+)\.md\)', article)
+        if not original:
+            raise ValueError(f'Missing role source for {role}')
         cells = [f'[{name}](./{slug}.md#professional-role)']
         for stage, phase in enumerate(phases, 1):
             anchor = phase.lower()
@@ -94,11 +100,32 @@ def add_professional_routes(refs, facts, cards, drafts, links):
                     key = f'aws-l{n}'
                     label = cards[key][1].split('<summary>')[1].split('</summary>')[0].split('　·')[0]
                     targets.append(f'[{label}](./cards.md#{key})')
-                    links[key].append(f'[{name}（{duty}）](./{slug}.md#{anchor})')
+                    prior = (f"/topics/roles/{original[1]}.html", f"aws-{stage}-{anchor}")
+                    target = f"./{slug}.md#{anchor}"
+                    by_card[key][prior] = (duty, target)
+                    links[key].append(f'[{name}（{duty}）]({target})')
                 parts.append(f'**{duty}**　' + '、'.join(targets) + '。')
             article = article.replace(marker, '\n\n'.join(parts))
         drafts[slug] = article
         table.append('| ' + ' | '.join(cells) + ' |')
+    for key, (phase, body) in cards.items():
+        expected = by_card[key].copy()
+        duties = []
+
+        def link_member(match):
+            label, path, anchor = match.groups()
+            if not re.fullmatch(r'aws-\d+-[a-z-]+', anchor):
+                return match[0]  # a related card, resolved in read_book
+            if (path, anchor) not in expected:
+                raise ValueError(f'{key} has unexpected role or phase: {path}#{anchor}')
+            duty, target = expected.pop((path, anchor))
+            duties.append(duty)
+            return f'[{label}]({target})'
+
+        cards[key] = (phase, LEGACY.sub(link_member, body))
+        if expected or (duties and duties[0] != '主责'):
+            raise ValueError(f'{key} must give the primary and shared roles for this phase')
+
     marker = '<!-- role-distribution -->'
     if drafts['contributions'].count(marker) != 1:
         raise ValueError('Check contribution table location')

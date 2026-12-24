@@ -47,6 +47,25 @@ class LookupTest(unittest.TestCase):
         self.assertNotIn("](./role-", card(199))
         self.assertIn("./role-developer.md#build", card(402))
 
+    def test_first_role_links_use_this_edition(self):
+        (self.source / "role-product-owner.md").rename(self.source / "value.md")
+        cards = read_book(self.source)["cards"]
+        self.assertNotRegex(cards, r'/1\.0/topics/roles/[^)]+#aws-\d+-')
+        def first(n):
+            return cards.split("{#aws-l%d}" % n)[1].split("回到正文")[0]
+        self.assertIn("./role-architect.md#define", first(184))
+        self.assertIn("./role-business-analyst.md#define", first(184))
+        self.assertIn("./value.md#design", first(245))
+        self.assertIn("./role-product-sponsor.md#operate", first(605))
+        self.assertNotIn("](./role-", first(199))
+
+    def test_wrong_stage_cannot_fall_back_to_old_edition(self):
+        file = self.refs / "results.md"
+        file.write_text(file.read_text().replace("architect.html#aws-2-define",
+                                                "architect.html#aws-3-design", 1))
+        with self.assertRaisesRegex(ValueError, "unexpected role or phase"):
+            read_book(self.source)
+
     def test_shared_work_cannot_duplicate_a_primary_or_foreign_card(self):
         path = self.refs / "shared-work.json"
         original = path.read_text()
