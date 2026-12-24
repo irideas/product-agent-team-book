@@ -104,7 +104,7 @@ def manifest(book):
     sources = {str(p.as_posix()): sha256(p.read_bytes().replace(b'\r\n', b'\n')).hexdigest() for p in inputs}
     # Includes selected, resolved card bodies. Changes to an unrelated 1.0 file don't affect the talk.
     sources.update({name + '.md': sha256(text.encode()).hexdigest() for name, text in book.items()})
-    paths = ['lecture.pptx', 'presentation.pdf', *(f'slides/{i:02}.webp' for i in range(1, len(slides())+1))]
+    paths = ['presentation.pdf', *(f'slides/{i:02}.webp' for i in range(1, len(slides())+1))]
     return {'version': '2.0', 'inputs': sources,
             'files': {file: sha256((TALK/file).read_bytes()).hexdigest() for file in paths}}
 
@@ -132,8 +132,8 @@ def identity():
 
 def presentation():
     chapters = ['# 能通知大家出发吗？',
-                '2.0 · 合成教学推演。图像、讲解和原文可分别查阅。下载文件中点击一页可在线打开相应正文。',
-                '<a href="/2.0/downloads/presentation.pdf" download>取得 PDF</a>　·　<a href="/2.0/downloads/lecture.pptx" download>取得 PPTX</a>　·　'
+                '2.0 · 合成教学推演。图像、讲解和原文可分别查阅。在 PDF 中点击任意一页可在线打开相应正文。',
+                '<a href="/2.0/downloads/presentation.pdf" download>取得 PDF</a>　·　'
                 '<a href="/2.0/downloads/reading.zip" download>取得离线读本 ZIP</a>']
     for i, (key, title, ref, question, *items) in enumerate(slides(), 1):
         slug, _, fragment = ref.partition('#')

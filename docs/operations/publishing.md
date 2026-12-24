@@ -26,7 +26,7 @@ python -m http.server 4173 --bind 127.0.0.1 --directory build/review/site
 
 ## 重制或更换选件
 
-若演示输入改变，在装有可见 Chrome、微软雅黑、Python 的 Pillow、python-pptx、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，确认 PDF 和 PPTX 选用同一页稿，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
+若演示输入改变，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
 
 1.0 只按[选件依据](../../artifacts/editions/1.0/README.md)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
 

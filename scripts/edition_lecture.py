@@ -6,8 +6,6 @@ from pathlib import Path
 import subprocess
 
 from PIL import Image, ImageDraw, ImageFont
-from pptx import Presentation
-from pptx.util import Inches
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
@@ -82,8 +80,6 @@ def main():
     pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
     pdf = canvas.Canvas(str(TALK/'presentation.pdf'), pagesize=(960, 540), invariant=1)
     pdf.setTitle('Product Agent Team 2.0 · 能通知同事出发吗？')
-    deck = Presentation()
-    deck.slide_width, deck.slide_height = Inches(40/3), Inches(7.5)
     rows = slides()
     for number, row in enumerate(rows, 1):
         im = page(row, number, len(rows))
@@ -93,10 +89,6 @@ def main():
         out = BytesIO()
         im.save(out, 'PNG')
         raw = out.getvalue()
-        slide = deck.slides.add_slide(deck.slide_layouts[6])
-        pic = slide.shapes.add_picture(BytesIO(raw), 0, 0, deck.slide_width, deck.slide_height)
-        pic.click_action.hyperlink.address = url
-        slide.notes_slide.notes_text_frame.text = note
         pdf.drawImage(ImageReader(BytesIO(raw)), 0, 0, 960, 540)
         pdf.linkURL(url, (0, 0, 960, 540), relative=0)
         pdf.bookmarkPage(row[0])
@@ -107,11 +99,10 @@ def main():
         txt.textLines(note)
         pdf.drawText(txt)
         pdf.showPage()
-    deck.save(TALK/'lecture.pptx')
     pdf.save()
     data = manifest(read_book())
     (TALK/'manifest.json').write_bytes((json.dumps(data, ensure_ascii=False, indent=2)+'\n').encode())
-    print(len(rows), 'review slides, both files and their links before adoption')
+    print(len(rows), 'review web slides, PDF and their links before adoption')
 
 
 if __name__ == '__main__':

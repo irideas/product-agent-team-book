@@ -3,7 +3,7 @@
   "inputs": {
     "src/edition-2/lecture.json": "09487bf4c6f5d442774f8fe7fd69d8d129a693f1bf0e20a3365b2907d25ab04f",
     "src/edition-2/contents.json": "88dc117318d4635528d0140d0b6d42ef70b84d7ae7a48eafc5eecd7b7654036f",
-    "scripts/edition_lecture.py": "59985493c127915c3d748f20e2b90cd83ecfd9d2648ad90f1c9e47d938c7cc4d",
+    "scripts/edition_lecture.py": "fdd77d092ba37363fa6979ffb1538232565462daf598c4cb3bc6964ee9714007",
     "scripts/edition_figures.cjs": "7f80a8b0560affa6b1fac7934cbbbc05bc890885607ca3f50bb1fc29b182f451",
     "src/edition-2/figures/01-collaboration-standards.svg": "c43fc6214ce193a79c514a37f9224f061d4fb856eca601da3270df076bef4e5d",
     "src/edition-2/figures/02-continuous-intent.svg": "3d8606219a031846a5ca586fd5423b829c16c16ce39309e0faa2447ebe8f93b1",
@@ -31,7 +31,6 @@
     "cards.md": "dfa7273b86b6f6aae7f70306319a6e117f0823b1f36053f7290c3ca6ce27b111"
   },
   "files": {
-    "lecture.pptx": "bb4b970354d3a983f5c9d36944663c21d69bf81f54e14731a15f34094123d987",
     "presentation.pdf": "e66acac5a99e8a11b557b1dd05cb38f152e3c0fcee59a04a33191f844047ce40",
     "slides/01.webp": "a46fb206dad08ad9274edd3d337ae5c4ab0f3917e6fcc97e91220800b13c0b7a",
     "slides/02.webp": "bf0626ef0626b39e6341f67bf8e0743a948cc07a46a9bed66afc281bee0be152",

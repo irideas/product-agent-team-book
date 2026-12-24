@@ -84,7 +84,7 @@ def export(site, review):
     bar = f'<div class="bar"><a href="#toc">2.0 目录</a>　·　<a href="#changes--{current["anchor"]}">{current["label"]}</a></div>'
     intro = (f'<header><h1>{TITLE}</h1><p>图表可横向滑动。正文与演示可离线阅读，'
              '原始出处及 <a href="'+ORIGIN+'/?edition=1.0">1.0 冻结版</a> 需要联网。'
-             '下载包中的 PDF 和 PPTX 可单独打开。</p></header><nav id="toc">'+nav+'</nav>')
+             '下载包中的 PDF 可单独打开。</p></header><nav id="toc">'+nav+'</nav>')
 
     @lru_cache(None)
     def legacy_targets(file):
@@ -140,8 +140,7 @@ def export(site, review):
         return f'<article id="{key}">{body}<p><a href="#toc">返回目录</a></p></article>'
 
     chapters = ''.join(section(key) for key in labels)
-    for name in ('presentation.pdf','lecture.pptx'):
-        (review/name).write_bytes((edition/'downloads'/name).read_bytes())
+    (review/'presentation.pdf').write_bytes((edition/'downloads/presentation.pdf').read_bytes())
     for file, css, title in [('book', '', '连续阅读'), ('chapters', BY_CHAPTER, '按章阅读')]:
         doc = ('<!doctype html><html lang="zh-CN"><meta charset="utf-8">'
                '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -155,5 +154,5 @@ def export(site, review):
         print(file, len(links.refs), 'distinct links,', len(links.ids), 'targets')
     with ZipFile(edition/'downloads/reading.zip', 'w') as archive:
         for path in [review/'book.html', review/'chapters.html', edition/'downloads/presentation.pdf',
-                     edition/'downloads/lecture.pptx', edition/'build.json']:
+                     edition/'build.json']:
             archive.writestr(ZipInfo(path.name), path.read_bytes(), compress_type=ZIP_DEFLATED)
