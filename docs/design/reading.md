@@ -1,6 +1,6 @@
 # 从真实需要读到持续履责
 
-**适用对象。** 本页供作者、专业审读者和阅读站维护者共同使用。依据[产品要求](../specs/product.md)所引《电子书 2.0 产品发现与定义》2026-12-24 修订 5 第一至五节，规定[全书重做](https://github.com/irideas/product-agent-team-book/issues/8)的内容分工、跨篇读法与媒介行为。它指导后续成书，已发布版的实际形态和旧引用见[当时设计](https://github.com/irideas/product-agent-team-book/blob/1bac090284235be240270c05f820e0d004dd2bde/docs/design/reading.md)。
+**适用对象。** 本页供作者、专业审读者和阅读站维护者共同使用。依据[产品要求](../specs/product.md)所引《电子书 2.0 产品发现与定义》2026-12-24 修订 7 第一至五节，规定[全书重做](https://github.com/irideas/product-agent-team-book/issues/8)的内容分工、跨篇读法与媒介行为。它指导后续成书，已发布版的实际形态和旧引用见[当时设计](https://github.com/irideas/product-agent-team-book/blob/1bac090284235be240270c05f820e0d004dd2bde/docs/design/reading.md)。
 
 ## 一个连续的产品问题，两套可独立采用的基础
 

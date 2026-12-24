@@ -6,7 +6,7 @@
 
 在 `edition/2.0` 上，先采用[工作项与接续规则](standards/change.md#工作项与接续)、[读者任务与专业评议](standards/content.md#读者任务与专业评议)和[大版本出版约定](design/publishing.md#大版本出版约定)。旧版规格、阅读设计和作者源只读查阅 [1.0 的依据](https://github.com/irideas/product-agent-team-book/tree/v1.0/docs)，可用于研究原有知识和已交付行为。原有频道、图解、角色表述和目录安排须依据软件产品读者的实际问题重新判断。
 
-本次[全书重做](https://github.com/irideas/product-agent-team-book/issues/8)按[修订 5 的必要摘录](specs/product.md)和[专业阅读设计](design/reading.md)推进。新作者源与实际制品按交付阶段另行认定。1.0 专业材料按原义与现行要求选择承接，历史资源规格仅供冻结版维护。
+本次[全书重做](https://github.com/irideas/product-agent-team-book/issues/8)按[修订 7 的必要摘录](specs/product.md)和[专业阅读设计](design/reading.md)推进。新作者源与实际制品按交付阶段另行认定。1.0 专业材料按原义与现行要求选择承接，历史资源规格仅供冻结版维护。
 
 | 工作问题 | 直接使用 | 维护责任 |
 |---|---|---|

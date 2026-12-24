@@ -1,6 +1,6 @@
 # 出版操作
 
-在仓库根执行。先依[出版设计](../design/publishing.md)找维护原件和受影响的制品。普通书稿修改从第一节开始，直接使用已选定的演示，不需要制作环境。
+在仓库根执行。先依[出版设计](../design/publishing.md)找维护原件和受影响的制品。按版本范围确定是否选用宣讲。普通书稿修改直接组装当前正文，无须演示制作环境。
 
 ## 本地制作与预览
 
@@ -22,11 +22,13 @@ python scripts/edition_book.py --finish
 python -m http.server 4173 --bind 127.0.0.1 --directory build/review/site
 ```
 
-从 http://127.0.0.1:4173/ 进入本次候选。按受影响的场景使用目录、搜索、正文和回链，核对页脚、独立图及旧版引用。取用演示和离线包，解压到一起，断网分别打开 book.html 和 chapters.html。build/review/SHA256SUMS 包含评阅件和网站文件。部署只选 site/ 下的内容。
+从 http://127.0.0.1:4173/ 进入本次候选。按受影响的场景使用目录、搜索、正文和回链，核对页脚、独立图及旧版引用。取用本次实际选定的附件和离线包，解压到一起，断网分别打开 book.html 和 chapters.html。build/review/SHA256SUMS 包含评阅件和网站文件。部署只选 site/ 下的内容。
 
 ## 重制或更换选件
 
-若演示输入改变，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
+开发分支的 [publication.json](../../src/edition-2/publication.json) 决定本次选择。`presentation` 为 `null` 时，当前导航与正文不得指向旧宣讲。组装不读取讲稿、演示清单和旧 PDF。下载包只含两种阅读方式与构建身份。保留历史交付源及其清单供查证。
+
+最终正文稳定后才将该值设为本次宣讲的正式题名。更新同源讲稿、图和参阅目标。此时选件缺失、输入或实际制品变化都会阻止组装。需要重新制作时，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
 
 1.0 只按[固定适配件](https://github.com/irideas/product-agent-team-book/tree/4aa21aa4f42780fff1c5b1c9256879fa6d32e909)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
 
