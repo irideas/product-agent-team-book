@@ -163,11 +163,20 @@ StableBehavior == [][StableBinding]_vars
 - **工具证据与呈现独立。** 图、摘要、CLI 退出码可以帮助定位和沟通，不能替代原始分析结果，也不证明系统已部署、用户可用。对于 SMT 查询尤其查实际提问：`sat`在所问谓词和编码下给存在见证，如果问“是否存在违反者”，见证就是反例。`unsat`才排除该编码范围内的反例。若编码合法域为空则要澄清适用性，`unknown`不能译作通过。对演绎证明应确认实际定理及依赖、假设和尚未解决的证明义务，不以构建成功或含额外公理的占位证明代替真正目标命题。对 CBMC 等有界代码验证工具注意实际程序路径、展开上界、断言及依赖替身。
 - **模型、实现和证据须能对应。** 记录性质对应的具体对象、源码/模型/配置版本、受检层、实际命令和输出。后续差异若确实与该性质和受检条件无关，可保留既有证据及原同步点，明确为何无需重跑。若模型从旧设计更新，模型层同步不冒充实现层已对应。有授权的产品规则改变需保存旧义及当前范围，不为过关而修改性质或排除关键行为。
 
-参照[两个参与者产生不同结论和初态被全部排除的实际语料](./evidence-case.md#finite)。前者给出违反承诺的路径，后者提醒我们先看有多少状态真正进入了探索。
+参照[两个参与者产生不同结论和初态被全部排除的实际语料](#finite)。前者给出违反承诺的路径，后者提醒我们先看有多少状态真正进入了探索。
 
 [《研发规范与实践》中的形式化方法](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/05-formal-modeling-and-verification.md)进一步讨论了结果解释。决定是否为产品保留这项资产时，还要判断协议是否持续演进、谁能维护实现映射，以及哪类变更会使旧分析失效。
 
 [返回通用工程体系总论](./engineering-system.md#engineering-fields)
+
+## 从 PSTACK 上游日志判断模型检查的覆盖范围 {#finite}
+
+以下依据 Cursor PSTACK 固定修订 b7b93c36 的模型、配置和原始日志。先查被检验的性质，再比较进入探索的状态与停止原因。这里没有重新运行上游模型，日志也不属于本书的阅读会话模型。
+
+- [TwoPhase](https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhase) 中，只要有一个参与者已准备就允许提交。在两个参与者的[原始输出](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhase/verdict-1.out)中，`TCConsistent` 被违反。先是一方提交，另一方仍在工作，随后另一方中止。此时已找到 52 个不同状态，队列中还有 16 个。一条反例已经足以否定这项一致性保证。[修改版](https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed)要求所有参与者准备完毕。[修订后的输出](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhaseFixed/verdict-1.out)记录了 56 个不同状态，队列清空，未再报告违例。更大规模和其他故障条件需要各自的依据。
+- [CounterInitPast](https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/CounterInitPast) 的初始值 x = 9 被 `Small` 约束排除。[运行输出](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/CounterInitPast/ChartRun.out)显示生成数为一，不同状态数为零。虽然同样报告未见错误，读者也没有获得任何一条实际路径的保证。类似地，把读者集合设为空，活跃会话都能取回内容的命题就失去了判别力。
+
+[回到形式化结果判读](#formal-limits)　·　[原版与移植版各带了什么](./methods.md#method-port)
 
 ## 教学原件 {#formal-materials}
 

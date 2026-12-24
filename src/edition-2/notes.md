@@ -34,7 +34,7 @@ Agent Notes 是 DeepSeek Harness（DSH）组织长期工程提案、决定与取
 
 Decision Log 为团队提供找回实际选择及其后续处置的查阅机制。小型项目的简明决定条目可以直接成为决定原件；复杂事项可指向完整提案、权威批准、决定记录、受影响对象等。日志的组织单位是需要辨认的实际决定，而不是所有会议或 Agent 的每一段工作。
 
-若项目已经建立足够明确、可搜索的决定记录树，就可能不必再维护一张独立集中索引。组织也可能因合同、治理会议或跨团队决定的实际需要保留日志；这要求它有真实独有用途，不能重复保存另一处可以独立修改的决定结论。参阅[为什么取消集中式索引](./evidence-case.md#dsh-evidence)。
+若项目已经建立足够明确、可搜索的决定记录树，就可能不必再维护一张独立集中索引。组织也可能因合同、治理会议或跨团队决定的实际需要保留日志；这要求它有真实独有用途，不能重复保存另一处可以独立修改的决定结论。参阅[为什么取消集中式索引](#dsh-evidence)。
 
 ## DSH Agent Notes 的真实设计及应用 {#dsh-notes}
 
@@ -55,7 +55,7 @@ DeepSeek Harness 的固定公开源显示，其 Agent Notes 设在 `.agents/note
 
 类别共有六种：feature（功能）、bug-fix（缺陷修正）、simplification（简化）、architecture（架构）、process（过程）、testing（测试）。分类依据是决定所涉及的专业问题，不是由谁编写或哪一个生命周期阶段形成。
 
-在这个项目中，维护者从生命周期目录进入类别，按日期和主题检索，明确不另建集中式 `INDEX.md`。这使新旧决定的相互引用格外重要。若查询结果只有旧文件，应沿文件中的替代关系查到现行选择。[取消集中索引的工程理由](./evidence-case.md#dsh-evidence)保留在原项目的历史决定中。
+在这个项目中，维护者从生命周期目录进入类别，按日期和主题检索，明确不另建集中式 `INDEX.md`。这使新旧决定的相互引用格外重要。若查询结果只有旧文件，应沿文件中的替代关系查到现行选择。[取消集中索引的工程理由](#dsh-evidence)保留在原项目的历史决定中。
 
 上游采用英文、中文、配对记录三文件组。一个采用单一中文文稿的项目可以保留这种专业思想与路径设计，同时适配自己的格式检查及归档机制；不能直接照搬三文件配对脚本后声称单一中文资产已经合规。
 
@@ -85,7 +85,37 @@ DSH 用固定标题和状态行区分记录的用途，要求活跃记录的路�
 
 DSH 的[统一格式决定](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.agents/notes/archived/process/2026-07-05-uniform-agent-note-format.md)和[冻结设计](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.agents/notes/implemented/process/2026-07-26-frozen-agent-note-archive.md)把一部分约束交给工具。格式检查能发现状态或配套文件不符，冻结检查能识别受保护记录的改动。一个方案是否值得长期保存、备选是否真实可行，仍由相关专业人员判断。
 
-[对照一组真实的实施、否决与局部替代记录](./evidence-case.md#dsh-evidence)，看决定与实现各在哪些范围仍然有效。
+[对照一组真实的实施、否决与局部替代记录](#dsh-evidence)，看决定与实现各在哪些范围仍然有效。
+
+## 从 DSH 原始笔记辨认决定的适用范围 {#dsh-evidence}
+
+以下依据 DeepSeek Harness（DSH）的公开工程笔记和对应变更。它们说明原项目怎样维护取舍。是否适用于另一个产品，由采用者重新判断。
+
+**索引与维护成本。** DSH 的 2026-07-19 决定说明，集中生成的 Agent Note 索引重复了文件路径编码的分类、状态、日期和标题；彼此无关的工作分支创建或移动文件时，却同时修改这个共享文件，形成持续合并冲突并引入维护脚本成本。团队选择直接采用目录树和搜索以保持可发现性，舍弃集中时间排序的方便。这是一项关于知识组织机制的工程决定，而不是“没有索引更简洁”的抽象经验。原决定后来成为冻结历史记录，当前 README 本身仍承担规范入口责任。参阅[取消索引](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/archived/process/2026-07-19-remove-generated-agent-note-index.md)。
+
+**局部替代的效力。** 2026-08-10 的会话日志版本决定建立整数版本、未知事件的处理、读取方向及历史代际保全机制。2026-10-08 的后续决定改变了何时增加格式版本，由结构变化条件转向旧读取器实际兼容行为。原记录明确链接后继记录，并明确保留未被改变的部分，包括整数标识、未知事件约束、读取拒绝及历史代际保护。维护者不能只读较晚的文件，就认为整套旧决定不再适用。对照[三次版本记录](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/work-environment/configuration.md?plain=1#L66-L70)，9 月 18 日兼容基线为 V4，发布登记仍为 V3。10 月 3 日两者均为 V4。10 月 8 日仍登记 V4，但已明确判断兼容性的依据。这是格式版本、决定及发布事实不同步的真实例子，不是产品需求基线本身。参阅[V4原决定](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/architecture/2026-08-10-session-log-version-mechanism.md)、[读取兼容性新决定](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/process/2026-10-08-session-reader-compatibility-review.md)。
+
+**授权等待的截止条件。** DSH 2026-12-15 的 blocking question deadlines 研究的是两类不同的用户问题：一般前台问答等待结束后，还可能接受之后到达的回答；阻塞式批准请求在截止条件成立后，必须拒绝晚到的答案。原决定把两类时间机制分开，允许观察期限而不改变期限。暂停期限的动作并不赋予许可，授权仍然待定。原记录还保留共用计时器及让客户端独自处理超时两个备选及代价。项目源码和测试定义体现这一行为，但仅从这些源文件不能推出所运行的所有制品均已执行相应测试或实际发布。实际等待、问题状态与具有业务效力的决定各有依据。采用者须按本产品的授权约定确定截止条件。参阅[授权问题截止](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/feature/2026-12-15-blocking-question-deadlines.md)。
+
+[消息节点工厂的实施变更](https://github.com/deepseek-ai/deepseek-harness/commit/ba452cf919061c5869deb6ab7e8816928e9dace5)则展示了提案到实施的转变。记录移出提案目录，预期接受条件改为实施证据，同时保存备选和取舍。这次提交可证明记录和代码的变化，不能证明用户已取得发布版本。
+
+DSH 2026-06-20 拒绝静默截去中断轮次尾部的提案也是一项长期知识：尽管截去未完成部分能简化恢复机制，一个中断轮次仍可能含大量已经发生的实际工作和重要工具输出。保存拒绝理由使未来成员能够理解为何不采用看似简单的办法，而不把被拒绝方案误认为现行实现。参阅[拒绝中断尾部截断](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/rejected/simplification/2026-06-20-truncate-interrupted-turns.md)。
+
+查阅历史提案时，先还原作者当时要保护的性质，再查后来的有效要求与实际实现。否决理由也能帮助团队识别风险，不能从否决这一种办法推断问题已经解决。
+
+### 限定一项决定实际改变的范围 {#persistence-choice}
+
+[《研发规范与实践》0.1 对 DSH 会话持久化决定的分析](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/cases/dsh-session-persistence-decisions/README.md)记录了一项容易误读的改变。第一方持久化只保留 JSONL 实现，维护者需要分别判断三件事。
+
+| 专业问题 | 需要查明的依据 | 这一改变能支持的结论 |
+|---|---|---|
+| 持久化服务由谁定义 | 接口边界和曾经讨论过的合包方案 | 减少实现种类并未决定服务接口要并回会话包 |
+| 随仓库交付哪些权威存储实现 | 实际采用的存储决定和当前实现 | 第一方权威实现收敛到 JSONL |
+| 消费者怎样查询历史会话 | 查询所依赖的派生索引与数据来源 | 保留 SQLite 查询索引与上述改变可以相容 |
+
+若同时删除旧提案被拒绝的理由，接手者就会失去判断服务边界的依据。此时只需要查明同一选择在各修订中的效力，未必需要新写一份记录。[核实和维护](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/maintain-agent-notes/SKILL.md)与[归档](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/archive-agent-note/SKILL.md)分别处理仍在使用的工程选择和退出当前使用后的保存责任。使用其方法前，先核清项目实际的记录约定。
+
+[回到工程笔记的维护](#dsh-maintenance)　·　[回到工作接续](./work-management.md#record)
 
 ## Agent Notes 与工程决定的延续 {#agent-notes}
 

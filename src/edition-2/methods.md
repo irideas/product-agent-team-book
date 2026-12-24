@@ -69,7 +69,7 @@
 
 [Open Pstack](https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/UPSTREAM.md)是社区维护的移植版，能让 Claude Code、Codex 等宿主取用相应能力。该修订的移植版 1.23.0 对应上游 0.15.50。共享技能目录之外，还要处理宿主命令、可用模型、不同工作的读写权限及运行失败。项目设计指定某个模型，和当次服务实际返回可辨认的模型信息，证明的事项不同。无法取得实际运行身份时应保留这一限制。
 
-移植记录明确排除了 `statechart/scripts/test/` 下约 2.9 MB 的上游测试语料。复用移植版的图形入口，仍需回到原版才能研究[两阶段提交的原始反例](./evidence-case.md#finite)。[来源说明](https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/NOTICE.md)还区分了来自 Cursor Team Kit 的七项技能和源于 Superpowers 的部分适配。采用时分别记录方法出处、实际取得的内容、宿主限制和本项目补足的能力。
+移植记录明确排除了 `statechart/scripts/test/` 下约 2.9 MB 的上游测试语料。复用移植版的图形入口，仍需回到原版才能研究[两阶段提交的原始反例](./formal.md#finite)。[来源说明](https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/NOTICE.md)还区分了来自 Cursor Team Kit 的七项技能和源于 Superpowers 的部分适配。采用时分别记录方法出处、实际取得的内容、宿主限制和本项目补足的能力。
 
 ## 选择性采用协作与实施方法 {#method-superpowers}
 
