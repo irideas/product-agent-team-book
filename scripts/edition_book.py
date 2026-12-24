@@ -45,6 +45,66 @@ def selected_cards(source, facts):
     return cards
 
 
+
+def add_professional_routes(refs, facts, cards, drafts, links):
+    """A is maintained on the original card, R on the role sheet. Neither grants authority."""
+    shared = json.loads((refs / "shared-work.json").read_text())
+    joint, phases, roles = shared["responsible"], facts["phases"], facts["roles"]
+    rows = {r[7]: r for r in facts["rows"]}
+    if (shared['revision'] != facts['revision'] or set(joint) != set(roles)
+            or any(len(r) != len(set(r)) or set(r) - rows.keys() for r in joint.values())):
+        raise ValueError('Unknown, duplicated or differently sourced shared responsibility')
+
+    # A chapter's title identifies the original professional role. Paths and display order may change.
+    profiles = {}
+    for slug, source in drafts.items():
+        title = re.match(r'^# (.+?)（(.+?)） \{#professional-role\}$', source, re.M)
+        if title:
+            role, name = title.groups()
+            if role in profiles or role not in roles:
+                raise ValueError(f'Invalid professional role {role}')
+            profiles[role] = (slug, name)
+    if set(profiles) != set(roles):
+        raise ValueError(f'Missing professional roles {set(roles) - profiles.keys()}')
+
+    column_names = ['发现','定义','设计','规划','建设','验证与确认','开放','运行','改进']
+    table = ['| 专业角色 | ' + ' | '.join(column_names) + ' |',
+             '|---|' + '---:|' * len(phases)]
+    for role in roles:
+        slug, name = profiles[role]
+        article = drafts[slug]
+        cells = [f'[{name}](./{slug}.md#professional-role)']
+        for stage, phase in enumerate(phases, 1):
+            anchor = phase.lower()
+            marker = f"<!-- role-work {phase} -->"
+            chunk = re.search(rf'^## [^\n]+ {phase} \{{#{anchor}\}}$(.*?)(?=^## |\Z)', article, re.M | re.S)
+            if not chunk or marker not in chunk[1] or article.count(marker) != 1:
+                raise ValueError(f'Check contribution section {role} / {phase}')
+            primary = [n for n,r in rows.items() if r[0] == stage and r[3] == role]
+            other = [n for n in joint[role] if rows[n][0] == stage]
+            if set(primary) & set(other) or len(primary) != facts['matrix'][role][stage-1]:
+                raise ValueError(f'Check primary and shared work {role} / {phase}')
+            cells.append(f'[{len(primary)} / {len(other)}](./{slug}.md#{anchor})')
+            parts = []
+            for duty, numbers in [('主责', primary), ('共同承担', other)]:
+                if not numbers:
+                    continue
+                targets = []
+                for n in sorted(numbers):
+                    key = f'aws-l{n}'
+                    label = cards[key][1].split('<summary>')[1].split('</summary>')[0].split('　·')[0]
+                    targets.append(f'[{label}](./cards.md#{key})')
+                    links[key].append(f'[{name}（{duty}）](./{slug}.md#{anchor})')
+                parts.append(f'**{duty}**　' + '、'.join(targets) + '。')
+            article = article.replace(marker, '\n\n'.join(parts))
+        drafts[slug] = article
+        table.append('| ' + ' | '.join(cells) + ' |')
+    marker = '<!-- role-distribution -->'
+    if drafts['contributions'].count(marker) != 1:
+        raise ValueError('Check contribution table location')
+    drafts['contributions'] = drafts['contributions'].replace(marker, '\n'.join(table))
+
+
 def read_book(source=SOURCE):
     refs = source / "references"
     facts = json.loads((refs / "primary-owners.json").read_text())
@@ -96,6 +156,8 @@ def read_book(source=SOURCE):
                 links.setdefault(key, [])
         drafts[slug] = REF.sub(lambda m: f"](./cards.md#{urls[m[1]]})" if m[1] in urls else m[0], text)
 
+    add_professional_routes(refs, facts, cards, drafts, links)
+
     def locate(m):
         text, path, key = m.groups()
         if key in links:
@@ -116,7 +178,7 @@ def read_book(source=SOURCE):
         if rows:
             groups.extend([f"## {phase} {{#results-{phase.lower()}}}", *rows])
     drafts["cards"] = (f"# 从成果查专业依据\n\n本版沿用固定 AWS 样例的 {len(cards)} 份成果解读。相关方、共同承担与主责各有依据，"
-                       "实际决定权须按项目另查。未迁入的配套原文定位到冻结版，英文原卡链至固定的 AWS 样例。\n\n"
+                       "从[角色与阶段](./contributions.md#distribution)对照专业分工。实际决定权须按项目另查。英文原卡链至固定的 AWS 样例。\n\n"
                        + "\n\n".join(groups))
     return drafts
 

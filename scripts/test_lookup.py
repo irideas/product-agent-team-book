@@ -33,6 +33,31 @@ class LookupTest(unittest.TestCase):
             self.assertIn(f"./roles.md#{fragment}", cards.split("{#aws-l245}")[1].split("### ")[0])
         self.assertEqual(cards.count("./scope.md#practice-02"), 14)
 
+    def test_professional_routes_follow_role_and_phase(self):
+        (self.source / "role-product-owner.md").rename(self.source / "value.md")
+        book = read_book(self.source)
+        table = book["contributions"]
+        self.assertIn("[0 / 3](./value.md#design)", table)
+        self.assertIn("[9 / 2](./role-business-analyst.md#define)", table)
+        def card(n):
+            return book["cards"].split("{#aws-l%d}" % n)[1].split("### ")[0]
+        self.assertIn("./value.md#design", card(245))
+        self.assertIn("./role-product-sponsor.md#design", card(245))
+        self.assertIn("./role-business-analyst.md#define", card(184))
+        self.assertNotIn("](./role-", card(199))
+        self.assertIn("./role-developer.md#build", card(402))
+
+    def test_shared_work_cannot_duplicate_a_primary_or_foreign_card(self):
+        path = self.refs / "shared-work.json"
+        original = path.read_text()
+        for n in (184, 175, 99999):
+            with self.subTest(card=n):
+                shared = json.loads(original)
+                shared["responsible"]["Business Analyst"].append(n)
+                path.write_text(json.dumps(shared))
+                with self.assertRaisesRegex(ValueError, "shared"):
+                    read_book(self.source)
+
     def test_duplicate_role(self):
         page = self.source / "roles.md"
         page.write_text(page.read_text().replace('id="design-pm"', 'id="design-po"'))

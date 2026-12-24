@@ -38,3 +38,5 @@
 提出开放建议时，写明针对的组合、人群、用途、期限、运行支持、未决风险和停止条件。由有权者据此决定开放范围。部署、实际开放以及用户从服务中获益，还要分别从现场取得证据。
 
 [本书的本地访问故障](./preview-case.md#access)　·　[回到九阶段全貌](./map.md#cycle)　·　[参照 AWS 的 Verify 工作](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/README.md)
+
+进入[下一步开放判断](./launch.md#authority)，核实内部试用、指定用户受控试用和正式对外服务的许可。

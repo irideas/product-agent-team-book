@@ -936,6 +936,26 @@
 
 </details>
 
+### Sales & Marketing
+
+<details class="result-card" id="aws-l198">
+<summary>市场进入计划草案　·　工作产物</summary>
+
+**用途**　初拟市场进入路径（Artifact · [draft GTM plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/draft-gtm-plan.md)）
+
+- **工作依据与内容**　结合价格和竞争基准、用户与市场分析、首版范围、路线图及品牌推广资源。
+- **完成条件**　写明定位、主要信息、目标客户及触达顺序、直销或合作等渠道、价格与组合假设。列出发布节奏、销售准备、竞争应对及定稿前仍待验证之处。
+- **使用与交接**　产品负责人安排产品组合，赞助人看商业可行性，支持人员预估负荷，市场人员形成发布资料与定价方案。
+- **加速路径**　封闭测试或内部发布时可省。
+
+原卡列举的输入　[定价基准报告](https://product-agent-team.irideas.pro/1.0/topics/roles/discover.html#aws-l131)、[竞争格局报告](https://product-agent-team.irideas.pro/1.0/topics/roles/discover.html#aws-l130)、[用户画像](https://product-agent-team.irideas.pro/1.0/topics/roles/discover.html#aws-l129)、[市场分析报告](https://product-agent-team.irideas.pro/1.0/topics/roles/discover.html#aws-l125)、[最小可行产品范围](https://product-agent-team.irideas.pro/1.0/topics/roles/define.html#aws-l172)、[产品路线图](https://product-agent-team.irideas.pro/1.0/topics/roles/define.html#aws-l170)。
+
+原卡列举的后续成果　[市场推广材料](https://product-agent-team.irideas.pro/1.0/topics/roles/launch.html#aws-l556)、[定价与套餐方案](https://product-agent-team.irideas.pro/1.0/topics/roles/launch.html#aws-l558)。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-2-define)　·　[流程表第 198 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L198)
+
+</details>
+
 ### All roles
 
 <details class="result-card" id="aws-l199">
@@ -1632,6 +1652,22 @@
 
 </details>
 
+<details class="result-card" id="aws-l324">
+<summary>内部启动公告　·　结果</summary>
+
+**用途**　将开工、目标及安排同步给内部团队（Outcome · [internal kickoff announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/internal-kickoff-announcement.md)）
+
+- **工作依据与内容**　资源和计划基线已获承诺，已有相关方沟通计划，向组织内有关团队说明工作正式启动。
+- **完成条件**　说明要做什么及原因，列出团队、赞助人、产品负责人和核心分工，指明其他团队提出依赖的渠道，附赞助人签署。
+- **使用与交接**　其他团队据此了解工作和联络方式，及时提出可能影响双方的依赖。
+- **加速路径**　小组已达成共同理解时可省。
+
+**结果的判断范围**　要查明的是“启动信息已发给相关方”。可核对正式公告、范围及实际传播。单凭这一结果，尚不能认定“团队已具备全部开工条件”。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-4-plan)　·　[流程表第 324 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L324)
+
+</details>
+
 <details class="result-card" id="aws-l346">
 <summary>收益计划获批　·　结果</summary>
 
@@ -1780,6 +1816,20 @@
 
 </details>
 
+<details class="result-card" id="aws-l332">
+<summary>服务水平目标　·　工作产物</summary>
+
+**用途**　建立服务可靠性的量化目标（Artifact · [service-level objectives](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/service-level-objectives.md)）
+
+- **工作依据与内容**　依据关键用户旅程与业务指标、性能和可用性要求、遥测方案、对客承诺及已有运行数据确定服务目标。
+- **完成条件**　为每条关键旅程定义服务水平指标，逐项给出目标、时间窗和事件来源。写清错误预算及消耗政策、对外协议承诺与内部目标间的余量、报告和复查周期。
+- **使用与交接**　开发依延迟和正确性要求实现，架构师核实可行性，发布经理和产品负责人按预算权衡发布风险、功能与可靠性投入。
+- **加速路径**　可精简为一个可用性目标和一个错误率上限。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-4-plan)　·　共同承担　[产品负责人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-owner.html#aws-4-plan)　·　[流程表第 332 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L332)
+
+</details>
+
 <details class="result-card" id="aws-l351">
 <summary>变更记录评议办法　·　工作产物</summary>
 
@@ -1880,6 +1930,20 @@
 
 </details>
 
+<details class="result-card" id="aws-l348">
+<summary>按计划开展的沟通记录　·　工作产物</summary>
+
+**用途**　按节奏执行约定沟通（Artifact · [executed comms per cadence](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/executed-comms-per-cadence.md)）
+
+- **工作依据与内容**　依据沟通计划和治理日程，汇集功能进展、周报、需披露的风险与依赖变化及产品负责人、赞助人和业务分析师的材料。
+- **完成条件**　每次记录日期、对象、渠道、主题、材料链接和对应计划项。纪要留决定与跟进，集中保存演示稿和邮件快照，标出漏项、补救措施及相关反馈。
+- **使用与交接**　业务分析师改进沟通，赞助人了解信息传达层次，审计人员追查披露日期，接任项目经理据此接续。
+- **加速路径**　沟通计划可省时，此项也可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-4-plan)　·　[流程表第 348 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L348)
+
+</details>
+
 <details class="result-card" id="aws-l349">
 <summary>风险、假设、问题与依赖日志　·　工作产物</summary>
 
@@ -1968,6 +2032,36 @@
 
 </details>
 
+<details class="result-card" id="aws-l343">
+<summary>安全事件响应计划与手册　·　工作产物</summary>
+
+**用途**　准备事件响应计划和操作步骤（Artifact · [IR plan & runbook](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/ir-plan-runbook.md)）
+
+- **工作依据与内容**　根据威胁和法规、架构与数据分级、安全监测能力、运行事件处理方式及法务和沟通安排，制定分级响应办法。
+- **完成条件**　说明各级判据、指挥与沟通、法务及管理层的值守通知顺序。各类事件都有操作步骤，列明监管通报时限和模板、证据保全与交接追踪方法、事后复盘和改进办法。
+- **使用与交接**　安全和值守人员现场处置，可靠性人员协调技术响应，法务和沟通人员启动通知。样例由赞助人批准一级事件的对外沟通。
+- **加速路径**　可用一页说明谁通知谁、到哪里查处置手册。
+
+主责　[安全与合规专业](https://product-agent-team.irideas.pro/1.0/topics/roles/security-compliance.html#aws-4-plan)　·　[流程表第 343 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L343)
+
+</details>
+
+### Release Manager
+
+<details class="result-card" id="aws-l344">
+<summary>部署操作手册　·　工作产物</summary>
+
+**用途**　说明上线步骤、检查和回退（Artifact · [deployment runbook](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/deployment-runbook.md)）
+
+- **工作依据与内容**　结合可用流水线与环境、服务目标和看板、功能开关、数据迁移与集成依赖、变更评议或批准程序安排发布。
+- **完成条件**　部署前有准备清单和准入条件，每步列时点、负责人和预计耗时。明确小流量试放阈值、扩围标准、健康信号、暂停与回退触发条件，在预发布环境试过回退，覆盖内部和客户通知。
+- **使用与交接**　发布经理统筹，可靠性值守人员执行并监测，开发参与处置，高风险发布暂停或不放行时征询产品负责人和赞助人。
+- **加速路径**　必需。应能按同一做法重复部署。
+
+主责　[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-4-plan)　·　共同承担　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-4-plan)　·　[流程表第 344 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L344)
+
+</details>
+
 ### Business Analyst
 
 <details class="result-card" id="aws-l345">
@@ -1984,9 +2078,37 @@
 
 </details>
 
+<details class="result-card" id="aws-l347">
+<summary>相关方沟通计划　·　工作产物</summary>
+
+**用途**　规划利益相关方沟通对象和节奏（Artifact · [stakeholder comms plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/stakeholder-comms-plan.md)）
+
+- **工作依据与内容**　按相关方分布和受影响群体，结合治理日程、收益指标、风险登记、变更与升级规则，设计沟通内容与时机。
+- **完成条件**　逐类列出关注点、影响力、信息需要和沟通目标，指定渠道、格式与频率。每条沟通线有负责人和替补，写清改变频率或接收范围的触发条件，引用常规沟通模板。
+- **使用与交接**　项目经理安排并记录执行，产品负责人和赞助人准备说明，业务分析师随范围和风险调整，销售、支持与市场人员了解接收方式。
+- **加速路径**　相关方都在小组内时可省。
+
+主责　[业务分析师](https://product-agent-team.irideas.pro/1.0/topics/roles/business-analyst.html#aws-4-plan)　·　[流程表第 347 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L347)
+
+</details>
+
 ## Build
 
 ### Product Sponsor
+
+<details class="result-card" id="aws-l392">
+<summary>管理层进展简报　·　工作产物</summary>
+
+**用途**　向管理层同步决定和风险（Artifact · [executive status update](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/executive-status-update.md)）
+
+- **工作依据与内容**　综合周报或双周报、功能进度、风险和依赖、预算消耗、范围变更决定及商业论证复核信号。预告下一期的主要工作。
+- **完成条件**　首句说明按计划、有风险或已偏离及原因。对照承诺基线和关键里程碑说明进展，列出首要的两到三项风险和缓解行动，点明所需决定或协调支持及上期以来重大的范围、预算和时间变化。
+- **使用与交接**　董事会及管理层据此统筹项目组合，其他赞助人协调影响，财务核对投入授权，项目管理部门汇总进展。
+- **加速路径**　没有相应管理层受众时可省。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-5-build)　·　[流程表第 392 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L392)
+
+</details>
 
 <details class="result-card" id="aws-l393">
 <summary>外部依赖得到疏通　·　结果</summary>
@@ -2052,6 +2174,20 @@
 
 </details>
 
+<details class="result-card" id="aws-l397">
+<summary>治理决策简报　·　工作产物</summary>
+
+**用途**　将需治理的情况及决定整理成简报（Artifact · [governance briefing](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/governance-briefing.md)）
+
+- **工作依据与内容**　结合管理层进展、商业论证复核、预算与功能进展、风险和依赖、设计合作方及潜在商机信号提出建议。说明对组合内其他投入的影响及改变预期的竞争信息。
+- **完成条件**　说明投入方向、时机与预期结果，列出已达和有风险的里程碑及原因，对比支出和承诺。每项重大风险都明确谁有权决定、请求什么，写明建议与待决事项。
+- **使用与交接**　董事会或指导委员会作组合决策，财务监督投入，其他赞助人协调重叠工作，项目管理部门记录实际决定。
+- **加速路径**　没有相应治理会议时可省。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-5-build)　·　[流程表第 397 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L397)
+
+</details>
+
 ### Product Owner
 
 <details class="result-card" id="aws-l398">
@@ -2067,6 +2203,106 @@
 **结果的判断范围**　要查明的是“逐项查明哪些增量经检查已获接受”。可核对被接受项、退回项、版本及确认人。单凭这一结果，尚不能认定“完整候选已经获准上线”。
 
 主责　[产品负责人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-owner.html#aws-5-build)　·　共同承担　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 398 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L398)
+
+</details>
+
+### Project Manager
+
+<details class="result-card" id="aws-l399">
+<summary>过程改进行动　·　工作产物</summary>
+
+**用途**　将反馈落实为流程改进动作（Artifact · [process improvement actions](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/process-improvement-actions.md)）
+
+- **工作依据与内容**　综合迭代回顾、跨团队同步、风险与依赖日志、预算和交付速度变化及团队访谈或调查反馈，挑选可实施的改进。标出须跨团队协调的行动。
+- **完成条件**　逐项注明观察或回顾来源、负责人、目标日期、成功信号、当前状态和上次评议后的变化。试验中的事项写明测量对象，结束的事项记录实际结果。
+- **使用与交接**　团队执行改进，工程管理者提供必要投入，产品负责人了解交付受阻原因，业务分析师整理可复用经验。
+- **加速路径**　回顾本身已直接推动改进时可省单独成果。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 399 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L399)
+
+</details>
+
+<details class="result-card" id="aws-l422">
+<summary>项目周报或双周报　·　工作产物</summary>
+
+**用途**　按周或双周报告进展和卡点（Artifact · [weekly/biweekly status report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/weekly-biweekly-status-report.md)）
+
+- **工作依据与内容**　汇总功能状态、风险与依赖、预算消耗、架构进展及安全与合规意见，对照迭代计划和实际分派。概述各项功能状态及正在处理的范围变更。
+- **完成条件**　用一句话解释总体红黄绿状态，按基线列里程碑进展，说明首要三到五项风险和问题的处理进度、预算及消耗。每项求助明确决策人。
+- **使用与交接**　赞助人据此整理管理层简报，产品负责人对照待办顺序判断交付状况，治理部门与相邻项目经理协调影响。
+- **加速路径**　看板和演示已传达进度时可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 422 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L422)
+
+</details>
+
+<details class="result-card" id="aws-l423">
+<summary>变更决策材料　·　工作产物</summary>
+
+**用途**　把范围变更的依据和影响整理供决策（Artifact · [change control package](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/change-control-package.md)）
+
+- **工作依据与内容**　汇集业务与技术影响、进度基线、预算消耗、风险依赖和功能状态，涉及控制时补入安全要求，依沟通计划安排决定后的通知。评估风险变化和安全合规影响。
+- **完成条件**　概述请求及提出者，附两类影响分析，分别说明进度、费用、范围差额及估计可信度。建议至少配一个备选方案，作出决定后填明结果、决定人及日期。
+- **使用与交接**　赞助人和产品负责人取舍，架构与安全人员确认影响，财务调整支出授权，项目经理更新基线及下游计划。
+- **加速路径**　变更由产品负责人在授权内直接决定时可省这套材料。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 423 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L423)
+
+</details>
+
+<details class="result-card" id="aws-l424">
+<summary>更新后的风险、假设、问题与依赖日志　·　工作产物</summary>
+
+**用途**　更新风险、假设、问题及依赖（Artifact · [updated RAID log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/updated-raid-log.md)）
+
+- **工作依据与内容**　沿用计划阶段日志，吸收站会和跨团队沟通、架构与安全发现、事件信号、范围决定和外部依赖变化。关联变更决策材料和风险登记册。
+- **完成条件**　本轮更新项说明状态变化与证据，新项列负责人、触发条件和缓解办法，结束项记实际结果。标出停留过久的事项，汇总未结、逾期和久滞数量。
+- **使用与交接**　赞助人评议重点，架构与安全人员处理各自事项，治理部门定期复查，相邻项目经理协调跨项目依赖。
+- **加速路径**　沿用精简日志即可。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 424 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L424)
+
+</details>
+
+<details class="result-card" id="aws-l425">
+<summary>跨团队协调纪要　·　工作产物</summary>
+
+**用途**　记录跨团队依赖及协调事项（Artifact · [cross-team sync notes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/cross-team-sync-notes.md)）
+
+- **工作依据与内容**　对照依赖与集成关系、风险日志、功能进度、技术里程碑及对方时间表和公开承诺，核实双方能兑现的安排。列出需升级处理的问题。
+- **完成条件**　记录会议日期、参加者和议题。每项承诺有承担方、日期和可信程度，决定列出考虑过的替代方案，行动项有责任人和期限，标记应回填日志的依赖变化。
+- **使用与交接**　其他团队先确认或提出异议，项目经理更新依赖及进度，架构师与开发者履行技术承诺，产品负责人判断延期对范围的影响。
+- **加速路径**　仅一个小组且无跨组协调需要时可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 425 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L425)
+
+</details>
+
+<details class="result-card" id="aws-l426">
+<summary>预算消耗报告　·　工作产物</summary>
+
+**用途**　报告实际消耗与预算偏差（Artifact · [budget burn report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/budget-burn-report.md)）
+
+- **工作依据与内容**　以预算基线和最新资源计划为准，核对财务实数、云账单、供应商发票、变更决定和外部工作说明及投入承诺。说明正在处理的预算变更申请。
+- **完成条件**　分项将累计开支与计划比较，预测完成时总开支并说明可信度，书面解释重大偏差。分列已下采购单等承诺与已收发票等实际情况，更新储备动用额。
+- **使用与交接**　赞助人向管理层说明，财务核对授权和应计额，产品负责人权衡范围与开支，采购人员调整外部承诺。
+- **加速路径**　没有独立预算科目时可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 426 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L426)
+
+</details>
+
+<details class="result-card" id="aws-l427">
+<summary>供应商交付管理记录　·　工作产物</summary>
+
+**用途**　跟踪供应商交件及接收条件（Artifact · [managed vendor deliverables](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/managed-vendor-deliverables.md)）
+
+- **工作依据与内容**　依据工作说明和总协议，汇集采购、预算、选型、风险日志以及供应商安全合规评估，跟踪各项交付。关注双方合作关系恶化的信号。
+- **完成条件**　每家供应商关联工作说明和主要联系人。逐里程碑列承诺、最新预测和实际日期，记录接受状态与签认证据，关联发票和采购单状态，更新升级历史和可用的合同救济。
+- **使用与交接**　项目经理判断何时升级或更换供应商，赞助人必要时介入，架构和安全人员核实技术条件，采购与财务处理商务后果。
+- **加速路径**　不涉及供应商时可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 427 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L427)
 
 </details>
 
@@ -2199,6 +2435,20 @@
 - **加速路径**　必需。缺少使用信号，首轮难以检验产品假设。
 
 主责　[开发人员](https://product-agent-team.irideas.pro/1.0/topics/roles/developer.html#aws-5-build)　·　[流程表第 408 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L408)
+
+</details>
+
+<details class="result-card" id="aws-l409">
+<summary>自动生成的接口参考文档　·　工作产物</summary>
+
+**用途**　随接口实现生成相应文档（Artifact · [generated API docs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/generated-api-docs.md)）
+
+- **工作依据与内容**　以设计阶段的接口规格为依据，结合实际代码注释、文档构建工具、命名和示例规则及接口治理要求生成参考资料。
+- **完成条件**　每个公开端点或操作都有条目，请求与响应结构附示例，说明认证要求和错误模型，需要时注明版本与弃用状态。每次提交对应的文档制品均发布到文档站。
+- **使用与交接**　内外部开发者调用接口，技术写作者补充叙述，测试人员据结构做契约和模糊测试，市场人员向技术客户说明能力。
+- **加速路径**　接口少时可仅生成现有端点的说明。
+
+主责　[开发人员](https://product-agent-team.irideas.pro/1.0/topics/roles/developer.html#aws-5-build)　·　[流程表第 409 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L409)
 
 </details>
 
@@ -2378,64 +2628,6 @@
 
 </details>
 
-### Project Manager
-
-<details class="result-card" id="aws-l423">
-<summary>变更决策材料　·　工作产物</summary>
-
-**用途**　把范围变更的依据和影响整理供决策（Artifact · [change control package](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/change-control-package.md)）
-
-- **工作依据与内容**　汇集业务与技术影响、进度基线、预算消耗、风险依赖和功能状态，涉及控制时补入安全要求，依沟通计划安排决定后的通知。评估风险变化和安全合规影响。
-- **完成条件**　概述请求及提出者，附两类影响分析，分别说明进度、费用、范围差额及估计可信度。建议至少配一个备选方案，作出决定后填明结果、决定人及日期。
-- **使用与交接**　赞助人和产品负责人取舍，架构与安全人员确认影响，财务调整支出授权，项目经理更新基线及下游计划。
-- **加速路径**　变更由产品负责人在授权内直接决定时可省这套材料。
-
-主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 423 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L423)
-
-</details>
-
-<details class="result-card" id="aws-l424">
-<summary>更新后的风险、假设、问题与依赖日志　·　工作产物</summary>
-
-**用途**　更新风险、假设、问题及依赖（Artifact · [updated RAID log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/updated-raid-log.md)）
-
-- **工作依据与内容**　沿用计划阶段日志，吸收站会和跨团队沟通、架构与安全发现、事件信号、范围决定和外部依赖变化。关联变更决策材料和风险登记册。
-- **完成条件**　本轮更新项说明状态变化与证据，新项列负责人、触发条件和缓解办法，结束项记实际结果。标出停留过久的事项，汇总未结、逾期和久滞数量。
-- **使用与交接**　赞助人评议重点，架构与安全人员处理各自事项，治理部门定期复查，相邻项目经理协调跨项目依赖。
-- **加速路径**　沿用精简日志即可。
-
-主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 424 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L424)
-
-</details>
-
-<details class="result-card" id="aws-l426">
-<summary>预算消耗报告　·　工作产物</summary>
-
-**用途**　报告实际消耗与预算偏差（Artifact · [budget burn report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/budget-burn-report.md)）
-
-- **工作依据与内容**　以预算基线和最新资源计划为准，核对财务实数、云账单、供应商发票、变更决定和外部工作说明及投入承诺。说明正在处理的预算变更申请。
-- **完成条件**　分项将累计开支与计划比较，预测完成时总开支并说明可信度，书面解释重大偏差。分列已下采购单等承诺与已收发票等实际情况，更新储备动用额。
-- **使用与交接**　赞助人向管理层说明，财务核对授权和应计额，产品负责人权衡范围与开支，采购人员调整外部承诺。
-- **加速路径**　没有独立预算科目时可省。
-
-主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 426 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L426)
-
-</details>
-
-<details class="result-card" id="aws-l427">
-<summary>供应商交付管理记录　·　工作产物</summary>
-
-**用途**　跟踪供应商交件及接收条件（Artifact · [managed vendor deliverables](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/managed-vendor-deliverables.md)）
-
-- **工作依据与内容**　依据工作说明和总协议，汇集采购、预算、选型、风险日志以及供应商安全合规评估，跟踪各项交付。关注双方合作关系恶化的信号。
-- **完成条件**　每家供应商关联工作说明和主要联系人。逐里程碑列承诺、最新预测和实际日期，记录接受状态与签认证据，关联发票和采购单状态，更新升级历史和可用的合同救济。
-- **使用与交接**　项目经理判断何时升级或更换供应商，赞助人必要时介入，架构和安全人员核实技术条件，采购与财务处理商务后果。
-- **加速路径**　不涉及供应商时可省。
-
-主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-5-build)　·　[流程表第 427 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L427)
-
-</details>
-
 ### Site Reliability Engineer
 
 <details class="result-card" id="aws-l428">
@@ -2455,6 +2647,36 @@
 ## Verify
 
 ### Product Sponsor
+
+<details class="result-card" id="aws-l472">
+<summary>面向开放的综合就绪评估　·　工作产物</summary>
+
+**用途**　判断发布前的总体准备程度（Artifact · [launch-readiness assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/launch-readiness-assessment.md)）
+
+- **工作依据与内容**　汇合测试和安全评估、生产就绪评议签认、用户验收或试用签认、合规决定、性能与无障碍报告，以及项目经理的进展材料。
+- **完成条件**　从功能、非功能要求、安全、运行、文档、市场推出和支持逐项量化状态并引证。列明已知问题、已接受风险、未结事项的负责人和期限，说明对首批人群和推广策略的把握，明确建议继续、调整或推迟。
+- **使用与交接**　赞助人和治理机构据此权衡，产品负责人及发布经理确认计划，销售与市场协调对外安排。综合建议仍待有权者决定。
+- **加速路径**　可用一页红黄绿分级说明各方面状态。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-6-verify)　·　[流程表第 472 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L472)
+
+</details>
+
+<details class="result-card" id="aws-l473">
+<summary>首批开放人群获批　·　结果</summary>
+
+**用途**　确认发布目标群体（Outcome · [approved launch cohort](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/approved-launch-cohort.md)）
+
+- **工作依据与内容**　用户验收或试用结果支持开放，销售与客户支持已能服务这批对象。
+- **完成条件**　写清首批人群与选择理由、扩展至下一批的条件、退出和回退方案，记录产品赞助人及产品负责人的批准。
+- **使用与交接**　执行团队明确向谁开放、如何沟通。获批范围不能证明这些人已经获得访问。
+- **加速路径**　可精简为明确列出试用用户。
+
+**结果的判断范围**　要查明的是“初次开放对象和扩展条件已确定”。可核对对象范围、选择理由和退出办法。单凭这一结果，尚不能认定“已向该人群开放”。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-6-verify)　·　共同承担　[产品负责人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-owner.html#aws-6-verify)　·　[流程表第 473 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L473)
+
+</details>
 
 <details class="result-card" id="aws-l474">
 <summary>开放日期承诺　·　结果</summary>
@@ -2485,6 +2707,22 @@
 **结果的判断范围**　要查明的是“有权者已接受特定遗留风险及缓解办法”。可核对风险项、适用版本、补偿条件和批准。单凭这一结果，尚不能认定“缺陷已修复”。
 
 主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-6-verify)　·　共同承担　[产品负责人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-owner.html#aws-6-verify)、[安全与合规专业](https://product-agent-team.irideas.pro/1.0/topics/roles/security-compliance.html#aws-6-verify)　·　[流程表第 475 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L475)
+
+</details>
+
+<details class="result-card" id="aws-l476">
+<summary>面向市场和分析师的预先说明　·　结果</summary>
+
+**用途**　提前向市场与分析师说明发布方向（Outcome · [warmed market & analyst briefings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/warmed-market-analyst-briefings.md)）
+
+- **工作依据与内容**　产品定位和发布说明已备，对外口径已获法务认可。按约定的公开时限提前沟通。
+- **完成条件**　记录已听取说明的分析师、媒体和可供引用的客户名单，保留意见及据此作出的表述调整。确认赞助人和销售与市场人员在约定解禁条件下完成说明。
+- **使用与交接**　市场团队可在开放当天接续已有沟通，提前说明不等于准许立即公开。
+- **加速路径**　仅私下试用时可省。
+
+**结果的判断范围**　要查明的是“相关外部人士已获事前说明”。可核对沟通对象、范围与记录。单凭这一结果，尚不能认定“已经公开发布”。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-6-verify)　·　共同承担　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-6-verify)　·　[流程表第 476 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L476)
 
 </details>
 
@@ -2552,6 +2790,22 @@
 
 </details>
 
+<details class="result-card" id="aws-l481">
+<summary>生产就绪评议签认　·　结果</summary>
+
+**用途**　确认生产准备评审结果（Outcome · [PRR sign-off](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/prr-sign-off.md)）
+
+- **工作依据与内容**　已核实预发布部署并进行故障注入或韧性测试，服务水平目标与操作手册已备。
+- **完成条件**　记录评议清单结果及未结行动，确认服务目标、手册、值守和可观测性，核实回退与故障应对准备，留存可靠性工程人员、发布经理和架构师的签认。
+- **使用与交接**　服务正式开放时，运行人员能够立即承担运行责任。该判断聚焦运行准备。
+- **加速路径**　可精简为可靠性工程人员和架构师对手册的确认。
+
+**结果的判断范围**　要查明的是“生产运行准备已有专业签认”。可核对就绪意见、恢复办法和遗留事项。单凭这一结果，尚不能认定“实际接管完成”。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-6-verify)　·　共同承担　[架构师](https://product-agent-team.irideas.pro/1.0/topics/roles/architect.html#aws-6-verify)、[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-6-verify)　·　[流程表第 481 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L481)
+
+</details>
+
 <details class="result-card" id="aws-l495">
 <summary>经验证的关键指标遥测　·　工作产物</summary>
 
@@ -2583,6 +2837,20 @@
 </details>
 
 ### QA / Tester
+
+<details class="result-card" id="aws-l482">
+<summary>功能就绪评估　·　工作产物</summary>
+
+**用途**　形成跨专业准备度判断（Artifact · [readiness assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/readiness-assessment.md)）
+
+- **工作依据与内容**　对照测试计划、需求与控制覆盖关系，汇总回归、性能、无障碍和安全结果、用户验收缺陷处置及自动化套件状态。
+- **完成条件**　按现有测试结果逐项判断功能能否交付，报告覆盖和通过率，按严重度列未结缺陷、状态和责任人。说明需求覆盖完成度、空白、剩余风险和修复后复测情况，明确建议就绪、有条件就绪或未就绪。
+- **使用与交接**　综合评估和用户验收签认采用此依据，产品负责人取舍未就绪功能，发布经理确定发布组合。
+- **加速路径**　可用完成定义清单加测试方同意推进的意见。
+
+主责　[质量与测试专业](https://product-agent-team.irideas.pro/1.0/topics/roles/qa-tester.html#aws-6-verify)　·　共同承担　[安全与合规专业](https://product-agent-team.irideas.pro/1.0/topics/roles/security-compliance.html#aws-6-verify)　·　[流程表第 482 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L482)
+
+</details>
 
 <details class="result-card" id="aws-l484">
 <summary>用户验收或试用签认　·　结果</summary>
@@ -2683,6 +2951,22 @@
 - **加速路径**　必需。首次开放也需要可重复部署。
 
 主责　[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-6-verify)　·　[流程表第 489 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L489)
+
+</details>
+
+### Technical Writer
+
+<details class="result-card" id="aws-l490">
+<summary>实测核对过的文档　·　工作产物</summary>
+
+**用途**　核实产品文档准确、齐备且同版（Artifact · [verified docs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/verified-docs.md)）
+
+- **工作依据与内容**　带着功能文档、用户指南、接口参考和发布说明草稿，在预发布环境按说明操作，对照设计规格核实界面用语。
+- **完成条件**　逐份注明评议状态，附截图、步骤和观察结果。列出错误文字、走不通的操作和过期引用，记录产品内提示与报错文案的核对结果、适用的本地化进度及各缺陷整改办法和负责人。
+- **使用与交接**　文档状态进入综合就绪评估，客户支持更新知识库，市场人员准备演示和材料，开发处理走读中发现的产品问题。
+- **加速路径**　可精简为一份项目说明和简短用户提示。
+
+主责　[技术写作者](https://product-agent-team.irideas.pro/1.0/topics/roles/technical-writer.html#aws-6-verify)　·　共同承担　[质量与测试专业](https://product-agent-team.irideas.pro/1.0/topics/roles/qa-tester.html#aws-6-verify)　·　[流程表第 490 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L490)
 
 </details>
 
@@ -2810,6 +3094,34 @@
 
 ### Product Sponsor
 
+<details class="result-card" id="aws-l536">
+<summary>董事会与投资人发布说明　·　工作产物</summary>
+
+**用途**　为董事会或投资者说明发布价值（Artifact · [board/investor launch narrative](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/board-investor-launch-narrative.md)）
+
+- **工作依据与内容**　依据获批的商业论证及更新预测、基线和看板设计、开放决定、回退条件、定价与市场准备情况，结合产品负责人意见说明所需的资金或其他支持。
+- **完成条件**　用平实语言交代所解问题、投入假设和战略意义，区分已开放、推迟与下一步范围。列出跟踪指标和汇报周期，对照商业假设说明收费方式、定价、未来 1 至 4 个季度的增长预期及主要风险和应对，包括回退安排。
+- **使用与交接**　董事会和投资人据此判断是否继续投入，管理层和销售统一对外说法，财务核对预算和预测。
+- **加速路径**　无需提请董事会关注的发布可省。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-7-launch)　·　[流程表第 536 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L536)
+
+</details>
+
+<details class="result-card" id="aws-l537">
+<summary>内部发布通告　·　工作产物</summary>
+
+**用途**　向内部团队同步发布决定和影响（Artifact · [internal launch announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/internal-launch-announcement.md)）
+
+- **工作依据与内容**　核对生产验证、版本说明、市场材料、现场安排与销售支持培训结果，对照管理层说明，写清集中保障期遇事找谁。
+- **完成条件**　说明已开放什么、服务谁、哪些团队和个人作出贡献，各职能当天开始做什么。附客户材料、版本说明和支持手册的入口，列出公司关注的指标及查看位置。
+- **使用与交接**　销售与支持负责人据此分配工作，财务、法务和人力部门调整相关制度与系统，新成员也可了解背景。
+- **加速路径**　一条面向全公司的短消息或邮件即可。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-7-launch)　·　[流程表第 537 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L537)
+
+</details>
+
 <details class="result-card" id="aws-l538">
 <summary>发布当天的实时状态　·　结果</summary>
 
@@ -2842,6 +3154,36 @@
 
 </details>
 
+<details class="result-card" id="aws-l540">
+<summary>分析师意见与媒体报道　·　工作产物</summary>
+
+**用途**　记录分析师与媒体的对应报道（Artifact · [analyst/press coverage](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/analyst-press-coverage.md)）
+
+- **工作依据与内容**　利用验证阶段的市场沟通、公告、演示及定价材料安排发言人，核对公开说法的法律审查情况，收集分析师、媒体与行业人士反馈及后续交流机会。
+- **完成条件**　每场简报列全参与者和要点，每条引语标明复用许可，每篇报道记录媒体、触达量、倾向、禁发状态与预定发表日。逐项跟踪失实内容及更正进度。
+- **使用与交接**　销售和市场团队选用获准的引文，产品负责人调整对外说明，管理层了解市场反馈，客服预判客户问题。原例建议持续跟进 2 至 4 周，避免只看发布当天。
+- **加速路径**　不公开宣布时可省。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-7-launch)　·　共同承担　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　[流程表第 540 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L540)
+
+</details>
+
+<details class="result-card" id="aws-l541">
+<summary>团队贡献与有效做法　·　结果</summary>
+
+**用途**　确认团队贡献并记录本次可复用成果（Outcome · [recognized team & captured wins](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/recognized-team-captured-wins.md)）
+
+- **工作依据与内容**　发布执行后，回顾参与者的具体贡献和本次有效的做法。
+- **完成条件**　通过邮件、仪式或奖励实际表达认可，点明贡献团队和个人，留下可复用的简短记录，让团队保持士气进入运行及下一周期。
+- **使用与交接**　后续发布团队可据此沿用有效做法。
+- **加速路径**　小组已自行庆祝时可省去单独安排。
+
+**结果的判断范围**　要查明的是“贡献已获认可，有价值的做法已记下”。可核对相关沟通及经验记录。单凭这一结果，尚不能认定“做法已适用于另一产品”。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-7-launch)　·　[流程表第 541 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L541)
+
+</details>
+
 ### Architect
 
 <details class="result-card" id="aws-l542">
@@ -2860,6 +3202,20 @@
 
 </details>
 
+<details class="result-card" id="aws-l543">
+<summary>发布期间的架构信号　·　工作产物</summary>
+
+**用途**　记录发布时与架构相关的异常信号（Artifact · [architectural launch signals](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/architectural-launch-signals.md)）
+
+- **工作依据与内容**　依据架构、非功能要求、容量预测、性能与韧性测试、运行监控及滥用威胁模型，确定生产环境首次观察的未知因素。
+- **完成条件**　列出延迟分位数、队列滞后、数据库争用、缓存命中率、外部接口错误率等观测项。每项阈值对应具体要求或容量假设，注明看板、告警去向、触发后的负责人和下一步，列明首次待证事项。
+- **使用与交接**　发布经理和可靠性工程师据此建议继续或回退，开发者定位紧急修复，架构师将观察结果带入运行健康评估。
+- **加速路径**　已有指标和遥测看板覆盖时可合用。
+
+主责　[架构师](https://product-agent-team.irideas.pro/1.0/topics/roles/architect.html#aws-7-launch)　·　[流程表第 543 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L543)
+
+</details>
+
 ### Project Manager
 
 <details class="result-card" id="aws-l544">
@@ -2873,6 +3229,36 @@
 - **加速路径**　一页时间表即可。
 
 主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-7-launch)　·　[流程表第 544 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L544)
+
+</details>
+
+<details class="result-card" id="aws-l545">
+<summary>发布沟通执行记录　·　工作产物</summary>
+
+**用途**　落实已约定的发布沟通（Artifact · [executed launch comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/executed-launch-comms.md)）
+
+- **工作依据与内容**　对照沟通计划、现场触发点、员工与客户通知、管理层说明及对外声明的法务意见，记录当天反馈和需要回应的问题。
+- **完成条件**　逐条列责任人、渠道、受众、预定时间、批准状态与法务或产品市场负责人签认。记录实际发送时间、计划偏差、发送内容快照或原件位置及当天的补充更正。
+- **使用与交接**　产品赞助人核对对外口径，销售安排后续联系，客服准备答复，团队复盘沟通效果。
+- **加速路径**　仅限受邀试用时可省。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-7-launch)　·　[流程表第 545 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L545)
+
+</details>
+
+<details class="result-card" id="aws-l546">
+<summary>开放决策材料　·　结果</summary>
+
+**用途**　汇集是否可以发布的证据与风险（Outcome · [go/no-go decision package](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision-package.md)）
+
+- **工作依据与内容**　验证阶段完成、发布准备情况已汇总后，由项目经理汇合已知问题、回退方案、风险和相关职能的准备证据。
+- **完成条件**　列出未结事项及负责人，为每项风险配上缓解措施，取得支持、运行与沟通各方对准备情况的说明，使决策者能明确取舍。
+- **使用与交接**　产品方据此判断能否开放。材料齐全仍需作出决定。
+- **加速路径**　产品负责人和技术负责人可直接沟通作出判断时，可省独立材料。
+
+**结果的判断范围**　要查明的是“放行所需材料已足以提交评议”。可核对确切候选、就绪依据、风险和恢复办法。单凭这一结果，尚不能认定“授权者已经同意发布”。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-7-launch)　·　[流程表第 546 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L546)
 
 </details>
 
@@ -2944,7 +3330,35 @@
 
 </details>
 
+<details class="result-card" id="aws-l564">
+<summary>业务流程切换　·　工作产物</summary>
+
+**用途**　使相关人员开始使用调整后的业务流程（Artifact · [rolled-out process changes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/rolled-out-process-changes.md)）
+
+- **工作依据与内容**　对照现状与目标流程、影响评估、支持安排、定价影响及沟通执行情况，为尚未覆盖的例外确定处理办法。
+- **完成条件**　受影响的各职能均更新操作规程并说明改动，按团队和岗位记录培训完成情况，实查访问权限，写明切换日期及并行运行期，为每条流程指定常态负责人。
+- **使用与交接**　各部门按新流程接续服务和结算，收益复盘时区分流程变化与产品改动的影响。
+- **加速路径**　业务流程不变时可省。
+
+主责　[业务分析师](https://product-agent-team.irideas.pro/1.0/topics/roles/business-analyst.html#aws-7-launch)　·　[流程表第 564 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L564)
+
+</details>
+
 ### Release Manager
+
+<details class="result-card" id="aws-l550">
+<summary>版本说明　·　工作产物</summary>
+
+**用途**　说明本次交付变化、已知问题及影响（Artifact · [release notes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/release-notes.md)）
+
+- **工作依据与内容**　依据流水线交付清单、功能与用户文档、用户验收缺陷处置、兼容性和停用决定整理变动。合规措辞采用法务核准的内容。
+- **完成条件**　开头标明版本、发布日期和部署范围。新增与改进链接到文档，修复关联问题编号，不兼容变更附迁移指引，已知问题列出变通方法和预计解决时间。说明弃用期限、安全补丁和监管提示。
+- **使用与交接**　客户与渠道判断何时及如何升级，客服据此排障，市场团队准备公告，审计人员追溯当时版本。
+- **加速路径**　必须保留，最简可用一句话说明首版提供了什么。
+
+主责　[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-7-launch)　·　[流程表第 550 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L550)
+
+</details>
 
 <details class="result-card" id="aws-l551">
 <summary>生产部署记录　·　工作产物</summary>
@@ -2957,6 +3371,22 @@
 - **加速路径**　必须实际部署。
 
 主责　[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-7-launch)　·　[流程表第 551 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L551)
+
+</details>
+
+<details class="result-card" id="aws-l553">
+<summary>发布窗口趋于稳定　·　结果</summary>
+
+**用途**　确认上线观察期稳定结束（Outcome · [stabilized launch window](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/stabilized-launch-window.md)）
+
+- **工作依据与内容**　部署完成、集中保障人员已到位、发布监控已启用，持续观察窗口内的运行表现。
+- **完成条件**　对照目标记录整个窗口内的服务水平，列出每起事件的严重程度和解决状态，写明并确认达到转入常规运行的条件，结束集中保障。
+- **使用与交接**　运行团队接管日常服务，未结事件的状态仍须清楚。
+- **加速路径**　可缩为短期集中保障并安排一名人员值守。
+
+**结果的判断范围**　要查明的是“已达到退出初期保障的稳定条件”。可核对观察区间、稳定判据和异常处置。单凭这一结果，尚不能认定“后续运行责任已被接管”。
+
+主责　[发布经理](https://product-agent-team.irideas.pro/1.0/topics/roles/release-manager.html#aws-7-launch)　·　共同承担　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-7-launch)　·　[流程表第 553 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L553)
 
 </details>
 
@@ -2976,6 +3406,138 @@
 
 </details>
 
+### Technical Writer
+
+<details class="result-card" id="aws-l554">
+<summary>功能说明　·　工作产物</summary>
+
+**用途**　形成可用的功能文档（Artifact · [feature documentation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/feature-documentation.md)）
+
+- **工作依据与内容**　依据设计和接口规格、代码与接口文档、核准的界面文案、文档评审结果及已知问题，按功能编写并标明适用版本和变更记录。
+- **完成条件**　每个新功能单设一页，交代用途、前提、预期结果、角色及权限，配截图或代码说明设置步骤，列明限制、配额和边缘情形，给出完整示例与常见用法。
+- **使用与交接**　用户和管理员自行操作，客服查找处理依据，售前界定部署范围，集成方按约定行为对接。
+- **加速路径**　可集中在一处讲清能做什么和怎样使用。
+
+主责　[技术写作者](https://product-agent-team.irideas.pro/1.0/topics/roles/technical-writer.html#aws-7-launch)　·　[流程表第 554 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L554)
+
+</details>
+
+<details class="result-card" id="aws-l555">
+<summary>用户指南　·　工作产物</summary>
+
+**用途**　提供面向用户的操作指引（Artifact · [user guides](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/user-guides.md)）
+
+- **工作依据与内容**　根据用户画像、使用旅程、试用与验收反馈、功能说明和已知问题，沿真实任务组织指引，按内容规范选用必要的图或短视频。
+- **完成条件**　产品入口可直达快速上手路径，覆盖最重要的 3 至 7 项任务的完整过程。为常见故障提供分步排查分支，附产品术语表，标题和锚点便于搜索。
+- **使用与交接**　新用户和试用者自行入门，客服可直接引用解决步骤，客户成功团队据此安排引导，售前用于评估。
+- **加速路径**　操作一目了然或仅供内部使用时可省。
+
+主责　[技术写作者](https://product-agent-team.irideas.pro/1.0/topics/roles/technical-writer.html#aws-7-launch)　·　[流程表第 555 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L555)
+
+</details>
+
+### Sales & Marketing
+
+<details class="result-card" id="aws-l556">
+<summary>市场推广材料　·　工作产物</summary>
+
+**用途**　准备与实际产品一致的营销资料（Artifact · [marketing collateral](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/marketing-collateral.md)）
+
+- **工作依据与内容**　结合定价、竞争分析、功能指南、演示资源及获准转用的引语，准备演示脚本与环境，更新网站和广告内容。
+- **完成条件**　写明面向谁、提供什么、为何选择本产品。一线人员可取用演示稿和可组合的幻灯片，各类受众或场景有单页说明，主要竞品各有对比资料，常见异议与价格质疑有答复依据。
+- **使用与交接**　销售、售前和渠道伙伴用于介绍产品，客服解释价值，产品市场团队根据反馈调整说法。
+- **加速路径**　不向外部推广时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　[流程表第 556 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L556)
+
+</details>
+
+<details class="result-card" id="aws-l557">
+<summary>对外发布公告　·　工作产物</summary>
+
+**用途**　向目标受众发布正式公告（Artifact · [launch announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement.md)）
+
+- **工作依据与内容**　依据定价、市场材料、演示、管理层说明和试用反馈，协调媒体禁发期与合作伙伴传播，准备公开内容。
+- **完成条件**　列明核心主张和证据，新闻稿包含客户、伙伴及内部代表引语，发布页可查详细资料。明确发布活动形式与日程，逐条注明法务及安全合规审查状态。
+- **使用与交接**　潜在客户了解产品，媒体与伙伴据此传播，销售用于联系和跟进客户。
+- **加速路径**　非公开发布时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　[流程表第 557 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L557)
+
+</details>
+
+<details class="result-card" id="aws-l558">
+<summary>定价与套餐方案　·　工作产物</summary>
+
+**用途**　确定价格和产品套餐（Artifact · [pricing & packaging plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/pricing-packaging-plan.md)）
+
+- **工作依据与内容**　原例由产品市场负责人、产品负责人和赞助人共同负责。依据市场价格、投资回报与商业假设、收费模式决定及可比产品的成败经验，由财务和收入运营部门评估计费可行性，考虑促销和老客户迁移。
+- **完成条件**　按档次列能力及限制，按客群列标价、底价和折扣，逐个销售单元说明计费单位及计量办法。明确试用、自助增长、免费及付费规则，记录条款与披露的法律审查状态。
+- **使用与交接**　销售据此报价，财务据此结算和确认收入，客户成功团队办理续约增购，产品负责人区分基础与收费能力。
+- **加速路径**　尚未商业变现时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　共同承担　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-7-launch)、[产品负责人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-owner.html#aws-7-launch)　·　[流程表第 558 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L558)
+
+</details>
+
+<details class="result-card" id="aws-l559">
+<summary>销售及支持人员的培训结果　·　工作产物</summary>
+
+**用途**　使销售和支持团队具备交付所需知识（Artifact · [trained sales & support teams](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/trained-sales-support-teams.md)）
+
+- **工作依据与内容**　用市场材料、演示资源、价格、功能文档、实际客服流程和升级路径组织演练，保留手册演练及跟岗记录。
+- **完成条件**　按销售、售前、业务拓展、客户成功和各级支持分别设课程，记录完成人员与成绩。逐人记录必要的演示认证，保留竞品对比与异议应对测验结果，为未通过者安排补训。
+- **使用与交接**　销售和支持负责人判断一、二线等各岗位能否覆盖发布需求，产品方据此考虑开放，培训团队按前线反馈更新材料。
+- **加速路径**　尚无销售或支持活动时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　共同承担　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-7-launch)　·　[流程表第 559 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L559)
+
+</details>
+
+<details class="result-card" id="aws-l560">
+<summary>发布邮件与通知　·　工作产物</summary>
+
+**用途**　向目标对象发送发布邮件或通知（Artifact · [launch announcement emails/notices](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement-emails-notices.md)）
+
+- **工作依据与内容**　对照版本说明、已知问题、费用变化、沟通计划和法务要求，结合客户资料及使用数据区分受众，准备客户和渠道伙伴通知。
+- **完成条件**　按用户类型或套餐准备邮件和可发布的产品内提示，为受影响的各入口拟好状态页及变更窗口通知。迁移消息点明涉及人群和必要动作，分受众说明发送时间和排除规则。
+- **使用与交接**　现有客户了解新功能及迁移要求，潜在客户和合作方获得相关消息，客服预判问题。备妥文稿与实际发出分开记录。
+- **加速路径**　非公开发布时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　[流程表第 560 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L560)
+
+</details>
+
+<details class="result-card" id="aws-l566">
+<summary>正式运行的销售流程　·　工作产物</summary>
+
+**用途**　确认销售流程已具备实际运行条件（Artifact · [live sales processes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-sales-processes.md)）
+
+- **工作依据与内容**　依据商业模式、定价、市场与竞品材料、人员准备情况及收入确认规则，配置销售和适用的渠道流程。
+- **完成条件**　客户管理与报价系统已启用产品、销售单元及价格目录，报价模板和审批流程全程可用。公布交易处理及折扣权限，新销售单元的报酬方案签署生效，报表可单独查看本产品商机。
+- **使用与交接**　销售团队和渠道伙伴报价成交，财务预测并确认收入，产品赞助人评估商机状况。
+- **加速路径**　没有销售业务时可省。
+
+主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-7-launch)　·　[流程表第 566 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L566)
+
+</details>
+
+### Developer
+
+<details class="result-card" id="aws-l561">
+<summary>演示环境与样例　·　工作产物</summary>
+
+**用途**　准备受众可以理解的产品演示资料（Artifact · [demo assets](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/demo-assets.md)）
+
+- **工作依据与内容**　依据演示稿、功能说明、接口及测试数据准备隔离环境，按数据分级要求避用真实客户数据，安排售前与伙伴访问。
+- **完成条件**　演示租户有代表性数据和正确权限，可用脚本重置并重新载入到指定状态。样例覆盖关键用户和场景，流程与演示稿逐步对应，明确环境负责人和刷新周期。
+- **使用与交接**　售前与合作伙伴现场演示，市场团队录制说明，培训人员组织实操认证。
+- **加速路径**　不安排外部演示时可省。
+
+主责　[开发人员](https://product-agent-team.irideas.pro/1.0/topics/roles/developer.html#aws-7-launch)　·　[流程表第 561 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L561)
+
+</details>
+
 ### Site Reliability Engineer
 
 <details class="result-card" id="aws-l563">
@@ -2992,9 +3554,55 @@
 
 </details>
 
+### Customer Support / Success
+
+<details class="result-card" id="aws-l565">
+<summary>正式运行的客户支持流程　·　工作产物</summary>
+
+**用途**　确认支持流程可实际使用（Artifact · [live support processes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-support-processes.md)）
+
+- **工作依据与内容**　结合支持流程设计、培训结果、知识库、已知问题与安全事件预案，安排发布期的分班和轮值。
+- **完成条件**　工单系统已配置分派和优先级规则，标签分类有说明，按严重程度和渠道列服务协议目标。明确向工程团队与集中保障人员升级的路径，知识文章和快捷答复首日即可使用。
+- **使用与交接**　客服分流和解决问题，客户成功团队跟进风险客户，工程和产品方接收升级工单，业务分析师按标签分析客户反馈。
+- **加速路径**　没有正式支持业务时可省。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-7-launch)　·　[流程表第 565 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L565)
+
+</details>
+
 ## Operate
 
 ### Product Sponsor
+
+<details class="result-card" id="aws-l604">
+<summary>运行表现评审　·　工作产物</summary>
+
+**用途**　评价运行表现并提出改进方向（Artifact · [operational performance review](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/operational-performance-review.md)）
+
+- **工作依据与内容**　汇合监控告警、事件复盘和根因分析、成本与容量、架构健康及客户通知记录，检查外部供应商和伙伴依赖。
+- **完成条件**　按服务列出目标达成和错误预算余量，展示事件量、严重程度分布和平均恢复时间趋势。对照计划分析成本及容量走势，列明主要可靠性风险、补救进展和需要赞助人决定的事项。
+- **使用与交接**　管理层调整优先级与资源，架构师和可靠性工程师明确改进工作，产品负责人权衡路线图与可靠性欠账，财务调整成本计划。
+- **加速路径**　小组已有例行评审覆盖时可省单独评审。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-8-operate)　·　[流程表第 604 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L604)
+
+</details>
+
+<details class="result-card" id="aws-l605">
+<summary>事件通报的批准与送达　·　结果</summary>
+
+**用途**　核实事件通报事前获准，客户在约定时限内收到准确内容（Outcome · [approved incident comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)）
+
+- **工作依据与内容**　事件响应已经开始，根据通报时已知的影响范围、原因和缓解办法拟稿，确认需触发的监管或法律通知。
+- **完成条件**　保留草稿、核准稿及事前批准记录。原卡对一级严重事件明确要求先取得产品赞助人的批准。以送达记录确认客户在服务协议时限内收到准确通报，列明监管与法律通知的办理状态。
+- **使用与交接**　客户获知影响和应对措施，后续复盘可对照当时掌握的事实和实际告知时间。
+- **加速路径**　发生影响客户的事件时必需，其余可省。
+
+**结果的判断范围**　按这张原卡，一级严重事件的通报要同时满足两个条件。先核实谁有权批准，对照核准稿、批准时间与实际发出的内容，确认发送前已获产品赞助人批准。再按受影响客户核对送达记录、收到的内容和时间，确认通报准确且符合服务级别协议（SLA）规定的时限。只有批准记录，不能证明客户已收到；只有送达记录，也不能证明通报事先获准、内容准确。
+
+主责　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-8-operate)　·　[流程表第 605 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L605)
+
+</details>
 
 <details class="result-card" id="aws-l606">
 <summary>收入报告　·　工作产物</summary>
@@ -3041,6 +3649,90 @@
 </details>
 
 ### Site Reliability Engineer
+
+<details class="result-card" id="aws-l608">
+<summary>监控看板与告警　·　工作产物</summary>
+
+**用途**　维护观测仪表和告警（Artifact · [monitoring dashboards & alerts](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/monitoring-dashboards-alerts.md)）
+
+- **工作依据与内容**　以服务目标、非功能要求、遥测实现、既往事件、架构集成关系及成本容量目标为依据，配置请求与资源监控。
+- **完成条件**　每项服务显示延迟、可用性、饱和度、正确性和对应目标的错误预算消耗速率，覆盖架构中列出的外部依赖。每条告警有级别、通知去向和处置手册，写明免打扰时段、去重和升级规则。
+- **使用与交接**　值班人员发现并调查事件，客服比对用户报告，产品方和架构师据此评估运行与扩展能力。
+- **加速路径**　必须能监测服务是否正常。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　[流程表第 608 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L608)
+
+</details>
+
+<details class="result-card" id="aws-l609">
+<summary>事件调查报告　·　工作产物</summary>
+
+**用途**　查明服务事件的影响及经过（Artifact · [incident investigation report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/incident-investigation-report.md)）
+
+- **工作依据与内容**　在事件处置中或刚结束时核对事发时的监控、告警呼叫、处置对话、部署与配置变更、客户工单及伙伴状态，重建事件过程。
+- **完成条件**　时间线按协调世界时标记动作和执行人。说明发现来源、受影响的客户、影响内容及持续时间，逐次记录缓解尝试与效果，写清恢复时的实际状态和待复盘事项。
+- **使用与交接**　根因分析和复盘据此还原事实，客服据此沟通，业务分析师识别趋势。涉及受控数据时交安全合规人员评估。
+- **加速路径**　有事件时必需，无事件可省。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　[流程表第 609 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L609)
+
+</details>
+
+<details class="result-card" id="aws-l610">
+<summary>根因分析报告　·　工作产物</summary>
+
+**用途**　分析问题根因并衔接行动（Artifact · [root cause analysis report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/root-cause-analysis-report.md)）
+
+- **工作依据与内容**　从调查记录追溯部署、配置、迁移和既往同类问题，结合架构、威胁模型与事发窗口内的详细遥测分析成因。
+- **完成条件**　按时间说明潜在条件如何形成，列明技术、流程和组织因素，解释检测迟缓、噪声及缓解耗时的原因。标明事件类别、复发历史、改进行动的责任人和期限。
+- **使用与交接**　架构师调整设计和扩展条件，开发者据此修改实现，赞助人评估运行风险，安全合规人员改进失效控制。
+- **加速路径**　一级严重事件复盘必需，其他情形原卡允许省去独立报告。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　共同承担　[架构师](https://product-agent-team.irideas.pro/1.0/topics/roles/architect.html#aws-8-operate)、[开发人员](https://product-agent-team.irideas.pro/1.0/topics/roles/developer.html#aws-8-operate)　·　[流程表第 610 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L610)
+
+</details>
+
+<details class="result-card" id="aws-l611">
+<summary>事件复盘　·　工作产物</summary>
+
+**用途**　复盘服务事件成因和纠正措施（Artifact · [incident postmortem](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/incident-postmortem.md)）
+
+- **工作依据与内容**　汇合调查和根因报告、已发客户通知、一级事件核准通报、复盘讨论及历史记录，形成工程团队可共享的材料。
+- **完成条件**　用不归咎个人的方式写明客户影响、时长、促成因素及发现与响应过程，兼述有效做法和不足。每项改进列负责人、期限及状态，关联调查和根因分析原件。
+- **使用与交接**　工程团队用于学习和入职培训，产品赞助人评审表现，安全合规人员查阅处置证据，客户成功团队跟进受影响客户。
+- **加速路径**　达到团队规定的复盘门槛时必需，其余可省。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　[流程表第 611 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L611)
+
+</details>
+
+<details class="result-card" id="aws-l612">
+<summary>灾难恢复测试结果　·　工作产物</summary>
+
+**用途**　记录灾难恢复测试能力及缺口（Artifact · [DR test results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/dr-test-results.md)）
+
+- **工作依据与内容**　依据事件预案、备份清单和配置、跨区域架构、历次结果及适用合规频率，实际执行恢复测试。
+- **完成条件**　标明服务、区域和数据集。将实测恢复耗时及恢复点对应的数据损失窗口分别与 RTO、RPO 目标比较，逐步记录观察和偏离手册处，恢复后验证数据完整性。列出缺陷整改计划并排定下次测试。
+- **使用与交接**　安全合规人员用于审计，架构师评估扩展和设计，管理层了解运行风险，企业销售回答尽调问题。
+- **加速路径**　首轮数据损失风险可接受且符合适用要求时可省。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　[流程表第 612 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L612)
+
+</details>
+
+<details class="result-card" id="aws-l613">
+<summary>成本与容量报告　·　工作产物</summary>
+
+**用途**　把资源成本和容量计划联系起来（Artifact · [cost & capacity report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/cost-capacity-report.md)）
+
+- **工作依据与内容**　用利用率监控、架构与集成关系、单位成本假设、供应商账单和容量测试分析开支，考虑承诺用量、预留资源及续期。
+- **完成条件**　分服务、环境和计算、存储、出网、许可等类型列支出。至少按一项指标展示单位成本趋势，说明当前及预期增长下的容量余量。以数据解释主要增支原因，列出优化方案、估算节省额和负责人。
+- **使用与交接**　架构师规划调整和现代化，产品方选择降本改动，财务和业务分析师重算毛利及盈利预期。
+- **加速路径**　可简化为每周查看云账单。
+
+主责　[站点可靠性工程师](https://product-agent-team.irideas.pro/1.0/topics/roles/site-reliability-engineer.html#aws-8-operate)　·　共同承担　[架构师](https://product-agent-team.irideas.pro/1.0/topics/roles/architect.html#aws-8-operate)　·　[流程表第 613 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L613)
+
+</details>
 
 <details class="result-card" id="aws-l614">
 <summary>生产问题优先清单　·　工作产物</summary>
@@ -3142,6 +3834,134 @@
 
 </details>
 
+### Customer Support / Success
+
+<details class="result-card" id="aws-l621">
+<summary>客户启用记录　·　工作产物</summary>
+
+**用途**　确认客户开始使用并进入服务（Artifact · [activated customers](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/activated-customers.md)）
+
+- **工作依据与内容**　从销售转交信息、画像、使用旅程、激活事件、用户指南和支持记录，识别客户首次获得实际价值的节点。原卡以 activated customers 命名。这里作为工作产物供人查阅的是客户的启用记录，仍须据实际使用判断客户是否受益。
+- **完成条件**　按用户类型或套餐定义激活标准，分组报告获得首次价值所需时间。逐客户记录已提供的引导，列出受阻客户及原因，写明客户成功团队如何接手、产品方如何收到反馈。
+- **使用与交接**　客户成功团队安排介入，业务分析师跟踪收益，产品负责人处理入门障碍，财务评估增购前景。
+- **加速路径**　可先列出实际登录并使用产品的人。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 621 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L621)
+
+</details>
+
+<details class="result-card" id="aws-l622">
+<summary>客户健康评分与风险名单　·　工作产物</summary>
+
+**用途**　识别客户健康度和流失风险（Artifact · [health scores & at-risk list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/health-scores-at-risk-list.md)）
+
+- **工作依据与内容**　结合使用及激活、工单量与情绪、净推荐值、账单状况、客户反馈、续约日期及高层参与记录评估风险。
+- **完成条件**　写明评分构成和权重，每个客户均有当期得分及变化方向。为风险客户列出客户成功经理、行动负责人、挽留进展和下一步，标出未来两个季度内到期的续约。
+- **使用与交接**　客户成功团队优先跟进风险账户，销售选择增购时机，业务分析师和产品负责人识别流失集中的人群。
+- **加速路径**　客户群很小且能够逐一掌握时可省。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 622 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L622)
+
+</details>
+
+<details class="result-card" id="aws-l623">
+<summary>续约与增购商机　·　工作产物</summary>
+
+**用途**　跟踪续约及扩展机会（Artifact · [renewal & expansion pipeline](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/renewal-expansion-pipeline.md)）
+
+- **工作依据与内容**　依据健康和风险名单、激活与使用数据、合同、续约资料、客户反馈和净推荐值评估潜在收入。
+- **完成条件**　逐客户列续约日期与金额、业务回顾频率及下次日期，注明双方高层支持人。每个增购机会估算年度经常性收入及置信权重，每项机会列出阻碍、产品诉求和一名负责人。
+- **使用与交接**　销售安排跟进，赞助人预测净留存，业务分析师分析分组留存，产品负责人评估哪些诉求会影响收入。
+- **加速路径**　无商业销售活动时可省。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 623 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L623)
+
+</details>
+
+<details class="result-card" id="aws-l624">
+<summary>续约与增购签约结果　·　工作产物</summary>
+
+**用途**　记录已签下的续约与扩展（Artifact · [renewal & expansion bookings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/renewal-expansion-bookings.md)）
+
+- **工作依据与内容**　对照预期商机、报价及客户管理系统、健康评分、客户反馈、成交得失和财务账单，核对实际签约。
+- **完成条件**　续约记实签金额及期限，增购或升级记实际年度经常性收入。记录折扣理由和未续约原因代码，按客户成功经理及客群比较预测与实际。
+- **使用与交接**　管理层调整净留存和收入预测，销售分配业绩与激励，客户成功负责人指导改进，业务分析师评估盈利。
+- **加速路径**　无商业销售活动时可省。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　共同承担　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-8-operate)　·　[流程表第 624 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L624)
+
+</details>
+
+<details class="result-card" id="aws-l626">
+<summary>已分诊的工单队列　·　工作产物</summary>
+
+**用途**　分类与分派支持请求（Artifact · [triaged ticket queue](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/triaged-ticket-queue.md)）
+
+- **工作依据与内容**　依据现行支持规则、已知问题、知识库、客户健康、版本说明和客服快捷答复，持续分流工单并观察数量与趋势。
+- **完成条件**　每单有严重程度、优先级、服务时限计时、统一分类标签和受理层级或人员。显示等待时长与升级标记，及时暴露超时风险，关联匹配的已知问题及已用的变通办法。
+- **使用与交接**　客服依队列处理，主管安排人员与服务保障，业务分析师和产品负责人按数量、分类识别趋势。
+- **加速路径**　早期可用共享沟通渠道集中处理用户问题。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 626 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L626)
+
+</details>
+
+<details class="result-card" id="aws-l627">
+<summary>客户问题解决记录　·　工作产物</summary>
+
+**用途**　解决客户问题并确认处理结果（Artifact · [customer resolution](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/customer-resolution.md)）
+
+- **工作依据与内容**　结合分诊工单、已知问题、知识文章、版本说明、用户指南及工程团队答复，记录向客户实际提供的帮助。
+- **完成条件**　用客户自己的说法描述问题，记录诊断步骤和发现、解决办法或临时办法及局限，分别计首次响应和总解决用时。记录客户确认、满意度及知识库和产品反馈标签。
+- **使用与交接**　技术作者更新知识库，产品方处理反复出现的问题，业务分析师分析反馈，新客服学习实际处理方法。
+- **加速路径**　可直接答复用户解决问题。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 627 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L627)
+
+</details>
+
+<details class="result-card" id="aws-l628">
+<summary>已知问题清单　·　工作产物</summary>
+
+**用途**　维护准确可查的已知问题（Artifact · [known-issues list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/known-issues-list.md)）
+
+- **工作依据与内容**　综合客户解决记录、分类工单、事件调查、生产问题、发布说明和缺陷优先级，持续维护可供查阅的现存问题。
+- **完成条件**　逐项用客户能理解的话描述症状，标明受影响的版本、套餐或地区、变通方法及限制、预计修复时间。注明调查状态、关联工单或变更请求及首次发现和最近更新日期，修复后移出现行清单。
+- **使用与交接**　客户可先行自查，客服加速处理，售前主动解释限制，产品负责人按常见问题调整优先级。
+- **加速路径**　可用一份简短共享文档列出现有问题。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 628 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L628)
+
+</details>
+
+<details class="result-card" id="aws-l629">
+<summary>升级处理工单　·　工作产物</summary>
+
+**用途**　将需进一步处理的问题交给责任方（Artifact · [escalated issue ticket](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/escalated-issue-ticket.md)）
+
+- **工作依据与内容**　根据原工单、支持手册、版本支持范围、已知问题、客户健康及升级规则，整理需要其他专业接手的情形。
+- **完成条件**　写明客户背景、影响和可能的收入后果，给出环境、版本及复现步骤，分列实况和预期，列清已尝试的客服措施，建议接收团队及严重程度。
+- **使用与交接**　开发或可靠性工程师无需重做已完成的排查，安全类问题交相应专业，产品与工程管理者识别升级模式和负荷。
+- **加速路径**　可直接在小组沟通渠道完成升级时，可省独立工单。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 629 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L629)
+
+</details>
+
+<details class="result-card" id="aws-l635">
+<summary>带分类标签的工单数据集　·　工作产物</summary>
+
+**用途**　把支持记录标注为可分析资料（Artifact · [tagged support-ticket dataset](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/tagged-support-ticket-dataset.md)）
+
+- **工作依据与内容**　依据分诊和解决记录、支持流程、标注指南、客户反馈与产品功能关系，建立统一分类及标签定义。
+- **完成条件**　逐单记录产品区域、功能、用户类型、严重程度、版本、套餐、客户分群、情绪或满意度、根因分类，并关联客户账户以便按收入加权。实测标签质量及不同客服人员的标注一致性。
+- **使用与交接**　分析师研究反馈趋势，产品负责人调整待办，技术作者识别知识缺口，客户成功团队查询具体账户历史。
+- **加速路径**　工单量低时可省独立数据集。
+
+主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 635 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L635)
+
+</details>
+
 ### Sales & Marketing
 
 <details class="result-card" id="aws-l625">
@@ -3155,6 +3975,22 @@
 - **加速路径**　没有销售活动时可省。
 
 主责　[销售与市场专业](https://product-agent-team.irideas.pro/1.0/topics/roles/sales-marketing.html#aws-8-operate)　·　[流程表第 625 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L625)
+
+</details>
+
+### Technical Writer
+
+<details class="result-card" id="aws-l630">
+<summary>客户自助知识库　·　工作产物</summary>
+
+**用途**　维护可供客户直接使用的知识（Artifact · [customer-facing knowledge base](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/customer-facing-knowledge-base.md)）
+
+- **工作依据与内容**　从功能说明、用户指南、分类工单、解决记录、发布说明、已知问题与反馈趋势选材，结合产品内帮助入口，按需嵌入短视频。
+- **完成条件**　按用户类型或套餐覆盖常见任务，为排障设置判断分支，常见问答按统一主题或用户类型归类。搜索和导航与分类一致，逐篇记录浏览量、有用评价和减少求助的情况。
+- **使用与交接**　客户自行解答，客服直接引用，售前向试用者提供资料，客户成功团队用于入门引导。
+- **加速路径**　用户很少且能直接提供帮助时可省。
+
+主责　[技术写作者](https://product-agent-team.irideas.pro/1.0/topics/roles/technical-writer.html#aws-8-operate)　·　[流程表第 630 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L630)
 
 </details>
 
@@ -3199,22 +4035,6 @@
 - **加速路径**　反馈量小到可直接逐条阅读时可省专门分析。
 
 主责　[业务分析师](https://product-agent-team.irideas.pro/1.0/topics/roles/business-analyst.html#aws-8-operate)　·　[流程表第 634 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L634)
-
-</details>
-
-### Customer Support / Success
-
-<details class="result-card" id="aws-l635">
-<summary>带分类标签的工单数据集　·　工作产物</summary>
-
-**用途**　把支持记录标注为可分析资料（Artifact · [tagged support-ticket dataset](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/tagged-support-ticket-dataset.md)）
-
-- **工作依据与内容**　依据分诊和解决记录、支持流程、标注指南、客户反馈与产品功能关系，建立统一分类及标签定义。
-- **完成条件**　逐单记录产品区域、功能、用户类型、严重程度、版本、套餐、客户分群、情绪或满意度、根因分类，并关联客户账户以便按收入加权。实测标签质量及不同客服人员的标注一致性。
-- **使用与交接**　分析师研究反馈趋势，产品负责人调整待办，技术作者识别知识缺口，客户成功团队查询具体账户历史。
-- **加速路径**　工单量低时可省独立数据集。
-
-主责　[客户支持与客户成功专业](https://product-agent-team.irideas.pro/1.0/topics/roles/customer-support.html#aws-8-operate)　·　[流程表第 635 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L635)
 
 </details>
 
@@ -3520,6 +4340,20 @@
 
 ### Project Manager
 
+<details class="result-card" id="aws-l692">
+<summary>经验教训库　·　工作产物</summary>
+
+**用途**　整理下一轮可以沿用的经验（Artifact · [lessons-learned repository](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/lessons-learned-repository.md)）
+
+- **工作依据与内容**　汇总项目复盘、根因分析、事件复盘、开发过程改进、收尾访谈，以及过去经验在本次适用或失效的情形。
+- **完成条件**　按阶段、角色及主题分类，逐条交代原先尝试和实际结果，给以后项目提出建议。标明已纳入标准或仍待处理，并关联来源复盘或根因分析，便于检索。
+- **使用与交接**　后续团队在关键决定前查阅，项目与工程管理者修订规范模板，新负责人了解背景，发现阶段据此校准可行性判断。
+- **加速路径**　每次迭代保留一份复盘材料即可。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-9-iterate)　·　[流程表第 692 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L692)
+
+</details>
+
 <details class="result-card" id="aws-l693">
 <summary>项目结束与归档　·　工作产物</summary>
 
@@ -3545,6 +4379,20 @@
 - **加速路径**　例行指标评审已包含收益回顾时可省单独安排。
 
 主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-9-iterate)　·　[流程表第 694 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L694)
+
+</details>
+
+<details class="result-card" id="aws-l708">
+<summary>迭代复盘报告　·　工作产物</summary>
+
+**用途**　做好复盘并形成改进结论（Artifact · [retrospective report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/retrospective-report.md)）
+
+- **工作依据与内容**　对照收益和指标表现、事件与根因、预算和进度、收尾访谈及以往经验，由项目经理组织各专业参与，评估成员参与情况与能否安心表达异议。
+- **完成条件**　有证据地说明有效做法，分析失败的促成因素，记录意外与未知。改进措施要具体，注明负责人和交付日期，将经验纳入组织共享资料。
+- **使用与交接**　赞助人推动跨项目改进，项目管理办公室调整手册与模板，工程和设计负责人落实行动，后续团队参考教训。
+- **加速路径**　每次迭代都要复盘。
+
+主责　[项目经理](https://product-agent-team.irideas.pro/1.0/topics/roles/project-manager.html#aws-9-iterate)　·　共同承担　[产品赞助人](https://product-agent-team.irideas.pro/1.0/topics/roles/product-sponsor.html#aws-9-iterate)　·　[流程表第 708 行](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L708)
 
 </details>
 

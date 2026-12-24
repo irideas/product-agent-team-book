@@ -67,6 +67,23 @@
     ]
   ],
   [
+    "从开放服务到下一笔投入",
+    [
+      [
+        "launch",
+        "谁现在可以使用"
+      ],
+      [
+        "operate",
+        "谁的事还没办完"
+      ],
+      [
+        "iterate",
+        "下一笔投入投在哪里"
+      ]
+    ]
+  ],
+  [
     "组织与协作",
     [
       [
@@ -100,6 +117,75 @@
       [
         "p28",
         "P28 交付依赖与偏差干预"
+      ],
+      [
+        "autonomy",
+        "自主工作与及时接管"
+      ],
+      [
+        "contributions",
+        "从专业分工查主责与共同承担"
+      ]
+    ]
+  ],
+  [
+    "十四种专业角色",
+    [
+      [
+        "role-product-sponsor",
+        "产品赞助人"
+      ],
+      [
+        "role-product-owner",
+        "产品负责人"
+      ],
+      [
+        "role-business-analyst",
+        "业务分析师"
+      ],
+      [
+        "role-ui-ux-designer",
+        "UI/UX 设计师"
+      ],
+      [
+        "role-architect",
+        "架构师"
+      ],
+      [
+        "role-security-compliance",
+        "安全与合规专业"
+      ],
+      [
+        "role-site-reliability-engineer",
+        "站点可靠性工程师"
+      ],
+      [
+        "role-project-manager",
+        "项目经理"
+      ],
+      [
+        "role-developer",
+        "开发人员"
+      ],
+      [
+        "role-qa-tester",
+        "质量与测试专业"
+      ],
+      [
+        "role-release-manager",
+        "发布经理"
+      ],
+      [
+        "role-technical-writer",
+        "技术写作者"
+      ],
+      [
+        "role-sales-marketing",
+        "销售与市场专业"
+      ],
+      [
+        "role-customer-support",
+        "客户支持与客户成功专业"
       ]
     ]
   ],
@@ -113,6 +199,10 @@
       [
         "work-management",
         "工作、决定与证据"
+      ],
+      [
+        "transition",
+        "切换与恢复"
       ]
     ]
   ],
@@ -187,6 +277,47 @@
       [
         "evaluation",
         "P18 用户评价与成果接收"
+      ]
+    ]
+  ],
+  [
+    "开放与持续服务方法",
+    [
+      [
+        "p19",
+        "P19 发布准备与受控开放"
+      ],
+      [
+        "p20",
+        "P20 运行观测与可靠性保障"
+      ],
+      [
+        "p21",
+        "P21 异常响应与复发预防"
+      ],
+      [
+        "p22",
+        "P22 用户支持与知识维护"
+      ],
+      [
+        "p23",
+        "P23 产品说明与技术写作"
+      ],
+      [
+        "p24",
+        "P24 发布沟通与采用支持"
+      ],
+      [
+        "p25",
+        "P25 定价、销售与客户关系维护"
+      ],
+      [
+        "p29",
+        "P29 重要信息转达与更正"
+      ],
+      [
+        "improvement",
+        "P30 实践改进与责任收尾"
       ]
     ]
   ],

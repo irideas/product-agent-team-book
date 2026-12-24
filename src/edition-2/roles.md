@@ -30,6 +30,8 @@
 
 [回到投入范围](./mandate.md#authority)　·　[回到签认与工作条件](./mandate.md#ready)　·　[从角色看授权](./teams.md#authority)　·　[委托与决定效力](./p26.md)
 
+从[专业分工表](./contributions.md#distribution)比较其他阶段的主责与共同承担。
+
 <details class="previous-citations" open><summary>旧书签对照 · 仅供核对早期 2.0 引文</summary>
 
 查看[当时的原稿](https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/roles.md?plain=1#L1)，或依原链接末尾的标记定位原文。

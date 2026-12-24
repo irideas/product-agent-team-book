@@ -28,6 +28,8 @@
 
 [验证与确认](./verify.md#verify)分别针对规定要求和预期用途。涉及[接收](./evaluation.md#purpose)时，还要说明谁有权同意将什么成果用于何种目的。
 
+**服务水平指标（SLI）、目标（SLO）与协议（SLA）**　分别指所测量的服务表现、希望达到的水平与对外约定。具体计算和对客户的义务见[运行](./operate.md#objective)。恢复时间目标与恢复点目标分别约束恢复用时和数据可退回的程度，见[切换与恢复](./transition.md#capacity)。
+
 <details class="previous-citations" open><summary>旧书签对照 · 仅供核对早期 2.0 引文</summary>
 
 查看[当时的原稿](https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/terms.md?plain=1#L1)，或依原链接末尾的标记定位原文。
