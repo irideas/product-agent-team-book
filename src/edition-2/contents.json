@@ -1,422 +1,314 @@
-[
-  [
-    "从哪里开始",
+{
+  "title": "探索 Personal Agent 组织 Agent Team 开展自主产品开发",
+  "channels": [
+    "起读",
+    "开发与经营",
+    "组建团队",
+    "建设工程体系",
+    "查证",
+    "真实案例"
+  ],
+  "groups": [
     [
+      "引言与全书关系",
+      0,
       [
-        "index",
-        "本书要解决的问题"
-      ],
+        "intro",
+        "core"
+      ]
+    ],
+    [
+      "价值与投入",
+      1,
       [
-        "introduction",
-        "引言 · 个人协作与自主开发"
-      ],
+        "valuem",
+        "oper"
+      ]
+    ],
+    [
+      "约定与体验",
+      1,
       [
-        "map",
-        "三项研究与九阶段"
-      ],
+        "init",
+        "req",
+        "flow",
+        "protot",
+        "interaction",
+        "acc",
+        "webuse",
+        "contract"
+      ]
+    ],
+    [
+      "持续开发与服务",
+      1,
       [
-        "models",
-        "从模型查责任与依据"
+        "pdlc"
+      ]
+    ],
+    [
+      "开放、运行与用户补救",
+      1,
+      [
+        "accept18",
+        "launch19",
+        "operateT",
+        "incident21",
+        "recoverT",
+        "support",
+        "instructions",
+        "adopt24"
+      ]
+    ],
+    [
+      "经营与取舍",
+      1,
+      [
+        "exit25",
+        "feedbackT",
+        "endT"
+      ]
+    ],
+    [
+      "个人与委托",
+      2,
+      [
+        "help",
+        "mand"
+      ]
+    ],
+    [
+      "组队与接替",
+      2,
+      [
+        "orgm",
+        "posts",
+        "prof"
+      ]
+    ],
+    [
+      "持续履责",
+      2,
+      [
+        "collab",
+        "auto"
+      ]
+    ],
+    [
+      "建设与采用",
+      3,
+      [
+        "engm",
+        "adopt",
+        "practices01"
+      ]
+    ],
+    [
+      "工作与信息",
+      3,
+      [
+        "work",
+        "info"
+      ]
+    ],
+    [
+      "设计与外部约束",
+      3,
+      [
+        "arch",
+        "security",
+        "privacy",
+        "vendor"
+      ]
+    ],
+    [
+      "实现、评议与验证",
+      3,
+      [
+        "dev14",
+        "quality15",
+        "config16",
+        "risk17"
+      ]
+    ],
+    [
+      "可供他队使用的方法",
+      3,
+      [
+        "etools",
+        "notes01",
+        "lintT",
+        "formal01",
+        "formalSrc",
+        "writing01"
+      ]
+    ],
+    [
+      "术语与专业依据",
+      4,
+      [
+        "glossary",
+        "term",
+        "method",
+        "rolesT",
+        "cardset",
+        "refs",
+        "changes"
+      ]
+    ],
+    [
+      "电子书从零开始",
+      5,
+      [
+        "casex"
       ]
     ]
   ],
-  [
-    "决定投入与委托",
+  "order": [
+    "intro",
+    "core",
+    "valuem",
+    "init",
+    "req",
+    "help",
+    "mand",
+    "orgm",
+    "posts",
+    "prof",
+    "collab",
+    "auto",
+    "engm",
+    "adopt",
+    "practices01",
+    "work",
+    "info",
+    "pdlc",
+    "flow",
+    "protot",
+    "interaction",
+    "acc",
+    "webuse",
+    "arch",
+    "contract",
+    "security",
+    "privacy",
+    "vendor",
+    "dev14",
+    "quality15",
+    "config16",
+    "risk17",
+    "accept18",
+    "launch19",
+    "operateT",
+    "incident21",
+    "recoverT",
+    "support",
+    "instructions",
+    "adopt24",
+    "oper",
+    "exit25",
+    "feedbackT",
+    "endT"
+  ],
+  "phases": [
+    "发现",
+    "定义",
+    "设计",
+    "规划",
+    "建设",
+    "验证与确认",
+    "开放",
+    "运行",
+    "改进"
+  ],
+  "roles": [
     [
-      [
-        "discovery",
-        "谁的问题值得投入"
-      ],
-      [
-        "value",
-        "产品选择与投入边界"
-      ],
-      [
-        "p01",
-        "P01 持续发现与问题验证"
-      ],
-      [
-        "p03",
-        "P03 投入与商业可行性评估"
-      ],
-      [
-        "p04",
-        "P04 效果假设与度量"
-      ],
-      [
-        "mandate",
-        "怎样交出一项委托"
-      ],
-      [
-        "lifecycle",
-        "立项与持续承诺"
-      ],
-      [
-        "p02",
-        "P02 范围与演进取舍"
-      ]
+      "产品赞助人",
+      "Product Sponsor"
+    ],
+    [
+      "产品负责人",
+      "Product Owner"
+    ],
+    [
+      "业务分析师",
+      "Business Analyst"
+    ],
+    [
+      "界面与用户体验设计师",
+      "UI/UX Designer"
+    ],
+    [
+      "架构师",
+      "Architect"
+    ],
+    [
+      "安全与合规专业",
+      "Security & Compliance"
+    ],
+    [
+      "站点可靠性工程师",
+      "Site Reliability Engineer"
+    ],
+    [
+      "项目经理",
+      "Project Manager"
+    ],
+    [
+      "开发人员",
+      "Developer"
+    ],
+    [
+      "质量与测试专业",
+      "QA / Tester"
+    ],
+    [
+      "发布经理",
+      "Release Manager"
+    ],
+    [
+      "技术写作者",
+      "Technical Writer"
+    ],
+    [
+      "销售与市场专业",
+      "Sales & Marketing"
+    ],
+    [
+      "客户支持与客户成功专业",
+      "Customer Support / Success"
     ]
   ],
-  [
-    "从设计到验证与确认",
-    [
-      [
-        "design",
-        "把承诺变成服务"
-      ],
-      [
-        "plan",
-        "什么工作能交出去"
-      ],
-      [
-        "build",
-        "接收者拿到什么"
-      ],
-      [
-        "verify",
-        "换条件后如何判断"
-      ]
-    ]
-  ],
-  [
-    "从开放服务到下一笔投入",
-    [
-      [
-        "launch",
-        "谁现在可以使用"
-      ],
-      [
-        "operate",
-        "谁的事还没办完"
-      ],
-      [
-        "economics",
-        "实际价值与下一笔投入"
-      ],
-      [
-        "iterate",
-        "下一笔投入投在哪里"
-      ]
-    ]
-  ],
-  [
-    "组织与协作",
-    [
-      [
-        "teams",
-        "两支团队与实际授权"
-      ],
-      [
-        "capability",
-        "谁能承担专业判断"
-      ],
-      [
-        "competence",
-        "专业技能与岗位胜任"
-      ],
-      [
-        "delegate",
-        "Delegate 岗位职责"
-      ],
-      [
-        "working-agreements",
-        "个人协作的共同要求"
-      ],
-      [
-        "p26",
-        "P26 委托边界与决策治理"
-      ],
-      [
-        "p27",
-        "P27 岗位能力与接续"
-      ],
-      [
-        "roles",
-        "一笔预算，三种专业责任"
-      ],
-      [
-        "p28",
-        "P28 交付依赖与偏差干预"
-      ],
-      [
-        "autonomy",
-        "自主工作与及时接管"
-      ],
-      [
-        "contributions",
-        "从专业分工查主责与共同承担"
-      ]
-    ]
-  ],
-  [
-    "十四种专业角色",
-    [
-      [
-        "role-product-sponsor",
-        "产品赞助人"
-      ],
-      [
-        "role-product-owner",
-        "产品负责人"
-      ],
-      [
-        "role-business-analyst",
-        "业务分析师"
-      ],
-      [
-        "role-ui-ux-designer",
-        "UI/UX 设计师"
-      ],
-      [
-        "role-architect",
-        "架构师"
-      ],
-      [
-        "role-security-compliance",
-        "安全与合规专业"
-      ],
-      [
-        "role-site-reliability-engineer",
-        "站点可靠性工程师"
-      ],
-      [
-        "role-project-manager",
-        "项目经理"
-      ],
-      [
-        "role-developer",
-        "开发人员"
-      ],
-      [
-        "role-qa-tester",
-        "质量与测试专业"
-      ],
-      [
-        "role-release-manager",
-        "发布经理"
-      ],
-      [
-        "role-technical-writer",
-        "技术写作者"
-      ],
-      [
-        "role-sales-marketing",
-        "销售与市场专业"
-      ],
-      [
-        "role-customer-support",
-        "客户支持与客户成功专业"
-      ]
-    ]
-  ],
-  [
-    "工程体系与实际采用",
-    [
-      [
-        "engineering-system",
-        "交给另一支团队使用"
-      ],
-      [
-        "work-management",
-        "工作、决定与证据"
-      ],
-      [
-        "working-environment",
-        "工作空间与接续"
-      ],
-      [
-        "transition",
-        "切换与恢复"
-      ],
-      [
-        "adoption",
-        "跨团队采用与维护"
-      ],
-      [
-        "methods",
-        "PSTACK 与专业方法"
-      ],
-      [
-        "behavior",
-        "从承诺到系统行为"
-      ],
-      [
-        "formal",
-        "形式化建模与验证"
-      ],
-      [
-        "lint",
-        "工程约束与 Lint"
-      ],
-      [
-        "notes",
-        "长期决定与 Agent Notes"
-      ]
-    ]
-  ],
-  [
-    "需求、体验与架构",
-    [
-      [
-        "requirements",
-        "需求与规格"
-      ],
-      [
-        "p05",
-        "P05 领域与业务规则建模"
-      ],
-      [
-        "p06",
-        "P06 需求澄清与基线维护"
-      ],
-      [
-        "p07",
-        "P07 交互设计与可用性研究"
-      ],
-      [
-        "p08",
-        "P08 可访问性设计与评价"
-      ],
-      [
-        "architecture",
-        "架构与兼容"
-      ],
-      [
-        "web",
-        "Web 产品与业务结果"
-      ],
-      [
-        "p09",
-        "P09 架构取舍与演进"
-      ],
-      [
-        "p10",
-        "P10 接口、数据与版本兼容性核验"
-      ],
-      [
-        "p11",
-        "P11 安全设计与持续防护"
-      ],
-      [
-        "p12",
-        "P12 隐私与合规评价"
-      ],
-      [
-        "p13",
-        "P13 外部依赖与供方评价"
-      ]
-    ]
-  ],
-  [
-    "实现、集成与评价",
-    [
-      [
-        "p14",
-        "P14 增量实现与集成"
-      ],
-      [
-        "p15",
-        "P15 同行评审与实现质量控制"
-      ],
-      [
-        "p16",
-        "P16 软件配置与变更控制"
-      ],
-      [
-        "p17",
-        "P17 基于风险的验证与回归防护"
-      ],
-      [
-        "evaluation",
-        "P18 用户评价与成果接收"
-      ]
-    ]
-  ],
-  [
-    "开放与持续服务方法",
-    [
-      [
-        "p19",
-        "P19 发布准备与受控开放"
-      ],
-      [
-        "p20",
-        "P20 运行观测与可靠性保障"
-      ],
-      [
-        "p21",
-        "P21 异常响应与复发预防"
-      ],
-      [
-        "p22",
-        "P22 用户支持与知识维护"
-      ],
-      [
-        "p23",
-        "P23 产品说明与技术写作"
-      ],
-      [
-        "p24",
-        "P24 发布沟通与采用支持"
-      ],
-      [
-        "p25",
-        "P25 定价、销售与客户关系维护"
-      ],
-      [
-        "p29",
-        "P29 重要信息转达与更正"
-      ],
-      [
-        "improvement",
-        "P30 实践改进与责任收尾"
-      ]
-    ]
-  ],
-  [
-    "真实案例",
-    [
-      [
-        "edition-case",
-        "从第一稿到持续出版"
-      ],
-      [
-        "continuity-case",
-        "整书目标与各篇接收"
-      ],
-      [
-        "collaboration-case",
-        "协作规范与接收判断"
-      ],
-      [
-        "preview-case",
-        "独立交付与首页缺图"
-      ],
-      [
-        "evidence-case",
-        "成果卡的原文与角色去向"
-      ],
-      [
-        "web-case",
-        "从站点下载到断网阅读"
-      ]
-    ]
-  ],
-  [
-    "专业依据",
-    [
-      [
-        "terms",
-        "专业术语与正文"
-      ],
-      [
-        "cards",
-        "从成果查专业依据"
-      ],
-      [
-        "conclusion",
-        "结语 · 可靠委托的条件"
-      ]
-    ]
-  ]
-]
+  "practices": {
+    "01": "valuem",
+    "02": "valuem",
+    "03": "valuem",
+    "04": "valuem",
+    "05": "init",
+    "06": "req",
+    "07": "interaction",
+    "08": "acc",
+    "09": "arch",
+    "10": "contract",
+    "11": "security",
+    "12": "privacy",
+    "13": "vendor",
+    "14": "dev14",
+    "15": "quality15",
+    "16": "config16",
+    "17": "risk17",
+    "18": "accept18",
+    "19": "launch19",
+    "20": "operateT",
+    "21": "incident21",
+    "22": "support",
+    "23": "instructions",
+    "24": "adopt24",
+    "25": "oper",
+    "26": "mand",
+    "27": "prof",
+    "28": "work",
+    "29": "collab",
+    "30": "engm"
+  }
+}

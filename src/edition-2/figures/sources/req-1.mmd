@@ -1,0 +1,8 @@
+sequenceDiagram
+    participant S as 有权来源
+    participant I as 本地查询服务
+    participant U as 使用者的入口
+    Note over S,U: 09:00 更正生效，用户约定开始计时
+    S->>I: 10:40 收到更正通知
+    Note over I,U: 11:00 必须可以查到新结果
+    I->>U: 11:30 入口才可查到更新

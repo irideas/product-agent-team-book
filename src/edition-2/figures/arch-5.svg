@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1006 1068" width="1006" height="1068" role="img" aria-labelledby="title desc">
+<title id="title">未登记保护时，旧版可能先被回收</title><desc id="desc">从上向下读时间。S-&gt;&gt;C: ① 为读者 r1 查询当前版；C--&gt;&gt;S: 选中 v1，尚无保护；P-&gt;&gt;D: 备齐 v2；P-&gt;&gt;C: ② 将当前版切到 v2；G-&gt;&gt;C: 查询 v1 是否仍被选用或保护；C--&gt;&gt;G: 已非当前，无有效绑定；G-&gt;&gt;D: ③ 回收 v1；S-&gt;&gt;C: ④ 按原选择登记 v1；C--&gt;&gt;S: 错误地确认成功；S-&gt;&gt;D: 按新绑定读取 v1；D--&gt;&gt;S: 找不到 v1</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="1006" height="1068" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="503.0" y="41.7" font-size="22" font-weight="700" fill="#213749">未登记保护时，旧版可能先被回收</text>
+<path d="M24 59H982" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-S">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">会话服务</text>
+</g>
+<path d="M88.0 128V998" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-C">
+<rect x="217.5" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="295.5" y="109.95" font-size="17" font-weight="650" fill="#335e9c">目录与会话登记</text>
+</g>
+<path d="M295.5 128V998" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-P">
+<rect x="425" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="503.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">发布方</text>
+</g>
+<path d="M503.0 128V998" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-G">
+<rect x="632.5" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="710.5" y="109.95" font-size="17" font-weight="650" fill="#335e9c">清理任务</text>
+</g>
+<path d="M710.5 128V998" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-D">
+<rect x="840" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="918.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">内容存储</text>
+</g>
+<path d="M918.0 128V998" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M88.0 194H295.5" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="67.75" y="156.5" width="248" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="191.75" y="175.95" font-size="17" font-weight="500" fill="#335e9c">① 为读者 r1 查询当前版</text>
+<path d="M295.5 272H88.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="101.75" y="234.5" width="180" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="191.75" y="253.95" font-size="17" font-weight="500" fill="#126b66">选中 v1，尚无保护</text>
+<path d="M503.0 350H918.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="663" y="312.5" width="95" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="710.5" y="331.95" font-size="17" font-weight="500" fill="#335e9c">备齐 v2</text>
+<path d="M503.0 428H295.5" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="300.75" y="390.5" width="197" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="399.25" y="409.95" font-size="17" font-weight="500" fill="#335e9c">② 将当前版切到 v2</text>
+<path d="M710.5 506H295.5" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="370.5" y="468.5" width="265" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="503.0" y="487.95" font-size="17" font-weight="500" fill="#335e9c">查询 v1 是否仍被选用或保护</text>
+<path d="M295.5 584H710.5" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="413" y="546.5" width="180" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="503.0" y="565.95" font-size="17" font-weight="500" fill="#126b66">已非当前，无有效绑定</text>
+<path d="M710.5 662H918.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="749.75" y="624.5" width="129" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="814.25" y="643.95" font-size="17" font-weight="500" fill="#335e9c">③ 回收 v1</text>
+<path d="M88.0 740H295.5" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="93.25" y="702.5" width="197" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="191.75" y="721.95" font-size="17" font-weight="500" fill="#335e9c">④ 按原选择登记 v1</text>
+<path d="M295.5 818H88.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="127.25" y="780.5" width="129" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="191.75" y="799.95" font-size="17" font-weight="500" fill="#126b66">错误地确认成功</text>
+<path d="M88.0 896H918.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="421.5" y="858.5" width="163" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="503.0" y="877.95" font-size="17" font-weight="500" fill="#335e9c">按新绑定读取 v1</text>
+<path d="M918.0 974H88.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="447" y="936.5" width="112" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="503.0" y="955.95" font-size="17" font-weight="500" fill="#126b66">找不到 v1</text>
+<path d="M24 1016H982" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="503.0" y="1046.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:e7afbf6e6e4138dd84cfb4a51e155bb78da1e40e311b139b38fe3097a3e0b4ef</metadata></svg>

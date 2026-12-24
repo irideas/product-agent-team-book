@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 600" width="790" height="600" role="img" aria-labelledby="title desc">
+<title id="title">从更正生效到用户可见</title><desc id="desc">从上向下读时间。Note over A,D: 09:00 更正生效，产品开始计时；A-&gt;&gt;B: 10:00 通知服务收件，已经过 60 分钟；B-&gt;&gt;C: 10:40 本地收到，传递用 40 分钟；Note over C,D: 11:00 产品约定期限；C-&gt;&gt;D: 11:30 结果可见，本地处理用 50 分钟</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="790" height="600" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="395.0" y="41.7" font-size="22" font-weight="700" fill="#213749">从更正生效到用户可见</text>
+<path d="M24 59H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-A">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">有权来源</text>
+</g>
+<path d="M88.0 128V530" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-B">
+<rect x="214.667" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="292.66666666666663" y="109.95" font-size="17" font-weight="650" fill="#335e9c">通知服务</text>
+</g>
+<path d="M292.66666666666663 128V530" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-C">
+<rect x="419.333" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="497.3333333333333" y="109.95" font-size="17" font-weight="650" fill="#335e9c">本地查询服务</text>
+</g>
+<path d="M497.3333333333333 128V530" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-D">
+<rect x="624" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="702.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">指定用户入口</text>
+</g>
+<path d="M702.0 128V530" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="233.5" y="163" width="323" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="395.0" y="189.95" font-size="17" font-weight="500" fill="#93500e">09:00 更正生效，产品开始计时</text>
+<path d="M88.0 272H292.66666666666663" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="30" y="234.5" width="384" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="222.0" y="253.95" font-size="17" font-weight="500" fill="#335e9c">10:00 通知服务收件，已经过 60 分钟</text>
+<path d="M292.66666666666663 350H497.3333333333333" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="220" y="312.5" width="350" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="331.95" font-size="17" font-weight="500" fill="#335e9c">10:40 本地收到，传递用 40 分钟</text>
+<rect x="467.667" y="397" width="264" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="599.6666666666666" y="423.95" font-size="17" font-weight="500" fill="#93500e">11:00 产品约定期限</text>
+<path d="M497.3333333333333 506H702.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="376" y="468.5" width="384" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="568.0" y="487.95" font-size="17" font-weight="500" fill="#335e9c">11:30 结果可见，本地处理用 50 分钟</text>
+<path d="M24 548H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="395.0" y="578.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:02ed426f53de82802c687c4ba5e043da1dfa4d0b6c1e80ac9c75b1d8efa97e42</metadata></svg>

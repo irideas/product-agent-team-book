@@ -1,0 +1,91 @@
+<svg width="953pt" height="317pt"
+ viewBox="0.00 0.00 953.00 317.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">实际使用与仍需履行的义务</title><desc id="desc">实际使用与仍需履行的义务 → 对照原目标、旧约和代价 → 具体软件产品的开发与经营。具体软件产品的开发与经营 → 补救、修订或维持服务 → 实际使用与仍需履行的义务。具体软件产品的开发与经营 → 交可复现的适用反例 → 通用工程体系的建设与维护。具体软件产品的开发与经营 → 交缺失的判断与承接条件 → 专业团队的组建与能力建设。通用工程体系的建设与维护 → 可独立采用的方法及限制 → 采用方选择、落实并检验。专业团队的组建与能力建设 → 适任安排、能力与接替条件 → 采用方选择、落实并检验。采用方选择、落实并检验 → 按本产品的决定和有效范围使用 → 具体软件产品的开发与经营</desc><metadata>sha256:9fe3cbff6b4aaa8909a1b0e0788a15fdc6b8dd9718cf075a7e4acc9e2e58457d</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 304.08)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-304.08 939.64,-304.08 939.64,12.96 -12.96,12.96"/>
+
+<g id="node&#45;U" class="node">
+<title>U</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M267.86,-168.48C267.86,-168.48 12,-168.48 12,-168.48 6,-168.48 0,-162.48 0,-156.48 0,-156.48 0,-134.64 0,-134.64 0,-128.64 6,-122.64 12,-122.64 12,-122.64 267.86,-122.64 267.86,-122.64 273.86,-122.64 279.86,-128.64 279.86,-134.64 279.86,-134.64 279.86,-156.48 279.86,-156.48 279.86,-162.48 273.86,-168.48 267.86,-168.48"/>
+<text xml:space="preserve" text-anchor="middle" x="139.93" y="-139.86" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">实际使用与仍需履行的义务</text>
+</g>
+
+<g id="node&#45;P" class="node">
+<title>P</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M413.97,-45.84C413.97,-45.84 153.89,-45.84 153.89,-45.84 147.89,-45.84 141.89,-39.84 141.89,-33.84 141.89,-33.84 141.89,-12 141.89,-12 141.89,-6 147.89,0 153.89,0 153.89,0 413.97,0 413.97,0 419.97,0 425.97,-6 425.97,-12 425.97,-12 425.97,-33.84 425.97,-33.84 425.97,-39.84 419.97,-45.84 413.97,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="283.93" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">具体软件产品的开发与经营</text>
+</g>
+
+<g id="link&#45;U&#45;P&#45;0" class="edge">
+<title>U&#45;&gt;P</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M132.63,-122.03C128.41,-104.41 126.12,-80.22 138.61,-63.84 142.32,-58.98 149.52,-54.56 158.82,-50.58"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="159.79,-53.4 166.66,-47.58 157.66,-47.84 159.79,-53.4"/>
+<text xml:space="preserve" text-anchor="middle" x="194.77" y="-89.34" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">对照原目标、</text>
+<text xml:space="preserve" text-anchor="middle" x="194.77" y="-68.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">旧约和代价</text>
+</g>
+
+<g id="link&#45;P&#45;U&#45;1" class="edge">
+<title>P&#45;&gt;U</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M280.54,-46.62C276.73,-64.59 268.85,-89.14 252.93,-104.64 248.39,-109.06 243.34,-112.99 237.95,-116.48"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="236.78,-113.72 230.96,-120.59 239.8,-118.85 236.78,-113.72"/>
+<text xml:space="preserve" text-anchor="middle" x="363.99" y="-79.14" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">补救、修订或维持服务</text>
+</g>
+
+<g id="node&#45;E" class="node">
+<title>E</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M577.08,-291.12C577.08,-291.12 312.78,-291.12 312.78,-291.12 306.78,-291.12 300.78,-285.12 300.78,-279.12 300.78,-279.12 300.78,-257.28 300.78,-257.28 300.78,-251.28 306.78,-245.28 312.78,-245.28 312.78,-245.28 577.08,-245.28 577.08,-245.28 583.08,-245.28 589.08,-251.28 589.08,-257.28 589.08,-257.28 589.08,-279.12 589.08,-279.12 589.08,-285.12 583.08,-291.12 577.08,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="444.93" y="-262.5" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">通用工程体系的建设与维护</text>
+</g>
+
+<g id="link&#45;P&#45;E&#45;2" class="edge">
+<title>P&#45;&gt;E</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M426.7,-46.52C441.16,-51.32 452.52,-57.05 457.93,-63.84 469.23,-78.02 469.68,-90.83 457.93,-104.64 425.71,-142.53 379.7,-84.75 347.48,-122.64 315.76,-159.94 363.04,-207.82 402.15,-238.02"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="400.08,-240.19 408.66,-242.92 403.66,-235.43 400.08,-240.19"/>
+<text xml:space="preserve" text-anchor="middle" x="427.7" y="-140.46" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">交可复现的适用反例</text>
+</g>
+
+<g id="node&#45;O" class="node">
+<title>O</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M896.2,-291.12C896.2,-291.12 627.67,-291.12 627.67,-291.12 621.67,-291.12 615.67,-285.12 615.67,-279.12 615.67,-279.12 615.67,-257.28 615.67,-257.28 615.67,-251.28 621.67,-245.28 627.67,-245.28 627.67,-245.28 896.2,-245.28 896.2,-245.28 902.2,-245.28 908.2,-251.28 908.2,-257.28 908.2,-257.28 908.2,-279.12 908.2,-279.12 908.2,-285.12 902.2,-291.12 896.2,-291.12"/>
+<text xml:space="preserve" text-anchor="middle" x="761.93" y="-262.5" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">专业团队的组建与能力建设</text>
+</g>
+
+<g id="link&#45;P&#45;O&#45;3" class="edge">
+<title>P&#45;&gt;O</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M426.57,-28.63C558.81,-34.13 739.22,-44.98 766.93,-63.84 806.83,-90.99 825.87,-130.63 795.93,-168.48 774.4,-195.71 741.46,-159.25 719.93,-186.48 708.68,-200.7 712.78,-210.62 719.93,-227.28 721.28,-230.41 723,-233.42 724.98,-236.27"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="722.61,-238.07 730.3,-242.75 727.21,-234.29 722.61,-238.07"/>
+<text xml:space="preserve" text-anchor="middle" x="868.63" y="-150.66" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">交缺失的判断</text>
+<text xml:space="preserve" text-anchor="middle" x="868.63" y="-130.26" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">与承接条件</text>
+</g>
+
+<g id="node&#45;C" class="node">
+<title>C</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M770.9,-168.48C770.9,-168.48 532.97,-168.48 532.97,-168.48 526.97,-168.48 520.97,-162.48 520.97,-156.48 520.97,-156.48 520.97,-134.64 520.97,-134.64 520.97,-128.64 526.97,-122.64 532.97,-122.64 532.97,-122.64 770.9,-122.64 770.9,-122.64 776.9,-122.64 782.9,-128.64 782.9,-134.64 782.9,-134.64 782.9,-156.48 782.9,-156.48 782.9,-162.48 776.9,-168.48 770.9,-168.48"/>
+<text xml:space="preserve" text-anchor="middle" x="651.93" y="-139.86" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">采用方选择、落实并检验</text>
+</g>
+
+<g id="link&#45;E&#45;C&#45;4" class="edge">
+<title>E&#45;&gt;C</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M474.28,-244.71C497.39,-227.56 530.82,-203.98 562.06,-186.48 569.79,-182.15 578.08,-177.93 586.38,-173.96"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="587.57,-176.69 594.01,-170.41 585.05,-171.3 587.57,-176.69"/>
+<text xml:space="preserve" text-anchor="middle" x="622" y="-211.98" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">可独立采用的</text>
+<text xml:space="preserve" text-anchor="middle" x="622" y="-191.58" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">方法及限制</text>
+</g>
+
+<g id="link&#45;O&#45;C&#45;5" class="edge">
+<title>O&#45;&gt;C</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M741.24,-244.51C723.96,-225.55 699.14,-198.34 680.06,-177.41"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="682.29,-175.44 674.36,-171.16 677.89,-179.45 682.29,-175.44"/>
+<text xml:space="preserve" text-anchor="middle" x="786.92" y="-211.98" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">适任安排、能</text>
+<text xml:space="preserve" text-anchor="middle" x="786.92" y="-191.58" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">力与接替条件</text>
+</g>
+
+<g id="link&#45;C&#45;P&#45;6" class="edge">
+<title>C&#45;&gt;P</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M633.75,-122.1C617.15,-103.26 590.84,-77.34 561.93,-63.84 538.99,-53.13 488.9,-44.54 437.47,-38.11"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="437.99,-35.17 429.19,-37.1 437.27,-41.08 437.99,-35.17"/>
+<text xml:space="preserve" text-anchor="middle" x="689.06" y="-89.34" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">按本产品的决定和</text>
+<text xml:space="preserve" text-anchor="middle" x="689.06" y="-68.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">有效范围使用</text>
+</g>
+</g>
+</svg>

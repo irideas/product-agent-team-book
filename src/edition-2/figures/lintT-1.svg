@@ -1,0 +1,66 @@
+<svg width="577pt" height="378pt"
+ viewBox="0.00 0.00 577.00 378.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">领域代码 refund.ts</title><desc id="desc">领域代码 refund.ts → 直接导入 → 基础设施 SqlOrderStore。领域代码 refund.ts → 改从公共入口导入 → 公共入口 shared/index.ts。公共入口 shared/index.ts → 重新导出 → 基础设施 SqlOrderStore。领域代码 refund.ts → 依赖业务接口 → 端口 OrderStore。基础设施 SqlOrderStore → 实现同一接口 → 端口 OrderStore</desc><metadata>sha256:00b380312b88007c1469e892419f6432b12df4e7ba041fc29c935c03091030e3</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 365.52)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-365.52 563.58,-365.52 563.58,12.96 -12.96,12.96"/>
+
+<g id="node&#45;D" class="node">
+<title>D</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M363.13,-352.56C363.13,-352.56 143.13,-352.56 143.13,-352.56 137.13,-352.56 131.13,-346.56 131.13,-340.56 131.13,-340.56 131.13,-318.72 131.13,-318.72 131.13,-312.72 137.13,-306.72 143.13,-306.72 143.13,-306.72 363.13,-306.72 363.13,-306.72 369.13,-306.72 375.13,-312.72 375.13,-318.72 375.13,-318.72 375.13,-340.56 375.13,-340.56 375.13,-346.56 369.13,-352.56 363.13,-352.56"/>
+<text xml:space="preserve" text-anchor="middle" x="253.13" y="-323.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">领域代码 refund.ts</text>
+</g>
+
+<g id="node&#45;I" class="node">
+<title>I</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M381.07,-148.08C381.07,-148.08 125.2,-148.08 125.2,-148.08 119.2,-148.08 113.2,-142.08 113.2,-136.08 113.2,-136.08 113.2,-114.24 113.2,-114.24 113.2,-108.24 119.2,-102.24 125.2,-102.24 125.2,-102.24 381.07,-102.24 381.07,-102.24 387.07,-102.24 393.07,-108.24 393.07,-114.24 393.07,-114.24 393.07,-136.08 393.07,-136.08 393.07,-142.08 387.07,-148.08 381.07,-148.08"/>
+<text xml:space="preserve" text-anchor="middle" x="253.13" y="-119.46" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">基础设施 SqlOrderStore</text>
+</g>
+
+<g id="link&#45;D&#45;I&#45;0" class="edge">
+<title>D&#45;&gt;I</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M130.44,-318.72C85.39,-308.42 38.67,-288.47 10.91,-250.32 -24.66,-201.44 35.81,-170.4 105.22,-151.59"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="105.86,-154.5 113.33,-149.47 104.35,-148.74 105.86,-154.5"/>
+<text xml:space="preserve" text-anchor="middle" x="51.02" y="-222.3" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">直接导入</text>
+</g>
+
+<g id="node&#45;S" class="node">
+<title>S</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M390.03,-250.32C390.03,-250.32 116.24,-250.32 116.24,-250.32 110.24,-250.32 104.24,-244.32 104.24,-238.32 104.24,-238.32 104.24,-216.48 104.24,-216.48 104.24,-210.48 110.24,-204.48 116.24,-204.48 116.24,-204.48 390.03,-204.48 390.03,-204.48 396.03,-204.48 402.03,-210.48 402.03,-216.48 402.03,-216.48 402.03,-238.32 402.03,-238.32 402.03,-244.32 396.03,-250.32 390.03,-250.32"/>
+<text xml:space="preserve" text-anchor="middle" x="253.13" y="-221.7" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">公共入口 shared/index.ts</text>
+</g>
+
+<g id="link&#45;D&#45;S&#45;1" class="edge">
+<title>D&#45;&gt;S</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M253.13,-306.39C253.13,-293.38 253.13,-276.68 253.13,-262.08"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="256.11,-262.16 253.13,-253.66 250.16,-262.16 256.11,-262.16"/>
+<text xml:space="preserve" text-anchor="middle" x="325.34" y="-273.42" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">改从公共入口导入</text>
+</g>
+
+<g id="node&#45;P" class="node">
+<title>P</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M440.2,-45.84C440.2,-45.84 256.07,-45.84 256.07,-45.84 250.07,-45.84 244.07,-39.84 244.07,-33.84 244.07,-33.84 244.07,-12 244.07,-12 244.07,-6 250.07,0 256.07,0 256.07,0 440.2,0 440.2,0 446.2,0 452.2,-6 452.2,-12 452.2,-12 452.2,-33.84 452.2,-33.84 452.2,-39.84 446.2,-45.84 440.2,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="348.13" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">端口 OrderStore</text>
+</g>
+
+<g id="link&#45;D&#45;P&#45;3" class="edge">
+<title>D&#45;&gt;P</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M375.58,-307.82C385.66,-302.73 395.06,-296.46 403.13,-288.72 416.04,-276.35 411.91,-267.91 415.13,-250.32 430.12,-168.68 468.25,-134.76 425.13,-63.84 422.87,-60.11 420.13,-56.71 417.05,-53.62"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="419.24,-51.59 410.85,-48.32 415.38,-56.11 419.24,-51.59"/>
+<text xml:space="preserve" text-anchor="middle" x="494.46" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">依赖业务接口</text>
+</g>
+
+<g id="link&#45;I&#45;P&#45;4" class="edge">
+<title>I&#45;&gt;P</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M272.73,-101.47C282.8,-90.02 295.37,-76 307.04,-63.84 310.05,-60.7 313.23,-57.47 316.44,-54.26"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="318.48,-56.44 322.44,-48.35 314.3,-52.2 318.48,-56.44"/>
+<text xml:space="preserve" text-anchor="middle" x="365.09" y="-68.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">实现同一接口</text>
+</g>
+
+<g id="link&#45;S&#45;I&#45;2" class="edge">
+<title>S&#45;&gt;I</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M253.13,-204.15C253.13,-191.14 253.13,-174.44 253.13,-159.84"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="256.11,-159.92 253.13,-151.42 250.16,-159.92 256.11,-159.92"/>
+<text xml:space="preserve" text-anchor="middle" x="295.14" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">重新导出</text>
+</g>
+</g>
+</svg>

@@ -24,9 +24,26 @@ python scripts/preview.py
 
 从 http://127.0.0.1:4173/ 进入本次候选。按受影响的场景使用目录、搜索、正文和回链，核对页脚、独立图及旧版引用。取用本次实际选定的附件和离线包，解压到一起，断网分别打开 book.html 和 chapters.html。build/review/SHA256SUMS 包含评阅件和网站文件。部署只选 site/ 下的内容。
 
+### 在独立目录核对未发布的输入
+
+保留另一个校读件时，使用以下等价的本地路径。三步制作须连续使用同一输入。正式工作流仍走上面的标准目录。选用正确的现成 Python、Node 和测试环境中已获准的 Playwright。最后一步从评阅目录启动可见 Chrome，临时服务只绑定本机，截图及运行证据留在该目录的 `evidence/`，不会随站点打包。
+
+```powershell
+$env:PYTHONUTF8 = '1'
+python scripts/test_lookup.py
+python scripts/edition_book.py --local
+node node_modules/vitepress/bin/vitepress.js build build/local-03/edition-2
+python scripts/edition_book.py --local --finish
+Push-Location build/local-03/review
+node ../../../scripts/check_reading.mjs $env:PW26
+Pop-Location
+```
+
+`PW26` 指向已核的 Playwright 模块。核对清单前保留本次输入的本地修订与源摘要。站点为 `site/`，读本位于其 2.0 版目录和评阅目录，证据和测试数据不进入站点。使用新目录重新制作时，逐一对照当版网页、两份读本、附件与冻结分发摘要。本地候选不占用正式 Build 编号。
+
 ## 重制或更换选件
 
-开发分支的 [publication.json](../../src/edition-2/publication.json) 决定本次选择。`presentation` 为 `null` 时，当前导航与正文不得指向旧宣讲。组装不读取讲稿、演示清单和旧 PDF。下载包只含两种阅读方式与构建身份。保留历史交付源及其清单供查证。
+开发分支的 [publication.json](../../src/edition-2/publication.json) 决定本次选择。`presentation` 为 `null` 时，当前导航与正文不得指向旧宣讲。组装不读取讲稿、演示清单和旧 PDF。下载包包含两种读本、同版阅读模型与构建身份。保留历史交付源及其清单供查证。
 
 最终正文稳定后才将该值设为本次宣讲的正式题名。更新同源讲稿、图和参阅目标。此时选件缺失、输入或实际制品变化都会阻止组装。需要重新制作时，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 990" width="790" height="990" role="img" aria-labelledby="title desc">
+<title id="title">跨设备查证同一笔申请</title><desc id="desc">从上向下读时间。M-&gt;&gt;S: 为原申请 A 送出更正 K；S-&gt;&gt;R: 依约登记 K 和所指的 A；R--&gt;&gt;S: 已收件；S--xM: 回执未到达；Note over M,S: 手机只知道没有取得回执；C-&gt;&gt;S: 重新认证后查本人的原笔；Note over S: 复核本人对 A 的查阅资格与可见范围；S-&gt;&gt;R: 查 A 所关联的更正；R--&gt;&gt;S: 找到 K 的收件记录；S--&gt;&gt;C: K 已收到，尚无批准依据</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="790" height="990" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="395.0" y="41.7" font-size="22" font-weight="700" fill="#213749">跨设备查证同一笔申请</text>
+<path d="M24 59H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-M">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">手机网页</text>
+</g>
+<path d="M88.0 128V920" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-S">
+<rect x="214.667" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="292.66666666666663" y="109.95" font-size="17" font-weight="650" fill="#335e9c">办理服务</text>
+</g>
+<path d="M292.66666666666663 128V920" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-R">
+<rect x="419.333" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="497.3333333333333" y="109.95" font-size="17" font-weight="650" fill="#335e9c">经办方记录</text>
+</g>
+<path d="M497.3333333333333 128V920" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-C">
+<rect x="624" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="702.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">电脑网页</text>
+</g>
+<path d="M702.0 128V920" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M88.0 194H292.66666666666663" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="74.8333" y="156.5" width="231" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="190.33333333333331" y="175.95" font-size="17" font-weight="500" fill="#335e9c">为原申请 A 送出更正 K</text>
+<path d="M292.66666666666663 272H497.3333333333333" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="279.5" y="234.5" width="231" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="253.95" font-size="17" font-weight="500" fill="#335e9c">依约登记 K 和所指的 A</text>
+<path d="M497.3333333333333 350H292.66666666666663" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="364.5" y="312.5" width="61" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="331.95" font-size="17" font-weight="500" fill="#126b66">已收件</text>
+<path d="M292.66666666666663 428H88.0" stroke="#93500e" stroke-linejoin="round" fill="none" stroke-width="2.3" stroke-dasharray="7 5"/>
+<path d="M81.0 421l14 14m0 -14l-14 14" stroke="#93500e" stroke-linejoin="round" fill="none" stroke-width="3"/>
+<rect x="142.833" y="390.5" width="95" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="190.33333333333331" y="409.95" font-size="17" font-weight="500" fill="#93500e">回执未到达</text>
+<rect x="58.3333" y="475" width="264" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="190.33333333333331" y="501.95" font-size="17" font-weight="500" fill="#93500e">手机只知道没有取得回执</text>
+<path d="M702.0 584H292.66666666666663" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="398.833" y="546.5" width="197" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="497.3333333333333" y="565.95" font-size="17" font-weight="500" fill="#335e9c">重新认证后查本人的原笔</text>
+<rect x="122.667" y="631" width="340" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="292.66666666666663" y="657.95" font-size="17" font-weight="500" fill="#93500e">复核本人对 A 的查阅资格与可见范围</text>
+<path d="M292.66666666666663 740H497.3333333333333" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="305" y="702.5" width="180" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="721.95" font-size="17" font-weight="500" fill="#335e9c">查 A 所关联的更正</text>
+<path d="M497.3333333333333 818H292.66666666666663" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="305" y="780.5" width="180" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="799.95" font-size="17" font-weight="500" fill="#126b66">找到 K 的收件记录</text>
+<path d="M292.66666666666663 896H702.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="390.333" y="858.5" width="214" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="497.3333333333333" y="877.95" font-size="17" font-weight="500" fill="#126b66">K 已收到，尚无批准依据</text>
+<path d="M24 938H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="395.0" y="968.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:fedf8e2846d02a5c8f2048a4b44d3994519adb6628b73f4aa54a87dc7d71bfc4</metadata></svg>

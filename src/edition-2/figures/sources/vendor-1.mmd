@@ -1,0 +1,10 @@
+sequenceDiagram
+    participant A as 有权来源
+    participant B as 通知服务
+    participant C as 本地查询服务
+    participant D as 指定用户入口
+    Note over A,D: 09:00 更正生效，产品开始计时
+    A->>B: 10:00 通知服务收件，已经过 60 分钟
+    B->>C: 10:40 本地收到，传递用 40 分钟
+    Note over C,D: 11:00 产品约定期限
+    C->>D: 11:30 结果可见，本地处理用 50 分钟

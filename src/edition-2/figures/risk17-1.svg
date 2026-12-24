@@ -1,0 +1,81 @@
+<svg width="661pt" height="424pt"
+ viewBox="0.00 0.00 661.00 424.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">独立业务登记 M 入库 12，出库 3</title><desc id="desc">独立业务登记 M 入库 12，出库 3 → 按有效约定推算 → 独立预期 入 12，出 3，净增 9。独立业务登记 M 入库 12，出库 3 → 取同日同物料的输入 → 查处理本次请求的组合。查处理本次请求的组合 → 取得生成结果 → 核文件身份与列的实际值。核文件身份与列的实际值 → 同一文件进入旧端 → 核读取结果与实际入账。独立预期 入 12，出 3，净增 9 → 逐项比较 → 核文件身份与列的实际值。独立预期 入 12，出 3，净增 9 → 逐项比较 → 核读取结果与实际入账</desc><metadata>sha256:490d1fc873380c60703867dc5dc0bf51e1e398e61c3ec42d2aeec1a5ecba9262</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 411.12)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-411.12 648.51,-411.12 648.51,12.96 -12.96,12.96"/>
+
+<g id="node&#45;R" class="node">
+<title>R</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M355.03,-398.16C355.03,-398.16 152.97,-398.16 152.97,-398.16 146.97,-398.16 140.97,-392.16 140.97,-386.16 140.97,-386.16 140.97,-341.52 140.97,-341.52 140.97,-335.52 146.97,-329.52 152.97,-329.52 152.97,-329.52 355.03,-329.52 355.03,-329.52 361.03,-329.52 367.03,-335.52 367.03,-341.52 367.03,-341.52 367.03,-386.16 367.03,-386.16 367.03,-392.16 361.03,-398.16 355.03,-398.16"/>
+<text xml:space="preserve" text-anchor="middle" x="254" y="-369.54" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">独立业务登记</text>
+<text xml:space="preserve" text-anchor="middle" x="254" y="-346.74" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">M 入库 12，出库 3</text>
+</g>
+
+<g id="node&#45;E" class="node">
+<title>E</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M232,-273.12C232,-273.12 12,-273.12 12,-273.12 6,-273.12 0,-267.12 0,-261.12 0,-261.12 0,-216.48 0,-216.48 0,-210.48 6,-204.48 12,-204.48 12,-204.48 232,-204.48 232,-204.48 238,-204.48 244,-210.48 244,-216.48 244,-216.48 244,-261.12 244,-261.12 244,-267.12 238,-273.12 232,-273.12"/>
+<text xml:space="preserve" text-anchor="middle" x="122" y="-244.5" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">独立预期</text>
+<text xml:space="preserve" text-anchor="middle" x="122" y="-221.7" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">入 12，出 3，净增 9</text>
+</g>
+
+<g id="link&#45;R&#45;E&#45;0" class="edge">
+<title>R&#45;&gt;E</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M217.35,-328.91C211.1,-323.11 204.68,-317.15 198.64,-311.52 188.12,-301.72 176.8,-291.15 166.18,-281.22"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="168.45,-279.26 160.21,-275.63 164.38,-283.61 168.45,-279.26"/>
+<text xml:space="preserve" text-anchor="middle" x="262.82" y="-296.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">按有效约定推算</text>
+</g>
+
+<g id="node&#45;C" class="node">
+<title>C</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M489.14,-261.72C489.14,-261.72 282.86,-261.72 282.86,-261.72 276.86,-261.72 270.86,-255.72 270.86,-249.72 270.86,-249.72 270.86,-227.88 270.86,-227.88 270.86,-221.88 276.86,-215.88 282.86,-215.88 282.86,-215.88 489.14,-215.88 489.14,-215.88 495.14,-215.88 501.14,-221.88 501.14,-227.88 501.14,-227.88 501.14,-249.72 501.14,-249.72 501.14,-255.72 495.14,-261.72 489.14,-261.72"/>
+<text xml:space="preserve" text-anchor="middle" x="386" y="-233.1" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">查处理本次请求的组合</text>
+</g>
+
+<g id="link&#45;R&#45;C&#45;1" class="edge">
+<title>R&#45;&gt;C</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M307.96,-328.84C315.31,-323.38 322.53,-317.54 329,-311.52 341.96,-299.46 354.42,-284.32 364.37,-271.07"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="366.6,-273.07 369.23,-264.46 361.8,-269.55 366.6,-273.07"/>
+<text xml:space="preserve" text-anchor="middle" x="428.25" y="-296.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">取同日同物料的输入</text>
+</g>
+
+<g id="node&#45;F" class="node">
+<title>F</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M504.96,-148.08C504.96,-148.08 267.03,-148.08 267.03,-148.08 261.03,-148.08 255.03,-142.08 255.03,-136.08 255.03,-136.08 255.03,-114.24 255.03,-114.24 255.03,-108.24 261.03,-102.24 267.03,-102.24 267.03,-102.24 504.96,-102.24 504.96,-102.24 510.96,-102.24 516.96,-108.24 516.96,-114.24 516.96,-114.24 516.96,-136.08 516.96,-136.08 516.96,-142.08 510.96,-148.08 504.96,-148.08"/>
+<text xml:space="preserve" text-anchor="middle" x="386" y="-119.46" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">核文件身份与列的实际值</text>
+</g>
+
+<g id="link&#45;E&#45;F&#45;4" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M154.43,-204C169.26,-190.35 187.79,-175.6 206.99,-166.08 218.7,-160.28 231.25,-155.31 244.08,-151.06"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="244.6,-154.01 251.81,-148.62 242.81,-148.34 244.6,-154.01"/>
+<text xml:space="preserve" text-anchor="middle" x="249" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">逐项比较</text>
+</g>
+
+<g id="node&#45;A" class="node">
+<title>A</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M491.25,-45.84C491.25,-45.84 280.75,-45.84 280.75,-45.84 274.75,-45.84 268.75,-39.84 268.75,-33.84 268.75,-33.84 268.75,-12 268.75,-12 268.75,-6 274.75,0 280.75,0 280.75,0 491.25,0 491.25,0 497.25,0 503.25,-6 503.25,-12 503.25,-12 503.25,-33.84 503.25,-33.84 503.25,-39.84 497.25,-45.84 491.25,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="386" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">核读取结果与实际入账</text>
+</g>
+
+<g id="link&#45;E&#45;A&#45;5" class="edge">
+<title>E&#45;&gt;A</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M237.87,-203.75C292.77,-187.99 352.29,-171.56 380,-166.08 412.93,-159.57 506.57,-172.12 530,-148.08 556.2,-121.2 558.87,-93.6 536,-63.84 532.05,-58.7 524.28,-54.08 514.27,-49.97"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="515.6,-47.29 506.6,-47.13 513.54,-52.87 515.6,-47.29"/>
+<text xml:space="preserve" text-anchor="middle" x="593.55" y="-120.06" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">逐项比较</text>
+</g>
+
+<g id="link&#45;C&#45;F&#45;2" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M386,-215.21C386,-199.32 386,-177.78 386,-159.87"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="388.97,-159.94 386,-151.44 383.02,-159.94 388.97,-159.94"/>
+<text xml:space="preserve" text-anchor="middle" x="444.05" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">取得生成结果</text>
+</g>
+
+<g id="link&#45;F&#45;A&#45;3" class="edge">
+<title>F&#45;&gt;A</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M386,-101.91C386,-88.9 386,-72.2 386,-57.6"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="388.97,-57.68 386,-49.18 383.02,-57.68 388.97,-57.68"/>
+<text xml:space="preserve" text-anchor="middle" x="458.2" y="-68.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">同一文件进入旧端</text>
+</g>
+</g>
+</svg>

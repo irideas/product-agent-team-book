@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 526" width="760" height="526" role="img" aria-labelledby="title desc">
+<title id="title">阅读会话的有效期</title><desc id="desc">拒绝不会建立会话。读取或续用保持原版本，结束后不再享有保护。</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="760" height="526" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="380.0" y="41.7" font-size="22" font-weight="700" fill="#213749">阅读会话的有效期</text>
+<path d="M24 59H736" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<circle cx="278" cy="95" r="8"/>
+<path d="M278 103V142" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2" marker-end="url(#tip335e9c)"/>
+<g id="n-New">
+<rect x="170" y="142" width="216" height="56" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="278" y="175.95" font-size="17" font-weight="650" fill="#335e9c">尚未建立</text>
+</g>
+<g id="edge-New-loop">
+<path d="M365 142C720 65 720 275 365 198" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)"/>
+</g>
+<g id="edge-New-out">
+<path d="M278 198V260" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
+</g>
+<g id="n-Active">
+<rect x="170" y="260" width="216" height="56" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
+<text x="278" y="293.95" font-size="17" font-weight="650" fill="#126b66">有效，绑定选定版本</text>
+</g>
+<g id="edge-Active-loop">
+<path d="M365 260C720 183 720 393 365 316" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)"/>
+</g>
+<g id="edge-Active-out">
+<path d="M278 316V378" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
+</g>
+<g id="n-Ended">
+<rect x="170" y="378" width="216" height="56" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
+<text x="278" y="411.95" font-size="17" font-weight="650" fill="#72578c">已结束</text>
+</g>
+<path d="M278 434V447" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2" marker-end="url(#tip335e9c)"/>
+<circle cx="278" cy="458" r="10" fill="white" stroke="#19314a" stroke-width="2"/><circle cx="278" cy="458" r="6"/>
+<rect x="523.5" y="158" width="167" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="607" y="175.25" font-size="15" font-weight="550" fill="#126b66">明确拒绝或确认未建立</text>
+<rect x="210" y="218" width="136" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="278" y="235.25" font-size="15" font-weight="550" fill="#335e9c">确认取得版本保护</text>
+<rect x="531" y="276" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="607" y="293.25" font-size="15" font-weight="550" fill="#126b66">读取或合法续用原版</text>
+<rect x="163.5" y="336" width="229" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="278" y="353.25" font-size="15" font-weight="550" fill="#335e9c">关闭生效、合法到期或有效取消</text>
+<path d="M24 474H736" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="380.0" y="504.25" font-size="15" font-weight="500" fill="#435775">实心圆标记起点　·　双圆标记终点　·　回环表示仍处于原状态</text>
+</g><metadata>sha256:85739449c55731fb88ca9def2940e0583bb67703ceed679cda0ab4cd864a46ac</metadata></svg>

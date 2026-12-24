@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 1224" width="790" height="1224" role="img" aria-labelledby="title desc">
+<title id="title">支持跟进与专业接手</title><desc id="desc">从上向下读时间。U-&gt;&gt;S: 询问原请求是否生效；S-&gt;&gt;U: 已知事实、保护办法与下次联系；S-&gt;&gt;T: 交原笔线索、影响与所需判断；alt 误投或未按时取得承接答复；S-&gt;&gt;S: 依约改请适任方或替补接手；S-&gt;&gt;U: 回告查证进度和当前可用办法；else 已接下技术调查；T-&gt;&gt;S: 明确范围、未接部分与回告时间；S-&gt;&gt;U: 按约回应，必要时先行保护；T-&gt;&gt;S: 交回已证实的事实和局限；S-&gt;&gt;U: 说明这笔业务能怎样继续；U--&gt;&gt;S: 有反馈时核对可用范围和剩余困难；end</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="790" height="1224" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="395.0" y="41.7" font-size="22" font-weight="700" fill="#213749">支持跟进与专业接手</text>
+<path d="M24 59H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-U">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">用户</text>
+</g>
+<path d="M88.0 128V1154" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-S">
+<rect x="317" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="395.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">支持跟进人</text>
+</g>
+<path d="M395.0 128V1154" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-T">
+<rect x="624" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="702.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">专业处理方</text>
+</g>
+<path d="M702.0 128V1154" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M88.0 194H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="160" y="156.5" width="163" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="175.95" font-size="17" font-weight="500" fill="#335e9c">询问原请求是否生效</text>
+<path d="M395.0 272H88.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="117.5" y="234.5" width="248" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="253.95" font-size="17" font-weight="500" fill="#335e9c">已知事实、保护办法与下次联系</text>
+<path d="M395.0 350H702.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="433" y="312.5" width="231" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="331.95" font-size="17" font-weight="500" fill="#335e9c">交原笔线索、影响与所需判断</text>
+<rect x="22" y="380" width="746" height="734" rx="10" fill="none" stroke="#93500e" stroke-width="1.6"/>
+<rect x="25" y="390" width="740" height="44" rx="10" fill="#fff3df" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="417.95" font-size="17" font-weight="650" fill="#93500e">条件 A　误投或未按时取得承接答复</text>
+<path d="M395.0 500h96v24H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="288" y="468.5" width="214" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="487.95" font-size="17" font-weight="500" fill="#335e9c">依约改请适任方或替补接手</text>
+<path d="M395.0 584H88.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="126" y="546.5" width="231" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="565.95" font-size="17" font-weight="500" fill="#335e9c">回告查证进度和当前可用办法</text>
+<path d="M22 614H768" stroke="#93500e" stroke-linejoin="round" fill="none" stroke-width="1.7" stroke-dasharray="7 5"/>
+<rect x="25" y="624" width="740" height="44" rx="10" fill="#fff3df" stroke="none" stroke-width="1.6"/>
+<text x="395.0" y="651.95" font-size="17" font-weight="650" fill="#93500e">条件 B　已接下技术调查</text>
+<path d="M702.0 740H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="424.5" y="702.5" width="248" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="721.95" font-size="17" font-weight="500" fill="#335e9c">明确范围、未接部分与回告时间</text>
+<path d="M395.0 818H88.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="134.5" y="780.5" width="214" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="799.95" font-size="17" font-weight="500" fill="#335e9c">按约回应，必要时先行保护</text>
+<path d="M702.0 896H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="450" y="858.5" width="197" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="877.95" font-size="17" font-weight="500" fill="#335e9c">交回已证实的事实和局限</text>
+<path d="M395.0 974H88.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="143" y="936.5" width="197" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="955.95" font-size="17" font-weight="500" fill="#335e9c">说明这笔业务能怎样继续</text>
+<path d="M88.0 1052H395.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="109" y="1014.5" width="265" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="1033.95" font-size="17" font-weight="500" fill="#126b66">有反馈时核对可用范围和剩余困难</text>
+<text x="395.0" y="1137.6" font-size="16" font-weight="500" fill="#93500e">两种情形分别处理</text>
+<path d="M24 1172H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="395.0" y="1202.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:5b0c0729862f6f2970a8b5590896c0bf14a80a5540d360d6fb21b35778cee73e</metadata></svg>

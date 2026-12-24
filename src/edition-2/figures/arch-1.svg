@@ -1,0 +1,53 @@
+<svg width="796pt" height="84pt"
+ viewBox="0.00 0.00 796.00 84.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">经办人</title><desc id="desc">经办人 → 指明事项与用途 → 产品核验服务。产品核验服务 → 按原事项查证 → 有权机构。有权机构 → 返回适用决定及效期 → 产品核验服务。产品核验服务 → 告知结论或核实途径 → 经办人</desc><metadata>sha256:d54a1e08422037e513c497d1ef46efddfbc8963e2663618d649ed8b3378db58b</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 71.32)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-71.32 782.97,-71.32 782.97,12.96 -12.96,12.96"/>
+
+<g id="node&#45;U" class="node">
+<title>U</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M88.53,-58.36C88.53,-58.36 12,-58.36 12,-58.36 6,-58.36 0,-52.36 0,-46.36 0,-46.36 0,-24.52 0,-24.52 0,-18.52 6,-12.52 12,-12.52 12,-12.52 88.53,-12.52 88.53,-12.52 94.53,-12.52 100.53,-18.52 100.53,-24.52 100.53,-24.52 100.53,-46.36 100.53,-46.36 100.53,-52.36 94.53,-58.36 88.53,-58.36"/>
+<text xml:space="preserve" text-anchor="middle" x="50.27" y="-29.74" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">经办人</text>
+</g>
+
+<g id="node&#45;S" class="node">
+<title>S</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M443.1,-58.36C443.1,-58.36 312.76,-58.36 312.76,-58.36 306.76,-58.36 300.76,-52.36 300.76,-46.36 300.76,-46.36 300.76,-24.52 300.76,-24.52 300.76,-18.52 306.76,-12.52 312.76,-12.52 312.76,-12.52 443.1,-12.52 443.1,-12.52 449.1,-12.52 455.1,-18.52 455.1,-24.52 455.1,-24.52 455.1,-46.36 455.1,-46.36 455.1,-52.36 449.1,-58.36 443.1,-58.36"/>
+<text xml:space="preserve" text-anchor="middle" x="377.93" y="-29.74" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">产品核验服务</text>
+</g>
+
+<g id="link&#45;U&#45;S&#45;0" class="edge">
+<title>U&#45;&gt;S</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M101.08,-35.44C150.98,-35.44 228.83,-35.44 289.12,-35.44"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="288.94,-38.42 297.44,-35.44 288.94,-32.47 288.94,-38.42"/>
+<text xml:space="preserve" text-anchor="middle" x="200.65" y="-40.54" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">指明事项与用途</text>
+</g>
+
+<g id="link&#45;S&#45;U&#45;3" class="edge">
+<title>S&#45;&gt;U</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M300.21,-12.09C294.34,-10.87 288.48,-9.83 282.76,-9.04 210.45,0.9 190.25,4.53 118.53,-9.04 116.27,-9.47 113.98,-9.98 111.69,-10.54"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="110.96,-7.65 103.6,-12.84 112.59,-13.38 110.96,-7.65"/>
+<text xml:space="preserve" text-anchor="middle" x="200.65" y="-14.14" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">告知结论或核实途径</text>
+</g>
+
+<g id="node&#45;A" class="node">
+<title>A</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M758.01,-58.36C758.01,-58.36 663.55,-58.36 663.55,-58.36 657.55,-58.36 651.55,-52.36 651.55,-46.36 651.55,-46.36 651.55,-24.52 651.55,-24.52 651.55,-18.52 657.55,-12.52 663.55,-12.52 663.55,-12.52 758.01,-12.52 758.01,-12.52 764.01,-12.52 770.01,-18.52 770.01,-24.52 770.01,-24.52 770.01,-46.36 770.01,-46.36 770.01,-52.36 764.01,-58.36 758.01,-58.36"/>
+<text xml:space="preserve" text-anchor="middle" x="710.78" y="-29.74" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">有权机构</text>
+</g>
+
+<g id="link&#45;S&#45;A&#45;1" class="edge">
+<title>S&#45;&gt;A</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M455.67,-35.44C511.18,-35.44 585.61,-35.44 639.56,-35.44"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="639.53,-38.42 648.03,-35.44 639.53,-32.47 639.53,-38.42"/>
+<text xml:space="preserve" text-anchor="middle" x="553.32" y="-40.54" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">按原事项查证</text>
+</g>
+
+<g id="link&#45;A&#45;S&#45;2" class="edge">
+<title>A&#45;&gt;S</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M650.77,-12.88C645.02,-11.32 639.21,-10 633.55,-9.04 563.22,2.79 543.74,0.67 473.1,-9.04 470.95,-9.34 468.79,-9.67 466.61,-10.03"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="466.13,-7.1 458.33,-11.59 467.23,-12.94 466.13,-7.1"/>
+<text xml:space="preserve" text-anchor="middle" x="553.32" y="-14.14" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">返回适用决定及效期</text>
+</g>
+</g>
+</svg>

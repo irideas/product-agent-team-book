@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant M as 手机网页
+    participant S as 办理服务
+    participant R as 经办方记录
+    participant C as 电脑网页
+    M->>S: 为原申请 A 送出更正 K
+    S->>R: 依约登记 K 和所指的 A
+    R-->>S: 已收件
+    S--xM: 回执未到达
+    Note over M,S: 手机只知道没有取得回执
+    C->>S: 重新认证后查本人的原笔
+    Note over S: 复核本人对 A 的查阅资格与可见范围
+    S->>R: 查 A 所关联的更正
+    R-->>S: 找到 K 的收件记录
+    S-->>C: K 已收到，尚无批准依据

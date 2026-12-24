@@ -18,8 +18,8 @@
 
 ## 参与 2.0 研发
 
-从[工程文档及适用版本](docs/README.md#版本与适用范围)确认工作依据，在[工作项](https://github.com/irideas/product-agent-team-book/issues)查看当前问题与交付条件。以下源码与文档链接随开发分支变化。
+从[工程文档及适用版本](docs/README.md#版本与适用范围)确认工作依据，获准协作的成员从产品 Wiki 的版本计划与工作项查实际责任和接收条件。以下源码与文档链接随开发分支变化。
 
-- [书稿和原图](src/edition-2/)、[阅读顺序](src/edition-2/contents.json)、[站点](src/edition-2/.vitepress/)、[本次宣讲选择](src/edition-2/publication.json)和[固定制品选择](artifacts/README.md)分别维护。方法原稿指向固定 AWS 成果，在线和离线读本提供本书相应解读及精确回链。工程文档与研究资料不作为书站正文。
+- [书稿](src/edition-2/chapters/)、[原图与图义](src/edition-2/figures/)、[阅读顺序](src/edition-2/contents.json)、[站点](src/edition-2/.vitepress/)、[本次宣讲选择](src/edition-2/publication.json)和[固定制品选择](artifacts/README.md)分别维护。方法原稿指向固定 AWS 成果，在线和离线读本提供本书相应解读及精确回链。工程文档与研究资料不作为书站正文。
 - 使用 Node 24.24.0、npm 11.21.3 和 Python 3。完整克隆含冻结版固定交付对象，浅克隆先按出版操作取回。随后在仓库根依次运行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`。Windows 等价步骤及重制条件见[出版操作](docs/operations/publishing.md)。
 - 网站位于 `build/review/site`。保留整个 `build/review` 目录，从 `book.html` 或 `chapters.html` 离线阅读并取得附件。本地结果只供预览。正式出版须选定主干提交的构建制品，并确认读者实际取得的版本。

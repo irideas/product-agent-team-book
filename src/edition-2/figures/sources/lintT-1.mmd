@@ -1,0 +1,6 @@
+flowchart TD
+    D["领域代码 refund.ts"] -->|直接导入| I["基础设施 SqlOrderStore"]
+    D -->|改从公共入口导入| S["公共入口 shared/index.ts"]
+    S -->|重新导出| I
+    D -->|依赖业务接口| P["端口 OrderStore"]
+    I -->|实现同一接口| P

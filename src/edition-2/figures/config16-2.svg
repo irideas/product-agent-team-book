@@ -1,0 +1,78 @@
+<svg width="1023pt" height="244pt"
+ viewBox="0.00 0.00 1023.00 244.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">配置发布与实际采用之间的三个观察点</title><desc id="desc">从目标设置经传播到实例可读，再经进程加载和请求选路实际使用。三个环节均可能保持旧值。</desc><metadata>sha256:00d2dd9468168680d328b9999000efaac24b71e2f50c930d8e3ace7fdbf2a255</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 230.8)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-230.8 1010.07,-230.8 1010.07,12.96 -12.96,12.96"/>
+
+<g id="node&#45;A" class="node">
+<title>A</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M135.48,-217.84C135.48,-217.84 41.01,-217.84 41.01,-217.84 35.01,-217.84 29.01,-211.84 29.01,-205.84 29.01,-205.84 29.01,-184 29.01,-184 29.01,-178 35.01,-172 41.01,-172 41.01,-172 135.48,-172 135.48,-172 141.48,-172 147.48,-178 147.48,-184 147.48,-184 147.48,-205.84 147.48,-205.84 147.48,-211.84 141.48,-217.84 135.48,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="88.24" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">已保存乙</text>
+</g>
+
+<g id="node&#45;B" class="node">
+<title>B</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M428.44,-217.84C428.44,-217.84 316.04,-217.84 316.04,-217.84 310.04,-217.84 304.04,-211.84 304.04,-205.84 304.04,-205.84 304.04,-184 304.04,-184 304.04,-178 310.04,-172 316.04,-172 316.04,-172 428.44,-172 428.44,-172 434.44,-172 440.44,-178 440.44,-184 440.44,-184 440.44,-205.84 440.44,-205.84 440.44,-211.84 434.44,-217.84 428.44,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="372.24" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">实例可读乙</text>
+</g>
+
+<g id="link&#45;A&#45;B&#45;0" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M148.02,-194.92C189.85,-194.92 246.51,-194.92 292.29,-194.92"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="292.15,-197.9 300.65,-194.92 292.15,-191.95 292.15,-197.9"/>
+<text xml:space="preserve" text-anchor="middle" x="240.26" y="-200.02" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">传播</text>
+</g>
+
+<g id="node&#45;C" class="node">
+<title>C</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M689.07,-217.84C689.07,-217.84 572.45,-217.84 572.45,-217.84 566.45,-217.84 560.45,-211.84 560.45,-205.84 560.45,-205.84 560.45,-184 560.45,-184 560.45,-178 566.45,-172 572.45,-172 572.45,-172 689.07,-172 689.07,-172 695.07,-172 701.07,-178 701.07,-184 701.07,-184 701.07,-205.84 701.07,-205.84 701.07,-211.84 695.07,-217.84 689.07,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="630.76" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">进程采用乙</text>
+</g>
+
+<g id="link&#45;B&#45;C&#45;1" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M440.97,-194.92C474.06,-194.92 514.11,-194.92 548.8,-194.92"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="548.63,-197.9 557.13,-194.92 548.63,-191.95 548.63,-197.9"/>
+<text xml:space="preserve" text-anchor="middle" x="500.44" y="-200.02" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">重新加载</text>
+</g>
+
+<g id="node&#45;E" class="node">
+<title>E</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M148.66,-144.84C148.66,-144.84 27.82,-144.84 27.82,-144.84 21.82,-144.84 15.82,-138.84 15.82,-132.84 15.82,-132.84 15.82,-111 15.82,-111 15.82,-105 21.82,-99 27.82,-99 27.82,-99 148.66,-99 148.66,-99 154.66,-99 160.66,-105 160.66,-111 160.66,-111 160.66,-132.84 160.66,-132.84 160.66,-138.84 154.66,-144.84 148.66,-144.84"/>
+<text xml:space="preserve" text-anchor="middle" x="88.24" y="-116.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">进程采用甲</text>
+</g>
+
+<g id="link&#45;B&#45;E&#45;3" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M303.47,-173.46C297.59,-171.74 291.72,-170.07 286.04,-168.52 248.75,-158.34 207.13,-148.29 171.8,-140.15"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="172.66,-137.3 163.71,-138.3 171.33,-143.1 172.66,-137.3"/>
+<text xml:space="preserve" text-anchor="middle" x="240.26" y="-173.62" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">仍用原值</text>
+</g>
+
+<g id="node&#45;D" class="node">
+<title>D</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M985.11,-217.84C985.11,-217.84 836.85,-217.84 836.85,-217.84 830.85,-217.84 824.85,-211.84 824.85,-205.84 824.85,-205.84 824.85,-184 824.85,-184 824.85,-178 830.85,-172 836.85,-172 836.85,-172 985.11,-172 985.11,-172 991.11,-172 997.11,-178 997.11,-184 997.11,-184 997.11,-205.84 997.11,-205.84 997.11,-211.84 991.11,-217.84 985.11,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="910.98" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">本次请求使用乙</text>
+</g>
+
+<g id="link&#45;C&#45;D&#45;2" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M701.6,-194.92C735.45,-194.92 776.63,-194.92 813.42,-194.92"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="812.95,-197.9 821.45,-194.92 812.95,-191.95 812.95,-197.9"/>
+<text xml:space="preserve" text-anchor="middle" x="762.96" y="-200.02" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">实际选路</text>
+</g>
+
+<g id="node&#45;F" class="node">
+<title>F</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M164.49,-45.84C164.49,-45.84 12,-45.84 12,-45.84 6,-45.84 0,-39.84 0,-33.84 0,-33.84 0,-12 0,-12 0,-6 6,0 12,0 12,0 164.49,0 164.49,0 170.49,0 176.49,-6 176.49,-12 176.49,-12 176.49,-33.84 176.49,-33.84 176.49,-39.84 170.49,-45.84 164.49,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="88.24" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">本次请求使用甲</text>
+</g>
+
+<g id="link&#45;E&#45;F&#45;4" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M88.24,-98.4C88.24,-86.19 88.24,-71.03 88.24,-57.51"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="91.22,-57.86 88.24,-49.36 85.27,-57.86 91.22,-57.86"/>
+<text xml:space="preserve" text-anchor="middle" x="75.04" y="-67.32" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">请求落在旧路径</text>
+</g>
+</g>
+</svg>

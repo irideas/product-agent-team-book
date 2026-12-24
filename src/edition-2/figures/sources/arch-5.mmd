@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant S as 会话服务
+    participant C as 目录与会话登记
+    participant P as 发布方
+    participant G as 清理任务
+    participant D as 内容存储
+    S->>C: ① 为读者 r1 查询当前版
+    C-->>S: 选中 v1，尚无保护
+    P->>D: 备齐 v2
+    P->>C: ② 将当前版切到 v2
+    G->>C: 查询 v1 是否仍被选用或保护
+    C-->>G: 已非当前，无有效绑定
+    G->>D: ③ 回收 v1
+    S->>C: ④ 按原选择登记 v1
+    C-->>S: 错误地确认成功
+    S->>D: 按新绑定读取 v1
+    D-->>S: 找不到 v1

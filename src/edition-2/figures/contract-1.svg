@@ -1,0 +1,91 @@
+<svg width="822pt" height="317pt"
+ viewBox="0.00 0.00 822.00 317.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">交付 H1</title><desc id="desc">交付 H1 → 指定 → 修订 R1。交付 H2 → 指定 → 修订 R2。修订 R1 → 属于 → 资料 D。修订 R2 → 属于 → 资料 D。交付 H1 → 另查此次资格 → 已撤回，停止新取件。交付 H2 → 另查此次资格 → 按 H2 的决定判定</desc><metadata>sha256:cfcdc2bada449303dceeb77509e1d574b097fd7bc924030358fffede8613fb88</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 303.8)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-303.8 809.36,-303.8 809.36,12.96 -12.96,12.96"/>
+
+<g id="node&#45;H1" class="node">
+<title>H1</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M333.74,-290.84C333.74,-290.84 239.28,-290.84 239.28,-290.84 233.28,-290.84 227.28,-284.84 227.28,-278.84 227.28,-278.84 227.28,-257 227.28,-257 227.28,-251 233.28,-245 239.28,-245 239.28,-245 333.74,-245 333.74,-245 339.74,-245 345.74,-251 345.74,-257 345.74,-257 345.74,-278.84 345.74,-278.84 345.74,-284.84 339.74,-290.84 333.74,-290.84"/>
+<text xml:space="preserve" text-anchor="middle" x="286.51" y="-262.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">交付 H1</text>
+</g>
+
+<g id="node&#45;R1" class="node">
+<title>R1</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M591.73,-290.84C591.73,-290.84 493.04,-290.84 493.04,-290.84 487.04,-290.84 481.04,-284.84 481.04,-278.84 481.04,-278.84 481.04,-257 481.04,-257 481.04,-251 487.04,-245 493.04,-245 493.04,-245 591.73,-245 591.73,-245 597.73,-245 603.73,-251 603.73,-257 603.73,-257 603.73,-278.84 603.73,-278.84 603.73,-284.84 597.73,-290.84 591.73,-290.84"/>
+<text xml:space="preserve" text-anchor="middle" x="542.39" y="-262.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">修订 R1</text>
+</g>
+
+<g id="link&#45;H1&#45;R1&#45;0" class="edge">
+<title>H1&#45;&gt;R1</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M346.39,-267.92C383.14,-267.92 430.68,-267.92 469.62,-267.92"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="469.39,-270.9 477.89,-267.92 469.39,-264.95 469.39,-270.9"/>
+<text xml:space="preserve" text-anchor="middle" x="434.76" y="-273.02" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">指定</text>
+</g>
+
+<g id="node&#45;U" class="node">
+<title>U</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M378.58,-45.84C378.58,-45.84 194.45,-45.84 194.45,-45.84 188.45,-45.84 182.45,-39.84 182.45,-33.84 182.45,-33.84 182.45,-12 182.45,-12 182.45,-6 188.45,0 194.45,0 194.45,0 378.58,0 378.58,0 384.58,0 390.58,-6 390.58,-12 390.58,-12 390.58,-33.84 390.58,-33.84 390.58,-39.84 384.58,-45.84 378.58,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="286.51" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">已撤回，停止新取件</text>
+</g>
+
+<g id="link&#45;H1&#45;U&#45;4" class="edge">
+<title>H1&#45;&gt;U</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M226.61,-256.17C154.43,-238.86 46.75,-201.15 80.07,-134.72 100.46,-94.08 142.27,-67.63 182.97,-50.72"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="183.95,-53.53 190.75,-47.63 181.75,-48 183.95,-53.53"/>
+<text xml:space="preserve" text-anchor="middle" x="106.18" y="-139.82" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">另查此次资格</text>
+</g>
+
+<g id="node&#45;D" class="node">
+<title>D</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M784.4,-253.84C784.4,-253.84 707.87,-253.84 707.87,-253.84 701.87,-253.84 695.87,-247.84 695.87,-241.84 695.87,-241.84 695.87,-220 695.87,-220 695.87,-214 701.87,-208 707.87,-208 707.87,-208 784.4,-208 784.4,-208 790.4,-208 796.4,-214 796.4,-220 796.4,-220 796.4,-241.84 796.4,-241.84 796.4,-247.84 790.4,-253.84 784.4,-253.84"/>
+<text xml:space="preserve" text-anchor="middle" x="746.13" y="-225.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">资料 D</text>
+</g>
+
+<g id="link&#45;R1&#45;D&#45;2" class="edge">
+<title>R1&#45;&gt;D</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M604.47,-256.72C629.72,-252.09 658.94,-246.73 684.18,-242.1"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="684.6,-245.05 692.42,-240.59 683.53,-239.19 684.6,-245.05"/>
+<text xml:space="preserve" text-anchor="middle" x="651.91" y="-257.83" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">属于</text>
+</g>
+
+<g id="node&#45;H2" class="node">
+<title>H2</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M337.97,-217.84C337.97,-217.84 235.06,-217.84 235.06,-217.84 229.06,-217.84 223.06,-211.84 223.06,-205.84 223.06,-205.84 223.06,-184 223.06,-184 223.06,-178 229.06,-172 235.06,-172 235.06,-172 337.97,-172 337.97,-172 343.97,-172 349.97,-178 349.97,-184 349.97,-184 349.97,-205.84 349.97,-205.84 349.97,-211.84 343.97,-217.84 337.97,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="286.51" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">交付 H2</text>
+</g>
+
+<g id="node&#45;R2" class="node">
+<title>R2</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M595.95,-217.84C595.95,-217.84 488.82,-217.84 488.82,-217.84 482.82,-217.84 476.82,-211.84 476.82,-205.84 476.82,-205.84 476.82,-184 476.82,-184 476.82,-178 482.82,-172 488.82,-172 488.82,-172 595.95,-172 595.95,-172 601.95,-172 607.95,-178 607.95,-184 607.95,-184 607.95,-205.84 607.95,-205.84 607.95,-211.84 601.95,-217.84 595.95,-217.84"/>
+<text xml:space="preserve" text-anchor="middle" x="542.39" y="-189.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">修订 R2</text>
+</g>
+
+<g id="link&#45;H2&#45;R2&#45;1" class="edge">
+<title>H2&#45;&gt;R2</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M350.59,-194.92C385.33,-194.92 428.69,-194.92 465.29,-194.92"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="465.2,-197.9 473.7,-194.92 465.2,-191.95 465.2,-197.9"/>
+<text xml:space="preserve" text-anchor="middle" x="434.76" y="-200.02" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">指定</text>
+</g>
+
+<g id="node&#45;V" class="node">
+<title>V</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M380.69,-118.84C380.69,-118.84 192.34,-118.84 192.34,-118.84 186.34,-118.84 180.34,-112.84 180.34,-106.84 180.34,-106.84 180.34,-85 180.34,-85 180.34,-79 186.34,-73 192.34,-73 192.34,-73 380.69,-73 380.69,-73 386.69,-73 392.69,-79 392.69,-85 392.69,-85 392.69,-106.84 392.69,-106.84 392.69,-112.84 386.69,-118.84 380.69,-118.84"/>
+<text xml:space="preserve" text-anchor="middle" x="286.51" y="-90.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">按 H2 的决定判定</text>
+</g>
+
+<g id="link&#45;H2&#45;V&#45;5" class="edge">
+<title>H2&#45;&gt;V</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M286.51,-171.4C286.51,-159.19 286.51,-144.03 286.51,-130.51"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="289.49,-130.86 286.51,-122.36 283.54,-130.86 289.49,-130.86"/>
+<text xml:space="preserve" text-anchor="middle" x="273.31" y="-140.32" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">另查此次资格</text>
+</g>
+
+<g id="link&#45;R2&#45;D&#45;3" class="edge">
+<title>R2&#45;&gt;D</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M608.48,-198.59C630.66,-200.61 655.49,-203.73 677.87,-208.52 680.08,-208.99 682.31,-209.51 684.57,-210.07"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="683.53,-212.88 692.52,-212.22 685.09,-207.13 683.53,-212.88"/>
+<text xml:space="preserve" text-anchor="middle" x="651.91" y="-213.62" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">属于</text>
+</g>
+</g>
+</svg>

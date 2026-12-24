@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant U as 申请人
+    participant I as 查询界面
+    participant S as 查询服务
+    U->>I: 选择第一笔
+    I->>S: 查第一笔
+    U->>I: 改选第二笔
+    I->>S: 查第二笔
+    S-->>I: 第二笔待决定
+    I-->>U: 第二笔，待决定
+    S-->>I: 第一笔已批准
+    Note over I,U: 此刻选中第二笔，仍应显示第二笔待决定

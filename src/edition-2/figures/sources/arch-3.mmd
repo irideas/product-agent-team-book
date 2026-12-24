@@ -1,0 +1,10 @@
+stateDiagram-v2
+    state "尚未建立" as New
+    state "有效，绑定选定版本" as Active
+    state "已结束" as Ended
+    [*] --> New
+    New --> New: 明确拒绝或确认未建立
+    New --> Active: 确认取得版本保护
+    Active --> Active: 读取或合法续用原版
+    Active --> Ended: 关闭生效、合法到期或有效取消
+    Ended --> [*]

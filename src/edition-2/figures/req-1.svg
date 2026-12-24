@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 522" width="790" height="522" role="img" aria-labelledby="title desc">
+<title id="title">服务时限从哪一刻算起</title><desc id="desc">从上向下读时间。Note over S,U: 09:00 更正生效，用户约定开始计时；S-&gt;&gt;I: 10:40 收到更正通知；Note over I,U: 11:00 必须可以查到新结果；I-&gt;&gt;U: 11:30 入口才可查到更新</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="790" height="522" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="395.0" y="41.7" font-size="22" font-weight="700" fill="#213749">服务时限从哪一刻算起</text>
+<path d="M24 59H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-S">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">有权来源</text>
+</g>
+<path d="M88.0 128V452" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-I">
+<rect x="317" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="395.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">本地查询服务</text>
+</g>
+<path d="M395.0 128V452" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-U">
+<rect x="624" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="702.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">使用者的入口</text>
+</g>
+<path d="M702.0 128V452" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="216.5" y="163" width="357" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="395.0" y="189.95" font-size="17" font-weight="500" fill="#93500e">09:00 更正生效，用户约定开始计时</text>
+<path d="M88.0 272H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="134.5" y="234.5" width="214" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="253.95" font-size="17" font-weight="500" fill="#335e9c">10:40 收到更正通知</text>
+<rect x="404" y="319" width="289" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="548.5" y="345.95" font-size="17" font-weight="500" fill="#93500e">11:00 必须可以查到新结果</text>
+<path d="M395.0 428H702.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="424.5" y="390.5" width="248" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="409.95" font-size="17" font-weight="500" fill="#335e9c">11:30 入口才可查到更新</text>
+<path d="M24 470H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="395.0" y="500.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:8d7434af85a85cf119c6beb5a4138e3bf87241ce3e5be0d6e4e8d75355256052</metadata></svg>

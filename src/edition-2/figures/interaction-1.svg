@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 834" width="790" height="834" role="img" aria-labelledby="title desc">
+<title id="title">两笔请求的答复先后到达</title><desc id="desc">从上向下读时间。U-&gt;&gt;I: 选择第一笔；I-&gt;&gt;S: 查第一笔；U-&gt;&gt;I: 改选第二笔；I-&gt;&gt;S: 查第二笔；S--&gt;&gt;I: 第二笔待决定；I--&gt;&gt;U: 第二笔，待决定；S--&gt;&gt;I: 第一笔已批准；Note over I,U: 此刻选中第二笔，仍应显示第二笔待决定</desc>
+<defs>
+<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
+<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
+<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
+<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+</defs>
+<rect width="790" height="834" fill="white" rx="14"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
+<text x="395.0" y="41.7" font-size="22" font-weight="700" fill="#213749">两笔请求的答复先后到达</text>
+<path d="M24 59H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<g id="n-U">
+<rect x="10" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="88.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">申请人</text>
+</g>
+<path d="M88.0 128V764" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-I">
+<rect x="317" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="395.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">查询界面</text>
+</g>
+<path d="M395.0 128V764" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g id="n-S">
+<rect x="624" y="80" width="156" height="48" rx="12.0" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
+<text x="702.0" y="109.95" font-size="17" font-weight="650" fill="#335e9c">查询服务</text>
+</g>
+<path d="M702.0 128V764" stroke="#849ab0" stroke-linejoin="round" fill="none" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M88.0 194H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="194" y="156.5" width="95" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="175.95" font-size="17" font-weight="500" fill="#335e9c">选择第一笔</text>
+<path d="M395.0 272H702.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="509.5" y="234.5" width="78" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="253.95" font-size="17" font-weight="500" fill="#335e9c">查第一笔</text>
+<path d="M88.0 350H395.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="194" y="312.5" width="95" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="331.95" font-size="17" font-weight="500" fill="#335e9c">改选第二笔</text>
+<path d="M395.0 428H702.0" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip335e9c)"/>
+<rect x="509.5" y="390.5" width="78" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="409.95" font-size="17" font-weight="500" fill="#335e9c">查第二笔</text>
+<path d="M702.0 506H395.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="492.5" y="468.5" width="112" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="487.95" font-size="17" font-weight="500" fill="#126b66">第二笔待决定</text>
+<path d="M395.0 584H88.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="177" y="546.5" width="129" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="241.5" y="565.95" font-size="17" font-weight="500" fill="#126b66">第二笔，待决定</text>
+<path d="M702.0 662H395.0" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.3" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
+<rect x="492.5" y="624.5" width="112" height="27" rx="2" fill="white" stroke="none" stroke-width="1.6"/>
+<text x="548.5" y="643.95" font-size="17" font-weight="500" fill="#126b66">第一笔已批准</text>
+<rect x="71.5" y="709" width="340" height="42" rx="5" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
+<text x="241.5" y="735.95" font-size="17" font-weight="500" fill="#93500e">此刻选中第二笔，仍应显示第二笔待决定</text>
+<path d="M24 782H766" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
+<text x="395.0" y="812.25" font-size="15" font-weight="500" fill="#435775">时间从上往下　·　实线箭头表示发出　·　虚线箭头表示答复　·　叉号表示未送达</text>
+</g><metadata>sha256:4b6e1acf2f6bc0791a7c42d129fe3cc3664969ecaa246992220b8c4d07098a10</metadata></svg>

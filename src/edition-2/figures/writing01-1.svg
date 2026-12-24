@@ -1,0 +1,72 @@
+<svg width="629pt" height="276pt"
+ viewBox="0.00 0.00 629.00 276.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc"><title id="title">两条发布经过，最终都指向旧版</title><desc id="desc">第一条经过中请求未生效。第二条经过中请求曾使候选生效，随后经授权切回。两条经过都与现在指向旧版相容。</desc><metadata>sha256:a3147fd6b9d62a9d1ae82daa83fe554d227c97db6edbb024ccabe15b07ac4b6b</metadata>
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 263.28)">
+
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-263.28 615.78,-263.28 615.78,12.96 -12.96,12.96"/>
+
+<g id="node&#45;A" class="node">
+<title>A</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M279.16,-250.32C279.16,-250.32 95.03,-250.32 95.03,-250.32 89.03,-250.32 83.03,-244.32 83.03,-238.32 83.03,-238.32 83.03,-216.48 83.03,-216.48 83.03,-210.48 89.03,-204.48 95.03,-204.48 95.03,-204.48 279.16,-204.48 279.16,-204.48 285.16,-204.48 291.16,-210.48 291.16,-216.48 291.16,-216.48 291.16,-238.32 291.16,-238.32 291.16,-244.32 285.16,-250.32 279.16,-250.32"/>
+<text xml:space="preserve" text-anchor="middle" x="187.1" y="-221.7" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">起点：服务指向旧版</text>
+</g>
+
+<g id="node&#45;B" class="node">
+<title>B</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M178.2,-148.08C178.2,-148.08 12,-148.08 12,-148.08 6,-148.08 0,-142.08 0,-136.08 0,-136.08 0,-114.24 0,-114.24 0,-108.24 6,-102.24 12,-102.24 12,-102.24 178.2,-102.24 178.2,-102.24 184.2,-102.24 190.2,-108.24 190.2,-114.24 190.2,-114.24 190.2,-136.08 190.2,-136.08 190.2,-142.08 184.2,-148.08 178.2,-148.08"/>
+<text xml:space="preserve" text-anchor="middle" x="95.1" y="-119.46" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">服务一直指向旧版</text>
+</g>
+
+<g id="link&#45;A&#45;B&#45;0" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M161.95,-203.69C156.15,-198.19 150.12,-192.24 144.74,-186.48 136.15,-177.3 127.28,-166.87 119.46,-157.29"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="121.96,-155.66 114.31,-150.91 117.33,-159.39 121.96,-155.66"/>
+<text xml:space="preserve" text-anchor="middle" x="208.92" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">本次请求未生效</text>
+</g>
+
+<g id="node&#45;C" class="node">
+<title>C</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M417.28,-148.08C417.28,-148.08 228.92,-148.08 228.92,-148.08 222.92,-148.08 216.92,-142.08 216.92,-136.08 216.92,-136.08 216.92,-114.24 216.92,-114.24 216.92,-108.24 222.92,-102.24 228.92,-102.24 228.92,-102.24 417.28,-102.24 417.28,-102.24 423.28,-102.24 429.28,-108.24 429.28,-114.24 429.28,-114.24 429.28,-136.08 429.28,-136.08 429.28,-142.08 423.28,-148.08 417.28,-148.08"/>
+<text xml:space="preserve" text-anchor="middle" x="323.1" y="-119.46" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">服务一度指向候选版</text>
+</g>
+
+<g id="link&#45;A&#45;C&#45;1" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M247.06,-203.86C256.9,-198.88 266.63,-193.08 275.1,-186.48 285.36,-178.48 294.75,-167.85 302.45,-157.75"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="304.83,-159.54 307.43,-150.92 300.02,-156.04 304.83,-159.54"/>
+<text xml:space="preserve" text-anchor="middle" x="360.76" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">本次请求已生效</text>
+</g>
+
+<g id="node&#45;E" class="node">
+<title>E</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M489.26,-250.32C489.26,-250.32 358.93,-250.32 358.93,-250.32 352.93,-250.32 346.93,-244.32 346.93,-238.32 346.93,-238.32 346.93,-216.48 346.93,-216.48 346.93,-210.48 352.93,-204.48 358.93,-204.48 358.93,-204.48 489.26,-204.48 489.26,-204.48 495.26,-204.48 501.26,-210.48 501.26,-216.48 501.26,-216.48 501.26,-238.32 501.26,-238.32 501.26,-244.32 495.26,-250.32 489.26,-250.32"/>
+<text xml:space="preserve" text-anchor="middle" x="424.1" y="-221.7" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">当前指向旧版</text>
+</g>
+
+<g id="link&#45;B&#45;E&#45;3" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M190.98,-146.25C195.07,-146.91 199.12,-147.52 203.1,-148.08 228.48,-151.64 415.69,-147.26 433.1,-166.08 439.78,-173.31 440.43,-183.25 438.53,-192.97"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="435.69,-192.09 436.24,-201.08 441.41,-193.71 435.69,-192.09"/>
+<text xml:space="preserve" text-anchor="middle" x="479.56" y="-171.18" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">现在查到</text>
+</g>
+
+<g id="node&#45;D" class="node">
+<title>D</title>
+<path fill="#eef4ff" stroke="#5378ac" stroke-width="1.6" d="M408.31,-45.84C408.31,-45.84 237.89,-45.84 237.89,-45.84 231.89,-45.84 225.89,-39.84 225.89,-33.84 225.89,-33.84 225.89,-12 225.89,-12 225.89,-6 231.89,0 237.89,0 237.89,0 408.31,0 408.31,0 414.31,0 420.31,-6 420.31,-12 420.31,-12 420.31,-33.84 420.31,-33.84 420.31,-39.84 414.31,-45.84 408.31,-45.84"/>
+<text xml:space="preserve" text-anchor="middle" x="323.1" y="-17.22" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#173a68" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">服务重新指向旧版</text>
+</g>
+
+<g id="link&#45;C&#45;D&#45;2" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#3e6086" stroke-width="1.8" d="M323.1,-101.91C323.1,-88.9 323.1,-72.2 323.1,-57.6"/>
+<polygon fill="#3e6086" stroke="#3e6086" stroke-width="1.8" points="326.07,-57.68 323.1,-49.18 320.12,-57.68 326.07,-57.68"/>
+<text xml:space="preserve" text-anchor="middle" x="399.08" y="-68.94" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#2d465d" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">另一次获准的切换</text>
+</g>
+
+<g id="link&#45;D&#45;E&#45;4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#147567" stroke-width="1.8" stroke-dasharray="5,2" d="M420.77,-34.09C442.45,-40.08 464.03,-49.41 481.1,-63.84 519.01,-95.89 515.88,-117.5 526.1,-166.08 527.97,-174.95 531.21,-178.99 526.1,-186.48 521.92,-192.6 516.65,-197.78 510.72,-202.17"/>
+<polygon fill="#147567" stroke="#147567" stroke-width="1.8" points="509.43,-199.46 503.9,-206.57 512.65,-204.47 509.43,-199.46"/>
+<text xml:space="preserve" text-anchor="middle" x="562.71" y="-120.06" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16.00" fill="#146357" style="paint-order:stroke;stroke:white;stroke-width:2.5px;stroke-linejoin:round">现在查到</text>
+</g>
+</g>
+</svg>
