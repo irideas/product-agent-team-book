@@ -83,7 +83,7 @@ def export(site, review):
     labels['changes'] = '本版变更记录'
     bar = f'<div class="bar"><a href="#toc">2.0 目录</a>　·　<a href="#changes--{current["anchor"]}">{current["label"]}</a></div>'
     intro = (f'<header><h1>{TITLE}</h1><p>图表可横向滑动。正文与演示可离线阅读，'
-             '原始出处及 <a href="'+ORIGIN+'/?edition=1.0">1.0 冻结版</a> 需要联网。'
+             '原始出处及 <a href="'+ORIGIN+'/1.0/">1.0 冻结版</a> 需要联网。'
              '下载包中的 PDF 可单独打开。</p></header><nav id="toc">'+nav+'</nav>')
 
     @lru_cache(None)

@@ -4,7 +4,7 @@
 
 ## 本地制作与预览
 
-使用 Node 24.24.0、npm 11.21.3、Python 3.10 以上及 UTF-8，在干净检出上运行。构建会重新生成 build/edition-2 和 build/review，两处不可放入手改原件。
+使用 Node 24.24.0、npm 11.21.3、Python 3.10 以上及 UTF-8，在干净检出上运行。普通完整克隆含独立的 1.0 版址适配件。浅克隆或单分支缺少该提交时，先在仓库根取固定对象 `git fetch --no-tags --depth=1 origin 4aa21aa4f42780fff1c5b1c9256879fa6d32e909`。组装时校验整包 SHA-256。构建会重新生成 build/edition-2 和 build/review，两处不可放入手改原件。
 
 ```sh
 npm ci --ignore-scripts
@@ -28,7 +28,7 @@ python -m http.server 4173 --bind 127.0.0.1 --directory build/review/site
 
 若演示输入改变，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
 
-1.0 只按[选件依据](../../artifacts/editions/1.0/README.md)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
+1.0 只按[固定适配件](https://github.com/irideas/product-agent-team-book/tree/4aa21aa4f42780fff1c5b1c9256879fa6d32e909)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
 
 ## 构建、选取与发布
 

@@ -8,48 +8,79 @@ import sys
 from hashlib import sha256
 from frozen_site import mount
 
-from lookup import CARD, RELATIONS, card_sources, routes
-
 SOURCE = Path("src/edition-2")
 OUTPUT = Path("build/edition-2")
 REVIEW = Path("build/review")
 TALK = Path("artifacts/editions/2.0")
-BOOK = Path("src/book")
 REF = re.compile(r'\]\((https://[^)]+)\)')
 
 
-def read_book():
-    # Resolve author locations using registered chapter identities, never directory order.
-    site = Path("src/site")
-    pages = {key: BOOK / path.relative_to(site) for key, path in routes(site).items()}
-    facts = json.loads((BOOK / "topics/roles/data/primary-owners.json").read_text())
-    stages = [pages["roles-" + phase.lower()] for phase in facts["phases"]]
-    locations = card_sources(stages, facts)
-    urls = {facts["sourceBase"] + row[6]: f"aws-l{row[7]}" for row in facts["rows"]}
-    methods = {}
-    for page in pages.values():
-        if not page.exists():
-            continue
-        for number, _, refs in RELATIONS.findall(page.read_text()):
-            if number in methods:
-                raise ValueError(f"Duplicate P{number}")
-            methods[number] = set(re.findall(r'#(aws-l\d+)', refs))
+CARD = re.compile(r'<details class="result-card" id="(aws-l(\d+))">(.*?)</details>', re.S)
+LEGACY = re.compile(r'\[([^\[\]]+)\]\(https://product-agent-team\.irideas\.pro/1\.0'
+                    r'(/topics/roles/[\w-]+\.html)#([\w-]+)\)')
 
-    drafts = {path.stem: path.read_text() for path in sorted(SOURCE.glob("*.md"))}
+
+def selected_cards(source, facts):
+    """The source row identifies a result, even within the same stage and owner."""
+    rows = {row[7]: row for row in facts["rows"]}
+    if len(rows) != len(facts["rows"]) or len({row[6] for row in rows.values()}) != len(rows):
+        raise ValueError("Duplicate source line or URL in the AWS sample")
+    cards = {}
+    for section in re.split(r'^## ', source, flags=re.M)[1:]:
+        phase = section.partition('\n')[0]
+        for group in re.split(r'^### ', section, flags=re.M)[1:]:
+            owner = group.partition('\n')[0]
+            for key, line, body in CARD.findall(group):
+                if int(line) not in rows or key in cards:
+                    raise ValueError(f"Unknown or duplicate {key}")
+                stage, kind, _, primary, title, _, path, _ = rows[int(line)]
+                base = facts['sourceBase']
+                if (facts['phases'][stage - 1] != phase or owner != primary or
+                        f'{base}AI-PDLC-linear-flow.md#L{line})' not in body or
+                        f'（{kind} · [{title}]({base}{path})' not in body):
+                    raise ValueError(f"{key} must identify {primary} / {kind} / {path}")
+                cards[key] = phase, body
+    if len(cards) != source.count('<details class="result-card"'):
+        raise ValueError("A selected card is missing its ID, phase or owner")
+    return cards
+
+
+def read_book(source=SOURCE):
+    refs = source / "references"
+    facts = json.loads((refs / "primary-owners.json").read_text())
+    cards = selected_cards((refs / "results.md").read_text(), facts)
+    urls = {facts["sourceBase"] + row[6]: f"aws-l{row[7]}" for row in facts["rows"]}
+    methods = json.loads((refs / "practice-links.json").read_text())
+    expected = {}
+    known = set(urls.values())
+    for number, lines in methods.items():
+        targets = {f"aws-l{n}" for n in lines}
+        if len(targets) != len(lines) or targets - known:
+            raise ValueError(f"Check P{number} targets: {targets - known}")
+        expected[number] = targets
+
+    drafts = {path.stem: path.read_text() for path in sorted(source.glob("*.md"))}
     links = defaultdict(list)
+    in_use = set()
     for slug, text in drafts.items():
         used = {urls[url] for url in REF.findall(text) if url in urls}
-        if slug.startswith("p") and slug[1:].isdigit():
-            number = slug[1:]
-            if used != methods[number] or f"{{#practice-{number}}}" not in text:
-                raise ValueError(f"Check P{number} against original method: {used ^ methods[number]}")
+        method = re.search(r'^# .*?\{#practice-(\d\d)\}$', text, re.M)
+        if method:
+            number = method[1]
+            if number in in_use or number not in expected or used != expected[number]:
+                raise ValueError(f"Check P{number} against original method: {used ^ expected.get(number, set())}")
+            in_use.add(number)
             for key in used:
                 links[key].append(f"[P{number}](./{slug}.md#practice-{number})")
         elif slug == "roles":
+            anchors = set()
             for row in text.splitlines():
                 anchor = re.search(r'id="(design-[a-z]+)"', row)
                 if anchor:
                     label = row.split("</span>")[1].split(" · ")[0]
+                    if anchor[1] in anchors or label not in facts["roles"]:
+                        raise ValueError(f"Duplicate anchor or unknown role: {anchor[1]} ({label})")
+                    anchors.add(anchor[1])
                     for url in REF.findall(row):
                         links[urls[url]].append(f"[{label}](./roles.md#{anchor[1]})")
         elif slug == "query":
@@ -60,35 +91,26 @@ def read_book():
                 links.setdefault(key, [])
         drafts[slug] = REF.sub(lambda m: f"](./cards.md#{urls[m[1]]})" if m[1] in urls else m[0], text)
 
-    cards = {}
-    phases = {}
-    for phase, page in zip(facts["phases"], stages):
-        def locate(m):
-            text, path, key = m.groups()
-            if key in links:
-                return f"[{text}](#{key})"
-            return f'<a href="/topics/roles/{Path(path).stem}.html#{key}" target="_blank" rel="noopener">{text}（1.0）</a>'
+    def locate(m):
+        text, path, key = m.groups()
+        if key in links:
+            return f"[{text}](#{key})"
+        return f'<a href="/1.0{path}#{key}" target="_blank" rel="noopener">{text}（1.0）</a>'
 
-        for key, _, content in CARD.findall(page.read_text()):
-            if key not in links:
-                continue
-            if page != locations[key]:
-                raise ValueError(f"Incorrect reference to {key}")
-            title, body = content.strip().removeprefix("<summary>").split("</summary>", 1)
-            body = re.sub(r'\[([^\[\]]+)\]\((\./[\w-]+\.md)#([\w-]+)\)', locate, body.strip())
-            back = "　·　".join(links[key])
-            phases[key] = phase
-            cards[key] = f"### {title} {{#{key}}}\n\n{body}" + (f"\n\n回到正文　{back}" if back else "")
-    if len(cards) != 56:
-        raise ValueError("Check current edition coverage before changing the selected cards")
+    rendered = {}
+    for key, (_, content) in cards.items():
+        title, body = content.strip().removeprefix("<summary>").split("</summary>", 1)
+        body = LEGACY.sub(locate, body.strip())
+        back = "　·　".join(links.get(key, []))
+        rendered[key] = f"### {title} {{#{key}}}\n\n{body}" + (f"\n\n回到正文　{back}" if back else "")
     if cards.keys() != links.keys():
-        raise ValueError(f"Unresolved references: {links.keys() - cards.keys()}")
+        raise ValueError(f"Check the edition selection: {links.keys() ^ cards.keys()}")
     groups = []
     for phase in facts["phases"]:
-        rows = [cards[k] for k in sorted(cards) if phases[k] == phase]
+        rows = [rendered[k] for k in sorted(cards) if cards[k][0] == phase]
         if rows:
             groups.extend([f"## {phase} {{#results-{phase.lower()}}}", *rows])
-    drafts["cards"] = ("# 从成果查专业依据\n\n本版沿用固定 AWS 样例的 56 份成果解读。相关方、共同承担与主责各有依据，"
+    drafts["cards"] = (f"# 从成果查专业依据\n\n本版沿用固定 AWS 样例的 {len(cards)} 份成果解读。相关方、共同承担与主责各有依据，"
                        "实际决定权须按项目另查。未迁入的配套原文定位到冻结版，英文原卡链至固定的 AWS 样例。\n\n"
                        + "\n\n".join(groups))
     return drafts
@@ -194,6 +216,7 @@ def stage():
             layout.append(f'.vp-doc img[src$="/figures/{figure.name}"] {{ aspect-ratio:{size[1]}/{size[2]}; }}')
     with (OUTPUT/'.vitepress/theme/style.css').open('a') as file:
         file.write('\n'.join(layout)+'\n')
+    in_use = set()
     for slug, text in drafts.items():
         (OUTPUT/(slug+'.md')).write_bytes(text.replace('](./figures/', '](/figures/').encode())
     print(label, len(drafts), 'pages', len(expected['files']), 'fixed lecture outputs')
@@ -203,8 +226,8 @@ def finish():
     from edition_reader import export
     empty_generated(REVIEW)
     site = REVIEW / 'site'
-    mount(site)
     shutil.copytree(OUTPUT/'.vitepress/dist', site/'2.0')
+    mount(site)
     shutil.copyfile(TALK/'manifest.json', REVIEW/'lecture.json')
     export(site, REVIEW)
     listing = ''.join(f'{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REVIEW).as_posix()}\n'

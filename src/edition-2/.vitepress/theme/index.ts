@@ -18,8 +18,8 @@ export default {
     let pending = 0
     function localArchive() {
       // Both editions are served by the same host, including on a staging server.
-      document.querySelectorAll<HTMLAnchorElement>('a[href="https://product-agent-team.irideas.pro/?edition=1.0"]')
-        .forEach(a => { a.href = '/?edition=1.0' })
+      document.querySelectorAll<HTMLAnchorElement>('a[href="https://product-agent-team.irideas.pro/1.0/"]')
+        .forEach(a => { a.href = '/1.0/' })
     }
     function followOutline() {
       const caption = document.querySelector<HTMLElement>('.VPLocalNavOutlineDropdown .menu-text')

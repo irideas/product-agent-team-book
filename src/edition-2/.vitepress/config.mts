@@ -27,7 +27,7 @@ export default defineConfig({
     nav: [
       { text:'2.0 正文', link:'/' },
       { text:'演示文稿', link:'/presentation' },
-      { text:'1.0 冻结版', link:'https://product-agent-team.irideas.pro/?edition=1.0' }
+      { text:'1.0 冻结版', link:'https://product-agent-team.irideas.pro/1.0/' }
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],
     sidebar: groups.map(([text, list]) => ({
