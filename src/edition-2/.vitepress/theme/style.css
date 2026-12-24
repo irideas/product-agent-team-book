@@ -1,0 +1,29 @@
+:root {
+  --vp-c-brand-1: #116968;
+  --vp-c-brand-2: #07504e;
+  --vp-c-brand-3: #095752;
+  --vp-sidebar-width: 260px;
+}
+.dark { --vp-c-brand-1: #7ee7d8; }
+body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
+.vp-doc p { font-size: 17px; line-height: 1.93; letter-spacing: .015em; }
+.vp-doc h1 { font-size: clamp(1.72rem, 2.3vw, 2.16rem); line-height: 1.38; letter-spacing: .01em; }
+.vp-doc h2 { font-size: 1.42rem; line-height: 1.5; }
+.vp-doc table { font-size: 16px; line-height: 1.7; }
+.vp-doc img { width: 100%; border-radius: 9px; }
+.vp-doc p:has(>img) { overflow-x: auto; }
+.vp-doc :is(h1,h2,h3)[id] { scroll-margin-top: 88px; }
+@media (max-width: 1279px) {
+  .vp-doc :is(h1,h2,h3)[id] { scroll-margin-top: 116px; }
+}
+@media (max-width: 700px) {
+  .vp-doc img { min-width: 690px; max-width: none; }
+  .vp-doc table { display: block; overflow-x: auto; }
+  .vp-doc p:has(>img)::before {
+    content: '横向滑动查看完整图示';
+    font-size: 14px;
+    color: var(--vp-c-text-2);
+  }
+}
+.VPDocAsideOutline .content { max-height: 70vh; overflow-y: auto; }
+.VPDocAsideOutline .outline-link { white-space: normal; text-wrap: balance; font-size: 14px; line-height: 1.5; padding-block: 5px; }

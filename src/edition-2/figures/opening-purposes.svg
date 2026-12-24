@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="594" viewBox="0 0 960 594" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<title id="title">为什么同时研究三件事</title>
+<desc id="desc">四个目的共同约束研究。做出停止投入的正确选择，也可能实现研究目的。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#132f43"/></marker><marker id="feed" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#076e69"/></marker><marker id="right" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#9d472c"/></marker></defs>
+<rect x="0" y="0" width="960" height="594" rx="16" fill="#fbfcfe" stroke="#d6e1e7"/>
+<rect x="30" y="26" width="49" height="38" rx="10" fill="#132f43" stroke="none"/>
+<text x="54" y="53" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">02</text>
+<text x="98" y="55" fill="#132f43" font-size="28" font-weight="750" text-anchor="start">为什么同时研究三件事</text>
+<text x="32" y="95" fill="#51677a" font-size="18" font-weight="500" text-anchor="start">四个目的共同约束研究。做出停止投入的正确选择，也可能实现研究目的。</text>
+<rect x="58" y="126" width="205" height="55" rx="10" fill="#132f43" stroke="none"/>
+<text x="160" y="161" fill="#fff" font-size="19" font-weight="650" text-anchor="middle">取得真实价值</text>
+<rect x="271" y="126" width="205" height="55" rx="10" fill="#132f43" stroke="none"/>
+<text x="373" y="161" fill="#fff" font-size="19" font-weight="650" text-anchor="middle">可靠托付工作</text>
+<rect x="484" y="126" width="205" height="55" rx="10" fill="#132f43" stroke="none"/>
+<text x="586" y="161" fill="#fff" font-size="19" font-weight="650" text-anchor="middle">跨人接续与复用</text>
+<rect x="697" y="126" width="205" height="55" rx="10" fill="#132f43" stroke="none"/>
+<text x="799" y="161" fill="#fff" font-size="19" font-weight="650" text-anchor="middle">独立采用方法</text>
+<path d="M160 181V199H800V181M373 181V199M586 181V199M480 199V216M248 230V216H712V230M480 216V370" fill="none" stroke="#728499" stroke-width="2"/>
+<rect x="65" y="231" width="365" height="84" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="247.5" y="263" fill="#225399" font-size="21" font-weight="750" text-anchor="middle">组织与能力</text>
+<text x="247.5" y="295" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">独立成果　·　组队、选任与接续</text>
+<rect x="530" y="231" width="365" height="84" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="712.5" y="263" fill="#076e69" font-size="21" font-weight="750" text-anchor="middle">通用工程体系</text>
+<text x="712.5" y="295" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">独立成果　·　方法、规范与工程资产</text>
+<path d="M245 315V369" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M714 315V369" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="340" y="349" fill="#225399" font-size="17" font-weight="500" text-anchor="middle">支持实际承担</text>
+<text x="810" y="349" fill="#076e69" font-size="17" font-weight="500" text-anchor="middle">提供可选方法</text>
+<rect x="65" y="371" width="830" height="85" rx="10" fill="#fff1e7" stroke="#9d472c"/>
+<text x="480" y="403" fill="#9d472c" font-size="21" font-weight="750" text-anchor="middle">具体产品工程实践与持续研发管理</text>
+<text x="480" y="435" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">比较机会与投入，作出承诺，在使用中判断是否继续</text>
+<path d="M480 456V478" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="66" y="480" width="828" height="50" rx="10" fill="#132f43" stroke="none"/>
+<text x="112" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">发现</text>
+<text x="204" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">定义</text>
+<text x="158" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="296" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">设计</text>
+<text x="250" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="388" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">计划</text>
+<text x="342" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="480" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">构建</text>
+<text x="434" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="572" y="512" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">验证与确认</text>
+<text x="526" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="664" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">开放</text>
+<text x="618" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="756" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">运行</text>
+<text x="710" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<text x="848" y="512" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">迭代</text>
+<text x="802" y="512" fill="#aec6d1" font-size="18" font-weight="500" text-anchor="middle">·</text>
+<path d="M66 506H34V281H63" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
+<path d="M894 506H926V281H897" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
+<path d="M815 480V459" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
+<text x="480" y="570" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">共同括线表示研究目的相通。虚线反馈让团队重议产品选择、组织安排或工程做法。</text>
+</svg>
