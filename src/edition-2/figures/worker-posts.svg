@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="581" viewBox="0 0 960 581" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<title id="title">三个成员怎样承担五项专业工作</title>
+<desc id="desc">教学安排的一个时点。中间是四个 Worker 类岗位，右边是各岗承担的专业贡献。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#132f43"/></marker><marker id="feed" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#076e69"/></marker><marker id="right" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#9d472c"/></marker></defs>
+<rect x="0" y="0" width="960" height="581" rx="16" fill="#fbfcfe" stroke="#d6e1e7"/>
+<rect x="30" y="26" width="49" height="38" rx="10" fill="#132f43" stroke="none"/>
+<text x="54" y="53" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">02</text>
+<text x="98" y="55" fill="#132f43" font-size="28" font-weight="750" text-anchor="start">三个成员怎样承担五项专业工作</text>
+<text x="32" y="95" fill="#51677a" font-size="18" font-weight="500" text-anchor="start">教学安排的一个时点。中间是四个 Worker 类岗位，右边是各岗承担的专业贡献。</text>
+<text x="108" y="149" fill="#132f43" font-size="20" font-weight="700" text-anchor="middle">成员</text>
+<text x="430" y="149" fill="#132f43" font-size="20" font-weight="700" text-anchor="middle">岗位 · Worker</text>
+<text x="790" y="149" fill="#132f43" font-size="20" font-weight="700" text-anchor="middle">专业角色</text>
+<rect x="302" y="172" width="254" height="61" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="429" y="211" fill="#225399" font-size="20" font-weight="650" text-anchor="middle">开发岗</text>
+<rect x="642" y="172" width="298" height="61" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="791" y="211" fill="#076e69" font-size="18" font-weight="650" text-anchor="middle">开发</text>
+<path d="M526 204H640" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="593" y="194" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">承担</text>
+<rect x="48" y="172" width="120" height="61" rx="10" fill="#fff1e7" stroke="#9d472c"/>
+<text x="108" y="210.5" fill="#9d472c" font-size="22" font-weight="650" text-anchor="middle">乙</text>
+<path d="M168 204H300" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="232" y="194" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">担任</text>
+<rect x="302" y="258" width="254" height="61" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="429" y="297" fill="#225399" font-size="20" font-weight="650" text-anchor="middle">测试岗</text>
+<rect x="642" y="258" width="298" height="61" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="791" y="297" fill="#076e69" font-size="18" font-weight="650" text-anchor="middle">质量与测试</text>
+<path d="M526 290H640" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="593" y="280" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">承担</text>
+<rect x="48" y="258" width="120" height="61" rx="10" fill="#fff1e7" stroke="#9d472c"/>
+<text x="108" y="296.5" fill="#9d472c" font-size="22" font-weight="650" text-anchor="middle">丙</text>
+<path d="M168 290H300" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="232" y="280" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">担任</text>
+<rect x="302" y="344" width="254" height="61" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="429" y="383" fill="#225399" font-size="20" font-weight="650" text-anchor="middle">配置管理岗</text>
+<rect x="642" y="344" width="298" height="61" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="791" y="383" fill="#076e69" font-size="18" font-weight="650" text-anchor="middle">软件配置管理</text>
+<path d="M526 376H640" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="593" y="366" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">承担</text>
+<rect x="48" y="344" width="120" height="147" rx="10" fill="#fff1e7" stroke="#9d472c"/>
+<text x="108" y="425.5" fill="#9d472c" font-size="22" font-weight="650" text-anchor="middle">丁</text>
+<path d="M168 376H300" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="232" y="366" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">兼任</text>
+<rect x="302" y="430" width="254" height="61" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="429" y="469" fill="#225399" font-size="20" font-weight="650" text-anchor="middle">发布与运行岗</text>
+<rect x="642" y="430" width="298" height="61" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="791" y="469" fill="#076e69" font-size="18" font-weight="650" text-anchor="middle">发布管理、站点可靠性工程</text>
+<path d="M526 462H640" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="593" y="452" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">承担</text>
+<path d="M168 462H300" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="232" y="452" fill="#132f43" font-size="16" font-weight="500" text-anchor="middle">兼任</text>
+<text x="480" y="551" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">结束丁的配置管理岗任职，不自动结束发布与运行岗的任职。</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+<title id="title">一项预约服务中的两支团队</title>
+<desc id="desc">组织者要在出发前作安排。哪一种判断交给谁，实际使用又会改变什么？</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#132f43"/></marker><marker id="feed" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#076e69"/></marker><marker id="right" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#9d472c"/></marker></defs>
+<rect x="0" y="0" width="960" height="570" rx="16" fill="#fbfcfe" stroke="#d6e1e7"/>
+<rect x="30" y="26" width="49" height="38" rx="10" fill="#132f43" stroke="none"/>
+<text x="54" y="53" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">01</text>
+<text x="98" y="55" fill="#132f43" font-size="28" font-weight="750" text-anchor="start">一项预约服务中的两支团队</text>
+<text x="32" y="95" fill="#51677a" font-size="18" font-weight="500" text-anchor="start">组织者要在出发前作安排。哪一种判断交给谁，实际使用又会改变什么？</text>
+<rect x="44" y="132" width="341" height="113" rx="10" fill="#eaf2ff" stroke="#225399"/>
+<text x="214.5" y="164" fill="#225399" font-size="21" font-weight="750" text-anchor="middle">Product Owner Team</text>
+<text x="214.5" y="196" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">Human Owner 与 Delegate 小组</text>
+<text x="214.5" y="225" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">提出目的，比较选择及后果</text>
+<rect x="576" y="132" width="341" height="113" rx="10" fill="#e5f5f2" stroke="#076e69"/>
+<text x="746.5" y="164" fill="#076e69" font-size="21" font-weight="750" text-anchor="middle">Product Agent Team</text>
+<text x="746.5" y="196" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">Chief 与 Worker</text>
+<text x="746.5" y="225" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">组织承接，交出成果与异议</text>
+<path d="M385 159H574" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="480" y="146" fill="#132f43" font-size="17" font-weight="500" text-anchor="middle">目标与约束</text>
+<path d="M576 222H387" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="480" y="210" fill="#132f43" font-size="17" font-weight="500" text-anchor="middle">可行范围与代价</text>
+<rect x="44" y="331" width="341" height="108" rx="10" fill="#fff1e7" stroke="#9d472c"/>
+<text x="214.5" y="363" fill="#9d472c" font-size="21" font-weight="750" text-anchor="middle">设施方</text>
+<text x="214.5" y="395" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">登记分配与撤销</text>
+<text x="214.5" y="424" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">提供可核对的原记录</text>
+<rect x="576" y="331" width="341" height="108" rx="10" fill="#edf2f6" stroke="#132f43"/>
+<text x="746.5" y="363" fill="#132f43" font-size="21" font-weight="750" text-anchor="middle">组织者使用的查询服务</text>
+<text x="746.5" y="395" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">根据指定申请核实</text>
+<text x="746.5" y="424" fill="#132f43" font-size="18" font-weight="500" text-anchor="middle">如实转达答复和未知限制</text>
+<path d="M385 387H574" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="480" y="373" fill="#132f43" font-size="17" font-weight="500" text-anchor="middle">有效分配事实</text>
+<path d="M690 245V329" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="642" y="293" fill="#132f43" font-size="17" font-weight="500" text-anchor="middle">建设维护</text>
+<path d="M812 331V247" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
+<text x="861" y="293" fill="#076e69" font-size="17" font-weight="500" text-anchor="middle">故障线索</text>
+<path d="M741 439V485H20V194H42" fill="none" stroke="#076e69" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#feed)"/>
+<text x="472" y="477" fill="#076e69" font-size="17" font-weight="500" text-anchor="middle">反馈组织者能否及时作决定</text>
+<text x="480" y="537" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">实线标出实际工作或输入，虚线表示使用反馈。专业委托没有改变设施方的分配权。</text>
+</svg>

@@ -24,7 +24,7 @@
 <path d="M206 267V307" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
 <path d="M752 267V307" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
 <rect x="66" y="310" width="828" height="60" rx="10" fill="#f1effb" stroke="#614a8f"/>
-<text x="480" y="348" fill="#614a8f" font-size="21" font-weight="650" text-anchor="middle">组织能力与通用工程体系　·　选任胜任的成员，采用适用的方法</text>
+<text x="480" y="348" fill="#614a8f" font-size="21" font-weight="650" text-anchor="middle">在本产品采用的组织与工程条件　·　选任成员，落实方法</text>
 <path d="M480 370V404" fill="none" stroke="#132f43" stroke-width="2.5" marker-end="url(#arrow)"/>
 <rect x="66" y="406" width="828" height="50" rx="10" fill="#132f43" stroke="none"/>
 <text x="112" y="438" fill="#fff" font-size="18" font-weight="600" text-anchor="middle">发现</text>
@@ -52,4 +52,6 @@
 <text x="140" y="508" fill="#076e69" font-size="18" font-weight="500" text-anchor="middle">使用反馈</text>
 <text x="819" y="508" fill="#076e69" font-size="18" font-weight="500" text-anchor="middle">使用反馈</text>
 <text x="480" y="580" fill="#51677a" font-size="16" font-weight="500" text-anchor="middle">单线表示工作联系，虚线表示反馈。生命周期允许并行、回返与沿用已有结果。</text>
+<text x="228" y="295" font-size="17" fill="#225399">选择承担方式</text>
+<text x="763" y="295" font-size="17" fill="#076e69">落实工作条件</text>
 </svg>
