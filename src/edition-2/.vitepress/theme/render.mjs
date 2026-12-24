@@ -1,17 +1,20 @@
 import fs from 'node:fs'
 import {createMarkdownRenderer} from 'vitepress'
 import {createHash} from 'node:crypto'
-const get=f=>fs.readFileSync(f,'utf8'), put=(p,s)=>fs.writeFileSync(p,s),hash=s=>createHash('sha256').update(s).digest('hex')
+const get=f=>new TextDecoder('utf-8',{fatal:true}).decode(fs.readFileSync(f)), put=(p,s)=>fs.writeFileSync(p,s,'utf8'),hash=s=>createHash('sha256').update(s).digest('hex')
 const md=await createMarkdownRenderer(process.cwd(),{highlight:s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')})
 const {srcs,cards,acts,stages,roles,catalog}=JSON.parse(get('prepared.json'))
 const revision=JSON.parse(get('public/build.json'))
-const {title,groups,order,channels:labels}=catalog
+const {title,groups,order,footerOnly,channels:labels}=catalog
 const pending=[],missing=[],build=revision.label
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const plain=s=>s.replace(/<[^>]*>/g,'').replaceAll('&amp;','&').trim()
 const jump=(id,s,cls='')=>'<a class="'+cls+'" href="#'+id+'">'+esc(s)+'</a>'
 const keys=groups.flatMap(g=>g[2]),titles={},group={},links={},stagesId=stages.map((s,i)=>'phase-'+(i+1))
-if(keys.length!==Object.keys(srcs).length)throw Error(Object.keys(srcs).filter(k=>!keys.includes(k)))
+// A footer document has a target and a title, but no chapter or search entry.
+const content=[...keys,...footerOnly]
+if(new Set(content).size!==content.length||content.length!==Object.keys(srcs).length||content.some(k=>!Object.hasOwn(srcs,k)))throw Error('Invalid edition selection')
+for(const k of footerOnly)titles[k]=srcs[k].split('\n')[0].replace(/^#\s+/,'')
 for(let [name,l,a] of groups) for(let k of a){titles[k]=srcs[k].split('\n')[0].replace(/^#\s+/,'');group[k]=[name,l]}
 titles.home='首页';titles.lookup='成果详卡';titles.practices='三十项实践'
 const perm=new Map(Object.values(cards).map(c=>[c.source,c.id]))
@@ -45,7 +48,25 @@ function decorateText(s,k){
 }
 const marker=(k,j)=>k+'-h'+j
 const render=s=>md.render(s,{path:'book.md',relativePath:'book.md'})
-const tables=(s,k)=>s.replace(/<table\b[^>]*>([\s\S]*?)<\/table>/g,(m,t)=>'<div class="tablebox" tabindex="0" role="region" aria-label="'+esc(titles[k])+'，可横向滚动"><table>'+t+'</table></div>')
+// Keep a single table (and a single tab order) across both presentations.
+function caseTable(t){
+ const cols=[...t.matchAll(/<th>(.*?)<\/th>/g)].map(m=>m[1])
+ if(cols.length!==3)throw Error('Case question table requires three headings')
+ let row=0,col=0
+ t=t.replace(/<th>(.*?)<\/th>/g,(_,text)=>'<th scope="col" role="columnheader" id="case-col-'+(++col)+'">'+text+'</th>')
+    .replace(/<tr>\s*<td>(.*?)<\/td>\s*<td>(.*?)<\/td>\s*<td>(.*?)<\/td>\s*<\/tr>/g,(_,question,example,subject)=>{
+     const id='case-q-'+(++row)
+     const cell=(i,s)=>'<td role="cell" headers="'+id+' case-col-'+i+'"><span aria-hidden="true" class="case-label">'+cols[i-1]+'</span>'+s+'</td>'
+     return '<tr><th role="rowheader" scope="row" id="'+id+'">'+question+'</th>'+cell(2,example)+cell(3,subject)+'</tr>'
+    })
+    .replace(/<(thead|tbody)>/g,'<$1 role="rowgroup">').replaceAll('<tr>','<tr role="row">')
+ if(row!==6)throw Error('Missing case row or changed question table')
+ return '<div class="case-questions"><table role="table" aria-labelledby="casex-h2">'+t+'</table></div>'
+}
+const tables=(s,k)=>s.replace(/<table\b[^>]*>([\s\S]*?)<\/table>/g,(m,t)=>{
+ if(k==='casex'&&t.includes('<th>你手上的问题</th>'))return caseTable(t)
+ return '<div class="tablebox" tabindex="0" role="region" aria-label="'+esc(titles[k])+'，可横向滚动"><table>'+t+'</table></div>'
+})
 function make(k){
  let s=srcs[k].trim().replace(/(?<!\x60)<(Person|Agent|Member|Post|Role|Team|Action|Activity|Product|Revision)>/g,'&lt;$1&gt;')
  let n=0,step=0,role=0,h=[]
@@ -104,7 +125,7 @@ function make(k){
  if(k==='casex')out+='<p>'+jump('pdlc','参照九阶段读本')+'　'+jump('intro','回到引言')+'</p>'
  if(k==='cardset'||k==='method')out='<p class="rel">'+jump('practices','按三十项实践查详卡')+'　'+jump('lookup','按九阶段查详卡')+'</p>'+out
  if(k==='pdlc'||k==='init'||k==='launch19')out=phases()+out
- allheads[k]=h
+ if(!footerOnly.includes(k))allheads[k]=h
  sections.push([k,out+nav])
 }
 let summary='<div class="kicker">PRODUCT AGENT TEAM &nbsp; / &nbsp; 2.0</div><h1 class="cover">'+title+'</h1><p class="lead">从一个人的想法开始，怎样让团队接下专业工作，交到用户手里，并在换人后继续履行承诺？</p>'+row(['intro','core','pdlc'])+'<div class="ways">'
@@ -114,7 +135,7 @@ for(let [n,l,keys]of groups)summary+='<h3>'+n+'</h3>'+row(keys)
 sections.push(['home',summary])
 allheads.home=[[2,'cycle','九阶段'],[2,'contents','全书目录']]
 // Browsing groups and sequential reading are separate projections.
-for(let k of [...order,...keys.filter(k=>!order.includes(k))])make(k)
+for(let k of [...order,...content.filter(k=>!order.includes(k))])make(k)
 let ptext='<h1>从三十项实践查到方法和原卡</h1><p>进入完整专业正文，再沿所需证据查阅对应卡片。同一张卡可被多项实践采用。425 处关系对应 286 张卡。</p>'
 allheads.practices=[]
 for(let [i,a]of Object.entries(acts)){
@@ -140,6 +161,7 @@ for(let [j,name] of stages.entries()){
 }
 sections.push(['lookup',ctext])
 for(let [k,body] of sections){
+ if(footerOnly.includes(k))continue
  let active=k
  search.push([k,titles[k],''])
  for(let x of body.matchAll(/<h[2-3] id="([^"]+)"[^>]*>(.*?)<\/h[23]>|<details class="card" id="(L\d+)">|<(?:p|li|tr|summary)\b[^>]*>([\s\S]*?)<\/(?:p|li|tr|summary)>/g)){
@@ -149,14 +171,14 @@ for(let [k,body] of sections){
 }
 let paths={}, refs=0
 const article=sections.map(([k,part])=>{
- let label=group[k]?labels[group[k][1]]+'　/　'+group[k][0]:'按需查证'
+ let label=footerOnly.includes(k)?'版本历史':group[k]?labels[group[k][1]]+'　/　'+group[k][0]:'按需查证'
  let crumb=k==='home'?'':'<div class="kicker">'+(k==='casex'?'本书真实案例　/　独立阅读':label)+'</div>'
  return '<section class="chapter'+(k==='casex'?' realcase':'')+'" tabindex="-1" id="'+k+'">'+crumb+(pending.includes(k)?'<p class="pending">仅限合编校读 · 本章待独立接用</p>':'')+part.replaceAll('./../topics/decisions.html#agent-notes','#notes01').replace(/<a\b([^>]*?)href="#([^"]+)"([^>]*)>/g,(m,a,target,b)=>{
   let id='back-'+(++refs);paths[id]=[k,target];return '<a id="'+id+'"'+a+'href="#'+target+'"'+b+'>'
  })+'</section>'
 }).join('')
 put('body.html',article)
-put('ui-data.json',JSON.stringify({groups,allheads,titles,search,build,title,stages,pending,missing,order,labels}))
+put('ui-data.json',JSON.stringify({groups,footerOnly,allheads,titles,search,build,title,stages,pending,missing,order,labels}))
 put('paths.json',JSON.stringify(paths))
 let found=new Set([...article.matchAll(/ id="(.*?)"/g)].map(x=>x[1])),bad=[...new Set(Object.values(paths).map(v=>v[1]).filter(id=>!found.has(id)))]
 console.log('articles',sections.length,'cards',cardTally,'cardrefs',refcount,'figures',figcount,'missing',missing,'broken',bad.slice(0,12),bad.length)

@@ -7,7 +7,7 @@ import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 const {chromium}=createRequire(import.meta.url)(process.argv[2])
 const hash=x=>createHash('sha256').update(x).digest('hex')
-const get=x=>fs.readFileSync(x,'utf8')
+const get=x=>new TextDecoder('utf-8',{fatal:true}).decode(fs.readFileSync(x))
 const candidate=JSON.parse(get('site/2.0/build.json')),ref=JSON.parse(get('../edition-2/prepared.json'))
 const server=http.createServer((req,res)=>{
  const u=new URL(req.url,'http://127.0.0.1')
@@ -24,7 +24,9 @@ fs.mkdirSync('evidence',{recursive:true})
 try{
  b=await chromium.launch({headless:false,channel:'chrome',args:['--disable-background-networking','--no-default-browser-check']})
  evidence.browser=b.version()
- let scenarios=[[1363,936,'web',true],[390,844,'web',true],[760,960,'web',true],[1019,900,'web',true],[1363,936,'chapters',true],[390,844,'book',true],[760,960,'chapters',false],[390,844,'web',false]]
+ let scenarios=[[1363,936,'web',true],[390,844,'web',true],[760,960,'web',true],[1019,900,'web',true],[1363,936,'chapters',true],[390,844,'book',true],
+ [390,844,'chapters',true],[760,960,'book',true],[760,960,'chapters',true],[1363,936,'book',true],
+ [390,844,'book',false],[760,960,'chapters',false],[390,844,'web',false]]
  if(process.argv.includes('smoke'))scenarios=scenarios.slice(0,1)
  for(let [width,height,mode,js]of scenarios){
  let ctx=await b.newContext({viewport:{width,height},offline:mode!=='web',javaScriptEnabled:js}),p=await ctx.newPage()
@@ -69,7 +71,47 @@ try{
  if(incomplete.length){console.log('card fields',incomplete.length,incomplete.slice(0,3));view.exceptions=incomplete}
  actual.links.forEach((a,i)=>assert.deepEqual(a,ref.acts[i+1].lines.map(String)))
  if(mode!=='web')assert(actual.ids.every(x=>x.startsWith('data:image')))
+ // History retains direct targets, including old bookmarks, outside every discovery surface.
+ const historyOnly=async()=>{
+  const result=await p.evaluate(()=>{
+   const history=document.getElementById('changes')
+   const inside=id=>history.contains(document.getElementById(id))
+   const links=[...document.querySelectorAll('a[href^="#"]')].filter(a=>inside(a.hash.slice(1)))
+   const data=JSON.parse(document.querySelector('#data').textContent)
+   return {leaks:links.filter(a=>!a.closest('footer')).map(a=>a.outerHTML.slice(0,100)),
+    footer:links.filter(a=>a.closest('footer')).map(a=>a.hash),
+    search:data.search.filter(([id])=>inside(id)).map(x=>x[0])}
+  })
+  assert.deepEqual(result,{leaks:[],footer:['#changes','#'+candidate.anchor],search:[]})
+ }
+ await historyOnly()
+ await p.locator('footer a[href="#changes"]').press('Enter')
+ await p.waitForFunction(()=>location.hash==='#changes')
+ await p.waitForSelector('#changes:visible')
+ await historyOnly()
+ if(js&&width<=1019){
+  assert(!await p.locator('#outline').isVisible())
+  await p.click('#menu');await historyOnly();await p.keyboard.press('Escape')
+ }
+ await p.locator('footer a[href="#'+candidate.anchor+'"]').press('Enter')
+ await p.waitForFunction(id=>location.hash==='#'+id,candidate.anchor)
+ await p.goto(base+'#build-51656038104-1')
+ await p.reload()
+ await p.waitForSelector('#build-51656038104-1:visible')
+ assert.match(await p.locator('#build-51656038104-1').textContent(),/51656038104\.1/)
+ await historyOnly()
+ if(mode==='web'){
+  await p.goto(site+'#changes')
+  await p.waitForSelector('#changes:visible')
+  await historyOnly()
+ }
+ view.footerOnly=true
+ await p.goto(base+'#intro');await p.reload()
+ await p.waitForSelector('#intro:visible')
  if(!js){
+  assert.equal(await p.locator('.case-questions a').count(),23)
+  await p.locator('.case-questions a[href="#phase-7"]').press('Enter')
+  await p.waitForFunction(()=>location.hash==='#phase-7')
   await p.locator('#method-P26').scrollIntoViewIfNeeded()
   await p.locator('#practices a[href="#L245"]').last().click()
   await p.locator('#L245 summary').click()
@@ -103,16 +145,47 @@ try{
   await p.locator('#intro .diagram').first().click()
   if(await p.locator('#zoom').isVisible()){await p.keyboard.press('Escape')}
  }
- await goto('core')
- await p.locator('#core .diagram').first().click()
- assert(await p.locator('#zoom').isVisible());await shot('core')
- await p.locator('#enlarge').click();assert(await p.locator('.wide').isVisible())
+ view.zoom=[]
  const pan=p.locator('.pan')
- view.widths=await pan.evaluate(e=>[e.clientWidth,e.scrollWidth,e.querySelector('img').naturalWidth])
- assert(view.widths[1]>view.widths[0])
- await pan.evaluate(e=>e.scrollTo((e.scrollWidth-e.clientWidth)/2,280))
- await shot('zoom')
- await p.keyboard.press('Escape')
+ for(const [section,index] of [['core',0],['core',1],['core',2],['core',3],['core',4],['arch',2],['arch',4],['interaction',0]]){
+  if(section!==await p.evaluate(()=>location.hash.slice(1)))await goto(section)
+  const original=p.locator('#'+section+' .diagram').nth(index)
+  const originalId=await original.getAttribute('id')
+  await original.press('Enter')
+  assert(await p.locator('#zoom').isVisible())
+  await p.locator('#zoom img').evaluate(e=>e.decode())
+  const metrics=()=>pan.evaluate(e=>{
+   let r=e.querySelector('img').getBoundingClientRect(),b=e.getBoundingClientRect()
+   return {w:r.width,h:r.height,x:(b.left+e.clientWidth/2-r.left)/r.width,
+    y:(b.top+e.clientHeight/2-r.top)/r.height,vw:e.clientWidth,vh:e.clientHeight}
+  })
+  const fit=await metrics()
+  assert(fit.w<=fit.vw+1&&fit.h<=fit.vh+1,JSON.stringify(fit))
+  if(section==='core'&&!index)await shot('core')
+  await p.locator('[data-size=mid]').press('Enter')
+  assert.equal(await p.locator('[data-size=mid]').getAttribute('aria-pressed'),'true')
+  const mid=await metrics()
+  assert(mid.w>fit.w&&mid.w<1800)
+  await pan.evaluate(e=>e.scrollTo((e.scrollWidth-e.clientWidth)*.35,(e.scrollHeight-e.clientHeight)*.63))
+  const point=await metrics()
+  if(section==='core'&&!index)await shot('mid')
+  await p.locator('#enlarge').press('Enter')
+  const large=await metrics()
+  assert.equal(large.w,1800)
+  assert(Math.abs(point.x-large.x)<.008&&Math.abs(point.y-large.y)<.008,JSON.stringify({fit,mid,point,large}))
+  if(section==='core'&&!index){
+   await shot('zoom')
+   await pan.focus()
+   const left=await pan.evaluate(e=>e.scrollLeft)
+   await p.keyboard.press('ArrowRight')
+   await p.waitForFunction(old=>document.querySelector('.pan').scrollLeft>old,left)
+  }
+  await p.locator('[data-size=fit]').press('Enter')
+  assert.equal((await metrics()).w,fit.w)
+  await p.keyboard.press('Escape')
+  await p.waitForFunction(id=>document.activeElement.id===id,originalId)
+  view.zoom.push([originalId,fit.w,mid.w,large.w])
+ }
  await goto('method-P26')
  let link=p.locator('#method-P26 + p + .cardlinks a[href="#L245"]').first()
  await link.evaluate(a=>{a.scrollIntoView({block:'center'});a.focus({preventScroll:true})})
@@ -166,25 +239,6 @@ try{
   await to('#L175 a[href="#req-h12"]','req-h12')
   if(width===1363)assert.equal(await p.locator('#right .on').getAttribute('href'),'#req-h12')
   await shot('requirements')
-  await goto('casex-h2');await shot('case')
-  const rows=p.locator('#casex table tbody tr')
-  assert.equal(await rows.count(),6)
-  for(let j=0;j<6;j++){
-    for(const c of [1,2]){
-     let route=rows.nth(j).locator('td').nth(c).locator('a')
-     const count=await route.count()
-     assert(count>0)
-     for(let i=0;i<count;i++){
-       const a=route.nth(i), dest=await a.getAttribute('href')
-       await a.focus();await a.press('Enter')
-       await p.waitForFunction(d=>location.hash===d,dest)
-       assert(await p.locator(dest).isVisible())
-       await p.locator('#back').click()
-       await p.waitForFunction(d=>location.hash==='#casex-h2'&&document.activeElement.id===d,await a.getAttribute('id'))
-     }
-    }
-  }
-  view.caseLinks=await p.locator('#casex table a').count()
   for(let line of [199,484,551]){
     await goto('pdlc')
     await to('#pdlc a[href="#L'+line+'"]','L'+line)
@@ -193,6 +247,66 @@ try{
   view.stageLinks=[199,484,551]
   await goto('home');await shot('home')
  }
+  await goto('casex-h2');await shot('case')
+  const table=p.getByRole('table',{name:'从这里进入',exact:true})
+  assert.equal(await table.count(),1)
+  assert.equal(await table.getByRole('columnheader').count(),3)
+  assert.equal(await table.getByRole('rowheader').count(),6)
+  assert.equal(await table.getByRole('cell').count(),12)
+  assert.equal(await table.getByRole('link').count(),23)
+  const layout=await table.evaluate(e=>({
+   w:e.clientWidth,containerEm:e.parentElement.clientWidth/parseFloat(getComputedStyle(e.parentElement).fontSize),wrap:document.documentElement.scrollWidth-innerWidth,
+   stacked:getComputedStyle(e.querySelector('tbody th')).display==='block',
+   lines:Math.max(...[...e.querySelectorAll('tbody th')].map(c=>{let range=document.createRange();range.selectNodeContents(c);return range.getClientRects().length})),
+   associated:[...e.querySelectorAll('td')].every(c=>{
+    const [r,h]=c.headers.split(' ').map(key=>document.getElementById(key))
+    return r===c.parentNode.cells[0]&&r.scope==='row'&&h===e.tHead.rows[0].cells[c.cellIndex]&&h.scope==='col'
+   })
+  }))
+  assert(layout.associated&&layout.wrap<=0&&layout.lines<=5,JSON.stringify(layout))
+  assert.equal(layout.stacked,layout.containerEm<=36)
+  if(width===390)assert(layout.stacked)
+  if(width===1363)assert(!layout.stacked)
+  view.caseLayout=layout
+  const routeLinks=table.getByRole('link')
+  await routeLinks.first().focus()
+  for(let j=1;j<23;j++){
+   await p.keyboard.press('Tab')
+   assert.equal(await p.evaluate(()=>document.activeElement.id),await routeLinks.nth(j).getAttribute('id'))
+  }
+  const rows=p.locator('#casex table tbody tr')
+  assert.equal(await rows.count(),6)
+  for(let j=0;j<6;j++){
+    for(const c of [0,1]){
+     let route=rows.nth(j).locator('td').nth(c).locator('a')
+     const count=await route.count()
+     assert(count>0)
+     for(let i=0;i<count;i++){
+       const a=route.nth(i), dest=await a.getAttribute('href')
+       await a.focus();await a.press('Enter')
+       await p.waitForFunction(d=>location.hash===d,dest)
+       assert(await p.locator(dest).isVisible())
+       await p.locator('#back').press('Enter')
+       await p.waitForFunction(d=>location.hash==='#casex-h2'&&document.activeElement.id===d,await a.getAttribute('id'))
+     }
+    }
+  }
+  view.caseLinks=await p.locator('#casex table a').count()
+  assert.equal(view.caseLinks,23)
+  await goto('casex-h5')
+  const same=table.locator('a[href="#casex-h5"]')
+  await same.scrollIntoViewIfNeeded()
+  await same.press('Enter')
+  await p.waitForFunction(()=>document.activeElement.id==='casex-h5')
+  if(width===390)await p.setViewportSize({width:760,height:960})
+  await p.locator('#back').press('Enter')
+  await p.waitForFunction(id=>document.activeElement.id===id,await same.getAttribute('id'))
+  assert(await same.evaluate(e=>{
+   let r=e.getBoundingClientRect()
+   return r.top>=document.querySelector('header').getBoundingClientRect().bottom&&r.bottom<=innerHeight
+  }))
+  if(width===390)await p.setViewportSize({width,height})
+  view.sameTarget=true
  if(width===1363&&mode==='web'){
   await p.goto(site+'1.0/introduction.html'); await p.waitForTimeout(420)
   let id=await p.locator('h2[id]').first().getAttribute('id')
@@ -207,6 +321,6 @@ try{
  assert.equal(new Set(evidence.views.map(x=>x.textSHA)).size,1)
  evidence.pass=true
 }finally{
- fs.writeFileSync('evidence/tests.json',JSON.stringify(evidence,null,2))
+ fs.writeFileSync('evidence/tests.json',JSON.stringify(evidence,null,2),'utf8')
  if(b)await b.close();server.close()
 }

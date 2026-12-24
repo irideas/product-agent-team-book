@@ -3,6 +3,7 @@ from base64 import b64decode
 from html.parser import HTMLParser
 from collections import Counter
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+import json
 import re
 import shutil
 
@@ -12,6 +13,9 @@ class Reader(HTMLParser):
         super().__init__()
         self.ids = set()
         self.targets = set()
+        self.in_footer = self.in_data = self.in_history = False
+        self.history_ids, self.footer, self.outside = set(), set(), set()
+        self.ui_data = []
         self.text = []
         self.images = []
         self.in_book = False
@@ -23,7 +27,15 @@ class Reader(HTMLParser):
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
         key = fields.get('id')
+        if tag=='footer':
+            self.in_footer = True
+        if tag=='script' and key=='data':
+            self.in_data = True
+        if tag=='section':
+            self.in_history = key=='changes'
         if key:
+            if self.in_history:
+                self.history_ids.add(key)
             if key in self.ids:
                 raise ValueError(f'Duplicate anchor: {key}')
             self.ids.add(key)
@@ -45,25 +57,47 @@ class Reader(HTMLParser):
         if href.startswith('#'):
             key = href[1:]
             self.targets.add(key)
+            (self.footer if self.in_footer else self.outside).add(key)
             if self.in_case_table:
                 self.case_links.append(key)
             if self.in_book:
                 self.routes[self.chapter,key]+=1
 
     def handle_data(self, data):
+        if self.in_data:
+            self.ui_data.append(data)
         if self.in_book:
             self.text.append(data)
 
     def handle_endtag(self, tag):
+        if tag=='footer':
+            self.in_footer = False
+        if tag=='section':
+            self.in_history = False
+        if tag=='script':
+            self.in_data = False
         if tag=='main':
             self.in_book = False
         elif tag=='table':
             self.in_case_table = False
 
+    def check_history(self,anchor):
+        if not {'changes',anchor} <= (self.footer & self.history_ids):
+            raise ValueError('Missing footer history link')
+        data = json.loads(''.join(self.ui_data))
+        nav = set(data['order']) | {k for _,_,keys in data['groups'] for k in keys}
+        nav.update(row[0] for row in data['search'])
+        nav.update(data['allheads'])
+        nav.update(h[1] for rows in data['allheads'].values() for h in rows)
+        leaked = self.history_ids & (self.outside | nav)
+        if leaked:
+            raise ValueError(f'History outside footer: {leaked}')
+
     def check(self,info):
+        self.check_history(info['anchor'])
         if self.targets-self.ids:
             raise ValueError(f'Unbound targets: {self.targets-self.ids}')
-        required = {info['anchor'],'build-51586728431-1','build-51549499974-1',
+        required = {info['anchor'],'build-51656038104-1','build-51586728431-1','build-51549499974-1',
                     'build-51537446919-1','casex','core','refs','glossary'}
         required.update(f'rr-{i}-{j}' for i in range(1,15) for j in range(9))
         required.update(f'phase-{n}' for n in range(1,10))

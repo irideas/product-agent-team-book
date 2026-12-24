@@ -8,6 +8,7 @@
     "查证",
     "真实案例"
   ],
+  "footerOnly": ["changes"],
   "groups": [
     [
       "引言与全书关系",
@@ -152,8 +153,7 @@
         "method",
         "rolesT",
         "cardset",
-        "refs",
-        "changes"
+        "refs"
       ]
     ],
     [

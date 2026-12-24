@@ -171,7 +171,8 @@ def read_book(source=SOURCE):
     ids = [k for name,section,items in catalog['groups'] for k in items]
     files = {p.stem:p for p in (source/'chapters').glob('*.md')}
     expected = {s['id'] for s in read_json(source/'references/manuscripts.json')}
-    if (len(expected)!=55 or len(ids)!=len(set(ids)) or set(ids)!=set(files)|{'changes'}
+    if (len(expected)!=55 or len(ids)!=len(set(ids)) or set(ids)!=set(files)
+            or catalog.get('footerOnly')!=['changes'] or 'changes' in ids
             or set(files)!=expected|{'glossary','refs'} or len(set(catalog['order']))!=len(catalog['order'])
             or not set(catalog['order'])<=set(files)):
         raise ValueError('Chapter source and navigation differ')
@@ -185,7 +186,7 @@ def read_book(source=SOURCE):
 
 def lecture_title():
     """A null selection never opens slide sources or the historical PDF."""
-    title = json.loads((SOURCE / 'publication.json').read_text())['presentation']
+    title = read_json(SOURCE / 'publication.json')['presentation']
     if title is not None and (not isinstance(title, str) or not title.strip() or '\\n' in title):
         raise ValueError('Expected a lecture title or null')
     return title
@@ -194,14 +195,14 @@ def lecture_title():
 def selected_lecture(title, drafts):
     if title is None:
         return {}
-    expected = json.loads((TALK/'manifest.json').read_text())
+    expected = read_json(TALK/'manifest.json')
     if not slides() or manifest(drafts) != expected:
         raise ValueError('Lecture inputs or outputs changed. Remake and review the lecture.')
     return expected['files']
 
 
 def slides():
-    return json.loads((SOURCE / 'lecture.json').read_text())
+    return read_json(SOURCE / 'lecture.json')
 
 
 def manifest(book):
@@ -212,7 +213,7 @@ def manifest(book):
     sources = {str(p.as_posix()): sha256(p.read_bytes().replace(b'\r\n', b'\n')).hexdigest() for p in inputs}
     # Includes selected, resolved card bodies. Changes to an unrelated 1.0 file don't affect the talk.
     sources.update({p.as_posix():digest(p) for p in (SOURCE/'references').glob('*') if p.is_file()})
-    sources.update({name + '.md': sha256(text.encode()).hexdigest() for name, text in book.items()})
+    sources.update({name + '.md': sha256(text.encode('utf-8')).hexdigest() for name, text in book.items()})
     paths = ['presentation.pdf', *(f'slides/{i:02}.webp' for i in range(1, len(slides())+1))]
     return {'version': '2.0', 'inputs': sources,
             'files': {file: sha256((TALK/file).read_bytes()).hexdigest() for file in paths}}
@@ -222,7 +223,7 @@ def identity():
     from datetime import datetime, timedelta, timezone
     from os import environ as env
     import subprocess
-    rev = subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
+    rev = subprocess.check_output(['git','rev-parse','HEAD']).decode('ascii').strip()
     repo = 'irideas/product-agent-team-book'
     if env.get('GITHUB_ACTIONS') != 'true':
         dirty = subprocess.check_output(['git','status','--porcelain'])
@@ -264,11 +265,11 @@ def inputs(book):
     for p in figs:
         if p.suffix=='.svg':
             root = ET.parse(p).getroot()
-            if not root.get('viewBox') or re.search(r'<script|\bon\w+=|(?:href|src)="(?:https?:|file:)',p.read_text(),re.I):
+            if not root.get('viewBox') or re.search(r'<script|\bon\w+=|(?:href|src)="(?:https?:|file:)',p.read_text(encoding='utf-8'),re.I):
                 raise ValueError('Non-portable artwork: '+p.name)
     for p in diagrams:
         svg = p.parent.parent/(p.stem+'.svg')
-        if svg not in figs or 'sha256:'+digest(p) not in svg.read_text():
+        if svg not in figs or 'sha256:'+digest(p) not in svg.read_text(encoding='utf-8'):
             raise ValueError('Update and review drawing: '+p.stem)
     paths = figs + diagrams + [SOURCE/n for n in ('publication.json','contents.json')]
     for folder in ['references','materials','chapters','.vitepress']:
@@ -297,7 +298,7 @@ def stage():
     info = identity()
     book = read_book()
     sources,figs = inputs(book)
-    info['sourceDigest'] = sha256(json.dumps(sources,sort_keys=True).encode()).hexdigest()
+    info['sourceDigest'] = sha256(json.dumps(sources,sort_keys=True).encode('utf-8')).hexdigest()
     info['production'] = 'run' in info
     if not info['production']:
         info['label'] = '2.0 · 本地候选 '+info['sourceDigest'][:12]
@@ -336,18 +337,18 @@ def stage():
     else:
         record += '　·　本地未发行，包含尚未合入的修改。'
     record += '\n\n构建时间只标识制作。开放范围和实际服务须另核。'
-    changes = Path('changes/2.0.md').read_text()
+    changes = Path('changes/2.0.md').read_text(encoding='utf-8')
     book['srcs']['changes'] = changes.replace('\n\n','\n\n'+record+'\n\n',1)
     info['lecturePages']=book.get('lecturePages',0)
     (OUTPUT/'index.md').write_text('# '+book['catalog']['title']+'\n',encoding='utf8')
     for p,obj in [(OUTPUT/'prepared.json',book),(public/'build.json',info)]:
-        p.write_bytes((json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode())
+        p.write_bytes((json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
     print(label, len(book['srcs']), 'sources + references', len(figs), 'illustrations')
 
 
 def prior_citations(edition):
     """Resolve issued fragments against the exact former text, outside the current reading tree."""
-    history = json.loads((SOURCE/'references/prior-citations.json').read_text())
+    history = read_json(SOURCE/'references/prior-citations.json')
     repo = 'https://github.com/irideas/product-agent-team-book/blob/' + history['revision']
     for slug, anchors in history['chapters'].items():
         path = edition / (slug + '.html')
@@ -364,7 +365,7 @@ def prior_citations(edition):
                 '选中相应段落可核对当时的文字。历史原稿仅供追溯。</p>'
                 f'<p><a href="/2.0/">阅读当前正文</a> · <a href="{original}">查看早期原稿</a></p>'
                 f'<ul>{lines}</ul></html>')
-        path.write_bytes(html.encode())
+        path.write_bytes(html.encode('utf-8'))
 
 
 def issued_routes(edition):
@@ -389,7 +390,7 @@ def issued_routes(edition):
                          f'<a href="{chapter_href}">阅读本版对应内容</a> · '
                          '<a href="https://github.com/irideas/product-agent-team-book/blob/'
                          f'7a7f053d4fcf0b2984172376852313457c171456/src/edition-2/{slug}.md">'
-                         '查当时原稿</a>'+extra+'</html>').encode())
+                         '查当时原稿</a>'+extra+'</html>').encode('utf-8'))
 
 
 def finish():
@@ -421,18 +422,23 @@ def finish():
     export(edition,REVIEW,info)
     listing = ''.join(f'{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REVIEW).as_posix()}\n'
                       for p in sorted(REVIEW.rglob('*')) if p.is_file())
-    (REVIEW/'SHA256SUMS').write_bytes(listing.encode())
+    (REVIEW/'SHA256SUMS').write_bytes(listing.encode('utf-8'))
     print('Review manifest:',len(listing.splitlines()),'files')
 
 
 if __name__ == '__main__':
-    if sys.argv[1:2] == ['--local']:
+    if len(sys.argv) > 1 and sys.argv[1].split('=', 1)[0] == '--local':
         import os
         if os.getenv('GITHUB_ACTIONS')=='true':
             raise ValueError('Local preview only')
-        OUTPUT = Path('build/local-03/edition-2')
-        REVIEW = Path('build/local-03/review')
-        sys.argv.pop(1)
+        flag = sys.argv.pop(1)
+        name = '03' if flag == '--local' else flag.split('=', 1)[1]
+        if not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,39}', name):
+            raise ValueError('Expected a local run name, not a path')
+        base = Path('build') / ('local-' + name)
+        OUTPUT, REVIEW = base / 'edition-2', base / 'review'
+        if flag != '--local' and (REVIEW.exists() or (not sys.argv[1:] and OUTPUT.exists())):
+            raise ValueError('Choose another local run name to preserve earlier outputs')
     if sys.argv[1:] == ['--finish']:
         finish()
     elif not sys.argv[1:]:

@@ -31,13 +31,17 @@ python scripts/preview.py
 ```powershell
 $env:PYTHONUTF8 = '1'
 python scripts/test_lookup.py
-python scripts/edition_book.py --local
-node node_modules/vitepress/bin/vitepress.js build build/local-03/edition-2
-python scripts/edition_book.py --local --finish
-Push-Location build/local-03/review
+python scripts/edition_book.py --local=review-a
+node node_modules/vitepress/bin/vitepress.js build build/local-review-a/edition-2
+python scripts/edition_book.py --local=review-a --finish
+Push-Location build/local-review-a/review
 node ../../../scripts/check_reading.mjs $env:PW26
 Pop-Location
 ```
+
+为每次取件换用一个新名称，组装、VitePress、收尾和实测共用同一名称。上述示例为 `review-a`。名称只用小写字母、数字和内部连字符。已完成的同名评阅目录不可覆盖。旧命令 `--local` 会重建默认目录，保留旧证时务必显式命名。
+
+核对中文复产时，固定同一输入。先在未设置 `PYTHONUTF8` 的新进程执行，再按上例启用 UTF-8，分别记录 `python -c "import sys, locale; print(sys.flags.utf8_mode, locale.getpreferredencoding(False))"`。核中文样本与错误编码拒绝行为，再比较两份 SHA256SUMS 及其所列文件。若实际编码相同，仍需在不同默认编码环境补证。不要修改系统代码页。
 
 `PW26` 指向已核的 Playwright 模块。核对清单前保留本次输入的本地修订与源摘要。站点为 `site/`，读本位于其 2.0 版目录和评阅目录，证据和测试数据不进入站点。使用新目录重新制作时，逐一对照当版网页、两份读本、附件与冻结分发摘要。本地候选不占用正式 Build 编号。
 
