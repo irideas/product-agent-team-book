@@ -211,6 +211,9 @@ export default defineConfig({
     siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {
+      ...Object.fromEntries([...channels].filter(([link, id]) =>
+        id === 'reference-channel' && !/^\/(lookup|topics\/roles)\//.test(link)
+      ).map(([link]) => [link+'.md', section('reference-channel')])),
       '/topics/roles/':section('reference-channel'), '/topics/':section('topic-channel'), '/lookup/':section('reference-channel'),
       '/talks/':[], '/presentations/':[], '/resources/':[], '/':sidebar(body)
     },
@@ -229,7 +232,6 @@ export default defineConfig({
       _render(source, env, md) {
         const html = md.render(source, env)
         if (env.frontmatter?.search === false) return ''
-        if (!env.relativePath.startsWith('topics/roles/')) return html
         return html.replace(/<details class="result-card" id="(aws-l\d+)">\s*<summary>(.*?)<\/summary>/g,
           '<h3>$2<a href="#$1"></a></h3><details>')
       },

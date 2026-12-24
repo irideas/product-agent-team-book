@@ -1,4 +1,5 @@
 import './contents.mjs'
+import {posix} from 'node:path'
 import { publication, withChanges } from './edition.mjs'
 import { labelTables } from '../src/site/.vitepress/table-labels.mjs'
 import { captionFigures } from '../src/site/.vitepress/figure-captions.mjs'
@@ -11,22 +12,25 @@ const root = 'build/review/site/'
 const catalogue = JSON.parse(file('build/stage/.vitepress/chapters.json'))
 // A section can point into an existing page. Include its children but read each page once.
 const chapters = []
-const children = new Map()
 for (const topic of catalogue) for (const group of topic.items) for (const entry of group.items) {
   if (!entry.anchor) chapters.push({...entry,channel:topic.id})
   if (!entry.pages) continue
   const pages = entry.pages.map(p=>({...p,channel:topic.id}))
   chapters.push(...pages)
-  children.set(entry.id,pages)
 }
 if (new Set(chapters.map(ch=>ch.link)).size !== chapters.length) throw Error('Duplicate reading page')
 const cardData = JSON.parse(file('build/stage/topics/roles/data/primary-owners.json'))
-const profiles = children.get('role-overviews')
-const details = children.get('role-phases')
-if (profiles?.length!==cardData.roles.length || details?.length!==cardData.phases.length ||
-    details.some((p,i)=>p.id!=='roles-'+cardData.phases[i].toLowerCase())) throw Error('Check reference routes')
+const byID = new Map(chapters.map(ch => [ch.id, ch]))
+const profiles = chapters.filter(ch => /^role-path-\d+$/.test(ch.id))
+const details = cardData.phases.map(phase => byID.get('roles-'+phase.toLowerCase()))
+if (profiles.length !== cardData.roles.length || details.some(p => !p)) throw Error('Check reference routes')
 // Keep the generated matrix, role headings and links to the original cards in sync.
-const matrixText = file('build/stage/lookup/roles.md')
+const matrixPath = byID.get('role-reference').link
+const matrixText = file('build/stage'+matrixPath+'.md')
+function relative(from, to) {
+  const path = posix.relative(posix.dirname(from), to)
+  return path.startsWith('../') ? path : './'+path
+}
 const {rows,roles,matrix,sourceBase} = cardData
 if (new Set(rows.map(r=>r[6])).size!==286 || rows.length!==286 ||
     rows.filter(r=>r[1]==='Artifact').length!==233 || rows.filter(r=>r[1]==='Outcome').length!==53 ||
@@ -42,7 +46,7 @@ for (const [j,ch] of details.entries()) {
       if (part || matrixText.includes('#'+id+'"')) throw Error('Unexpected entry: '+id)
       continue
     }
-    if (!part?.startsWith(name) || !matrixText.includes('href="..'+ch.link+'.html#'+id+'">'+cards.length+'</a>') ||
+    if (!part?.startsWith(name) || !matrixText.includes('href="'+relative(matrixPath,ch.link)+'.html#'+id+'">'+cards.length+'</a>') ||
         part.split(sourceBase+'phases/').length!==cards.length+1) throw Error('Role link: '+id)
     for (const row of cards) if (!part.includes(row[5]+'（'+row[1]+' · ['+row[4]+']('+sourceBase+row[6]+')')) throw Error(row[6])
   }
@@ -146,7 +150,7 @@ const content = chapters.map((ch,i)=>{
   for(const id of ids) if(html.split('id="'+id+'"').length!==2)throw Error('site '+id)
   // A legacy URL keeps its local landing point online. In the single-file
   // edition the original fragment already belongs to the relocated section.
-  let body=reader.render(md).replace(/<(?:a|span) id="[\w-]+" data-relocated><\/(?:a|span)>/g,'')
+  let body=reader.render(md).replace(/<(?:a|span) id="[\w-]+" data-relocated[^>]*><\/(?:a|span)>/g,'')
 
   if (ch.channel === 'resources-channel' && ch.id.startsWith('skill-')) {
     const item = packages.find(x => 'skill-' + x.id === ch.id)
@@ -164,9 +168,8 @@ const content = chapters.map((ch,i)=>{
       `<details id="talk-contents"><summary>按主题选读</summary><ul>${choices.join('')}</ul></details>`)
   }
   for (const role of profiles) {
-    const slug=role.link.split('/').pop()
-    body=body.replaceAll('href="./'+slug+'.html#aws-', 'href="#'+role.id+'-aws-')
-             .replaceAll('href="./'+slug+'.md#aws-', 'href="#'+role.id+'-aws-')
+    const dest = relative(ch.link,role.link)
+    for (const ext of ['.html','.md']) body = body.replaceAll('href="'+dest+ext+'#aws-', 'href="#'+role.id+'-aws-')
   }
   body=body.replace(/href="\.{1,2}\/[^"#]*#([^"]+)"/g,'href="#$1"')
   // Role pages share phase hashes online. Scope those local headings in the single-file reader.

@@ -23,7 +23,8 @@ def check(folder):
 def check_inputs():
     """Run after chapters and generated reference sections have been assembled."""
     inputs = json.loads((EDITION/"manifest.json").read_text())["inputs"]
-    required = {"src/presentations/team-development/presentation.txt", "scripts/presentation.py"}
+    required = {"src/presentations/team-development/presentation.txt", "scripts/presentation.py",
+                "build/stage/.vitepress/role-appendix.json"}
     missing = required.difference(inputs)
     if missing:
         raise ValueError(f"Incomplete Presentation input list: {sorted(missing)}")

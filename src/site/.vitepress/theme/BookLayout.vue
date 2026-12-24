@@ -77,6 +77,10 @@ function oldBookmark() {
   const link = document.getElementById(location.hash.slice(1))
 
   if (link?.hasAttribute('data-relocated')) {
+    if (link instanceof HTMLAnchorElement && link.origin === location.origin) {
+      location.replace(link.href)
+      return
+    }
     if (page.value.relativePath === 'topics/roles.md') location.replace('/lookup/roles.html' + location.hash)
     if (page.value.relativePath === 'development/practices.md') location.replace('/lookup/practices.html' + location.hash)
     if (link.id === 'models-guide') location.replace('#references-guide')

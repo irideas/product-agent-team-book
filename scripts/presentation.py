@@ -4,7 +4,7 @@ Section rows are @name|fragment. Other rows are stable ID, heading, chapter,
 claim, SVG basename or illustrated comparisons, and speaker notes.
 """
 from pathlib import Path as P
-import hashlib, re, io, ctypes as ct, ctypes.util, tempfile, zipfile, html
+import json, hashlib, re, io, ctypes as ct, ctypes.util, tempfile, zipfile, html
 from collections import OrderedDict
 import fitz
 from PIL import Image
@@ -37,12 +37,14 @@ for row in P('src/presentations/team-development/presentation.txt').read_text().
     else:add(*row.split('|'))
 # The appendix reads the same role profiles and links as the book.
 last=pages.pop()
-roles=(D/'topics/roles/overview.md').read_text()
-for i,part in enumerate(roles.split('\n## ')[1:15],1):
-    name=part.split(' {#')[0]
-    counts=[(int(a),int(b)) for b,a in re.findall(r'（(\d+)）\]\(\./[^)]*?#p(\d+)-r\d+\)',part)]
-    note=part.split('\n\n')[1].strip()
-    add(84+i if i<=7 else 92+i,name,'topics/roles/overview#role-overview-'+str(i),note,'roles','本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。',dict(counts))
+appendix=json.loads((D/'.vitepress/role-appendix.json').read_text())
+overview=appendix['overview']
+stage_paths={int(j):pair[1] for j,pair in appendix['stages'].items()}
+stages=[appendix['stages'][str(j)][0] for j in sorted(stage_paths)]
+for i in sorted(map(int,appendix['roles'])):
+    role=appendix['roles'][str(i)]
+    counts={int(j):n for j,n in role['counts'].items()}
+    add(84+i if i<=7 else 92+i,role['name'],overview+'#role-overview-'+str(i),role['summary'],'roles','本图只统计样例中列为主责的成果。某阶段没有主责卡，该专业仍可能参与研究、协作、评议或使用其他人交付的结果。',counts)
 last['num']=len(pages)+1
 pages.append(last)
 assert sum(len(a['counts'] or {}) for a in pages)==86
@@ -61,7 +63,7 @@ for a in pages:
         a['desc']=re.search(r'<desc[^>]*>(.*?)</desc>',svg,re.S)[1].strip()
 # Original source links included with the chapter entry.
 refs={}
-for file in ('introduction','lookup/sources','topics/roles/overview','evolution/autonomy','development/design','organization/team'):
+for file in ('introduction','lookup/sources',overview,'evolution/autonomy','development/design','organization/team'):
     for link in re.findall(r'\]\((https://[^)]+)\)',(D/(file+'.md')).read_text()):
         for match,label in [('w3.org/TR/vocab-org','W3C ORG'),('w3.org/TR/WCAG22','WCAG 2.2'),('modern-web-guidance-src','Google Modern Web Guidance'),('OpenSpec/blob','OpenSpec'),('cursor/plugins','PSTACK'),('obra/superpowers','Superpowers'),('deepseek-harness','DeepSeek Harness'),('maturity-assessment.md','AWS · 采用评估'),('the-14-roles','AWS · 角色说明'),('openclaw.ai/blog','OpenClaw'),('nousresearch','Hermes Agent'),('sfia-online','SFIA'),('saemobilus','SAE J3016'),('interactive-prototype.md','AWS · 交互原型'),('making-prototypes','GOV.UK'),('pull-request-reviews','GitHub'),('introducing-dots','OpenAI Dots'),('bringing-dots-to-more-people-in-chatgpt','Dots 更新')]:
             if match in link:refs.setdefault(label,link)
@@ -174,7 +176,6 @@ def tx(x,y,w,h,s,sz=25,b=0,col=ink,url=None,limit=16,lh=1.38):
     return y+len(arr)*sz*lh
 for a in pages:ppt.slides.add_slide(ppt.slide_layouts[6])
 links=[];toc=[]
-stages=['Discover','Define','Design','Plan','Build','Verify','Launch','Operate','Iterate']
 sections_list=list(sections)
 for a in pages:
     num=a['num'];key=a['k'];title=a['title'];group=a['group'];fig=a['fig']
@@ -254,7 +255,7 @@ for a in pages:
             end=tx(55,193,left,196,a['claim'],29,1,ink,limit=21)
             tx(55,max(end+23,333),left,630-max(end+23,333),a['note'],22,0,mute,limit=17)
     box(55,655,1170,1,line)
-    channel = ('查阅' if a['ref'].startswith(('lookup/', 'topics/roles/')) else
+    channel = ('查阅' if a['counts'] or a['ref'].startswith(('lookup/', 'topics/roles/')) else
                '专题' if a['ref'].startswith('topics/') else '资源' if a['ref'].startswith('resources/') else '主线')
     label = a['name'] if channel == a['name'] else channel + '   /   ' + a['name']
     tx(56,671,550,31,label,17,1,blue,a['url'],limit=13)
@@ -294,7 +295,7 @@ for a in pages:
         web+=['协作收益　'+('把不完整的想法变成可以比较、可以纠正的选择。' if key==7 else '让适任的专业成员接手工作，减少人反复督促和协调的负担。')]
     if a['counts']:
         n=int(a['ref'].split('-')[-1])
-        web+=['主责成果　'+'　·　'.join(f'[{stages[j-1]}（{value}）](../topics/roles/{stages[j-1].lower()}.md#p{j}-r{n})' for j,value in a['counts'].items())]
+        web+=['主责成果　'+'　·　'.join(f'[{stages[j-1]}（{value}）](../{stage_paths[j]}#p{j}-r{n})' for j,value in a['counts'].items())]
     elif 'rows' not in a and a['desc']:web+=['读图　'+a['desc']]
     web+=[a['note']]
     links=['['+a['name']+'](../'+a['ref'].replace('#','.md#')+')']+['['+label+']('+url+')' for label,url in a['links'].items()]

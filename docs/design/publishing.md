@@ -7,12 +7,18 @@
 | 唯一维护处 | 使用关系 |
 |---|---|
 | `src/book/` 书稿及 `public/` 图源 | 术语表维护名称、含义和适用范围。专业篇章维护详细字段与解释。`lookup/models.txt` 提供映射，`scripts/models.mjs` 取定义和字段生成查阅内容。不得在生成页平行改义。 |
-| `src/book/topics/roles/` 与 `src/book/development/practices.md` | `scripts/lookup.py` 在临时树中用固定成果数据、角色说明和阶段原卡生成矩阵与定位入口。关联只在各实践的原文旁维护。组装时提取为查阅明细，并从同一关联生成每张相关卡的回链。原章节保留方法、论证和旧定位，离线合卷仅收一套明细。站内搜索用每张卡的原有标题和锚单独建索引，正文只保留原卡。 |
+| `src/book/topics/roles/` 与章树中承载实践的各篇 | `scripts/lookup.py` 在临时树中用固定成果数据、角色说明和阶段原卡生成矩阵与定位入口。关联只在各实践的原文旁维护。组装时提取为查阅明细，并从同一关联生成每张相关卡的回链。原章节保留方法、论证和旧定位，离线合卷仅收一套明细。站内搜索用每张卡的原有标题和锚单独建索引，正文只保留原卡。 |
 | `src/site/.vitepress/` | `chapters.json` 维护书的层级、顺序与入口。配置、`BookChannels.vue`、`BookLayout.vue` 和离线读本共同使用归属。收录路由、是否列入目录与是否进入连续阅读是三个决定。 |
 | `src/resources/` | `catalog.json` 选定技能标识、实际刊发日期和包内文件，`skills/<id>/` 为真实文件。`scripts/skills.py` 以包内路径和字节核对固定 ZIP、输入和输出摘要。详情文件、复制原文和取件都服从同一选择。 |
 | `src/presentations/team-development/` | `presentation.txt` 是唯一演示编辑源。`scripts/presentation.py` 还取所引章名、角色资料和共用图。页序变化保留主题锚，站内引用显示当版页码。 |
 | `artifacts/` | `resources/<id>/<id>.zip` 与同目录 `manifest.json` 固定刊发包。`presentations/team-development/current.json` 选择整版逐页稿、投影图、PDF 和 PPTX。清单给出确切字节依据，不凭名称选“最新”。 |
 | `CHANGELOG.md` | `scripts/edition.mjs` 与读本组装使用同次构建身份，记录页采用真实源提交和读者摘要。本地预览不生成正式号。 |
+
+### 重排知识时保持专业身份
+
+章树的 `id` 定位页面，`link` 给出本次位置。样例的角色号和阶段号取自 `primary-owners.json` 固定的角色与阶段编号表，不能随阅读顺序重排。主责按其中的原卡行统计，`overview.md` 中的 `role-overview-N` 维护角色说明。组装程序按编号核对角色名和阶段计数，把说明投向角色页和演示附页。阶段卡 `aws-lN` 对应固定流程表的第 N 行及原始成果链接。共同承担来自专业角色责任表，不能从主责数或利益相关者名单推算，也不表示已获决定权。
+
+一项实践的题名、目的、`practice-NN` 锚和 `aws-pNN` 关联段随专业正文一起移动。`data-group` 指定查阅分组，关联以原卡锚为准。正文位置按章树查找，查阅页就此生成方法入口及成果明细，阶段卡从同一组关联取得反链。原实践章的旧书签继续指向正文或查阅明细，合卷读本只保留实际目标。迁移只改变位置时要比较具体的实践与成果配对，不能用数量相同推断原义保持。
 
 ## 大版本出版约定
 

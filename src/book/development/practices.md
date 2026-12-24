@@ -39,7 +39,7 @@
 
 **例。** 预约用户多次刷新页面，可能是反馈不明确、处理确实过慢，也可能是浏览习惯。分清原因后，团队才知道改善反馈、服务能力或无需变更。参见 [GOV.UK Discovery 用户研究](https://www.gov.uk/service-manual/user-research/user-research-in-discovery)。
 
-<details id="aws-p01">
+<details id="aws-p01" data-group="A">
 <summary>跨阶段查阅　·　持续发现与问题验证</summary>
 
 用户研究可为问题陈述提供直接证据。设计合作方的承诺有助于接触研究对象，尚不足以证明用户遇到了所说的问题。
@@ -59,7 +59,7 @@
 
 **例。** 预约产品优先支持查询和取消时，可以暂缓跨园区推荐；若旧用户原已可取消，则不能以首版范围调整为由让他们失去已承诺能力。参见 [Scrum Guide](https://scrumguides.org/scrum-guide.html) 的产品目标和待办事项管理原则。
 
-<details id="aws-p02">
+<details id="aws-p02" data-group="A">
 <summary>跨阶段查阅　·　范围与演进取舍</summary>
 
 - **发现**　[产品愿景](../topics/roles/discover.md#aws-l120)、[战略契合说明](../topics/roles/discover.md#aws-l137)
@@ -79,7 +79,7 @@
 
 **例。** 自建会议室调度系统与采用现成服务，需要比较组织制度适配、数据交换、长期维护成本以及预期减少冲突的收益。[GOV.UK 服务收益度量](https://www.gov.uk/service-manual/measuring-success/measuring-service-benefits)提供成本和收益研究的参照。
 
-<details id="aws-p03">
+<details id="aws-p03" data-group="A">
 <summary>跨阶段查阅　·　投入与商业可行性评估</summary>
 
 投资回报模型直接支持方案比较。成交与失单分析能帮助解释收益假设发生了什么变化，投资决定仍由有权方作出。
@@ -101,7 +101,7 @@
 
 **例。** 20 人有预约需求，15 人完成自助、1 人转求助、4 人直接找管理员。进入网页的 16 人中有 15 人完成自助，自助完成率为 93.75%。若考察全部有预约需求的人，自助办成的比例为 15/20，即 75%。估算自助服务能减少多少人工工作时，还要了解转求助者和直接找管理员的人分别需要多少帮助。[GOV.UK 如何设定服务绩效指标](https://www.gov.uk/service-manual/measuring-success/how-to-set-performance-metrics-for-your-service)强调指标应与用户研究共同使用。
 
-<details id="aws-p04">
+<details id="aws-p04" data-group="A">
 <summary>跨阶段查阅　·　效果假设与度量</summary>
 
 - **发现**　[预期结果假设](../topics/roles/discover.md#aws-l121)
@@ -128,7 +128,7 @@
 
 **例。** “已受理取消”“取消成功”“取消失败”是不同状态。若外部服务才有权取消，网页收到受理响应不能使原预约自动失效。参见 [SWEBOK 软件需求知识领域](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics)。
 
-<details id="aws-p05">
+<details id="aws-p05" data-group="B">
 <summary>跨阶段查阅　·　领域与业务规则建模</summary>
 
 - **定义**　[业务流程模型](../topics/roles/define.md#aws-l179)、[系统与流程映射](../topics/roles/define.md#aws-l180)、[能力差距分析](../topics/roles/define.md#aws-l182)、[支持流程模型](../topics/roles/define.md#aws-l193)
@@ -144,7 +144,7 @@
 
 **例。** 用户说预约应当“随时可取消”，须明确是随时可提出申请，还是随时都会取消成功；对活动开始后、外部审批已锁定的情况需分别说明权益。[SFIA Requirements definition and management](https://sfia-online.org/en/sfia-9/skills/requirements-definition-and-management)提供全生命周期需求治理的专业能力参照。
 
-<details id="aws-p06">
+<details id="aws-p06" data-group="B">
 <summary>跨阶段查阅　·　需求澄清与基线维护</summary>
 
 - **定义**　[需求文档](../topics/roles/define.md#aws-l173)、[获准采用的需求](../topics/roles/define.md#aws-l174)、[可测试的接受条件](../topics/roles/define.md#aws-l175)、[需求追溯矩阵](../topics/roles/define.md#aws-l177)、[变更影响分析](../topics/roles/define.md#aws-l181)、[非功能需求文档](../topics/roles/define.md#aws-l184)、[测试与需求覆盖关系](../topics/roles/define.md#aws-l192)、[受影响群体清单](../topics/roles/define.md#aws-l194)、[相关方研讨结果](../topics/roles/define.md#aws-l196)、[跨专业需求确认](../topics/roles/define.md#aws-l199)
@@ -162,7 +162,7 @@
 
 **例。** 设计取消弹窗时，研究重点是用户能否理解“取消申请已提交”及接下来如何查询结果。可先用设计原型验证提示逻辑，再根据实际接口约束完成实现。[GOV.UK 可用性研究](https://www.gov.uk/service-manual/measuring-success/usability-benchmarking-a-website-or-whole-service)可供参考。
 
-<details id="aws-p07">
+<details id="aws-p07" data-group="B">
 <summary>跨阶段查阅　·　交互设计与可用性研究</summary>
 
 - **发现**　[用户画像](../topics/roles/discover.md#aws-l129)
@@ -179,7 +179,7 @@
 
 **例。** 按 [WCAG 2.2 成功标准 4.1.3](https://www.w3.org/TR/WCAG22/#status-messages) 的适用条件，让辅助技术能够获知预约状态消息；读屏正确播报一个业务错误的“已取消”仍不满足真实业务义务，可访问性与业务正确性需要各自成立。
 
-<details id="aws-p08">
+<details id="aws-p08" data-group="B">
 <summary>跨阶段查阅　·　可访问性设计与评价</summary>
 
 - **设计**　[交互与界面设计规格](../topics/roles/design.md#aws-l260)、[无障碍设计报告](../topics/roles/design.md#aws-l264)、[与设计对应的测试设计](../topics/roles/design.md#aws-l272)
@@ -199,7 +199,7 @@
 
 **例。** 预约服务以同步调用还是异步任务处理，需要考虑外部资源响应、等待超时与用户状态反馈；架构选择必须与可接受的等待和业务完成语义相容，而不是先选某个队列框架。[arc42](https://arc42.org/overview)提供组织架构文档的参考。
 
-<details id="aws-p09">
+<details id="aws-p09" data-group="C">
 <summary>跨阶段查阅　·　架构取舍与演进</summary>
 
 - **发现**　[可行性初评](../topics/roles/discover.md#aws-l124)
@@ -221,7 +221,7 @@
 
 **例。** 旧网页把成功响应理解为设施方已确认预约，组织者可以据此前往。提交预约申请时，新服务返回的 HTTP 202 仅表示请求已被受理、尚未处理完成。若旧网页仍可调用新服务，即使最新网页工作正常，旧网页也可能把未确认的申请误报为已确认，因而需维持旧接口、提供适当转换或采用有依据的隔离路径。[RFC 9110 §15.3.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)说明 HTTP 202 的受理语义。另见[兼容承诺与实践组合](./engineering.md#practice-selection)及[本章末的专业实践组合](#practice-composition)。
 
-<details id="aws-p10">
+<details id="aws-p10" data-group="C">
 <summary>跨阶段查阅　·　接口、数据与版本兼容性核验</summary>
 
 - **定义**　[依赖清单](../topics/roles/define.md#aws-l185)
@@ -241,7 +241,7 @@
 
 **例。** 仅管理员可分配会议室权限。接口应根据获准身份及资源授权判断，而不能只在网页隐藏按钮。需要根据真实访问路径检查控制是否成立。[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)提供可融入开发过程的安全实践参照。
 
-<details id="aws-p11">
+<details id="aws-p11" data-group="C">
 <summary>跨阶段查阅　·　安全设计与持续防护</summary>
 
 - **定义**　[安全控制要求](../topics/roles/define.md#aws-l187)、[控制与测试覆盖关系](../topics/roles/define.md#aws-l188)
@@ -262,7 +262,7 @@
 
 **例。** 管理员为了安排场地需要知道人数和时间，但未必需要所有参加者完整个人资料。团队根据用途判断数据最小化及访问限制。[NIST Privacy Framework 1.1](https://csrc.nist.gov/pubs/cswp/40/nist-privacy-framework-11/final)提供自愿性隐私风险管理框架，不代替适用法律判断。
 
-<details id="aws-p12">
+<details id="aws-p12" data-group="C">
 <summary>跨阶段查阅　·　隐私与合规评价</summary>
 
 - **发现**　[初步监管风险提示](../topics/roles/discover.md#aws-l133)、[数据敏感性初判](../topics/roles/discover.md#aws-l134)
@@ -284,7 +284,7 @@
 
 **例。** 如果真实会议室由外部资源服务分配，接口是否返回最终有权结果直接决定产品如何反馈；供方改变查询能力后，原自动取消承诺可能需要重新研究。参见 [AWS AI-PDLC Design](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design) 的依赖与风险覆盖。
 
-<details id="aws-p13">
+<details id="aws-p13" data-group="C">
 <summary>跨阶段查阅　·　外部依赖与供方评价</summary>
 
 - **定义**　[依赖清单](../topics/roles/define.md#aws-l185)
@@ -305,7 +305,7 @@
 
 **例。** 预约取消的完整增量不是一个取消按钮，而要包含可用请求、反馈、业务状态更新和必要的异常处理。界面可点击但后端仍无相应能力时，仅能报告局部进展。[Martin Fowler：Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)说明频繁集成及自动构建用于提前发现集成错误。
 
-<details id="aws-p14">
+<details id="aws-p14" data-group="D">
 <summary>跨阶段查阅　·　增量实现与集成</summary>
 
 - **计划**　[可运行的持续集成与交付流水线](../topics/roles/plan.md#aws-l331)
@@ -322,7 +322,7 @@
 
 **例。** 一次 PR 更改异步状态字段，评审除关注代码质量，还需辨别旧客户端是否仍会误报；若变更改变的已是产品承诺，须回到有权决定而非仅在 PR 内按实现便利取舍。参见 SWEBOK 软件质量、技术评审与过程知识领域。
 
-<details id="aws-p15">
+<details id="aws-p15" data-group="D">
 <summary>跨阶段查阅　·　同行评审与实现质量控制</summary>
 
 - **计划**　[变更记录评议办法](../topics/roles/plan.md#aws-l351)
@@ -338,7 +338,7 @@
 
 **例。** PR 审阅的是 commit A，但最终构建来自后来加入修改的 commit B；应区分原意见仍覆盖的范围及新增内容需要的专业判断。参见 [SWEBOK 软件配置管理](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics)。
 
-<details id="aws-p16">
+<details id="aws-p16" data-group="D">
 <summary>跨阶段查阅　·　软件配置与变更控制</summary>
 
 - **定义**　[需求追溯矩阵](../topics/roles/define.md#aws-l177)
@@ -364,7 +364,7 @@
 
 **例。** 在预约取消场景，同时观察首次提示、后续变化和业务最终状态，核认请求属于同一对象；只查最后界面可能错过先误报后更正的风险。[ISTQB CTFL 4.0.1 第4章、第5.2节](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf)提供测试技术与风险测试参照。
 
-<details id="aws-p17">
+<details id="aws-p17" data-group="E">
 <summary>跨阶段查阅　·　基于风险的验证与回归防护</summary>
 
 - **定义**　[可测试的接受条件](../topics/roles/define.md#aws-l175)、[非功能需求文档](../topics/roles/define.md#aws-l184)、[控制与测试覆盖关系](../topics/roles/define.md#aws-l188)、[测试与需求覆盖关系](../topics/roles/define.md#aws-l192)
@@ -385,7 +385,7 @@
 
 **例。** 测试团队取得约定版本的制品和说明，可以完成该成果的接收；若联调环境仍未开放，联调工作仍须等待。是否已经可以转入下一项工作，要看此次接收的实际约定。[AWS AI-PDLC Verify](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify)提供专业成果参照。
 
-<details id="aws-p18">
+<details id="aws-p18" data-group="E">
 <summary>跨阶段查阅　·　用户评价与成果接收</summary>
 
 - **定义**　[可测试的接受条件](../topics/roles/define.md#aws-l175)、[跨专业需求确认](../topics/roles/define.md#aws-l199)
@@ -403,7 +403,7 @@
 
 **例。** 将新版预约功能先开放给一个园区时，必须能够辨认实际受影响人群并限制未获准范围，出现关键冲突后应按事先安排处置。[Google SRE Workbook：Canarying Releases](https://sre.google/workbook/canarying-releases/)提供渐进发布的风险控制思路，但并非所有产品均需使用同一发布技术。
 
-<details id="aws-p19">
+<details id="aws-p19" data-group="E">
 <summary>跨阶段查阅　·　发布准备与受控开放</summary>
 
 - **计划**　[功能开关计划](../topics/roles/plan.md#aws-l329)、[部署操作手册](../topics/roles/plan.md#aws-l344)
@@ -426,7 +426,7 @@
 
 **例。** 预约接口返回率正常，并不代表预约成功率正常；应结合实际预约结果、等待时间和用户错误反馈分析。[Google SRE Workbook：Monitoring](https://sre.google/workbook/monitoring/)和服务级目标相关章节提供基础方法。
 
-<details id="aws-p20">
+<details id="aws-p20" data-group="F">
 <summary>跨阶段查阅　·　运行观测与可靠性保障</summary>
 
 - **定义**　[非功能需求文档](../topics/roles/define.md#aws-l184)
@@ -446,7 +446,7 @@
 
 **例。** 预约重复登记时，第一步是阻止继续扩大、处置已受影响用户并确认真实登记；之后再分析重试语义、身份关联、配置控制或专业协作的缺失。[Google SRE：Incident Response](https://sre.google/workbook/incident-response/)及 [Postmortem Culture](https://sre.google/workbook/postmortem-culture/)提供实践参照。
 
-<details id="aws-p21">
+<details id="aws-p21" data-group="F">
 <summary>跨阶段查阅　·　异常响应与复发预防</summary>
 
 - **计划**　[安全事件响应计划与手册](../topics/roles/plan.md#aws-l343)
@@ -464,7 +464,7 @@
 
 **例。** 用户因取消结果不明确联系客服，支持人员须按实际业务结果解释，不应只让用户再次点按钮；若同类反馈重复出现，则可返回交互设计、业务规则和技术纠错研究。
 
-<details id="aws-p22">
+<details id="aws-p22" data-group="F">
 <summary>跨阶段查阅　·　用户支持与知识维护</summary>
 
 - **定义**　[支持流程模型](../topics/roles/define.md#aws-l193)
@@ -486,7 +486,7 @@
 
 **例。** 帮助中心说明能立即取消，但实际服务仅受理取消请求。技术写作不能自行删除该承诺或把受理描述为成功，应同时确认产品约定与真实行为，促成正确表述和必要处理。[Google Technical Writing](https://developers.google.com/tech-writing)提供面向读者组织信息的指南。
 
-<details id="aws-p23">
+<details id="aws-p23" data-group="G">
 <summary>跨阶段查阅　·　产品说明与技术写作</summary>
 
 - **实现**　[自动生成的接口参考文档](../topics/roles/build.md#aws-l409)
@@ -504,7 +504,7 @@
 
 **例。** 发布新预约界面后，旧版用户可能仍通过收藏入口进入；应说明迁移条件及支持范围，观察他们能否完成原有任务，而不是用发出公告的数量衡量采用成功。[GOV.UK Measuring digital take-up](https://www.gov.uk/service-manual/measuring-success/measuring-digital-take-up)可供采用度量参考。
 
-<details id="aws-p24">
+<details id="aws-p24" data-group="G">
 <summary>跨阶段查阅　·　发布沟通与采用支持</summary>
 
 - **定义**　[受影响群体清单](../topics/roles/define.md#aws-l194)、[市场进入计划草案](../topics/roles/define.md#aws-l198)
@@ -523,7 +523,7 @@
 
 **例。** 若付费计划承诺支持某种企业身份接入，销售口径应与真实能力和支持责任一致；新价格方案也不能自动取消已有合同约定。[AWS AI-PDLC Define 与 Iterate](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md)提供商业活动和成效评价的研究入口。
 
-<details id="aws-p25">
+<details id="aws-p25" data-group="G">
 <summary>跨阶段查阅　·　定价、销售与客户关系维护</summary>
 
 - **发现**　[定价基准报告](../topics/roles/discover.md#aws-l131)
@@ -545,7 +545,7 @@
 
 **例。** 有权方允许团队在测试环境实现预约功能，并未因此授权向真实用户发布。相关决定必须明确范围，与真实工作执行条件相联系。参见 [W3C ORG](https://www.w3.org/TR/vocab-org/) 对岗位、任职及组织关系的定义；本书据此探索 Agent Team 的组织安排。
 
-<details id="aws-p26">
+<details id="aws-p26" data-group="H">
 <summary>跨阶段查阅　·　委托边界与决策治理</summary>
 
 - **发现**　[初始项目说明](../topics/roles/discover.md#aws-l135)、[领导层对问题与目标的共识](../topics/roles/discover.md#aws-l136)、[获批预算与投入承诺](../topics/roles/discover.md#aws-l138)、[发现阶段的去留决定](../topics/roles/discover.md#aws-l139)
@@ -568,7 +568,7 @@
 
 **例。** 接手配置管理的成员即使熟悉 Git，也可能分辨不出测试用的制品与现场发布的实际组合。这名成员仍需掌握该产品配置、适用控制和真实操作权限。参见 [SFIA Methods and tools](https://sfia-online.org/en/sfia-9/skills/methods-and-tools) 对方法使用及能力发展的参照。
 
-<details id="aws-p27">
+<details id="aws-p27" data-group="H">
 <summary>跨阶段查阅　·　岗位能力与接续</summary>
 
 - **计划**　[技术技能需求](../topics/roles/plan.md#aws-l319)、[成员完成入组准备](../topics/roles/plan.md#aws-l333)
@@ -585,7 +585,7 @@
 
 **例。** 真实测试环境不可用时，依赖该环境的联调暂停；已获准的需求澄清或不依赖该环境的组件改进仍可继续。负责人应安排恢复真实工作条件，而非把局部故障扩展到所有活动。此实践的 Agent 协作部分为本研究对 AWS 专业工作成果和实际组织条件的进一步解构。
 
-<details id="aws-p28">
+<details id="aws-p28" data-group="H">
 <summary>跨阶段查阅　·　交付依赖与偏差干预</summary>
 
 - **发现**　[初始项目说明](../topics/roles/discover.md#aws-l135)
@@ -607,7 +607,7 @@
 
 **例。** 测试人员说“指定的新客户端组合符合要求，旧客户端仍缺证”。传给发布负责人时应保留限制；若早期报告误称全部组合通过，应及时向实际依赖者更正，并据真实影响处理放行决定。通用规则见本书独立工作规范；这里进一步应用到产品专业意见及责任关系。
 
-<details id="aws-p29">
+<details id="aws-p29" data-group="H">
 <summary>跨阶段查阅　·　重要信息转达与更正</summary>
 
 - **定义**　[相关方研讨结果](../topics/roles/define.md#aws-l196)、[跨专业需求确认](../topics/roles/define.md#aws-l199)
@@ -627,7 +627,7 @@
 
 **例。** 旧端兼容测试多次漏掉异步终态。若共用方法本身只要求比对响应代码，就应增强该方法；若产品未纳入仍受支持的旧端，需先修正实际支持范围和采用条件；若人员条件齐全却未履职，需调整负责与实施方式。三类原因不能用“重新跑一次测试”共同解决。参见 [Google SRE Postmortem Culture](https://sre.google/workbook/postmortem-culture/) 和 SFIA Methods and tools 的改进原则。
 
-<details id="aws-p30">
+<details id="aws-p30" data-group="H">
 <summary>跨阶段查阅　·　实践改进与责任收尾</summary>
 
 - **实现**　[过程改进行动](../topics/roles/build.md#aws-l399)
