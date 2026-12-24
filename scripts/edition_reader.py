@@ -29,6 +29,7 @@ nav a,.chapter-links a{display:inline-block;padding:.5rem .45rem .5rem 0}
 nav h3{margin-bottom:.2rem}.chapter-links{margin-bottom:1rem}
 :target:not(article),tr:has(:target){background:#feebbe}
 table{border-collapse:collapse;width:100%;min-width:34rem}td,th{padding:.5em;border:1px solid #afc7c4;text-align:left}
+td{vertical-align:top}td span[id]{scroll-margin:1rem}
 th{background:#e0edeb}.scroll,p:has(>img){overflow:auto;max-width:100%}
 img{display:block;width:100%;min-width:36rem}img[src^="data:image/webp"]{min-width:41rem}
 pre{overflow:auto}code{overflow-wrap:anywhere}summary{cursor:pointer}
