@@ -53,10 +53,14 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
 .vp-doc :is(h1,h2,h3,h4) { text-wrap: balance; }
 .vp-doc img[src*="/slides/"] { aspect-ratio: 16 / 9; height:auto; }
 @media (max-width:1279px){
-  .VPLocalNavOutlineDropdown > button { display:flex; align-items:center; gap:.28rem; }
-  .VPLocalNavOutlineDropdown .menu-text[data-context] { display:block; max-width:52vw; line-height:1.5; }
+  .VPLocalNav .VPLocalNavOutlineDropdown > button:has(.menu-text) { display:flex !important; flex-wrap:nowrap; align-items:center; gap:.28rem; }
+  .VPLocalNavOutlineDropdown .menu-text[data-context] { display:block; max-width:49vw; line-height:1.5; }
 }
 @media (min-width:1280px){
   .VPDoc.has-aside .content { padding-right:24px; }
   .VPDoc.has-aside .aside { padding-left:12px; }
+}
+@media (max-width: 430px) {
+  .vp-doc h2 { font-size: 1.23rem; line-height:1.56; }
+  .vp-doc h3 { font-size: 1.14rem; }
 }

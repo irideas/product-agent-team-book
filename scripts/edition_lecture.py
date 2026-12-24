@@ -39,6 +39,12 @@ def draw_paragraph(draw, x, y, text, width, size, colour=INK, bold=False):
     return y + round(size * 1.45)
 
 
+def address(target):
+    slug, marker, anchor = target.partition('#')
+    path = '' if slug == 'index' else slug+'.html'
+    return 'https://product-agent-team.irideas.pro/2.0/' + path + marker + anchor
+
+
 def page(row, number, count):
     key, title, target, lead, *body = row
     im = Image.new('RGB', (1600, 900), MILK)
@@ -66,7 +72,7 @@ def page(row, number, count):
             assert end < y+151, text
     d.rectangle((0, 820, 1599, 899), fill=INK)
     d.text((80, 842), '教学推演     /     点击本页查阅正文', font=face(24), fill='#eef6ef')
-    d.text((1520, 842), 'product-agent-team.irideas.pro/2.0/' + target, anchor='ra', font=face(23), fill='#aee4d3')
+    d.text((1520, 842), address(target).removeprefix('https://'), anchor='ra', font=face(23), fill='#aee4d3')
     return im
 
 
@@ -81,9 +87,7 @@ def main():
     rows = slides()
     for number, row in enumerate(rows, 1):
         im = page(row, number, len(rows))
-        url = 'https://product-agent-team.irideas.pro/2.0/' + row[2].replace('#', '.html#')
-        if row[2] == 'index':
-            url = url.removesuffix('index')
+        url = address(row[2])
         note = '\n'.join([row[1], *row[3:(5 if len(row)==6 else None)], url])
         im.save(TALK / 'slides' / f'{number:02}.webp', quality=94, method=5)
         out = BytesIO()
