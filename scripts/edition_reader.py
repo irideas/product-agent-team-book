@@ -60,6 +60,16 @@ class Links(HTMLParser):
             self.refs.add(attrs['href'])
 
 
+def wrap_tables(body):
+    # VitePress adds tabindex to its tables. Move that tab stop to the
+    # scrolling element and retain the table's attributes, headings and anchors.
+    def viewport(match):
+        attrs = match[1].replace(' tabindex="0"', '', 1)
+        return f'<div class="scroll" tabindex="0"><table{attrs}>{match[2]}</table></div>'
+
+    return re.sub(r'<table\b([^>]*)>(.*?)</table>', viewport, body, flags=re.S)
+
+
 def export(site, review):
     src = Path('build/edition-2')
     edition = site/'2.0'
@@ -121,7 +131,7 @@ def export(site, review):
         body = re.sub(r'\bid="([^"]+)"', lambda m:'id="'+key+'--'+m[1]+'"', body)
         body = re.sub(r'href="([^"]+)"', local_link, body)
         body = re.sub(r'src="([^"]+)"', image, body)
-        body = body.replace('<table>', '<div class="scroll" tabindex="0"><table>').replace('</table>', '</table></div>')
+        body = wrap_tables(body)
         body = body.replace('取得离线读本 ZIP', '返回本读本目录')
         anchors = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, re.S)
         context = ''.join(f'<a href="#{k}">{re.sub("<[^>]+>", "", t).strip()}</a>　' for k,t in anchors)
