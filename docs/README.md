@@ -1,12 +1,12 @@
 # 电子书工程文档
 
-本目录供产品负责人、专业作者、设计和出版维护者协作使用。阅读请到[正式站](https://product-agent-team.irideas.pro/)。在分支内查阅的[书稿](../src/book/introduction.md)和[术语表](../src/book/lookup/terms.md)适用于对应的源码版本。
+本目录供产品负责人、专业作者、设计和出版维护者协作使用。阅读请到[正式站](https://product-agent-team.irideas.pro/)。本分支维护[2.0 正文](../src/edition-2/index.md)和[术语入口](../src/edition-2/terms.md)。1.0 的术语、原频道和资源规格只适用于冻结版。
 
 ## 版本与适用范围
 
 在 `edition/2.0` 上，先采用[工作项与接续规则](standards/change.md#工作项与接续)、[读者任务与专业评议](standards/content.md#读者任务与专业评议)和[大版本出版约定](design/publishing.md#大版本出版约定)。既有产品规格、阅读设计和源文件保留 [1.0 的依据](https://github.com/irideas/product-agent-team-book/tree/v1.0/docs)，可用于研究原有知识和已交付行为。原有频道、图解、角色表述和目录安排须依据软件产品读者的实际问题重新判断。
 
-2.0 首批读者任务见[产品规格](specs/product.md)，图文分工与[试读入口](../src/edition-2/index.md)见[阅读设计](design/reading.md)。开发分支的试读稿独立于已发布读本。未替换的 1.0 条文不能自动成为 2.0 承诺。读者可用版本以正式发布和实际取用为准。
+2.0 首批读者任务见[产品规格](specs/product.md)，图文分工与[正文入口](../src/edition-2/index.md)见[阅读设计](design/reading.md)。开发分支的候选独立于已发布读本。未替换的 1.0 条文不能自动成为 2.0 承诺。读者可用版本以正式发布和实际取用为准。
 
 | 工作问题 | 直接使用 | 维护责任 |
 |---|---|---|

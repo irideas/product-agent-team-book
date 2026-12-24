@@ -16,14 +16,47 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
 @media (max-width: 1279px) {
   .vp-doc :is(h1,h2,h3)[id] { scroll-margin-top: 116px; }
 }
-@media (max-width: 700px) {
-  .vp-doc img { min-width: 690px; max-width: none; }
-  .vp-doc table { display: block; overflow-x: auto; }
-  .vp-doc p:has(>img)::before {
-    content: '横向滑动查看完整图示';
-    font-size: 14px;
-    color: var(--vp-c-text-2);
-  }
-}
 .VPDocAsideOutline .content { max-height: 70vh; overflow-y: auto; }
 .VPDocAsideOutline .outline-link { white-space: normal; text-wrap: balance; font-size: 14px; line-height: 1.5; padding-block: 5px; }
+
+.VPSidebarItem.is-active > .item > .link {
+  border-radius: .42rem; background: var(--vp-c-brand-3); padding: 3px 10px;
+}
+.VPSidebarItem.is-active > .item > .link .text { color: white !important; }
+.dark .VPSidebarItem.is-active > .item > .link { background: #07504e; }
+.vp-doc :target { scroll-margin-top: 115px; }
+.vp-doc tr:has(:target) { background: var(--vp-c-brand-soft); }
+.vp-doc img { cursor: zoom-in; background: white; }
+.vp-doc img:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: -4px; }
+.figure-reader { padding: 0; background: white; margin:auto; border:0; max-width:97vw; max-height:95dvh; }
+.figure-reader::backdrop { background:rgba(8,22,34,.82); }
+.figure-reader .zoom { position:sticky; top:0; left:0; display:flex; width:fit-content; }
+.figure-reader button { padding:10px 16px; background:#123345; color:white; border-radius:0 0 8px 0; }
+.figure-reader img { max-width:none;  }
+.edition-build { font-size:.89rem; margin-top:34px; }
+.edition-build a { color:var(--vp-c-brand-1); text-decoration:underline; }
+.VPDoc .aside { max-width:282px; }
+@media (max-width: 1279px) {
+  .VPLocalNavOutlineDropdown .menu-text[data-context] {
+    display:block; font-size:0; overflow:hidden; max-width:56vw; text-overflow:ellipsis; white-space:nowrap;
+  }
+  .VPLocalNavOutlineDropdown .menu-text[data-context]::before {
+    content:attr(data-context); font-size:13px; font-weight:600; color:var(--vp-c-brand-1);
+  }
+}
+@media (max-width:700px) {
+  .vp-doc img[src*="/figures/"] { min-width: 500px; }
+  .vp-doc img[src*="standards"], .vp-doc img[src*="intent"] { min-width: 430px; }
+  .vp-doc table { display:block; overflow-x:auto; }
+  .vp-doc p:has(>img)::before { content:'点图放大'; font-size:13px; color:var(--vp-c-text-2); }
+}
+.vp-doc :is(h1,h2,h3,h4) { text-wrap: balance; }
+.vp-doc img[src*="/slides/"] { aspect-ratio: 16 / 9; height:auto; }
+@media (max-width:1279px){
+  .VPLocalNavOutlineDropdown > button { display:flex; align-items:center; gap:.28rem; }
+  .VPLocalNavOutlineDropdown .menu-text[data-context] { display:block; max-width:52vw; line-height:1.5; }
+}
+@media (min-width:1280px){
+  .VPDoc.has-aside .content { padding-right:24px; }
+  .VPDoc.has-aside .aside { padding-left:12px; }
+}

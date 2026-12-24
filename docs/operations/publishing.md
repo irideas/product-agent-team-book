@@ -1,10 +1,10 @@
 # 出版操作
 
-在仓库根执行。先依[出版设计](../design/publishing.md)找维护原件和受影响的制品。普通书稿修改从第一节开始，无需另装演示制作环境。
+在仓库根执行。先依[出版设计](../design/publishing.md)找维护原件和受影响的制品。普通书稿修改从第一节开始，直接使用已选定的演示，不需要制作环境。
 
 ## 本地制作与预览
 
-使用 Node 24.24.0、npm 11.21.3、可用的 Python 3（命令名 `python3`）及锁文件。使用 UTF-8。若技能输入改变，先按下一节形成可选用的固定包。
+使用 Node 24.24.0、npm 11.21.3、Python 3.10 以上及 UTF-8，在干净检出上运行。构建会重新生成 build/edition-2 和 build/review，两处不可放入手改原件。
 
 ```sh
 npm ci --ignore-scripts
@@ -12,31 +12,23 @@ npm run build
 npm run preview
 ```
 
-从预览实际给出的地址进入改变的页面。断网检查时保留完整 `build/review/`，从 `book.html` 或 `chapters.html` 打开。只复制一个 HTML 会丢失附件。构建重建 `build/stage/` 和 `build/review/`，不要在那里修稿或留待交接的文件。
-
-Windows 若只有 `python` 指向真实 Python 3，在 PowerShell 设置 `$env:PYTHONUTF8='1'`，把 `npm run build` 换成下列等价步骤。任一步失败就停止，避免把旧输出当成新制品。
+Windows 若 Python 命令为 python，在仓库根依次运行下列命令，每步成功后继续。
 
 ```powershell
-python scripts/assemble.py
-if ($LASTEXITCODE) { throw '组装失败' }
-node scripts/contents.mjs --write
-if ($LASTEXITCODE) { throw '目录生成失败' }
-python scripts/assemble.py --check-presentation-inputs
-if ($LASTEXITCODE) { throw '演示文稿的输入已变化或缺失' }
-
-node node_modules/vitepress/bin/vitepress.js build build/stage
-if ($LASTEXITCODE) { throw '站点生成失败' }
-node scripts/reader.mjs
-if ($LASTEXITCODE) { throw '离线读本生成失败' }
+$env:PYTHONUTF8 = '1'
+python scripts/edition_book.py
+node node_modules/vitepress/bin/vitepress.js build build/edition-2
+python scripts/edition_book.py --finish
+python -m http.server 4173 --bind 127.0.0.1 --directory build/review/site
 ```
 
-## 只有独立制品变更时
+从 http://127.0.0.1:4173/ 进入本次候选。按受影响的场景使用目录、搜索、正文和回链，核对页脚、独立图及旧版引用。取用演示和离线包，解压到一起，断网分别打开 book.html 和 chapters.html。build/review/SHA256SUMS 包含评阅件和网站文件。部署只选 site/ 下的内容。
 
-**技能。** 在 `src/resources/catalog.json` 和 `SKILL.md` 中对齐稳定标识，列出实际 Markdown 文件。包随书刊发，无独立版本号。首次发布或包内容变更，按北京时间填入本次刊发日期；改期须在发布前校正。用 `npm run package:skills`（Windows 可用 `python scripts/skills.py --package`）更新固定包及清单。对照包内路径、字节及许可，在独立目录按实际用途走查代表场景，说明未验证的宿主条件。正常构建后从读者入口对照原文、下载与离线内容。旧包退出当前发布范围，不为其建立别名。
+## 重制或更换选件
 
-**Presentation。** 在 Linux 制作环境备好 Noto Sans CJK SC、librsvg、Cairo、Python 3、fontTools、python-pptx 1.0.2、PyMuPDF 1.26.6 和 Pillow。先单独执行组装和目录生成两步，到 `node scripts/contents.mjs --write` 为止。备妥 `build/stage/` 中所引章、图和组装生成的 `.vitepress/role-appendix.json`，后者同样列入输入清单。修改角色、实践定位或投影时，在仓库根执行 `python3 scripts/test_lookup.py` 对照移位前后的专业关系。用干净的 `build/presentation/` 位置执行 `npm run make:presentation`。
+若演示输入改变，在装有可见 Chrome、微软雅黑、Python 的 Pillow、python-pptx、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，确认 PDF 和 PPTX 选用同一页稿，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
 
-选用当次 `web.md`、`presentation.pdf`、`presentation.pptx` 和 `slides/`。按现行固定版的 `manifest.json` 结构，另行记录实际输入和输出文件相对路径与 SHA-256。常规构建在目录生成后逐项核对所选清单的输入。仅 Markdown、TXT、Python 和 SVG 文件的 LF 与 CRLF 可等价。若输入变化或缺失，查明原因，恢复误改或用实际输入重制整组。保留旧清单，不用现稿摘要覆盖旧清单。生成器不自动切换正式版。将完整文件组放进新的固定版目录，再切换 `current.json` 的 `edition` 并重建。网页、投影、PDF 和 PPTX 必须指向相同专业内容。当前脚本有 144 页约束，改变页数前要一并处理页序、引用和读本约束。
+1.0 只按[选件依据](../../artifacts/editions/1.0/README.md)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
 
 ## 构建、选取与发布
 
