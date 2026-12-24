@@ -148,6 +148,7 @@ export default defineConfig({
     // Long essays need in-page navigation. The directory already lists its sections.
     if (page.relativePath.startsWith('resources/')) Object.assign(page.frontmatter,{sidebar:false,outline:false,parents:[],pageClass:'resource-page'})
     if (page.relativePath === 'topics/index.md') page.frontmatter.outline = false
+    if (page.frontmatter.outline === false || !page.headers.length) page.frontmatter.aside = false
   },
   markdown: {
     headers: { level: [2, 3] },
@@ -206,7 +207,7 @@ export default defineConfig({
     ['link', {rel: 'icon', type: 'image/svg+xml', href: '/mark.svg'}]
   ],
   themeConfig: {
-    aside: false, sidebarMenuLabel: '目录', outlineTitle: '本章导航',
+    sidebarMenuLabel: '目录', outlineTitle: '本章导航',
     siteTitle: 'Product Agent Team',
     logo: {src: '/mark.svg', alt: ''},
     sidebar: {

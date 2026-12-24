@@ -1,6 +1,7 @@
 <script setup>
 import {defineAsyncComponent} from 'vue'
 const ResourceWorkspace = defineAsyncComponent(() => import('./ResourceWorkspace.vue'))
+import { useChapterOutline } from './chapterOutline.js'
 import PresentationNav from './PresentationNav.vue'
 import BookChannels from './BookChannels.vue'
 import DefaultTheme from 'vitepress/theme-without-fonts'
@@ -135,13 +136,7 @@ function restore() {
   diagram.value = null
 }
 
-function closeOutline(event) {
-  const panel = event.currentTarget
-  if (panel.open) {
-    panel.open = false
-    panel.querySelector('summary').focus()
-  }
-}
+const toggleSidebar = useChapterOutline(collapsed)
 </script>
 
 <template>
@@ -150,7 +145,7 @@ function closeOutline(event) {
       <template #nav-bar-content-before>
         <button v-if="!page.isNotFound && frontmatter.sidebar !== false" type="button" class="book-toggle"
                 aria-controls="VPSidebarNav" :aria-expanded="!collapsed"
-                @click="collapsed = !collapsed">
+                @click="toggleSidebar">
           <svg width="18" height="18" viewBox="0 0 20 20" fill="none"
                stroke="currentColor" stroke-width="1.6" aria-hidden="true">
             <rect x="1.5" y="2.5" width="17" height="15" rx="2"/>
@@ -169,22 +164,6 @@ function closeOutline(event) {
             <li v-for="p in frontmatter.parents" :key="p.link"><a :href="p.link">{{ p.text }}</a></li>
           </ol>
         </nav>
-        <details v-if="page.headers.length && frontmatter.outline !== false"
-                 :key="page.relativePath" class="chapter-jump" @keydown.esc="closeOutline">
-          <summary>{{ frontmatter.outline?.label || '本章导航' }}<span aria-hidden="true">{{ page.headers.length }} 节</span></summary>
-          <nav :aria-label="frontmatter.outline?.label || '本章导航'">
-            <ul>
-              <li v-for="section in page.headers" :key="section.link">
-                <a :href="section.link">{{ section.title }}</a>
-                <ul v-if="section.children.length && frontmatter.outline?.level !== 2">
-                  <li v-for="child in section.children" :key="child.link">
-                    <a :href="child.link">{{ child.title }}</a>
-                  </li>
-                </ul>
-              </li>
-            </ul>
-          </nav>
-        </details>
       </template>
     </Layout>
     <dialog ref="preview" class="figure-dialog" :aria-label="diagram?.alt || '放大图示'" @close="restore">

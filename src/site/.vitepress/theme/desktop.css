@@ -25,7 +25,7 @@
   outline: 3px solid var(--book-link);
   outline-offset: 2px;
 }
-.book-toggle, .chapter-jump { display: none; }
+.book-toggle { display: none; }
 .book-shell .vp-doc {
   font-size: 1.125rem;
   line-height: 1.82;
@@ -52,16 +52,14 @@
   line-height: 1.45;
 }
 .book-shell .vp-doc h3 { line-height: 1.5; color: var(--vp-c-text-1); }
-.book-shell .vp-doc a:not(.header-anchor),
-.book-shell .chapter-jump a {
+.book-shell .vp-doc a:not(.header-anchor) {
   color: var(--book-link);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .22em;
   text-decoration-color: #558bb1;
 }
-.book-shell .vp-doc a:not(.header-anchor):hover,
-.book-shell .chapter-jump a:hover {
+.book-shell .vp-doc a:not(.header-anchor):hover {
   color: var(--vp-c-text-1);
   text-decoration-thickness: 2px;
 }
@@ -125,7 +123,6 @@
 }
 @media (min-width: 960px) {
   :root { --vp-sidebar-width: 246px; }
-  .book-shell .VPLocalNav { display: none; }
   .book-shell .VPSidebar {
     padding-right: 16px;
     padding-left: max(18px, calc((100vw - var(--vp-layout-max-width)) / 2 + 18px));
@@ -165,8 +162,7 @@
     max-width: 61rem;
   }
   .book-shell .vp-doc > div > *,
-  .book-shell .VPDocFooter,
-  .chapter-jump {
+  .book-shell .VPDocFooter {
     max-width: var(--book-measure);
     margin-inline: auto;
   }
@@ -179,34 +175,82 @@
   }
   .book-shell .vp-doc > div > p:has(.book-figure) { width: 100%; }
 
-  .chapter-jump {
-    display: block;
-    margin-bottom: .5rem;
-    font-size: .925rem;
-    line-height: 1.65;
+}
+/* One native outline. At 960–1279 the book's left rail can give its
+   space to the chapter outline. Keep the body wide enough for diagrams. */
+@media screen and (min-width: 960px) {
+  .book-shell .VPDoc.has-aside .content-container { max-width: none; }
+  .book-shell .VPDoc .aside {
+    flex: 0 0 clamp(224px, 19vw, 264px);
+    max-width: none;
+    padding-left: 24px;
+    min-width: 0;
   }
-  .chapter-jump summary {
-    margin-left: auto;
-    width: fit-content;
-    padding: .25rem .3rem .25rem 0;
-    color: var(--vp-c-brand-1);
+  .book-shell .VPDoc .aside-container {
+    position: sticky;
+    top: calc(var(--vp-nav-height) + 1.15rem);
+    height: auto;
+    width: auto;
+    padding-top: 0;
+    overflow: visible;
   }
-  .chapter-jump summary span {
-    color: var(--vp-c-text-2);
-    margin-left: .7rem;
-    font-size: .8125rem;
-    font-weight: 400;
+  .book-shell .VPDoc .aside-content { min-height: 0; padding-bottom: 0; }
+  .book-shell .VPDoc .aside-curtain, .book-shell .outline-marker { display: none; }
+  .book-shell .VPDocAsideOutline .content { padding-left: 0; }
+  .book-shell .outline-title { padding: 0 14px 6px; }
+  .book-shell .VPDocAsideOutline .root {
+    max-height: calc(100dvh - var(--vp-nav-height) - 5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #a9bccb transparent;
+    padding-right: 4px;
+    scroll-padding-block: 1rem;
   }
-  .chapter-jump nav {
-    padding: .8rem 1rem;
-    margin-top: .4rem;
-    background: #f5f9fd;
-    border-radius: .5rem;
-  }
-  .chapter-jump nav > ul { columns: 2 16rem; column-gap: 1.4rem; }
-  .chapter-jump nav > ul > li { break-inside: avoid; }
-  .chapter-jump ul ul { padding-left: .95rem; }
-  .chapter-jump a { display: block; padding-block: .25rem; }
+  .book-focused .VPDoc.has-aside > .container { display: flex; justify-content: center; }
+  .book-focused .VPDoc .aside { display: block; }
+  .book-focused .VPLocalNav { display: none; }
+}
+.book-shell .VPDocOutlineItem.nested { padding: 0; }
+.book-shell .VPDocOutlineItem .outline-link {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+  line-height: 1.5;
+  padding: 5px 8px 5px 14px;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  border-radius: 0 5px 5px 0;
+}
+.book-shell .VPDocOutlineItem ul .outline-link {
+  padding-left: 28px;
+  font-weight: 400;
+  color: var(--vp-c-text-2);
+}
+.book-shell .VPDocOutlineItem .outline-link:hover { background: var(--vp-c-bg-soft); color: var(--book-link); }
+.book-shell .VPDocOutlineItem .outline-link[aria-current] {
+  background: var(--vp-c-brand-soft);
+  color: var(--book-link);
+  box-shadow: inset 3px 0 var(--book-link);
+  font-weight: 600;
+}
+.book-shell .VPDocOutlineItem .outline-link:focus-visible { outline-offset: -3px; }
+.book-shell .VPLocalNavOutlineDropdown button { font-size: .875rem; color: var(--book-link); }
+.book-shell .VPLocalNavOutlineDropdown .items {
+  max-height: calc(100dvh - var(--vp-nav-height) - 4rem);
+  overscroll-behavior: contain;
+}
+.book-shell .VPLocalNavOutlineDropdown .outline-link { padding-block: 9px; }
+@media (min-width: 960px) and (max-width: 1279px) {
+  .book-shell .VPLocalNav.has-sidebar { margin-top: var(--vp-nav-height); }
+  .book-shell .VPLocalNav:not(.empty) ~ .VPContent.has-sidebar { padding-top: 0; }
+  .book-focused .VPLocalNav:not(.empty) ~ .VPContent.has-sidebar { padding-top: var(--vp-nav-height); }
+  .book-shell .VPLocalNavOutlineDropdown .items { width: min(28rem, 60vw); }
+  .book-shell:not(.book-focused) .vp-doc :is(h1,h2,h3,h4,details)[id] { scroll-margin-top: 8rem; }
+}
+@media print {
+  .book-shell .VPDoc .aside, .book-shell .VPLocalNav { display: none; }
+  .book-shell .VPDoc.has-aside .content-container { max-width: none; }
 }
 @media (min-width: 960px) and (max-width: 1119px) {
   .book-shell .VPNavBar .content-body .DocSearch-Button-Keys { display: none; }
@@ -217,7 +261,7 @@
   .book-shell *, .book-shell *::before, .book-shell *::after { transition: none !important; }
 }
 @media print {
-  .book-toggle, .chapter-jump, .book-shell .VPSidebar { display: none; }
+  .book-toggle, .book-shell .VPSidebar { display: none; }
   .book-shell .VPContent.has-sidebar { padding-inline: 0; }
 }
 
