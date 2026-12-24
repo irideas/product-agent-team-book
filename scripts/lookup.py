@@ -133,17 +133,26 @@ RELATIONS = re.compile(r'<details id="aws-p(\d\d)" data-group="([A-H])">\n'
 def card_sources(stages, facts):
     """Each card belongs to its own source row, independently of the practice links."""
     cards = {}
-    by_url = {facts["sourceBase"]+row[6]: row[0] for row in facts["rows"]}
+    rows = {row[7]: row for row in facts["rows"]}
+    if len(rows) != len(facts["rows"]):
+        raise ValueError("Duplicate source line in the fixed AWS sample")
     for j, page in enumerate(stages, 1):
-        for card in CARD.finditer(page.read_text()):
-            key = card[1]
-            source = f'{facts["sourceBase"]}AI-PDLC-linear-flow.md#L{card[2]})'
-            url = re.search(r'（(?:Artifact|Outcome) · \[.*?\]\(([^)]+)\)', card[3])
-            if key in cards or source not in card[3] or not url or by_url.get(url[1]) != j:
-                raise ValueError(f"Duplicate or inconsistent {key} in {page}")
-            cards[key] = page
-    if len(cards) != len(facts["rows"]):
-        raise ValueError("Missing result cards")
+        for section in re.split(r'^## ', page.read_text(), flags=re.M):
+            heading = section.partition('\n')[0]
+            for card in CARD.finditer(section):
+                key, line, content = card.groups()
+                row = rows.pop(int(line), None)
+                if row is None:
+                    raise ValueError(f"Unknown or duplicate {key} in {page}")
+                phase, kind, _, owner, title, _, path, _ = row
+                source = f'{facts["sourceBase"]}AI-PDLC-linear-flow.md#L{line})'
+                target = f'（{kind} · [{title}]({facts["sourceBase"]}{path})'
+                if (phase != j or heading.split('（', 1)[0].split(' · ', 1)[0] != owner or
+                        source not in content or target not in content):
+                    raise ValueError(f"{key} in {page} must identify {owner} / {kind} / {path}")
+                cards[key] = page
+    if rows:
+        raise ValueError(f"Missing result cards: {sorted(rows)}")
     return cards
 
 

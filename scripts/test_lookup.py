@@ -64,6 +64,16 @@ class LookupTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'role-overview-2'):
             join_views(self.stage)
 
+    def test_exchange_two_cards_with_the_same_owner(self):
+        page = self.pages['roles-define']
+        text = page.read_text()
+        for prefix in ('id="aws-l', '流程表第 ', 'flow.md#L'):
+            text = re.sub(re.escape(prefix)+r'(175|176)(?!\d)',
+                          lambda m: prefix+('176' if m[1]=='175' else '175'), text)
+        page.write_text(text)
+        with self.assertRaisesRegex(ValueError, 'aws-l175.*testable-acceptance-criteria|aws-l176.*data-inventory-classification'):
+            join_views(self.stage)
+
     def test_unknown_result(self):
         text = self.methods.read_text()
         start = text.index('### 18　')
