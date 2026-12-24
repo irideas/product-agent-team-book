@@ -34,6 +34,12 @@ th:first-child,td:first-child{min-width:7.5rem}td{vertical-align:top}td span[id]
 th{background:#e0edeb}.scroll,p:has(>img){overflow:auto;max-width:100%}
 img{display:block;width:100%;min-width:36rem}img[src^="data:image/webp"]{min-width:41rem}
 pre{overflow:auto}code{overflow-wrap:anywhere}summary{cursor:pointer}
+@media screen{
+#contributions .scroll{scroll-padding-inline-start:11em}
+#contributions :is(th,td){white-space:nowrap;padding:.36rem}
+#contributions :is(th,td):first-child{position:sticky;left:0;background:#e0edeb;z-index:1;box-shadow:1px 0 #afc7c4}
+#contributions td a{display:inline-block;min-width:2em}
+}
 @media print{.bar{display:none}article{break-before:page}table,img{min-width:0!important}p,td{font-size:11pt}}
 '''
 BY_CHAPTER = '''

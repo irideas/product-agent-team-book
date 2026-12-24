@@ -80,3 +80,11 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
 .previous-citations a:target { background:#fff3e8; color:#a33e08; outline:2px solid; }
 
 .vp-doc :is(th, td):first-child { min-width:7.5rem; }
+
+/* Keep both counts together, and retain the role when following a row on narrow screens. */
+#distribution + p + table { scroll-padding-inline-start:11em; }
+#distribution + p + table :is(td,th) { padding:.48rem .4rem; white-space:nowrap; }
+#distribution + p + table :is(td,th):first-child {
+  position:sticky; left:0; background:var(--vp-c-bg-soft); z-index:1; box-shadow:1px 0 var(--vp-c-divider);
+}
+#distribution + p + table td a { display:inline-block; min-width:2em; }
