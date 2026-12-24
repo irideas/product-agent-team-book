@@ -2,6 +2,8 @@
 
 产品负责人在设计阶段没有主责成果，还需要参与预算决定吗？按本书采用的 [AWS 工作样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L245)，这位负责人要参与确认目标、范围及设计结果，但不能因此独立批准追加投入。
 
+[投入授权究竟覆盖什么](./value.md#authorization)
+
 ## 范围与预算能否维持 {#budget}
 
 <small>如从旧宣讲进入，可[对照当时的段落](https://github.com/irideas/product-agent-team-book/blob/3a6d063ebbf52f153ed8f863d8c7cb5e3aac91c6/src/edition-2/roles.md?plain=1#L3)。</small>

@@ -24,7 +24,7 @@
 
 工程人员实际下载读本，断网并禁用脚本，在窄窗里从角色进入成果再返回原行。独立接收者取得评阅包，核对了两份 HTML、嵌入图、表格、内部片段和冻结版的对应关系。旧地址在禁用脚本时仍需手动进入原章。
 
-[限定接收结论](https://github.com/irideas/product-agent-team-book/issues/9#issuecomment-8029945698)允许合编者沿用正文独立交付机制。明确选用宣讲后，缺件、正文依据错配和 PDF 错配会阻止组装。匹配路径使用了测试替身，尚须在正文稳定后用真实新宣讲完成交付。书稿本身的专业判断由[另一项工作](https://github.com/irideas/product-agent-team-book/issues/8)继续承担。
+[限定接收结论](https://github.com/irideas/product-agent-team-book/issues/9#issuecomment-8029945698)允许合编者沿用正文独立交付机制。明确选用宣讲后，缺件、正文依据错配和 PDF 错配会阻止组装。匹配路径使用了测试替身，尚须在正文稳定后用真实新宣讲完成交付。当时的[书稿工作记录](https://github.com/irideas/product-agent-team-book/issues/8)另存内容取舍。出版机制的接收没有覆盖书稿的专业判断。
 
 ### 怎样追溯采用依据 {#bases}
 

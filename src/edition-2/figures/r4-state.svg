@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title"><title id="title">会话状态　·　绑定的版本在有效期内保持不变</title><defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#32637e"/></marker></defs><rect width="760" height="320" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#203d54" font-size="22" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">会话状态　·　绑定的版本在有效期内保持不变</text>
+<rect x="20.0" y="110.0" width="172" height="48" rx="10" fill="#e8f4fb"/>
+<text x="106" y="141" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">申请中</text>
+<rect x="303.0" y="98.0" width="154" height="72" rx="10" fill="#e8f4fb"/>
+<text x="380" y="129" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">有效</text>
+<text x="380" y="156" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">绑定 V1</text>
+<rect x="573.0" y="110.0" width="166" height="48" rx="10" fill="#e8f4fb"/>
+<text x="656" y="141" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">已结束</text>
+<path d="M192 134H302" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M457 134H572" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="247" y="117" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">取得保护</text>
+<text x="516" y="117" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">关闭或到期</text>
+<rect x="20.0" y="230.0" width="172" height="48" rx="10" fill="#fff1df"/>
+<text x="106" y="261" text-anchor="middle" fill="#a84d16" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">未建立</text>
+<path d="M106 158V229" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="193" y="201" text-anchor="middle" fill="#a84d16" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">拒绝或失败</text>
+<path d="M380 98V68H656V110" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="518" y="62" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">有效取消</text>
+<text x="490" y="245" text-anchor="middle" fill="#203d54" font-size="19" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">发布 V2 改变的是目录。</text>
+<text x="490" y="275" text-anchor="middle" fill="#32637e" font-size="18" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">不会把仍在使用 V1 的会话改绑到 V2。</text>
+</svg>

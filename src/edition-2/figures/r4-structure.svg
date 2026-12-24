@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="355" viewBox="0 0 760 355" role="img" aria-labelledby="title"><title id="title">静态结构　·　谁取得保护，谁取得删除资格</title><defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#32637e"/></marker></defs><rect width="760" height="355" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#203d54" font-size="22" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">静态结构　·　谁取得保护，谁取得删除资格</text>
+<rect x="16.5" y="65.0" width="207" height="72" rx="10" fill="#e8f4fb"/>
+<text x="120" y="96" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">会话服务</text>
+<text x="120" y="123" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">选版并取得保护</text>
+<rect x="16.5" y="201.0" width="207" height="72" rx="10" fill="#e8f4fb"/>
+<text x="120" y="232" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">清理任务</text>
+<text x="120" y="259" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">申请回收旧版</text>
+<rect x="282.5" y="133.0" width="201" height="72" rx="10" fill="#e8f4fb"/>
+<text x="383" y="164" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">版本协调</text>
+<text x="383" y="191" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">统一判定保护与删除</text>
+<rect x="544.5" y="65.0" width="195" height="72" rx="10" fill="#e8f4fb"/>
+<text x="642" y="96" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">发布目录</text>
+<text x="642" y="123" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">当前版本身份</text>
+<rect x="544.5" y="201.0" width="195" height="72" rx="10" fill="#e8f4fb"/>
+<text x="642" y="232" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">会话登记</text>
+<text x="642" y="259" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">有效的版本绑定</text>
+<path d="M224 101H253V155H282" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M224 237H253V185H282" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M484 155H515V101H544" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M484 185H515V237H544" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="380" y="320" text-anchor="middle" fill="#32637e" font-size="18" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">箭头表示依赖。协调结果决定内容存储何时可以删除数据。</text>
+</svg>

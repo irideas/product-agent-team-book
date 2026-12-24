@@ -6,7 +6,7 @@
 
 ## 阅读 2.0
 
-公开站继续提供已发行的版本。从该版页脚的 Build 核实实际内容和取件范围。当前全部正文进入[重新编写](https://github.com/irideas/product-agent-team-book/issues/8)，工程依据见[产品定义摘录](docs/specs/product.md)及[阅读设计](docs/design/reading.md)。分支工作不改变已发布版本。
+可从[正式站](https://product-agent-team.irideas.pro/)和页脚 Build 核对已发行内容，按使用需要选择同版页面或离线读本。工程维护者见[产品定义摘录](docs/specs/product.md)及[阅读设计](docs/design/reading.md)。本项目的 GitHub Issues 和看板已退役，仅保留历史。
 
 重做后的 2.0 以软件产品的实际需要为起点，解释可靠委托、专业团队建设、通用工程方法和持续经营。真实案例独立呈现。最终正文稳定后统一更新站内宣讲与 PDF，保留 GitHub 入口。
 

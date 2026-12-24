@@ -2,7 +2,7 @@
 
 一个人能不能把尚未成熟的想法交给智能体研究，找到值得做的产品，再把专业工作放心地交出去？我们曾很快拿到可以试用的原型，也曾花几个小时等待一份实际上没有发出的征询。两种经历都发生在看似能自主推进的团队里。
 
-[**从引言开始**](./introduction.md#introduction)　·　[查全书问题地图](./map.md)　·　<a href="/2.0/downloads/reading.zip" download>取得离线读本 ZIP</a>
+[**从引言开始**](./introduction.md#introduction)　·　[查全书问题地图](./map.md)　·　[沿模型找责任](./models.md)　·　<a href="/2.0/downloads/reading.zip" download>取得离线读本 ZIP</a>
 
 ![通用工程提供可用的方法，团队建设使人能接责。产品负责团队与专业团队选择和落实条件，依据使用者的结果决定下一步。](./figures/book-overview.svg)
 
@@ -23,8 +23,8 @@
 
 ## 本次可以读到哪里 {#scope}
 
-从发现需要、判断投入到交出有效委托，再从设计、规划、建设走到验证与确认。接下来，判断[谁可以开始使用](./launch.md)、[出了问题谁还在等结果](./operate.md#obligation)，以及[下一笔投入是否值得](./iterate.md#options)。已有团队的读者可以直接从[实际承接能力](./capability.md)、[工作接续](./work-management.md)或[变化后的证据](./verify.md#reuse)进入。专业方法可沿[成果依据](./cards.md)双向查找。
+从[定位、战略和可承担的投入](./value.md)到[实际使用和持续经营](./economics.md)，把承诺和现实放在一起判断。从发现需要、判断投入到交出有效委托，再从设计、规划、建设走到验证与确认。接下来，判断[谁可以开始使用](./launch.md)、[出了问题谁还在等结果](./operate.md#obligation)，以及[下一笔投入是否值得](./iterate.md#options)。已有团队的读者可以直接从[实际承接能力](./capability.md)、[工作接续](./work-management.md)或[变化后的证据](./verify.md#reuse)进入。专业方法可沿[成果依据](./cards.md)双向查找。
 
-[专业分工表](./contributions.md#distribution)按阶段列出十四种角色的主责和共同承担，成果解读可回到对应角色和实践。工程体系中的形式化方法、跨团队实施经验与工程知识维护等专题仍在整理。需要早期完整资料时，另读 <a href="/1.0/">1.0 冻结版</a>。该版的组织术语、目录和实例按当时语境理解。跨版阅读、外部原件和历史记录需要联网。
+[专业分工表](./contributions.md#distribution)按阶段列出十四种角色的主责和共同承担，成果解读可回到对应角色和实践。遇到需要换团队、换工具的问题，可以从[跨团队采用](./adoption.md)沿[系统行为](./behavior.md)、[形式化反例](./formal.md#formal-race)或[长期决定](./notes.md)回查。当前各篇仍会随实际采用继续修订。需要早期完整资料时，另读 <a href="/1.0/">1.0 冻结版</a>。该版的组织术语、目录和实例按当时语境理解。跨版阅读、外部原件和历史记录需要联网。
 
 <span id="edition"></span>如从早期宣讲进入，可在[本版变更记录](./changes.md#build-51549499974-1)核对当时的开篇与资料。
