@@ -1,23 +1,21 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-> **2.0 研发分支**　当前可阅读的是 [1.0 正式版](https://product-agent-team.irideas.pro/)，[固定源](https://github.com/irideas/product-agent-team-book/tree/v1.0)保留该版交付时的内容。本分支用于研究软件产品研发中的工程方法、团队能力与实际产品结果。下方读路和[变更记录](CHANGELOG.md)仍对应 1.0，尚无 2.0 正式 Build。参与维护请先看[工程文档的适用范围](docs/README.md#版本与适用范围)。
+个人怎样借助 Personal Agent 判断一个软件产品是否值得投入？把哪些工作交给专业团队，如何决定交付范围，又怎样从用户实际得到的结果判断是否继续？本书以 Web 软件产品为例，研究通用工程体系、团队组织与能力，以及它们在具体产品开发中的采用。
 
-**[从引言开始阅读](https://product-agent-team.irideas.pro/introduction.html)**　·　[在线阅读：总纲与目录](https://product-agent-team.irideas.pro/read/)
+**[阅读当前正式版](https://product-agent-team.irideas.pro/)**　·　[引言](https://product-agent-team.irideas.pro/introduction.html)　·　[站内目录](https://product-agent-team.irideas.pro/read/)　·　[角色与成果](https://product-agent-team.irideas.pro/lookup/roles.html)　·　[专业实践](https://product-agent-team.irideas.pro/lookup/practices.html)　·　[资源](https://product-agent-team.irideas.pro/resources/)　·　[演示与下载](https://product-agent-team.irideas.pro/presentations/team-development/)
 
-个人怎样借助 Personal Agent 组织专业团队，把初步想法做成用户能持续使用的产品？本书以 Web 软件产品为例，讨论产品负责人怎样委托工作、团队怎样组织研发，以及使用结果怎样改变下一轮投入。
+这里是 **2.0 研发分支**。当前正式版为 1.0，尚无 2.0 正式 Build。以上链接随书站更新。页脚 Build 可查当前出版记录。要复查特定版本，请从下方固定源进入。
 
-### 顺读与查阅
+## 1.0 冻结版
 
-- **主线**　从[引言](src/book/introduction.md)进入[总纲与全书地图](src/book/read/index.md)，依次阅读[共同基础](src/book/development/basis.md)、[产品责任与专业组织](src/book/organization/index.md)、[工程采用](src/book/development/engineering.md)、[九阶段的专业应用](src/book/development/fields.md)和[持续履行与自主性](src/book/evolution/index.md)，最后读[结语](src/book/conclusion.md)。
-- **专题**　[四组专题](src/book/topics/index.md)可以独立阅读。例如，查[任职和授权](src/book/topics/team.md)、[专业分工与成果交付](src/book/topics/roles.md)、[研发信息治理](src/book/topics/workspace.md)或[产品运行与服务接管](src/book/topics/operations.md)。
-- **[查阅](https://product-agent-team.irideas.pro/lookup/)**　核对术语与模型、查[专业角色与成果](https://product-agent-team.irideas.pro/lookup/roles.html)或[专业实践](https://product-agent-team.irideas.pro/lookup/practices.html)，从专业依据追溯原件和采用范围。
-- **[资源](https://product-agent-team.irideas.pro/resources/)**　两个 ChatGPT Dots 案例分别用于日常协作和受任 Delegate 的产品工作。可阅读、复制原文和下载完整包。[原件与刊发依据](src/resources/README.md)
+- 从[引言](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/introduction.md)或[总纲与全书地图](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/read/index.md)开始，依次阅读[共同基础](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/development/basis.md)、[产品责任与专业组织](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/organization/index.md)、[工程采用](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/development/engineering.md)、[九阶段的专业应用](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/development/fields.md)和[持续履责](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/evolution/index.md)，最后读[结语](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/conclusion.md)。
+- 从[四组专题](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/topics/index.md)进入，按问题读[任职与授权](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/topics/team.md)、[跨专业协作与交件](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/topics/roles.md)、[研发信息治理](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/topics/workspace.md)或[运行与持续服务](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/book/topics/operations.md)。[角色与阶段依据](https://github.com/irideas/product-agent-team-book/tree/v1.0/src/book/topics/roles)保留实际采用的样例及出处。
+- 查[两个 ChatGPT Dots 案例](https://github.com/irideas/product-agent-team-book/blob/v1.0/src/resources/README.md)、[演示文稿与配套制品](https://github.com/irideas/product-agent-team-book/tree/v1.0/artifacts)、[变更说明](https://github.com/irideas/product-agent-team-book/blob/v1.0/CHANGELOG.md)或[整版源文件](https://github.com/irideas/product-agent-team-book/tree/v1.0)。这些链接指向当版原件。带交互的矩阵、检索和离线读本由该版源码生成。
 
-[阅读 Presentation](https://product-agent-team.irideas.pro/presentations/team-development/)，查看逐页内容和投影，取得同版 PDF、PPTX。
+## 参与 2.0 研发
 
-## 维护与出版
+从[工程文档及适用版本](docs/README.md#版本与适用范围)确认工作依据，在[工作项](https://github.com/irideas/product-agent-team-book/issues)查看当前问题与交付条件。以下源码与文档链接随开发分支变化。
 
-- [工程文档](docs/README.md)说明产品、设计、成文规范及维护方式。[变更记录](CHANGELOG.md)与站内记录同源。
-- [书稿和原图](src/book/)、[界面与目录](src/site/.vitepress/)、[Presentation 编辑源](src/presentations/team-development/)、[固定制品](artifacts/README.md)分别维护。工程文档与研究材料不作为书站页面。
-- 在仓库根使用 Node 24.24.0、npm 11.21.3 和 Python 3。执行 `npm ci --ignore-scripts`、`npm run build`、`npm run preview`。网站位于 `build/review/site`。保留整个 `build/review` 目录即可通过 book.html 或 chapters.html 离线阅读和取用附件。
-- 正常构建只读取已选技能包及 Presentation，生成目录、同源查阅页与读本。更改制品输入时依[出版维护规范](docs/operations/publishing.md)更新相应固定制品。正式发布使用 main 上明确的提交与审核过的同一份 Pages 制品。
+- [书稿和原图](src/book/)、[站点与目录](src/site/.vitepress/)、[演示编辑源](src/presentations/team-development/)和[固定制品选择](artifacts/README.md)分别维护。工程文档与研究资料不作为书站正文。
+- 使用 Node 24.24.0、npm 11.21.3 和 Python 3。在仓库根依次运行 `npm ci --ignore-scripts`、`npm run build` 和 `npm run preview`。Windows 等价步骤及重制条件见[出版操作](docs/operations/publishing.md)。
+- 网站位于 `build/review/site`。保留整个 `build/review` 目录，从 `book.html` 或 `chapters.html` 离线阅读并取得附件。本地结果只供预览。正式出版须选定主干提交的构建制品，并确认读者实际取得的版本。
