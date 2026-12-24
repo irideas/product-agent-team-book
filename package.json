@@ -8,7 +8,7 @@
   "packageManager": "npm@11.21.3",
   "scripts": {
     "build": "python3 scripts/edition_book.py && vitepress build build/edition-2 && python3 scripts/edition_book.py --finish",
-    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory build/review/site",
+    "preview": "python3 scripts/preview.py",
     "make:presentation": "python3 scripts/edition_lecture.py"
   },
   "devDependencies": {

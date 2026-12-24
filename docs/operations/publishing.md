@@ -19,7 +19,7 @@ $env:PYTHONUTF8 = '1'
 python scripts/edition_book.py
 node node_modules/vitepress/bin/vitepress.js build build/edition-2
 python scripts/edition_book.py --finish
-python -m http.server 4173 --bind 127.0.0.1 --directory build/review/site
+python scripts/preview.py
 ```
 
 从 http://127.0.0.1:4173/ 进入本次候选。按受影响的场景使用目录、搜索、正文和回链，核对页脚、独立图及旧版引用。取用本次实际选定的附件和离线包，解压到一起，断网分别打开 book.html 和 chapters.html。build/review/SHA256SUMS 包含评阅件和网站文件。部署只选 site/ 下的内容。

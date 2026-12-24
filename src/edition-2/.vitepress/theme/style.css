@@ -78,3 +78,5 @@ body { font-family: 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
 .previous-citations { margin-block:2.5rem 1rem; color:var(--vp-c-text-2); }
 .previous-citations a { display:inline-block; padding-inline:.25rem; }
 .previous-citations a:target { background:#fff3e8; color:#a33e08; outline:2px solid; }
+
+.vp-doc :is(th, td):first-child { min-width:7.5rem; }
