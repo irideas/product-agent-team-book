@@ -10,11 +10,13 @@
 
 | 工作问题 | 直接使用 | 维护责任 |
 |---|---|---|
-| 读者为什么需要它，交付到什么程度？ | [产品规格](specs/product.md) · [1.0 资源规格](https://github.com/irideas/product-agent-team-book/blob/v1.0/docs/specs/resources.md) | 产品负责人明确范围、使用条件和可接受结果 |
+| 读者为什么需要它，交付到什么程度？ | [产品规格](specs/product.md) · [1.0 资源规格](https://github.com/irideas/product-agent-team-book/blob/v1.0/docs/specs/resources.md) | 产品负责侧明确范围、使用条件和可接受结果。Chief 组织 Product Agent Team 据此维护版本化规格 |
 | 页面、文件和制品怎样共同实现这些结果？ | [阅读设计](design/reading.md) · [1.0 资源设计](https://github.com/irideas/product-agent-team-book/blob/v1.0/docs/design/resources.md) · [出版设计](design/publishing.md) | 对应设计和工程人员维护已选方案及接口 |
 | 研究如何成文，旧决定什么时候改变？ | [专业内容规范](standards/content.md) · [变更规范](standards/change.md) | 专业作者、编辑和变更负责人维护共同做法 |
 | 怎样实际制作、发布、恢复？ | [出版操作](operations/publishing.md) | 出版维护者随脚本和环境更新 |
 | 为什么曾经出错，别的项目可借鉴什么？ | [主题经验](experience/README.md) | 经历和理解问题的人记录适用条件，经验不直接约束产品 |
+
+按[两队的交接分工](standards/change.md#从产品定义到版本化规格)，Delegate 小组在产品 Wiki 交出产品定义并评议承接结果。Chief 组织 Product Agent Team 在 Code 落实有效规格、设计与计划，在原工作项记录办理与接收，在看板协调进展。两队都在 Wiki 维护各自的依据。
 
 规格规定目标，设计说明选定的实现。两者都可能先于上线。确认某项改变是否已经生效，须对照该次源提交、所选制品与公开入口。工程文档随项目公开，私有研究、逐章工作底稿和交接记录另存。
 
