@@ -6,17 +6,17 @@
 
 ## 本书实录　已经建项，为什么看不到工作 {#book-handoff}
 
-本书曾把[全书编排](https://github.com/irideas/product-agent-team-book/issues/16)、[阅读体验](https://github.com/irideas/product-agent-team-book/issues/17)和[工程交付设计](https://github.com/irideas/product-agent-team-book/issues/18)分别建成工作项。前两项已经有人接下并开始工作，第三项仍在等输入。负责统筹的人从约定的看板上却找不到这三项。只看这张板，既会低估已经占用的人力，又看不出哪项工作还得等。
+本书曾把[全书编排](https://github.com/irideas/product-agent-team-book/issues/16)、[阅读体验](https://github.com/irideas/product-agent-team-book/issues/17)和[工程交付设计](https://github.com/irideas/product-agent-team-book/issues/18)分别建成工作项。前两项已经有人接下并开始工作，第三项仍在等输入。委托方最先发现，约定的看板上找不到这三项。只看这张板，既会低估已经占用的人力，又看不出哪项工作还得等。
 
-逐项核对可以确认，三个工作项都能单独打开，却都没有进入约定的工作集。补入并按实际进度核对两端，恢复了当时的可见性。可是，下一次创建工作项的人仍可能在发出交接请求后就认为安排完毕，连转交失败时也没有确认到底谁能接手。**创建、归入工作集、确认谁能实际维护、从工作项和看板查到相同进度**，这几件事在当时的派工中可以彼此脱开。即使规则中已写明工作要入板，遗漏仍然发生了。
+团队随后逐项核实，三项都能单独打开，却都没有进入约定的工作集。补入并核对两端进度，只恢复了当时的可见性。规则早已要求入板，团队却没有说清怎样让这条规则在每次派工和接手时都生效。从不同的合法入口建项，谁来一起核对工作集归属、两端状态和未完前件？换了环境，原来的人办不到或转交失败，谁能接着办？团队没有据此设计接续办法，也没有逐个入口实际验证。把遗漏归因于平台做不到，跳过了这一步。
 
-团队把正在做的产品工作停在可接续处，另用[这一次纠错](https://github.com/irideas/product-agent-team-book/issues/19)检查实际流程。创建时指定项目，第一次读回仍可能只有归属、没有状态。团队撤掉没有实际依据的人工纳入限制，改由服务自动收取书仓中处于打开状态的工作项，核对初态和同步，并把[从工作项查到唯一有效板项的检查](https://github.com/irideas/product-agent-team-book/pull/20)用在派工前。当时用同一项重复派工和前件未完的情形，验证了检查会拒绝放行。至于普通建项能否自然入板，纠错交件时还没有下一笔真实工作可以证明。
+团队把正在做的产品工作停在可接续处，另用[这一次纠错](https://github.com/irideas/product-agent-team-book/issues/19)检查实际流程。创建时指定项目，第一次读回仍可能只有归属、没有状态。团队撤掉没有实际依据的人工纳入限制，改由服务自动收取书仓中处于打开状态的工作项，核对初态和同步，并把[从工作项查到唯一有效板项的检查](https://github.com/irideas/product-agent-team-book/pull/20)用在派工前。当时用同一项重复派工和前件未完的情形，验证了调用检查时会拒绝放行。它管不到绕过检查的入口。至于普通建项能否自然入板，纠错交件时还没有下一笔真实工作可以证明。
 
 随后真正需要的[实施规划](https://github.com/irideas/product-agent-team-book/issues/21)按普通方式建项，维护者观察到它自动进入工作集，又从原项和板项核对了当时状态。这个后例证明该次路径走通。它没有替下一位专业人员答应接手，也不能保证下一次服务一定送达事件。
 
 ## 一份约定怎样进入工作集 {#work-set}
 
-需要明确责任并持续跟进的一份工作约定，称为**工作项（Work Issue）**。**工作集（Work Set）**把需要一起管理的工作项组织起来。**工作看板（Work Board）**按当前用途呈现其中的事实。组织者要看谁在争用同一环境，接收人要看哪些交件正在等他。两种视图可以有不同的行和排序，同一工作项仍有同一份承诺。
+一项工作的对象、边界和预期结果可以独立确定，团队就能为它建立一个持久、可识别的管理对象，称为**工作项（Work Issue）**。即使工作刚提出、还有细节待澄清或仍在候选之列，它也可以有稳定的身份。建项本身不产生承诺。双方认可了什么约定、谁获准执行、谁已接下、实际做了哪一步，都要分别查实。**工作集（Work Set）**把需要一起管理的工作项组织起来。**工作看板（Work Board）**按当前用途呈现其中的事实。组织者要看谁在争用同一环境，接收人要看哪些交件正在等他。两种视图可以有不同的行和排序，指向的仍是同一工作项及其状态。
 
 派工前，组织者要能从约定的入口查到当前工作项、它在目标工作集中的唯一有效记录和两端一致的原生状态，逐一核清未完成的前件及其阻碍范围。用表格看和按列看，都应回到这份事实。若少了一行，先弄清少在哪一层。
 
@@ -122,7 +122,7 @@ DeepSeek Harness（DSH）的 [TeamTask](https://github.com/deepseek-ai/deepseek-
 
 [一项长工作里的里程碑](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/milestones.ts#L26-L93)可以保存已经取得的证据，让后续人接着做余下部分。若拆成[不同子项](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/subtasks.ts#L72-L135)，先核结束与取消的区别，再看组合接收的条件。假如前件交验后又被退回，已经引用该结果的组合也须重新判断。
 
-[工作报告与接收](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L2050-L2134)有各自的动作。没有里程碑时，消息服务完成，即使还缺显式报告，也可能进入待评议。接手代码的人还要从[实际交件](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/git-team.ts#L427-L510)找出固定提交、所据基线和集成目标。交件只缺报告时，先取回已有提交并核实观察结果，避免重做已有的修改。用哪种[评议程序](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/procedures.ts#L3-L29)、评议人与提交人是否独立，要按本次采用的条件查实。
+[工作报告与接收](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L2050-L2134)有各自的动作。没有里程碑时，若消息服务中的任务正常完成，即使还缺显式报告，[状态判定代码](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L2242-L2246)也可能把工作项转入待评议。接手代码的人还要从[实际交件](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/git-team.ts#L427-L510)找出固定提交、所据基线和集成目标。交件只缺报告时，先取回已有提交并核实观察结果，避免重做已有的修改。用哪种[评议程序](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/procedures.ts#L3-L29)、评议人与提交人是否独立，要按本次采用的条件查实。
 
 只看[板上的列](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/mailroom-client.ts#L3517-L3528)也会误判。Active 包含已指派和运行中，Blocked 包含受阻和仍待查实，Closed 包含完成和取消。若接班人只知道“已结束”，就追查这次结束到底免除了哪一项义务，是否还有用户拿不到资料。
 
