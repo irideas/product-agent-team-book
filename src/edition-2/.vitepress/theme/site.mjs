@@ -19,13 +19,12 @@ const tabs=[['valuem','开发与经营'],['orgm','组建团队'],['engm','建设
 const gh='<a href="https://github.com/irideas/product-agent-team-book" rel="noopener" target="_blank">GitHub ↗</a>'
 let extraFiles={}
 const images=new Map()
-const src=(p)=>{let b=fs.readFileSync('public/'+p);images.set(p,sha(b));return 'data:image/'+(p.endsWith('svg')?'svg+xml':p.endsWith('.webp')?'webp':'png')+';base64,'+b.toString('base64')}
+const src=(p)=>{let b=fs.readFileSync('public/'+p);images.set(p,sha(b));return 'data:image/'+(p.endsWith('svg')?'svg+xml':'png')+';base64,'+b.toString('base64')}
 let embedded=body.replace(/<a class="diagram" id="(pic-\d+)" href="([^"]+)"([^>]*)><img alt="([^"]*)" src="([^"]+)">/g,(m,i,f,x,alt,w)=>{
  if(f!==w)throw Error(i)
  return '<a class="diagram" id="'+i+'" href="#'+i+'"'+x+'><img alt="'+alt+'" src="'+src(f)+'">'
 })
 let downloadURL='data:application/zip;base64,'+fs.readFileSync('public/versioned-reading.zip').toString('base64')
-if(info.presentation)embedded=embedded.replace('href="downloads/presentation.pdf"','href="presentation.pdf"')
 embedded=embedded.replace('href="versioned-reading.zip"','download="versioned-reading.zip" href="'+downloadURL+'"')
 for(const mode of ['web','book','chapters']){
  const online=mode==='web',continuous=mode==='book', file=online?'index.html':mode+'.html'
@@ -33,7 +32,7 @@ for(const mode of ['web','book','chapters']){
  const files=online?'<a download href="downloads/reading.zip">保存两种读本</a><a download href="book.html">连续 HTML</a><a download href="chapters.html">分章 HTML</a><a download href="versioned-reading.zip">版本化阅读资料</a><a href="../1.0/index.html">1.0 冻结版</a>':'<a href="'+(continuous?'chapters':'book')+'.html">同包'+(continuous?'分章':'连续')+'读本</a>'
  const html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+(info.production?'':'<meta name="robots" content="noindex,nofollow">')+'<meta name="referrer" content="no-referrer"><title>'+d.title+' · '+stamp+'</title><link rel="icon" href="data:,"><style>'+css+'</style><script>document.documentElement.className="boot"</script><noscript><style>.script,.find,.toc{display:none!important}.diagram:target img{width:1150px;max-width:none}.diagram:target{overflow:auto}.shelf details{display:block}.left{display:block;max-height:340px;position:static}.chapter{display:block!important}</style></noscript></head><body data-mode="'+mode+'"><a class="skip" href="#main">跳到正文</a>'+
  '<header><div class="head"><div class="identity"><button type="button" class="script" id="toggle" aria-controls="directory" aria-expanded="true">收起目录</button><a class="brand" href="#home">Product Agent Team <span>2.0</span></a></div><button type="button" class="find" aria-haspopup="dialog">搜索全书 <kbd>Ctrl K</kbd></button><div class="utilities"><details id="save"><summary>'+ (online?'离线阅读':edition)+'</summary><div>'+files+gh+'</div></details><span class="repo">'+gh+'</span></div></div>'+
- '<nav class="tabs" aria-label="阅读入口">'+tabs+(info.presentation?link('presentation','宣讲'):'')+'</nav><div class="tools"><button id="menu" class="script">☰ 目录</button><button id="back" class="return" hidden>返回</button><a id="mobileTop" href="#home">全书概览</a><button id="outline" class="script">本章 ›</button></div></header>'+
+ '<nav class="tabs" aria-label="阅读入口">'+tabs+(online&&info.presentation?'<a href="downloads/presentation.pdf">宣讲 PDF</a>':'')+'</nav><div class="tools"><button id="menu" class="script">☰ 目录</button><button id="back" class="return" hidden>返回</button><a id="mobileTop" href="#home">全书概览</a><button id="outline" class="script">本章 ›</button></div></header>'+
  '<div class="shell"><aside class="left" id="directory">'+shelf+'<div class="meta">'+esc(stamp)+'<br>'+edition+(info.production?'':'　·　未发行')+'</div></aside><main id="main" tabindex="-1"><noscript>脚本已关闭。以下按章连续排印。可通过页面查找定位文字，展开卡片查看详情，使用浏览器后退回到原处。</noscript>'+
  (online?body:embedded)+'</main><aside class="toc"><strong>本章内容</strong><nav id="right" aria-label="本章标题"></nav><div class="meta">'+esc(stamp)+'</div></aside></div>'+
  '<footer>'+link('home','全书目录')+'　'+link('changes','本版变更说明')+'　'+link(info.anchor,stamp)+'　'+gh+'</footer>'+

@@ -11,6 +11,14 @@ from zipfile import ZipFile
 EDITION = "4aa21aa4f42780fff1c5b1c9256879fa6d32e909"
 ARCHIVE = "117838716a856f4d948b2fd0eba0c043e7a3be7262ea1bb1f5b388d8f0d11982"
 
+# These names belong only to the frozen edition. Keep all chapter redirects.
+FROZEN_ONLY = frozenset({
+    "downloads/dots-collaboration-improvement.zip",
+    "downloads/dots-delegate-collaboration.zip",
+    "downloads/lecture.ppt", "downloads/lecture.pptx", "team-development.pdf",
+    *(f"lecture/{n:02}.webp" for n in range(1, 145)),
+})
+
 
 def old_link(path):
     """GitHub Pages cannot see a fragment. Carry the original reference in the browser."""
@@ -40,7 +48,7 @@ def mount(site):
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(body)
             # Preserve issued public citations only. No second app, bundles or search at root.
-            if name in {"index.html", "404.html"}:
+            if name in {"index.html", "404.html"} or name in FROZEN_ONLY:
                 continue
             if name.endswith(".html"):
                 body = old_link(name.removesuffix("index.html") if name.endswith("/index.html") else name)

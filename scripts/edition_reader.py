@@ -23,6 +23,7 @@ class Reader(HTMLParser):
         self.case_links = []
         self.routes = Counter()
         self.models = None
+        self.pdf_links = 0
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
@@ -52,6 +53,8 @@ class Reader(HTMLParser):
         if tag!='a':
             return
         href = fields.get('href','')
+        if href == 'downloads/presentation.pdf':
+            self.pdf_links += 1
         if href.startswith('data:application/zip;base64,'):
             self.models = b64decode(href.split(',',1)[1],validate=True)
         if href.startswith('#'):
@@ -116,11 +119,11 @@ class Reader(HTMLParser):
             raise ValueError('Role route mismatch')
         if sum(n for (k,t),n in self.routes.items() if k=='practices' and re.fullmatch(r'L\d+',t))!=425:
             raise ValueError('Practice route mismatch')
-        if sum(bool(re.fullmatch(r'L\d+',k)) for k in self.ids)!=286 or len(self.images)!=45+info.get("lecturePages",0):
+        if sum(bool(re.fullmatch(r'L\d+',k)) for k in self.ids)!=286 or len(self.images)!=45:
             raise ValueError('Missing cards or figures')
 
 
-def export(edition,review,info):
+def export(edition, review, info, lecture_targets):
     reader = None
     for filename in ['index.html','book.html','chapters.html']:
         page = Reader()
@@ -130,6 +133,10 @@ def export(edition,review,info):
         page.feed(raw)
         page.close()
         page.check(info)
+        if lecture_targets - page.ids:
+            raise ValueError('Missing PDF targets: '+repr(lecture_targets-page.ids))
+        if page.pdf_links != int(filename == 'index.html' and bool(info['presentation'])):
+            raise ValueError('Lecture link and selection differ: '+filename)
         if reader is None:
             reader = page
             images = [(edition/x).read_bytes() for x in page.images]
@@ -145,8 +152,6 @@ def export(edition,review,info):
     (edition/'downloads').mkdir(exist_ok=True)
     with ZipFile(edition/'downloads/reading.zip','w') as package:
         members=['book.html','chapters.html','build.json','versioned-reading.zip']
-        if info['presentation']:
-            members.append('downloads/presentation.pdf')
         for name in members:
             item = ZipInfo(name.split("/")[-1])
             item.create_system = 3

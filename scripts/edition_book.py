@@ -185,7 +185,7 @@ def read_book(source=SOURCE):
 
 
 def lecture_title():
-    """A null selection never opens slide sources or the historical PDF."""
+    """A null selection never opens the lecture source or the historical PDF."""
     title = read_json(SOURCE / 'publication.json')['presentation']
     if title is not None and (not isinstance(title, str) or not title.strip() or '\\n' in title):
         raise ValueError('Expected a lecture title or null')
@@ -193,16 +193,29 @@ def lecture_title():
 
 
 def selected_lecture(title, drafts):
+    # Old slide exports must not survive in the current edition, even when disabled.
+    if any(p.is_file() and p.relative_to(TALK).as_posix() not in {'presentation.pdf', 'manifest.json'}
+           for p in TALK.rglob('*')):
+        raise ValueError('Unexpected lecture artifact')
     if title is None:
         return {}
     expected = read_json(TALK/'manifest.json')
-    if not slides() or manifest(drafts) != expected:
+    lecture_rows(drafts)
+    if manifest(drafts) != expected:
         raise ValueError('Lecture inputs or outputs changed. Remake and review the lecture.')
     return expected['files']
 
 
-def slides():
-    return read_json(SOURCE / 'lecture.json')
+def lecture_rows(drafts):
+    """Only allow chapter IDs and headings from this edition, never legacy page URLs."""
+    rows = read_json(SOURCE / 'lecture.json')
+    if not rows:
+        raise ValueError('Empty lecture')
+    for row in rows:
+        target = row[2]
+        if not re.fullmatch(r'[\w-]+', target) or re.sub(r'-h\d+$', '', target) not in drafts:
+            raise ValueError('Choose an in-book lecture target: '+target)
+    return rows
 
 
 def manifest(book):
@@ -214,9 +227,8 @@ def manifest(book):
     # Includes selected, resolved card bodies. Changes to an unrelated 1.0 file don't affect the talk.
     sources.update({p.as_posix():digest(p) for p in (SOURCE/'references').glob('*') if p.is_file()})
     sources.update({name + '.md': sha256(text.encode('utf-8')).hexdigest() for name, text in book.items()})
-    paths = ['presentation.pdf', *(f'slides/{i:02}.webp' for i in range(1, len(slides())+1))]
     return {'version': '2.0', 'inputs': sources,
-            'files': {file: sha256((TALK/file).read_bytes()).hexdigest() for file in paths}}
+            'files': {'presentation.pdf': digest(TALK/'presentation.pdf')}}
 
 
 def identity():
@@ -274,6 +286,9 @@ def inputs(book):
     paths = figs + diagrams + [SOURCE/n for n in ('publication.json','contents.json')]
     for folder in ['references','materials','chapters','.vitepress']:
         paths.extend(p for p in (SOURCE/folder).rglob('*') if p.is_file())
+    if lecture_title():
+        paths.extend([SOURCE/'lecture.json', Path('scripts/edition_figures.cjs'),
+                      TALK/'manifest.json', TALK/'presentation.pdf'])
     paths.extend(Path('scripts').glob('edition_*.py'))
     paths.extend(map(Path,['scripts/edition_flow.cjs','scripts/frozen_site.py','changes/2.0.md',
                            'package-lock.json','package.json']))
@@ -305,17 +320,6 @@ def stage():
         info['anchor'] = 'candidate-'+info['sourceDigest'][:12]
     info['presentation'] = lecture_title()
     files = selected_lecture(info['presentation'], book['srcs'])
-    if files:
-        # A selected lecture must address the current book, never a retired route.
-        lesson = ['# '+info['presentation'], '[取得同版宣讲 PDF](downloads/presentation.pdf)']
-        for i,(key,title,ref,question,*points) in enumerate(slides(),1):
-            if ref.split('-h')[0] not in book['srcs']:
-                raise ValueError('Choose an in-book lecture target: '+ref)
-            lesson.extend([f'## {i:02}　{title}',f'![第 {i} 页　{title}](slides/{i:02}.webp)',
-                           question, *points, f'[查阅正文](#{ref})'])
-        book['srcs']['presentation']='\n\n'.join(lesson)
-        book['catalog']['groups'].append(['宣讲',4,['presentation']])
-        book['lecturePages']=len(slides())
     info['inputs'] = sources
     info['sources'] = read_json(SOURCE/'references/manuscripts.json')
     empty_generated(OUTPUT)
@@ -325,10 +329,9 @@ def stage():
     for p in figs:
         shutil.copyfile(p, public/'assets'/p.name)
     material_zip(public/'versioned-reading.zip',book)
-    for name in files:
-        path=public/name if '/' in name else public/'downloads'/name
-        path.parent.mkdir(exist_ok=True)
-        shutil.copyfile(TALK/name,path)
+    if files:
+        (public/'downloads').mkdir(exist_ok=True)
+        shutil.copyfile(TALK/'presentation.pdf',public/'downloads/presentation.pdf')
     label,anchor,rev = info['label'],info['anchor'],info['sha']
     repo = 'https://github.com/irideas/product-agent-team-book'
     record = f'## {label}\n\n[构建基线 {rev[:10]}]({repo}/tree/{rev})'
@@ -339,7 +342,6 @@ def stage():
     record += '\n\n构建时间只标识制作。开放范围和实际服务须另核。'
     changes = Path('changes/2.0.md').read_text(encoding='utf-8')
     book['srcs']['changes'] = changes.replace('\n\n','\n\n'+record+'\n\n',1)
-    info['lecturePages']=book.get('lecturePages',0)
     (OUTPUT/'index.md').write_text('# '+book['catalog']['title']+'\n',encoding='utf8')
     for p,obj in [(OUTPUT/'prepared.json',book),(public/'build.json',info)]:
         p.write_bytes((json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
@@ -398,7 +400,8 @@ def finish():
     dist = OUTPUT/'.vitepress/dist'
     info = read_json(dist/'build.json')
     current=identity()
-    if (info['inputs'] != inputs(read_book())[0] or info['sha'] != current['sha']
+    book = read_book()
+    if (info['inputs'] != inputs(book)[0] or info['sha'] != current['sha']
             or info['presentation'] != lecture_title() or info['production'] != ('run' in current)
             or any(info.get(k)!=current.get(k) for k in ('run','attempt'))):
         raise ValueError('Inputs or build mode changed during assembly')
@@ -409,17 +412,18 @@ def finish():
     mount(site)
     prior_citations(edition)
     issued_routes(edition)
+    if (edition/'slides').exists() or (edition/'presentation.html').exists():
+        raise ValueError('Unexpected slide output')
+    pdf = edition/'downloads/presentation.pdf'
+    targets = set()
     if info['presentation']:
-        files=selected_lecture(info['presentation'],read_book()['srcs'])
-        for name,expected in files.items():
-            path=edition/name if '/' in name else edition/'downloads'/name
-            if sha256(path.read_bytes()).hexdigest()!=expected:
-                raise ValueError('Staged lecture changed: '+name)
-        shutil.copyfile(TALK/'manifest.json', REVIEW/'lecture.json')
-        shutil.copyfile(edition/'downloads/presentation.pdf', REVIEW/'presentation.pdf')
-    elif (edition/'slides').exists() or (edition/'downloads/presentation.pdf').exists() or (edition/'presentation.html').exists():
+        files = selected_lecture(info['presentation'], book['srcs'])
+        targets = {row[2] for row in lecture_rows(book['srcs'])}
+        if digest(pdf) != files['presentation.pdf']:
+            raise ValueError('Staged lecture changed')
+    elif pdf.exists():
         raise ValueError('Unselected lecture in current edition')
-    export(edition,REVIEW,info)
+    export(edition, REVIEW, info, targets)
     listing = ''.join(f'{sha256(p.read_bytes()).hexdigest()}  {p.relative_to(REVIEW).as_posix()}\n'
                       for p in sorted(REVIEW.rglob('*')) if p.is_file())
     (REVIEW/'SHA256SUMS').write_bytes(listing.encode('utf-8'))

@@ -102,7 +102,7 @@ function make(k){
  }
  if(k==='flow'||k==='cardset'||k==='method'||k==='rolesT')out=out.replace(/<td>—<\/td>/g,'<td>未列单项</td>')
  out=decorateText(out,k).replace(/<button [^>]*class="copy"><\/button>/g,'')
- out=out.replace(/<img [^>]*src="(?:\.\/)?((?:assets|slides)\/[A-Za-z0-9._-]+)"[^>]*>/g,(m,f)=>{
+ out=out.replace(/<img [^>]*src="(?:\.\/)?(assets\/[A-Za-z0-9._-]+)"[^>]*>/g,(m,f)=>{
  let alt=m.match(/alt="([^"]*)"/)?.[1]||titles[k]
  let id='pic-'+(++figcount)
  return '<a class="diagram" id="'+id+'" href="'+f+'" aria-label="放大图示 · '+alt+'"><img alt="'+alt+'" src="'+f+'"><span>放大查看</span></a>'
@@ -182,8 +182,8 @@ put('ui-data.json',JSON.stringify({groups,footerOnly,allheads,titles,search,buil
 put('paths.json',JSON.stringify(paths))
 let found=new Set([...article.matchAll(/ id="(.*?)"/g)].map(x=>x[1])),bad=[...new Set(Object.values(paths).map(v=>v[1]).filter(id=>!found.has(id)))]
 console.log('articles',sections.length,'cards',cardTally,'cardrefs',refcount,'figures',figcount,'missing',missing,'broken',bad.slice(0,12),bad.length)
-console.log('unresolved:',[...article.matchAll(/(?:href|src)="(?!https?:|#|assets\/|slides\/|downloads\/presentation\.pdf|versioned-reading)(.*?)"/g)].map(m=>m[1]).slice(0,6))
-if (bad.length || sections.length!==61+Number(!!revision.presentation) || figcount!==45+revision.lecturePages || cardTally!==286)
+console.log('unresolved:',[...article.matchAll(/(?:href|src)="(?!https?:|#|assets\/|versioned-reading)(.*?)"/g)].map(m=>m[1]).slice(0,6))
+if (bad.length || sections.length!==61 || figcount!==45 || cardTally!==286)
   throw Error('Incomplete reading surface, see counts above')
-if (/\b(?:href|src)="(?!https?:|#|assets\/|slides\/|downloads\/presentation\.pdf|versioned-reading)/.test(article))
+if (/\b(?:href|src)="(?!https?:|#|assets\/|versioned-reading)/.test(article))
   throw Error('Unresolved relative link')

@@ -11,7 +11,7 @@ from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.cidfonts import UnicodeCIDFont
 
-from edition_book import SOURCE, TALK, read_book, manifest, slides, lecture_title
+from edition_book import TALK, read_book, manifest, lecture_rows, lecture_title
 
 INK = '#113344'
 TEAL = '#07695f'
@@ -38,9 +38,7 @@ def draw_paragraph(draw, x, y, text, width, size, colour=INK, bold=False):
 
 
 def address(target):
-    slug, marker, anchor = target.partition('#')
-    path = '' if slug == 'index' else slug+'.html'
-    return 'https://product-agent-team.irideas.pro/2.0/' + path + marker + anchor
+    return 'https://product-agent-team.irideas.pro/2.0/#' + target
 
 
 def page(row, number, count):
@@ -52,7 +50,8 @@ def page(row, number, count):
     d.text((1520, 41), f'{number:02}    /    {count:02}', font=face(25, True), fill=TEAL, anchor='ra')
     assert draw_paragraph(d, 75, 94, title, 1450, 58, INK, True) < 200, title
     if len(body) == 2:
-        img = Image.open('build/lecture-figures/' + body[1] + '.png')
+        png = subprocess.check_output(['node', 'scripts/edition_figures.cjs', body[1]])
+        img = Image.open(BytesIO(png))
         img.thumbnail((955, 600), Image.Resampling.LANCZOS)
         im.paste(img, (70 + (955-img.width)//2, 197 + (600-img.height)//2))
         end = draw_paragraph(d, 1075, 242, lead, 420, 36, TEAL, True)
@@ -78,21 +77,17 @@ def main():
     title = lecture_title()
     if title is None:
         raise SystemExit("No lecture selected for this edition of the text")
-    subprocess.run(['node', 'scripts/edition_figures.cjs'], check=True)
-    (TALK / 'slides').mkdir(exist_ok=True, parents=True)
+    book = read_book()
+    rows = lecture_rows(book['srcs'])
+    TALK.mkdir(exist_ok=True, parents=True)
     pdfmetrics.registerFont(UnicodeCIDFont('STSong-Light'))
     pdf = canvas.Canvas(str(TALK/'presentation.pdf'), pagesize=(960, 540), invariant=1)
     pdf.setTitle('Product Agent Team 2.0 · ' + title)
-    rows = slides()
     for number, row in enumerate(rows, 1):
         im = page(row, number, len(rows))
         url = address(row[2])
         note = '\n'.join([row[1], *row[3:(5 if len(row)==6 else None)], url])
-        im.save(TALK / 'slides' / f'{number:02}.webp', quality=94, method=5)
-        out = BytesIO()
-        im.save(out, 'PNG')
-        raw = out.getvalue()
-        pdf.drawImage(ImageReader(BytesIO(raw)), 0, 0, 960, 540)
+        pdf.drawImage(ImageReader(im), 0, 0, 960, 540)
         pdf.linkURL(url, (0, 0, 960, 540), relative=0)
         pdf.bookmarkPage(row[0])
         pdf.addOutlineEntry(row[1], row[0])
@@ -103,9 +98,9 @@ def main():
         pdf.drawText(txt)
         pdf.showPage()
     pdf.save()
-    data = manifest(read_book())
+    data = manifest(book)
     (TALK/'manifest.json').write_bytes((json.dumps(data, ensure_ascii=False, indent=2)+'\n').encode())
-    print(len(rows), 'review web slides, PDF and their links before adoption')
+    print(len(rows), 'PDF pages. Review the PDF and its links before adoption.')
 
 
 if __name__ == '__main__':

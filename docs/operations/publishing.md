@@ -47,9 +47,9 @@ Pop-Location
 
 ## 重制或更换选件
 
-开发分支的 [publication.json](../../src/edition-2/publication.json) 决定本次选择。`presentation` 为 `null` 时，当前导航与正文不得指向旧宣讲。组装不读取讲稿、演示清单和旧 PDF。下载包包含两种读本、同版阅读模型与构建身份。保留历史交付源及其清单供查证。
+开发分支的 [publication.json](../../src/edition-2/publication.json) 决定本次选择。`presentation` 为 `null` 时，当前导航与正文不得指向旧宣讲。组装不读取讲稿、演示清单和旧 PDF。下载包包含两种读本、同版阅读模型与构建身份。历史交付源及其完整旧清单按对应提交追溯。
 
-最终正文稳定后才将该值设为本次宣讲的正式题名。更新同源讲稿、图和参阅目标。此时选件缺失、输入或实际制品变化都会阻止组装。需要重新制作时，在装有可见 Chrome、微软雅黑、Python 的 Pillow、ReportLab 和 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。Playwright 可按模块名查找或用 PW26 指定已安装模块路径。制作机使用同一份源文件，勿在制作期间修改稿件。检查每页图文、讲解及定位，逐页确认站内宣讲和 PDF 采用相同材料，指向同版正文。核对宣讲的独立下载文件只有 PDF，提交 artifacts/editions/2.0 完整一组，再作常规构建。CI 不重制演示。
+最终正文稳定后再更新讲稿、图和参阅位置，将 `presentation` 设为正式题名。讲稿第三项填当前章节或标题的精确 ID，例如 `intro`。在有可见 Chrome、微软雅黑、Pillow、ReportLab 及 Node Playwright 的 Windows 制作机上执行 `python scripts/edition_lecture.py`。如有需要，PW26 可指定已安装的 Playwright 模块路径。图像只在内存中传给 PDF 制作程序。核对每页讲解及正文落点，原位更新 `artifacts/editions/2.0/presentation.pdf` 和 `manifest.json`，不保留逐页图、其他演示格式或平行副本。普通 CI 仅校验并选用固定 PDF。确认站内入口只指向该文件，离线包仍含两读本、构建身份和随章模型。
 
 1.0 只按[固定适配件](https://github.com/irideas/product-agent-team-book/tree/4aa21aa4f42780fff1c5b1c9256879fa6d32e909)组装，不用 2.0 的站点生成器回写旧稿。首次切换或分流改变时，实际验证旧地址、旧图、旧锚点、下载和旧页脚，区别旧首页分流与原始字节。保留原始来源及清单。
 

@@ -6,9 +6,41 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import edition_book
+import frozen_site
+from io import BytesIO
+from zipfile import ZipFile
 from pathlib import Path
 
 from edition_book import SOURCE, read_book, selected_cards
+
+
+class FrozenSiteTest(unittest.TestCase):
+    def test_legacy_copies_only_in_frozen_edition(self):
+        names = {'downloads/dots-collaboration-improvement.zip',
+                 'downloads/dots-delegate-collaboration.zip', 'team-development.pdf',
+                 'downloads/lecture.pptx', 'downloads/lecture.ppt'}
+        names.update(f'lecture/{n:02}.webp' for n in range(1, 145))
+        self.assertEqual(frozen_site.FROZEN_ONLY, names)
+        keep = {'diagram.svg', 'other.zip', 'other.pdf', 'other.webp'}
+        data = BytesIO()
+        with ZipFile(data, 'w') as z:
+            for name in names | keep | {'index.html', 'chapter/index.html'}:
+                z.writestr(name, name.encode())
+        raw = data.getvalue()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(
+                frozen_site, 'ARCHIVE', frozen_site.sha256(raw).hexdigest()), patch.object(
+                frozen_site.subprocess, 'run') as probe, patch.object(
+                frozen_site.subprocess, 'check_output', return_value=raw):
+            probe.return_value.returncode = 0
+            root = Path(tmp)
+            (root/'2.0').mkdir()
+            (root/'2.0/index.html').write_bytes(b'<head></head>')
+            (root/'2.0/404.html').write_bytes(b'404')
+            frozen_site.mount(root)
+            for name in names | keep:
+                self.assertEqual((root/'1.0'/name).read_bytes(), name.encode())
+                self.assertEqual((root/name).exists(), name in keep)
+            self.assertIn(b'/1.0/chapter/', (root/'chapter/index.html').read_bytes())
 
 
 class HistoryTest(unittest.TestCase):
@@ -148,20 +180,33 @@ class LookupTest(unittest.TestCase):
 
     def test_changes_after_selection(self):
         folder = self.source / "sample"
-        (folder / "slides").mkdir(parents=True)
-        (folder / "slides/01.webp").write_bytes(b"example")
+        folder.mkdir()
         (folder / "presentation.pdf").write_bytes(b"example")
-        for name, value in (("publication", '{"presentation":"资料"}'), ("lecture", '[[]]')):
+        lecture = '[["start","资料","intro","正文"]]'
+        for name, value in (("publication", '{"presentation":"资料"}'), ("lecture", lecture)):
             (self.source / f"{name}.json").write_text(value, encoding='utf-8')
         with patch.object(edition_book, "SOURCE", self.source), patch.object(edition_book, "TALK", folder):
             book = read_book(self.source)['srcs']
             (folder / "manifest.json").write_text(json.dumps(edition_book.manifest(book)), encoding='utf-8')
-            self.assertEqual(len(edition_book.selected_lecture("资料", book)), 2)
+            self.assertEqual(set(edition_book.selected_lecture("资料", book)), {"presentation.pdf"})
+            with self.assertRaisesRegex(ValueError, "in-book lecture target"):
+                edition_book.lecture_rows({})
             with self.assertRaisesRegex(ValueError, "changed"):
                 edition_book.selected_lecture("资料", dict(book, index="修订"))
             (folder / "presentation.pdf").write_bytes(b"different")
             with self.assertRaisesRegex(ValueError, "changed"):
                 edition_book.selected_lecture("资料", book)
+
+    def test_reject_extra_lecture_artifacts(self):
+        folder = self.source / "sample"
+        folder.mkdir()
+        with patch.object(edition_book, "TALK", folder):
+            for name in ('01.webp', 'talk.ppt', 'talk.pptx', 'another.pdf'):
+                extra = folder / name
+                extra.touch()
+                with self.assertRaisesRegex(ValueError, "Unexpected lecture artifact"):
+                    edition_book.selected_lecture(None, {})
+                extra.unlink()
 
     def test_unknown_result(self):
         path = self.refs / "practice-links.json"

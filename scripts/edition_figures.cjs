@@ -4,19 +4,17 @@ const fs = require('node:fs')
 const { pathToFileURL } = require('node:url')
 
 async function render() {
+  const name = process.argv[2]
+  if (!/^[a-zA-Z0-9_-]+$/.test(name || '')) throw Error('Expected an illustration name')
+  const file = 'src/edition-2/figures/' + name + '.svg'
+  const [, w, h] = fs.readFileSync(file, 'utf8').match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/)
   const browser = await chromium.launch({ channel: 'chrome', headless: false })
   try {
     const page = await browser.newPage({deviceScaleFactor: 2})
-    fs.mkdirSync('build/lecture-figures', {recursive:true})
-    const pages = JSON.parse(fs.readFileSync('src/edition-2/lecture.json', 'utf8'))
-    for (const row of pages.filter(r => r.length === 6)) {
-      const file = 'src/edition-2/figures/' + row[5] + '.svg'
-      const [, w, h] = fs.readFileSync(file, 'utf8').match(/viewBox="0 0 (\d+) (\d+)"/)
-      await page.setViewportSize({width:+w,height:+h})
-      await page.goto(pathToFileURL(file).href)
-      await page.evaluate(() => document.fonts.ready)
-      await page.screenshot({path:'build/lecture-figures/'+row[5]+'.png'})
-    }
+    await page.setViewportSize({width:Math.ceil(+w),height:Math.ceil(+h)})
+    await page.goto(pathToFileURL(file).href)
+    await page.evaluate(() => document.fonts.ready)
+    process.stdout.write(await page.screenshot({type:'png'}))
   } finally { await browser.close() }
 }
 render().catch(err => {console.error(err); process.exitCode = 1})
