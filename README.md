@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。主干提供原生 VitePress 阅读工程，选用两篇现有稿件验证真实页面、导航和刷新。这里的选稿范围不代表下次出版的目录。
+[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。仓库中的 2.0 原生阅读工程尚未发布。当前可从[首页](src/book/index.md)读到[个人智能体怎样协助](src/book/chapters/help.md)和[一项工作如何接续](src/book/chapters/work.md)。这组现有输入用于复验工程，正式开篇须用实际接收的稿图替换后再交验。
 
 ## 本地核对
 
@@ -12,7 +12,7 @@ npm run check
 npm run preview
 ```
 
-打开 http://127.0.0.1:4173/ ，依次进入[个人智能体怎样协助](src/book/chapters/help.md)和[一项工作如何接续](src/book/chapters/work.md)。读回后在预览终端按 `q` 和回车，检查监听已退出。开发时可用 `npm run dev`。
+打开 http://127.0.0.1:47117/ ，从书目或正文进入文章，定位一节并刷新，确认篇名、节位和返回路径。预览后按 Ctrl+C，确认端口释放。`npm run dev` 使用同一地址，须与预览分时运行。
 
 ## 维护入口
 

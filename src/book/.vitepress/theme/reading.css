@@ -1,0 +1,54 @@
+:root {
+  --vp-font-family-base: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --vp-layout-max-width: 100%;
+  --vp-sidebar-width: 17rem;
+  --vp-nav-height: 5.5rem;
+  --vp-c-text-1: #222f3d;
+  --vp-c-text-2: #465d73;
+  --vp-c-brand-1: #075e99;
+  --vp-sidebar-bg-color: #fafcff;
+}
+
+.VPNavBarTitle .title > span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  line-height: 1.4;
+}
+
+.VPSidebarItem .link[aria-current="page"] {
+  background: #e5f2fc;
+  box-shadow: inset 3px 0 var(--vp-c-brand-1);
+  padding-inline-start: .5rem;
+  font-weight: 600;
+}
+
+body :focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.VPDoc .content-container,
+.VPDoc.has-aside .content-container {
+  max-width: 48.75rem;
+}
+
+.VPDoc .vp-doc {
+  font-size: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.VPDoc .vp-doc :is(p, li) { line-height: 1.82; }
+.VPDoc .vp-doc :is(h1,h2,h3,h4) { text-wrap: pretty; }
+
+@media (min-width: 60rem) {
+  .VPDoc.has-sidebar { padding-inline: 0; }
+  .VPDoc.has-sidebar .content { min-width: 0; padding-inline: 1.5rem; }
+  .VPDoc.has-sidebar .aside { flex: 0 0 14rem; padding-inline: 0; }
+  .VPDoc .aside-content { padding-inline-end: 1rem; }
+}
+
+@media (max-width: 26rem) {
+  .VPNavBarTitle .title { font-size: .9375rem; }
+  .VPDoc .vp-doc h1 { font-size: 1.625rem; }
+}

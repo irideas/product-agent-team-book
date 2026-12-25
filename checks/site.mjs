@@ -1,27 +1,86 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
+import { expected } from './selection.mjs'
 
 const root = 'src/book/.vitepress/dist/'
-const pages = [
-  ['index.html', '从个人委托到工作交接', '请助手调查一件事'],
-  ['chapters/help.html', '个人智能体怎样协助', '每次打开软件'],
-  ['chapters/work.html', '一项工作如何接续', '换人接手时']
-]
+const files = readdirSync(root, { recursive: true }).map(s => s.replaceAll('\\', '/'))
+const pages = new Map(files.filter(file => file.endsWith('.html'))
+  .map(file => [file, readFileSync(root + file, 'utf8')]))
+const routes = expected.map(page => page.source.replace(/\.md$/, '.html'))
+const links = html => [...html.matchAll(/<a\b[^>]*\shref="([^"]+)"[^>]*>/g)]
+const origin = 'https://book.invalid'
 
-test('输出只有首页、两篇独立文章及框架的错误页', () => {
-  const actual = readdirSync(root, { recursive: true }).map(s => s.replaceAll('\\', '/'))
-  assert.deepEqual(actual.filter(s => s.endsWith('.html')).sort(), ['404.html', ...pages.map(p => p[0])].sort())
-  assert.ok(!actual.some(s => /\.(zip|pptx?|pdf)$/i.test(s)))
+function checkPages(output) {
+  assert.deepEqual([...output.keys()].sort(), ['404.html', ...routes].sort(), '选稿范围不符')
+  const headings = new Map()
+  for (const [path, html] of output) {
+    const anchors = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1])
+    headings.set(path, new Set(anchors))
+  }
+  for (const [i, path] of routes.entries()) {
+    const { title, excerpt, anchors, references = [], images = [] } = expected[i]
+    const html = output.get(path)
+    const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]
+    assert.ok(body?.match(/<h1\b[^>]*>([^<]+)/)?.[1].trim() === title && body.includes(excerpt), '错页或缺正文 ' + path)
+    const ids = [...body.matchAll(/<h[1-6]\b[^>]*\sid="([^"]+)"/g)].map(m => m[1])
+    assert.equal(new Set(ids).size, ids.length, '重复节锚 ' + path)
+    for (const id of anchors) assert.ok(ids.includes(id), '缺节锚 ' + path + '#' + id)
+    const base = origin + '/' + path
+    const citations = links(body).map(([, href]) => new URL(href, base).href)
+    for (const ref of references) {
+      assert.ok(citations.includes(new URL(ref, base).href), '缺正文引用 ' + path + ' → ' + ref)
+    }
+    const pictures = [...body.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)]
+    assert.equal(pictures.length, images.length, '缺图或多图 ' + path)
+    for (const [, src] of pictures) {
+      if (src.startsWith('data:image/')) continue
+      const asset = new URL(src, base)
+      assert.ok(asset.origin === origin && files.includes(decodeURIComponent(asset.pathname.slice(1))),
+        '图不可取 ' + src)
+    }
+    const sidebar = html.match(/<nav [^>]*id="VPSidebarNav"[^>]*>([\s\S]*?)<\/nav>/)?.[1]
+    assert.ok(sidebar, '缺书目 ' + path)
+    const entries = links(sidebar)
+    const hrefs = routes.map(file => file === 'index.html' ? '/' : '/' + file)
+    assert.deepEqual(entries.map(m => m[1]), hrefs, '全书次序 ' + path)
+    assert.deepEqual(entries.filter(m => m[0].includes('aria-current="page"')).map(m => m[1]),
+      [hrefs[i]], '当前篇 ' + path)
+
+    for (const [, href] of links(html)) {
+      const url = new URL(href, base)
+      if (url.origin !== origin) continue
+      const target = decodeURIComponent(url.pathname.slice(1)) || 'index.html'
+      assert.ok(routes.includes(target), '非本轮页面 ' + href)
+      if (url.hash) assert.ok(headings.get(target).has(decodeURIComponent(url.hash.slice(1))),
+        '断锚 ' + path + ' → ' + href)
+    }
+  }
+}
+
+test('当轮独立页、完整书目、当前篇、文章与节链接逐一可取', () => checkPages(pages))
+
+test('真实输出缺页、双删、混入旧稿、错页及断锚均可检出', () => {
+  const path = routes.at(-1)
+  const missing = new Map(pages)
+  missing.delete(path)
+  for (const [key, html] of missing) {
+    missing.set(key, html.replaceAll('href="/' + path + '"', ''))
+  }
+  assert.throws(() => checkPages(missing), /选稿范围/)
+  assert.throws(() => checkPages(new Map(pages).set('chapters/refs.html', pages.get(path))), /选稿范围/)
+  assert.throws(() => checkPages(new Map(pages).set(path, pages.get('index.html'))), /错页/)
+  const noLink = pages.get('index.html').replace(/<main\b[\s\S]*?<\/main>/, body =>
+    body.replace(/href="(?!#)[^"]+"/g, ''))
+  assert.throws(() => checkPages(new Map(pages).set('index.html', noLink)), /缺正文引用/)
+  const broken = pages.get(path).replace('class="header-anchor" href="#',
+    'class="header-anchor" href="#invalid-section-')
+  assert.throws(() => checkPages(new Map(pages).set(path, broken)), /断锚/)
 })
 
-for (const [path, title, sentence] of pages) {
-  test(path + ' 直接包含选定正文和相邻页面入口', () => {
-    const html = readFileSync(root + path, 'utf8')
-    const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]
-    assert.ok(body?.includes('>' + title) && body.includes(sentence))
-    for (const [article] of pages.slice(1)) {
-      if (path !== article) assert.ok(html.includes('href="/' + article + '"'))
-    }
-  })
-}
+test('新站输出不含离线包、未选宣讲、私有原件和开发稿', () => {
+  assert.deepEqual(files.filter(file => /\.(zip|pptx?|pdf|mmd|md|bak)$/i.test(file)), [])
+  for (const [path, html] of pages) {
+    assert.doesNotMatch(html, /library-file:|chatgpt\.com\/space|Sentinel_|page_[a-f0-9]{32}/i, path)
+  }
+})

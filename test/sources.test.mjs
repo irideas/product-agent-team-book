@@ -2,28 +2,63 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { hash } from 'node:crypto'
+import { posix } from 'node:path'
+import config from '../src/book/.vitepress/config.mts'
+import { expected } from '../checks/selection.mjs'
 
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes)
 const read = path => decode(readFileSync('src/' + path))
 const records = name => JSON.parse(read('references/' + name + '.json'))
 
-test('稿件身份按文件名核对，不依赖目录顺序或旧合编的字节摘要', () => {
+function selected(items) {
+  return items.flatMap(({ link, items }) => [
+    ...(link ? [link === '/' ? 'index.md' : link.slice(1) + '.md'] : []),
+    ...selected(items ?? [])
+  ])
+}
+
+test('选稿符合独立交验依据，源和导航一起丢失仍会报错', () => {
+  const approved = expected.map(page => page.source)
+  const check = (sources, links) => {
+    assert.deepEqual(links, approved)
+    assert.deepEqual(sources.sort(), [...approved].sort())
+  }
+  const current = readdirSync('src/book', { recursive: true })
+    .map(path => path.replaceAll('\\', '/'))
+    .filter(path => !path.startsWith('.vitepress/') && path.endsWith('.md') && !config.srcExclude.includes(path))
+  const links = selected(config.themeConfig.sidebar)
+  check(current, links)
+  const missing = approved.at(-1)
+  assert.throws(() => check(current.filter(path => path !== missing), links.slice(0, -1)), assert.AssertionError)
+  assert.throws(() => check([...current, 'chapters/refs.md'], links), assert.AssertionError)
+})
+
+test('保留归档稿，逐篇核本轮新增稿、首页和章内用图', () => {
   const originals = records('manuscripts').map(item => item.id)
   assert.equal(originals.length, new Set(originals).size)
-  const files = readdirSync('src/book/chapters').filter(f => f.endsWith('.md'))
-  assert.deepEqual(files.sort(), [...originals, 'glossary', 'refs'].map(id => id + '.md').sort())
+  const retained = [...originals, 'glossary', 'refs'].map(id => 'chapters/' + id + '.md')
+  const files = ['index.md', ...readdirSync('src/book/chapters').filter(f => f.endsWith('.md')).map(f => 'chapters/' + f)]
+  assert.deepEqual(files.sort(), [...new Set([...retained, ...expected.map(page => page.source)])].sort())
   const images = new Set()
   for (const file of files) {
-    const text = read('book/chapters/' + file)
+    const text = read('book/' + file)
     assert.match(text, /^# /, file)
     assert.doesNotMatch(text, /library-file:|chatgpt\.com\/space|Sentinel_|page_[a-f0-9]{32}|<script|<iframe|[A-Z]:\\Users\\/i, file)
-    for (const [, name] of text.matchAll(/!\[[^\]]*\]\(assets\/([^)]+)\)/g)) images.add(name)
+    const selected = expected.find(page => page.source === file)
+    const used = []
+    for (const [, alt, ref] of text.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)) {
+      const image = posix.join(posix.dirname(file), ref)
+      assert.match(image, /^chapters\/assets\/[^/]+\.(png|svg)$/, file)
+      if (selected) assert.ok(alt.trim(), image)
+      used.push(posix.basename(image))
+      images.add(posix.basename(image))
+    }
+    if (selected) assert.deepEqual(used, selected.images ?? [], '当轮图稿不符 ' + file)
   }
   assert.deepEqual([...images].sort(), readdirSync('src/book/chapters/assets').filter(f => f !== 'sources').sort())
 })
 
 test('中文正文严格使用 UTF-8，拒绝损坏的输入', () => {
-  assert.match(read('book/chapters/help.md'), /^# 个人智能体怎样协助/)
   assert.throws(() => decode(Buffer.from([0xd6, 0xd0])), TypeError)
 })
 
