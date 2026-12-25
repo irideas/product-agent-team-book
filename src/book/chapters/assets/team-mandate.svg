@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="544" viewBox="0 0 840 544" role="img" aria-labelledby="t d">
+<title id="t">岗位归属、委任、任职与实际代表行为</title><desc id="d">H 可以直接与 A 协作。若设置代理人岗位 D，D 归 H，H 就产品 P 委任 D。D1 与 D2 共同任职，只有 D1 获本次决定权。活动 F 中，D1 代表 H，向 A 表达决定。</desc>
+<defs><marker id="a" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#17658a"/></marker><marker id="b" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#a64b14"/></marker></defs>
+<rect width="840" height="544" fill="#fff"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="20" y="36" fill="#193247" text-anchor="start" font-size="25" font-weight="700">产品负责人可直接与团队协作，也可委任代理人</text>
+<rect x="20" y="72" width="231" height="78" rx="9" fill="#eaf5fc"/>
+<text x="135.5" y="103" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">负责人 H</text>
+<text x="135.5" y="132" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">负责产品 P</text>
+<rect x="586" y="72" width="234" height="78" rx="9" fill="#eaf5fc"/>
+<text x="703.0" y="103" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">代理人岗位 D</text>
+<text x="703.0" y="132" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">承担持续的产品工作</text>
+<path d="M251 93 H585" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<text x="418" y="84" fill="#185b80" text-anchor="middle" font-size="18" font-weight="500">就产品 P 委任</text>
+<path d="M586 133 H252" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<text x="418" y="159" fill="#185b80" text-anchor="middle" font-size="18" font-weight="500">岗位归属</text>
+<rect x="20" y="265" width="231" height="78" rx="9" fill="#fff1df"/>
+<text x="135.5" y="296" fill="#934110" text-anchor="middle" font-size="21" font-weight="700">智能体 D1</text>
+<text x="135.5" y="325" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">获准作本次决定</text>
+<rect x="586" y="265" width="234" height="78" rx="9" fill="#f2f5f7"/>
+<text x="703.0" y="296" fill="#154f72" text-anchor="middle" font-size="21" font-weight="700">智能体 D2</text>
+<text x="703.0" y="325" fill="#193247" text-anchor="middle" font-size="18" font-weight="500">参与调查</text>
+<path d="M55 150 V264" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<text x="65" y="205" fill="#185b80" text-anchor="start" font-size="18" font-weight="600">授权</text>
+<path d="M214 265 V151" stroke="#a64b14" stroke-width="2.5" fill="none" stroke-dasharray="8 6" marker-end="url(#b)"/>
+<text x="197" y="235" fill="#9d450e" text-anchor="end" font-size="18" font-weight="700">代表 H</text>
+<path d="M251 288 H551 V175 H632 V151" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<text x="402" y="275" fill="#185b80" text-anchor="middle" font-size="18" font-weight="500">任职</text>
+<path d="M759 265 V151" stroke="#17658a" stroke-width="2.5" fill="none"  marker-end="url(#a)"/>
+<text x="743" y="212" fill="#185b80" text-anchor="end" font-size="18" font-weight="600">任职</text>
+<text x="420" y="328" fill="#9d450e" text-anchor="middle" font-size="19" font-weight="600">共同任职，权限各有依据</text>
+<text x="20" y="395" fill="#185b80" text-anchor="start" font-size="21" font-weight="700">实际活动 F</text>
+<text x="20" y="435" fill="#193247" text-anchor="start" font-size="20" font-weight="500">D1 代表 H 向担任 Chief 的 A 传达决定。A 接收决定，团队据此安排工作。</text>
+<text x="20" y="477" fill="#38576a" text-anchor="start" font-size="18" font-weight="500">实线表示已成立的安排。虚线从实际行动者指向他所代表的负责人。</text>
+<text x="20" y="511" fill="#38576a" text-anchor="start" font-size="18" font-weight="500">A 是接收者。若 D1 只转告 H 的决定，作出决定的仍是 H。</text>
+</g></svg>
