@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs'
 import { relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { defineConfig, type DefaultTheme } from 'vitepress'
+import { defineConfigWithTheme, type DefaultTheme } from 'vitepress'
 
 // 唯一选稿处。分组只定位首稿，不生成栏目页。根页始终是 index.md。
 const sidebar: DefaultTheme.SidebarItem[] = [
@@ -13,18 +13,39 @@ const sidebar: DefaultTheme.SidebarItem[] = [
       { text: '总纲', link: '/chapters/foundations' },
       { text: '托付', link: '/chapters/delegation' }
     ]
+  },
+  {
+    text: '组织与任职',
+    items: [{ text: '组织', link: '/chapters/organization' }]
+  },
+  {
+    text: '产品实践',
+    items: [{
+      text: '产品', link: '/chapters/product',
+      items: [
+        { text: '需求', link: '/chapters/requirements' },
+        { text: '体验', link: '/chapters/experience' }
+      ]
+    }]
   }
 ]
 
+// 查阅内的分稿可直接取用，但不加入频道或正文顺读。
+const lookup = {
+  text: '查阅', link: '/lookup/',
+  items: [{ text: '成果', link: '/lookup/results' }]
+}
+
 function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
   return items.flatMap(({ link, items }) => [
-    ...(link ? [link === '/' ? 'index.md' : link.slice(1) + '.md'] : []),
+    ...(link ? [link.slice(1) + (link.endsWith('/') ? 'index.md' : '.md')] : []),
     ...manuscripts(items ?? [])
   ])
 }
 
 const root = fileURLToPath(new URL('..', import.meta.url))
-const selected = new Set(manuscripts(sidebar))
+const referencePages = manuscripts([lookup])
+const selected = new Set([...manuscripts(sidebar), ...referencePages])
 function excluded(directory: string): string[] {
   return readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
     const path = resolve(directory, entry.name)
@@ -34,11 +55,17 @@ function excluded(directory: string): string[] {
   })
 }
 
-export default defineConfig({
+export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof lookup }>({
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
   srcExclude: excluded(root),
+  transformPageData(page) {
+    if (referencePages.includes(page.relativePath)) {
+      page.frontmatter.prev = false
+      page.frontmatter.next = false
+    }
+  },
   vite: {
     publicDir: false,
     server: { strictPort: true },
@@ -49,7 +76,9 @@ export default defineConfig({
         // 开发服务器默认对任意 .html 返回同一个外壳，亦可直接请求未选的旧稿。
         server.middlewares.use((req, res, next) => {
           const path = decodeURI((req.url ?? '').split('?')[0]).slice(1)
-          if (!/\.(html|md)$/.test(path) || selected.has(path.replace(/\.html$/, '.md'))) return next()
+          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !path.startsWith(lookup.link.slice(1))) return next()
+          const file = path.endsWith('/') ? path + 'index.md' : path.replace(/\.html$/, '.md')
+          if (selected.has(file)) return next()
           res.statusCode = 404
           res.end('Not Found')
         })
@@ -58,6 +87,7 @@ export default defineConfig({
   },
   themeConfig: {
     sidebar,
+    lookup,
     nav: sidebar.filter(group => group.items).map(group => ({
       text: group.text!,
       link: group.items![0].link!,

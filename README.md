@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。仓库中的 2.0 原生阅读工程尚未发布。当前开篇从[首页](src/book/index.md)进入“从个人托付出发”，按[起读](src/book/chapters/introduction.md)、[总纲](src/book/chapters/foundations.md)、[托付](src/book/chapters/delegation.md)顺读。四页共用三幅核心图。其余稿件与专业材料留作后续核对。
+[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。仓库中的 2.0 原生阅读工程尚未发布。当前开篇从[首页](src/book/index.md)进入“从个人托付出发”，按[起读](src/book/chapters/introduction.md)、[总纲](src/book/chapters/foundations.md)、[托付](src/book/chapters/delegation.md)顺读。后接[组织](src/book/chapters/organization.md)、[产品](src/book/chapters/product.md)、[需求](src/book/chapters/requirements.md)和[体验](src/book/chapters/experience.md)。左底[查阅](src/book/lookup/index.md)可查本轮四项[定义阶段成果](src/book/lookup/results.md)，其余稿件与专业材料留作后续核对。
 
 ## 本地核对
 
