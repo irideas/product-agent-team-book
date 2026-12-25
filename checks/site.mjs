@@ -31,16 +31,20 @@ function checkPages(output) {
     for (const ref of references) {
       assert.ok(citations.includes(new URL(ref, base).href), '缺正文引用 ' + path + ' → ' + ref)
     }
-    const pictures = [...body.matchAll(/<img\b[^>]*\ssrc="([^"]+)"/g)]
+    const pictures = [...body.matchAll(/<img\b[^>]*\ssrc="([^"]+)"[^>]*>/g)]
     assert.equal(pictures.length, images.length, '缺图或多图 ' + path)
-    for (const [, src] of pictures) {
-      if (src.startsWith('data:image/')) continue
+    for (const [position, [tag, src]] of pictures.entries()) {
       const asset = new URL(src, base)
-      assert.ok(asset.origin === origin && files.includes(decodeURIComponent(asset.pathname.slice(1))),
-        '图不可取 ' + src)
+      const name = decodeURIComponent(asset.pathname.slice(1))
+      assert.ok(asset.origin === origin && files.includes(name), '图不可取 ' + src)
+      assert.ok(tag.match(/\salt="([^"]*)"/)?.[1].trim(), '缺图示说明 ' + src)
+      const original = readFileSync('src/book/chapters/assets/' + images[position])
+      assert.ok(readFileSync(root + name).equals(original), '图稿与正文错配 ' + path)
     }
     const sidebar = html.match(/<nav [^>]*id="VPSidebarNav"[^>]*>([\s\S]*?)<\/nav>/)?.[1]
     assert.ok(sidebar, '缺书目 ' + path)
+    const names = [...sidebar.matchAll(/<a\b[^>]*>[\s\S]*?<bdi\b[^>]*>([^<]+)<\/bdi>/g)].map(m => m[1])
+    assert.deepEqual(names, expected.map(page => page.label), '书目短名 ' + path)
     const entries = links(sidebar)
     const hrefs = routes.map(file => file === 'index.html' ? '/' : '/' + file)
     assert.deepEqual(entries.map(m => m[1]), hrefs, '全书次序 ' + path)
@@ -76,6 +80,18 @@ test('真实输出缺页、双删、混入旧稿、错页及断锚均可检出',
   const broken = pages.get(path).replace('class="header-anchor" href="#',
     'class="header-anchor" href="#invalid-section-')
   assert.throws(() => checkPages(new Map(pages).set(path, broken)), /断锚/)
+})
+
+test('同数错图、短名错置和指向存在但错误的节都拒收', () => {
+  const home = pages.get('index.html')
+  const other = pages.get('chapters/introduction.html').match(/<img [^>]*src="([^"]+)"/)[1]
+  const swapped = home.replace(/(<img [^>]*src=")[^"]+/, '$1' + other)
+  assert.throws(() => checkPages(new Map(pages).set('index.html', swapped)), /图稿与正文错配/)
+  const mislabeled = home.replace('>起读</bdi>', '>托付</bdi>')
+  assert.throws(() => checkPages(new Map(pages).set('index.html', mislabeled)), /书目短名/)
+  const path = 'chapters/delegation.html'
+  const misleading = pages.get(path).replace('introduction.html#continuity', 'introduction.html#intro-next')
+  assert.throws(() => checkPages(new Map(pages).set(path, misleading)), /缺正文引用/)
 })
 
 test('新站输出不含离线包、未选宣讲、私有原件和开发稿', () => {

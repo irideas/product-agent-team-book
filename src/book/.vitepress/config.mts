@@ -7,10 +7,11 @@ import { defineConfig, type DefaultTheme } from 'vitepress'
 const sidebar: DefaultTheme.SidebarItem[] = [
   { text: '首页', link: '/' },
   {
-    text: '阅读选稿',
+    text: '从个人托付出发',
     items: [
-      { text: '个人智能体怎样协助', link: '/chapters/help' },
-      { text: '一项工作如何接续', link: '/chapters/work' }
+      { text: '起读', link: '/chapters/introduction' },
+      { text: '总纲', link: '/chapters/foundations' },
+      { text: '托付', link: '/chapters/delegation' }
     ]
   }
 ]

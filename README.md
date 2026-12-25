@@ -1,6 +1,6 @@
 # 探索 Personal Agent 组织 Agent Team 开展自主产品开发
 
-[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。仓库中的 2.0 原生阅读工程尚未发布。当前可从[首页](src/book/index.md)读到[个人智能体怎样协助](src/book/chapters/help.md)和[一项工作如何接续](src/book/chapters/work.md)。这组现有输入用于复验工程，正式开篇须用实际接收的稿图替换后再交验。
+[公开阅读站](https://product-agent-team.irideas.pro/)与当前主干分开维护。仓库中的 2.0 原生阅读工程尚未发布。当前开篇从[首页](src/book/index.md)进入“从个人托付出发”，按[起读](src/book/chapters/introduction.md)、[总纲](src/book/chapters/foundations.md)、[托付](src/book/chapters/delegation.md)顺读。四页共用三幅核心图。其余稿件与专业材料留作后续核对。
 
 ## 本地核对
 
