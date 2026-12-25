@@ -1,154 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" role="img" aria-labelledby="title desc">
-<title id="title">两队怎样分担一项产品责任</title><desc id="desc">人类负责人保留约定事项。产品负责团队交代目标和边界，专业团队独立给出方案与交件。使用情况分别反馈给产品、组织和方法责任方。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="830" viewBox="0 0 800 830" role="img" aria-labelledby="ct3 cd3">
+<title id="ct3">两队怎样交接责任</title>
+<desc id="cd3">本人可以直接决定。委任代理人时，另辨明代表的授权范围。受托范围进入专业团队，Chief 组织 Worker 履责，成果与专业异议都能传回有权决定者。组织与能力支撑任职，通用工程体系支撑专业工作。</desc>
+<!-- sources/core-3.mmd sha256:64e88d6cd1ac8ff0cf2ecf0f91671306c1b83c1fb4999576cf2b4671c2fd0e03 -->
 <defs>
-<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
-<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
-<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
-<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+<marker id="c3p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#276394"/></marker>
+<marker id="c3g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#207260"/></marker>
+<marker id="c3v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6d5994"/></marker>
+<marker id="c3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a16416"/></marker>
+<marker id="c3n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#526981"/></marker>
 </defs>
-<rect width="800" height="1100" fill="white" rx="14"/>
-<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
-<text x="400.0" y="41.7" font-size="22" font-weight="700" fill="#213749">两队怎样分担一项产品责任</text>
-<path d="M24 59H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<g id="n-PA">
-<rect x="412" y="78" width="350" height="58" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<g transform="translate(425.0 80.0)" stroke="#126b66" stroke-width="1.7" fill="white">
-<circle r="13" stroke-width="1.2" stroke="#126b66"/>
-<rect x="-7" y="-5" width="14" height="11" rx="3"/><path d="M0 -5V-9M-3 -1V2M3 -1V2" stroke="#126b66"/>
+<rect width="800" height="830" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
+<rect x="13" y="16" width="292" height="572" rx="14" stroke="#276394" stroke-width="1.8" fill="#f3f8fc"/>
+<rect x="495" y="16" width="292" height="572" rx="14" stroke="#207260" stroke-width="1.8" fill="#f2f9f6"/>
+<text x="159" y="55" text-anchor="middle" fill="#276394" font-size="21" font-weight="650">产品负责团队 POT</text>
+<text x="641" y="55" text-anchor="middle" fill="#207260" font-size="21" font-weight="650">产品智能体团队 PAT</text>
+<rect x="73" y="82" width="211" height="86" rx="14" stroke="#276394" stroke-width="1.8" fill="#fff"/>
+<text x="178.5" y="120" text-anchor="middle" fill="#276394" font-size="20" font-weight="650">本人 Human Owner</text>
+<text x="178.5" y="148" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">保留约定事项</text>
+<rect x="73" y="257" width="211" height="82" rx="14" stroke="#276394" stroke-width="1.8" fill="#fff"/>
+<text x="178.5" y="293" text-anchor="middle" fill="#276394" font-size="20" font-weight="650">Delegate 岗任职者</text>
+<text x="178.5" y="321" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">按委任研究与答复</text>
+<rect x="73" y="409" width="211" height="152" rx="14" stroke="#276394" stroke-width="1.8" fill="#fff"/>
+<text x="178.5" y="480" text-anchor="middle" fill="#276394" font-size="20" font-weight="650">本事项的决定者</text>
+<text x="178.5" y="508" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">依当时有效权源</text>
+<rect x="516" y="409" width="211" height="152" rx="14" stroke="#207260" stroke-width="1.8" fill="#fff"/>
+<text x="621.5" y="480" text-anchor="middle" fill="#207260" font-size="20" font-weight="650">Chief 岗任职者</text>
+<text x="621.5" y="508" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">组织承担与复核</text>
+<rect x="516" y="82" width="211" height="86" rx="14" stroke="#207260" stroke-width="1.8" fill="#fff"/>
+<text x="621.5" y="120" text-anchor="middle" fill="#207260" font-size="20" font-weight="650">Worker 岗任职者</text>
+<text x="621.5" y="148" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">作专业判断并履责</text>
+<path d="M87 168V256" fill="none" stroke="#276394" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3p)"/>
+<path d="M270 168V256" fill="none" stroke="#276394" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3p)"/>
+<text x="132" y="205" text-anchor="middle" fill="#276394" font-size="17" font-weight="450">委任</text>
+<text x="132" y="230" text-anchor="middle" font-size="17" fill="#276394">岗位任期</text>
+<text x="224" y="205" text-anchor="middle" fill="#276394" font-size="17" font-weight="450">授权</text>
+<text x="224" y="230" text-anchor="middle" font-size="17" fill="#276394">范围条件</text>
+<path d="M73 125H40V448H72" fill="none" stroke="#276394" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3p)"/>
+<text x="160" y="386" text-anchor="middle" fill="#276394" font-size="17" font-weight="450">在授权内代表</text>
+<path d="M257 339V408" fill="none" stroke="#276394" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3p)"/>
+<g transform="translate(29 292) rotate(-90)">
+<text x="0" y="4" text-anchor="middle" fill="#276394" font-size="17" font-weight="450">本人直接决定</text>
 </g>
-<text x="587" y="112.95" font-size="17" font-weight="650" fill="#126b66">个人智能体 Personal Agent 等适任主体</text>
-</g>
-<g id="group-POT">
-<rect x="62" y="177" width="676" height="400" rx="16" fill="#fbfcff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="400" y="206.95" font-size="17" font-weight="700" fill="#335e9c">产品负责团队 Product Owner Team  ·  持续承担产品责任</text>
-</g>
-<g id="n-H">
-<rect x="99" y="271" width="232" height="82" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<g transform="translate(112.0 273.0)" stroke="#335e9c" stroke-width="1.7" fill="white">
-<circle r="13" stroke-width="1.2" stroke="#335e9c"/>
-<circle cy="-4" r="3.2"/><path d="M-6 6Q-6 -3 0 0Q6 -3 6 6Z"/>
-</g>
-<text x="215" y="306.45" font-size="17" font-weight="650" fill="#335e9c">人类负责人 Human Owner</text>
-<text x="215" y="329.45" font-size="17" font-weight="650" fill="#335e9c">保留约定事项</text>
-</g>
-<g id="n-D">
-<rect x="487" y="271" width="210" height="82" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="592" y="306.45" font-size="17" font-weight="650" fill="#335e9c">代理人 Delegate 岗</text>
-<text x="592" y="329.45" font-size="17" font-weight="650" fill="#335e9c">实际任职者</text>
-</g>
-<g id="edge-PA-D">
-<path d="M587 136V171H720V241H592V271" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-H-D1">
-<path d="M331 286H487" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-H-D2">
-<path d="M331 322H487" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-D-H">
-<path d="M487 343L450 381H352L319 353" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="n-M">
-<path d="M400 411.5l185.0 72.5l-185.0 72.5l-185.0 -72.5Z" stroke="#93500e" stroke-width="2" fill="#fff3df"/>
-<text x="400" y="478.45" font-size="17" font-weight="650" fill="#93500e">这项委托或接收</text>
-<text x="400" y="501.45" font-size="17" font-weight="650" fill="#93500e">应由谁决定</text>
-</g>
-<g id="edge-H-M">
-<path d="M149 353V484H215" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-D-M">
-<path d="M659 353V484H585" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="group-PAT">
-<rect x="160" y="631" width="482" height="250" rx="16" fill="#fbfcff" stroke="#72578c" stroke-width="1.6"/>
-<text x="401" y="660.95" font-size="17" font-weight="700" fill="#72578c">产品智能体团队 Product Agent Team  ·  专业交付</text>
-</g>
-<g id="n-C">
-<rect x="297" y="678" width="208" height="60" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
-<text x="401" y="713.95" font-size="17" font-weight="650" fill="#72578c">Chief 岗任职者</text>
-</g>
-<g id="n-W">
-<rect x="297" y="807" width="208" height="60" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
-<text x="401" y="842.95" font-size="17" font-weight="650" fill="#72578c">Worker 岗任职者</text>
-</g>
-<g id="edge-M-C">
-<path d="M320 516V620H172V670H320V678" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-C-M">
-<path d="M484 678V670H624V620H484V516" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-C-W">
-<path d="M345 738V807" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-W-C">
-<path d="M457 807V738" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="n-F">
-<rect x="18" y="670" width="128" height="76" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="82" y="702.45" font-size="17" font-weight="650" fill="#126b66">工程体系</text>
-<text x="82" y="725.45" font-size="17" font-weight="650" fill="#126b66">维护方</text>
-</g>
-<g id="n-B">
-<rect x="654" y="670" width="128" height="76" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="718" y="702.45" font-size="17" font-weight="650" fill="#126b66">组织能力</text>
-<text x="718" y="725.45" font-size="17" font-weight="650" fill="#126b66">建设者</text>
-</g>
-<g id="edge-F-C">
-<path d="M146 708H297" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-B-C">
-<path d="M654 708H505" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-S">
-<rect x="241" y="936" width="318" height="68" rx="14" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
-<text x="400" y="975.95" font-size="17" font-weight="650" fill="#93500e">在服产品与实际使用</text>
-</g>
-<g id="edge-C-S">
-<path d="M297 730H191V970H241" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-S-F">
-<path d="M310 1004V1020H81V746" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-S-B">
-<path d="M491 1004V1020H719V746" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-S-M">
-<path d="M559 970H792V511H519" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<rect x="448" y="231" width="182" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="539" y="248.25" font-size="15" font-weight="550" fill="#335e9c">依有效任职承担代理职责</text>
-<rect x="344" y="274" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="404" y="291.25" font-size="15" font-weight="550" fill="#335e9c">委任职责及期间</text>
-<rect x="337" y="310" width="136" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="405" y="327.25" font-size="15" font-weight="550" fill="#335e9c">另明代表权及限制</text>
-<rect x="312" y="369" width="182" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="403" y="386.25" font-size="15" font-weight="550" fill="#126b66">报告影响，交还保留事项</text>
-<rect x="103" y="396" width="90" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="148" y="412.75" font-size="15" font-weight="550" fill="#335e9c">明确投入</text>
-<text x="148" y="433.75" font-size="15" font-weight="550" fill="#335e9c">与保留事项</text>
-<rect x="594" y="406" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="654" y="423.25" font-size="15" font-weight="550" fill="#335e9c">仅在权源内代表</text>
-<rect x="198.5" y="590" width="167" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="282" y="607.25" font-size="15" font-weight="550" fill="#335e9c">目标、条件和委托边界</text>
-<rect x="415" y="590" width="214" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="522" y="607.25" font-size="15" font-weight="550" fill="#126b66">承接范围、方案、限制与成果</text>
-<rect x="197" y="761" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="273" y="778.25" font-size="15" font-weight="550" fill="#335e9c">独立任务与共同条件</text>
-<rect x="462" y="761" width="136" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="530" y="778.25" font-size="15" font-weight="550" fill="#126b66">证据、判断与异议</text>
-<rect x="170" y="696" width="90" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="215" y="713.25" font-size="15" font-weight="550" fill="#335e9c">方法与边界</text>
-<rect x="518" y="696" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="578" y="713.25" font-size="15" font-weight="550" fill="#335e9c">角色与胜任依据</text>
-<rect x="148" y="899" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="208" y="916.25" font-size="15" font-weight="550" fill="#335e9c">组织交付与支持</text>
-<rect x="108" y="1008" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="184" y="1025.25" font-size="15" font-weight="550" fill="#126b66">反复出现的方法缺口</text>
-<rect x="546" y="1008" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="606" y="1025.25" font-size="15" font-weight="550" fill="#126b66">履责和接替困难</text>
-<rect x="627" y="489" width="90" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="672" y="505.75" font-size="15" font-weight="550" fill="#126b66">用户所得与</text>
-<text x="672" y="526.75" font-size="15" font-weight="550" fill="#126b66">未结责任</text>
-<path d="M24 1048H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<text x="400.0" y="1078.25" font-size="15" font-weight="500" fill="#435775">菱形指向实际决定权人　·　箭头不授予或转授权力　·　虚线返回意见与证据</text>
-</g><metadata>sha256:e5f529aee559a77d7ccde9131075cb46098f5f4ee3fbaba9c226e44e66420f51</metadata></svg>
+<path d="M534 409V169" fill="none" stroke="#207260" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3g)"/>
+<text x="578" y="206" text-anchor="middle" fill="#207260" font-size="17" font-weight="450">↑ 分工</text>
+<text x="578" y="229" text-anchor="middle" font-size="17" fill="#207260">与条件</text>
+<path d="M624 168V408" fill="none" stroke="#207260" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3g)"/>
+<path d="M711 168V408" fill="none" stroke="#a16416" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c3a)"/>
+<text x="578" y="265" text-anchor="middle" fill="#207260" font-size="17" font-weight="450">成果</text>
+<text x="578" y="289" text-anchor="middle" fill="#207260" font-size="17" font-weight="450">与依据 ↓</text>
+<text x="668" y="313" text-anchor="middle" fill="#a16416" font-size="17" font-weight="450">专业</text>
+<text x="668" y="337" text-anchor="middle" fill="#a16416" font-size="17" font-weight="450">异议 ↓</text>
+<text x="400" y="419" text-anchor="middle" fill="#276394" font-size="18" font-weight="550">交明受托范围</text>
+<path d="M284 430H515" fill="none" stroke="#276394" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3p)"/>
+<text x="400" y="480" text-anchor="middle" fill="#207260" font-size="18" font-weight="550">交回方案与成果</text>
+<path d="M516 491H285" fill="none" stroke="#207260" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3g)"/>
+<text x="400" y="539" text-anchor="middle" fill="#a16416" font-size="18" font-weight="550">指出异议和影响</text>
+<path d="M516 550H285" fill="none" stroke="#a16416" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c3a)"/>
+<rect x="38" y="690" width="305" height="87" rx="14" stroke="#6d5994" stroke-width="1.8" fill="#fff"/>
+<text x="190.5" y="728.5" text-anchor="middle" fill="#6d5994" font-size="20" font-weight="650">组织与能力</text>
+<text x="190.5" y="756.5" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">岗位、胜任与接替</text>
+<rect x="457" y="690" width="305" height="87" rx="14" stroke="#526981" stroke-width="1.8" fill="#fff"/>
+<text x="609.5" y="728.5" text-anchor="middle" fill="#526981" font-size="20" font-weight="650">通用工程体系</text>
+<text x="609.5" y="756.5" text-anchor="middle" fill="#283e55" font-size="18" font-weight="450">方法、规范与工具</text>
+<path d="M53 442V454" stroke="#f3f8fc" stroke-width="7"/>
+<path d="M238 690V635H53V298H72" fill="none" stroke="#6d5994" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3v)"/>
+<text x="151" y="624" text-anchor="middle" fill="#6d5994" font-size="18" font-weight="450">支撑任职</text>
+<path d="M295 690V662H583V562" fill="none" stroke="#6d5994" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3v)"/>
+<text x="442" y="651" text-anchor="middle" fill="#6d5994" font-size="18" font-weight="450">支撑任职</text>
+<path d="M692 690V634H759V122H728" fill="none" stroke="#526981" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#c3n)"/>
+<text x="671" y="621" text-anchor="middle" fill="#526981" font-size="17" font-weight="450">支撑专业工作</text>
+<text x="400" y="812" text-anchor="middle" fill="#526981" font-size="17" font-weight="450">实线按箭头旁的动作读，虚线表示专业异议的返回方向。</text>
+</g></svg>
