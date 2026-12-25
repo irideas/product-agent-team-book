@@ -44,8 +44,10 @@ const sidebar: DefaultTheme.SidebarItem[] = [
     items: [{
       text: '产品', link: '/chapters/product',
       items: [
+        { text: '投入', link: '/chapters/investment' },
         { text: '需求', link: '/chapters/requirements' },
-        { text: '体验', link: '/chapters/experience' }
+        { text: '体验', link: '/chapters/experience' },
+        { text: '方案', link: '/chapters/solution' }
       ]
     }]
   }

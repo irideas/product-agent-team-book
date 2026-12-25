@@ -3,7 +3,8 @@
 export const stages = [
   { id: 'discovery', title: '发现', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
   { id: 'definition', title: '定义', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) },
-  { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) }
+  { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) },
+  { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) }
 ]
 
 export const expected = [
@@ -144,6 +145,18 @@ export const expected = [
       './experience.html#feedback']
   },
   {
+    source: 'chapters/investment.md', label: '投入',
+    title: '一个机会值得投入多少', excerpt: '书把整理知识的成本转交给了读者',
+    anchors: ['opportunity', 'business-analysis', 'reach', 'hypothesis', 'denominator', 'strategy',
+      'market', 'economics', 'break-even', 'cash-flow', 'decision'],
+    references: ['./introduction.html#intro-prototype', './delegation.html#intent', './requirements.html#reader-task',
+      '../lookup/results.html#practice-01', './product.html#discover', '../lookup/results.html#practice-04',
+      '../lookup/results.html#aws-l171', '../lookup/results.html#practice-02', '../lookup/results.html#practice-03',
+      './delegation.html#decisions', '../lookup/results.html#aws-l128', '../lookup/results.html#aws-l122',
+      '../lookup/results.html#aws-l138', '../lookup/results.html#aws-l139', './product.html#define', './requirements.html#context'],
+    images: ['valuem.png']
+  },
+  {
     source: 'chapters/requirements.md', label: '需求',
     title: '如何知道需求已经可以交接', excerpt: '切换频道以后，左边仍要有全书目录',
     anchors: ['context', 'reader-task', 'analysis', 'specification', 'navigation', 'limits', 'baseline',
@@ -159,11 +172,23 @@ export const expected = [
       './organization.html#role-signoff', './product.html#continuing-duty', './foundations.html#book-case']
   },
   {
+    source: 'chapters/solution.md', label: '方案',
+    title: '怎样为同一个承诺选择方案', excerpt: '甲所依赖的那段历史还在吗',
+    anchors: ['alternatives', 'reading-choice', 'exchange', 'models', 'development', 'contract', 'revision',
+      'compatibility', 'disclosure', 'privacy', 'supplier', 'deadline', 'sourcing', 'handoff'],
+    references: ['./requirements.html#navigation', './experience.html#decision', '../lookup/results.html#practice-09',
+      './product.html#design', './behavior.html#sequence', '../lookup/results.html#practice-10',
+      './behavior.html#obligation', '../lookup/results.html#practice-11', './formal.html#disclosure',
+      '../lookup/results.html#practice-12', '../lookup/results.html#practice-13', '../lookup/results.html#aws-l245',
+      '../lookup/results.html#aws-l265', '../lookup/results.html#aws-l266', './product.html#plan'],
+    images: ['arch-1.svg', 'init-1.svg', 'contract-1.svg', 'security-1.svg', 'privacy-1.svg', 'vendor-1.svg']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
-      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#aws-l245',
+      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#aws-l245',
       '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
@@ -176,7 +201,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', 'design', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]

@@ -2,13 +2,13 @@
 
 同一份需求，谁负责把它说清，谁能批准，谁要兑现？先按下面的专业分工找到工作依据，再查[实际任职及授权](../chapters/appointments.md#appointment)。例如，业务分析师负责组织需求评议，执行方确认各自的承接条件，有权人据自己的授权作决定。三者可以由同一个人参与，却要分别说明依据。
 
-## 发现、定义与设计的专业分工 {#definition}
+## 发现、定义、设计与规划的专业分工 {#definition}
 
-角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。下列链接按发现、定义、设计的顺序排列。**主责**按成果原卡的 Primary owner 归属，与这里的角色表 A 栏对读。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
+角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。下列链接按发现、定义、设计、规划的顺序排列。**主责**按成果原卡的 Primary owner 归属，与这里的角色表 A 栏对读。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
 
 [从实践查所需依据](./results.md#practices)，可按具体任务核对下游怎样使用这些成果。
 
-发现阶段由八类专业角色分任二十一项主责，定义阶段有十类专业角色分任三十三项主责。定义阶段另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。设计阶段由七类角色分任三十五项主责，其中十三项还有其他角色共同承担。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
+发现阶段由八类专业角色分任二十一项主责，定义阶段有十类专业角色分任三十三项主责。定义阶段另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。设计阶段由七类角色分任三十五项主责，其中十三项还有其他角色共同承担。规划阶段由九类角色分任三十四项主责，其中十项另有共同承担者。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
 
 ### 产品发起人 {#role-1}
 
@@ -20,9 +20,13 @@
 
 **主责**　设计阶段的[自研、采购、合作或复用决定](./results.md#aws-l242)、[设计与商业价值的一致性复核](./results.md#aws-l243)、[管理层对架构的批准](./results.md#aws-l244)、[范围与预算确认或变更请求](./results.md#aws-l245)、[风险处置决定获核准](./results.md#aws-l246)、[供应商合作协议](./results.md#aws-l247)、[指导委员会阶段决定](./results.md#aws-l248)。
 
+**主责**　规划阶段的[资源承诺获批](./results.md#aws-l318)、[项目组合优先次序决定](./results.md#aws-l320)、[进度与预算基线承诺](./results.md#aws-l321)、[升级处理规则](./results.md#aws-l323)、[内部启动公告](./results.md#aws-l324)、[收益计划获批](./results.md#aws-l346)。
+
 **共同承担**　发现阶段的[商业论证](./results.md#aws-l122)、[利益相关者分布](./results.md#aws-l123)、[可行性初评](./results.md#aws-l124)。
 
 **共同承担**　定义阶段的[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
+
+**共同承担**　规划阶段的[风险登记册](./results.md#aws-l338)。
 
 ### 产品负责人 {#role-2}
 
@@ -32,9 +36,13 @@
 
 **主责**　定义阶段的[产品路线图](./results.md#aws-l170)、[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
 
+**主责**　规划阶段的[已排序待办事项](./results.md#aws-l325)、[可承接的交付工作项](./results.md#aws-l326)。
+
 **共同承担**　定义阶段的[签署生效的产品章程](./results.md#aws-l168)、[商业模式决定](./results.md#aws-l169)。
 
 **共同承担**　设计阶段的[设计与商业价值的一致性复核](./results.md#aws-l243)、[范围与预算确认或变更请求](./results.md#aws-l245)、[获准的体验设计成果](./results.md#aws-l265)。
+
+**共同承担**　规划阶段的[服务水平目标](./results.md#aws-l332)。
 
 ### 业务分析师 {#role-3}
 
@@ -46,11 +54,15 @@
 
 **主责**　设计阶段的[设计对需求的覆盖核对](./results.md#aws-l267)、[更新后的需求追溯矩阵](./results.md#aws-l268)、[供应商评估表](./results.md#aws-l269)、[业务规则目录](./results.md#aws-l270)、[更新后的投资回报模型](./results.md#aws-l271)。
 
+**主责**　规划阶段的[收益实现计划](./results.md#aws-l345)、[相关方沟通计划](./results.md#aws-l347)。
+
 **共同承担**　发现阶段的[用户画像](./results.md#aws-l129)。
 
 **共同承担**　定义阶段的[非功能需求文档](./results.md#aws-l184)、[适用法规清单](./results.md#aws-l186)。
 
 **共同承担**　设计阶段的[设计与商业价值的一致性复核](./results.md#aws-l243)。
+
+**共同承担**　规划阶段的[可承接的交付工作项](./results.md#aws-l326)。
 
 ### 界面与用户体验设计师 {#role-4}
 
@@ -72,11 +84,15 @@
 
 **主责**　设计阶段的[技术选项评估](./results.md#aws-l249)、[架构文档](./results.md#aws-l250)、[架构决策日志](./results.md#aws-l251)、[系统集成关系图](./results.md#aws-l252)、[数据模型](./results.md#aws-l253)、[接口规格](./results.md#aws-l254)。
 
+**主责**　规划阶段的[技术技能需求](./results.md#aws-l319)、[技术里程碑计划](./results.md#aws-l322)、[技术支撑待办事项](./results.md#aws-l327)、[遥测计划](./results.md#aws-l328)、[功能开关计划](./results.md#aws-l329)。
+
 **共同承担**　发现阶段的[可行性初评](./results.md#aws-l124)、[战略契合说明](./results.md#aws-l137)。
 
 **共同承担**　定义阶段的[商业模式决定](./results.md#aws-l169)、[数据清单与分级](./results.md#aws-l176)、[解决方案建议](./results.md#aws-l178)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)、[定义阶段出口决定](./results.md#aws-l200)。
 
 **共同承担**　设计阶段的[自研、采购、合作或复用决定](./results.md#aws-l242)、[管理层对架构的批准](./results.md#aws-l244)、[威胁模型](./results.md#aws-l255)、[获准采用的安全模式](./results.md#aws-l256)、[设计安全与合规批准](./results.md#aws-l257)、[供实施使用的设计资料](./results.md#aws-l266)、[供应商评估表](./results.md#aws-l269)。
+
+**共同承担**　规划阶段的[项目组合优先次序决定](./results.md#aws-l320)。
 
 ### 安全与合规专业 {#role-6}
 
@@ -88,13 +104,19 @@
 
 **主责**　设计阶段的[威胁模型](./results.md#aws-l255)、[获准采用的安全模式](./results.md#aws-l256)、[设计安全与合规批准](./results.md#aws-l257)、[供应商风险评估](./results.md#aws-l273)。
 
+**主责**　规划阶段的[安全测试计划](./results.md#aws-l340)、[流水线安全控制](./results.md#aws-l341)、[合规证据采集计划](./results.md#aws-l342)、[安全事件响应计划与手册](./results.md#aws-l343)。
+
 **共同承担**　设计阶段的[风险处置决定获核准](./results.md#aws-l246)、[设计对需求的覆盖核对](./results.md#aws-l267)。
 
 ### 站点可靠性工程师 {#role-7}
 
 [Site Reliability Engineer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md)　可提供容量、故障恢复和实际可观测性依据。若后续由该专业保障服务，就要核实服务目标可否兑现，不能从“平台可用”直接推出某项服务达标。
 
+**主责**　规划阶段的[已配置可用的环境](./results.md#aws-l330)、[可运行的持续集成与交付流水线](./results.md#aws-l331)、[服务水平目标](./results.md#aws-l332)、[变更记录评议办法](./results.md#aws-l351)。
+
 **共同承担**　设计阶段的[设计安全与合规批准](./results.md#aws-l257)。
+
+**共同承担**　规划阶段的[部署操作手册](./results.md#aws-l344)。
 
 ### 项目经理 {#role-8}
 
@@ -106,9 +128,13 @@
 
 **主责**　设计阶段的[设计阶段计划](./results.md#aws-l274)、[供应商选型过程记录](./results.md#aws-l275)、[设计评议决策日志](./results.md#aws-l276)。
 
+**主责**　规划阶段的[成员完成入组准备](./results.md#aws-l333)、[迭代计划](./results.md#aws-l334)、[工作项分派与每日状态](./results.md#aws-l335)、[功能与大型需求进度报告](./results.md#aws-l336)、[资源投入时间表](./results.md#aws-l337)、[风险登记册](./results.md#aws-l338)、[按计划开展的沟通记录](./results.md#aws-l348)、[风险、假设、问题与依赖日志](./results.md#aws-l349)、[治理日程](./results.md#aws-l350)。
+
 **共同承担**　定义阶段的[依赖清单](./results.md#aws-l185)、[工作量估算](./results.md#aws-l191)。
 
 **共同承担**　设计阶段的[范围与预算确认或变更请求](./results.md#aws-l245)。
+
+**共同承担**　规划阶段的[进度与预算基线承诺](./results.md#aws-l321)。
 
 ### 开发人员 {#role-9}
 
@@ -118,6 +144,8 @@
 
 **共同承担**　设计阶段的[接口规格](./results.md#aws-l254)、[供实施使用的设计资料](./results.md#aws-l266)。
 
+**共同承担**　规划阶段的[技术支撑待办事项](./results.md#aws-l327)、[功能开关计划](./results.md#aws-l329)、[可运行的持续集成与交付流水线](./results.md#aws-l331)。
+
 ### 质量与测试人员 {#role-10}
 
 [QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)　让业务规则变成能观察的通过或失败。先与业务分析师核判据，再查覆盖缺口。安全控制和功能要求可以共用一次测试，论证各自覆盖时仍须分别取证。
@@ -126,19 +154,23 @@
 
 **主责**　设计阶段的[与设计对应的测试设计](./results.md#aws-l272)。
 
+**主责**　规划阶段的[测试计划](./results.md#aws-l339)。
+
 **共同承担**　定义阶段的[可测试的接受条件](./results.md#aws-l175)、[控制与测试覆盖关系](./results.md#aws-l188)。
+
+**共同承担**　规划阶段的[安全测试计划](./results.md#aws-l340)。
 
 ### 发布经理 {#role-11}
 
 [Release Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md)　可核实哪些依赖影响发布窗口、什么环境能给出有效的测试证据。定义阶段预见了交付条件，实际开放时仍要看对应版本是否满足它们。
 
-这三个阶段的原表未单列主责或共同承担项。
+**主责**　规划阶段的[部署操作手册](./results.md#aws-l344)。
 
 ### 技术写作者 {#role-12}
 
 [Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)　从真实操作与求助路径辨认用户需要哪些说明。若说明所需的限制或例外尚不明确，应请承担要求的一方澄清，避免把内部意向写成用户承诺。
 
-这三个阶段的原表未单列主责或共同承担项。
+这四个阶段的原表未单列主责或共同承担项。
 
 ### 销售与市场专业 {#role-13}
 

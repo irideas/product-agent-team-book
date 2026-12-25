@@ -2,11 +2,11 @@
 
 判断一项工作交出了什么，要把能取到的东西和已经发生的变化分开。读到一份列有接受条件的文稿，可以检查其中每一条是否可测。读到一份签认记录，还要查究竟发生了哪项确认，谁有资格确认，意见现在是否适用。[总纲中的工作产物与实际结果](../chapters/foundations.md#outcomes)说明了这种差别在实际交接中的影响。
 
-从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)或[设计阶段](#design)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
+从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)或[规划阶段](#plan)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
 
 ## 从实践查依据 {#practices}
 
-P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下二十三项实践分别注明在发现、定义、设计三个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
+P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下二十八项实践分别注明在发现、定义、设计、规划四个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
 
 ### 持续发现与问题验证（P01） {#practice-01}
 
@@ -23,6 +23,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[签署生效的产品章程](#aws-l168)、[产品路线图](#aws-l170)、[最小可行产品范围](#aws-l172)、[章程草案](#aws-l195)。
 
 **设计**　[设计与商业价值的一致性复核](#aws-l243)、[范围与预算确认或变更请求](#aws-l245)。
+
+**规划**　[项目组合优先次序决定](#aws-l320)、[已排序待办事项](#aws-l325)、[可承接的交付工作项](#aws-l326)。
 
 ### 投入与商业可行性评估（P03） {#practice-03}
 
@@ -44,6 +46,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[设计与商业价值的一致性复核](#aws-l243)。
 
+**规划**　[遥测计划](#aws-l328)、[收益实现计划](#aws-l345)、[收益计划获批](#aws-l346)。
+
 ### 领域与业务规则建模（P05） {#practice-05}
 
 业务要增加一个处理步骤，查明系统能否承担，异常时谁来接续。
@@ -59,6 +63,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[需求文档](#aws-l173)、[获准采用的需求](#aws-l174)、[可测试的接受条件](#aws-l175)、[需求追溯矩阵](#aws-l177)、[变更影响分析](#aws-l181)、[非功能需求文档](#aws-l184)、[测试与需求覆盖关系](#aws-l192)、[受影响群体清单](#aws-l194)、[相关方研讨结果](#aws-l196)、[跨专业需求确认](#aws-l199)。
 
 **设计**　[设计对需求的覆盖核对](#aws-l267)、[更新后的需求追溯矩阵](#aws-l268)、[业务规则目录](#aws-l270)。
+
+**规划**　[可承接的交付工作项](#aws-l326)。
 
 ### 交互设计与可用性研究（P07） {#practice-07}
 
@@ -84,6 +90,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[自研、采购、合作或复用决定](#aws-l242)、[管理层对架构的批准](#aws-l244)、[技术选项评估](#aws-l249)、[架构文档](#aws-l250)、[架构决策日志](#aws-l251)、[设计评议决策日志](#aws-l276)。
 
+**规划**　[技术支撑待办事项](#aws-l327)。
+
 ### 接口、数据与版本兼容性核验（P10） {#practice-10}
 
 接口另一端何时提供可用版本？先定位承诺窗口和失约时的替代办法。兼容性仍须用相应版本实测。
@@ -92,6 +100,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[系统集成关系图](#aws-l252)、[数据模型](#aws-l253)、[接口规格](#aws-l254)、[与设计对应的测试设计](#aws-l272)。
 
+**规划**　[测试计划](#aws-l339)。
+
 ### 安全设计与持续防护（P11） {#practice-11}
 
 控制要求弱化后，哪些证据还足以说明风险受控？
@@ -99,6 +109,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[安全控制要求](#aws-l187)、[控制与测试覆盖关系](#aws-l188)。
 
 **设计**　[威胁模型](#aws-l255)、[获准采用的安全模式](#aws-l256)。
+
+**规划**　[安全测试计划](#aws-l340)、[流水线安全控制](#aws-l341)。
 
 ### 隐私与合规评价（P12） {#practice-12}
 
@@ -110,6 +122,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[设计安全与合规批准](#aws-l257)。
 
+**规划**　[合规证据采集计划](#aws-l342)。
+
 ### 外部依赖与供方评价（P13） {#practice-13}
 
 供方延迟，哪一步会停，谁能接洽，是否有退路？
@@ -117,6 +131,18 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[依赖清单](#aws-l185)。
 
 **设计**　[自研、采购、合作或复用决定](#aws-l242)、[供应商合作协议](#aws-l247)、[供应商评估表](#aws-l269)、[供应商风险评估](#aws-l273)、[供应商选型过程记录](#aws-l275)。
+
+### 增量实现与集成（P14） {#practice-14}
+
+小步合入能否尽早暴露组件之间的冲突？查每次提交会触发哪些验证，以及失败后怎样定位到对应版本。
+
+**规划**　[可运行的持续集成与交付流水线](#aws-l331)。
+
+### 同行评审与实现质量控制（P15） {#practice-15}
+
+按变更影响找到能判断风险的同行，核对合入条件和紧急例外的补评安排。评议实际发现了什么，要回到该次意见。
+
+**规划**　[变更记录评议办法](#aws-l351)。
 
 ### 软件配置与变更控制（P16） {#practice-16}
 
@@ -126,6 +152,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[更新后的需求追溯矩阵](#aws-l268)。
 
+**规划**　[功能开关计划](#aws-l329)、[已配置可用的环境](#aws-l330)、[可运行的持续集成与交付流水线](#aws-l331)、[变更记录评议办法](#aws-l351)。
+
 ### 基于风险的验证与回归防护（P17） {#practice-17}
 
 回归测试全过，哪项高风险要求还可能缺证？
@@ -133,6 +161,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[可测试的接受条件](#aws-l175)、[非功能需求文档](#aws-l184)、[控制与测试覆盖关系](#aws-l188)、[测试与需求覆盖关系](#aws-l192)。
 
 **设计**　[与设计对应的测试设计](#aws-l272)。
+
+**规划**　[测试计划](#aws-l339)、[安全测试计划](#aws-l340)。
 
 ### 用户评价与成果接收（P18） {#practice-18}
 
@@ -142,11 +172,25 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[获准的体验设计成果](#aws-l265)。
 
+### 发布准备与受控开放（P19） {#practice-19}
+
+程序已部署，哪些用户实际能用？把开放条件、健康信号和暂停、回退办法放在一起查。
+
+**规划**　[功能开关计划](#aws-l329)、[部署操作手册](#aws-l344)。
+
 ### 运行观测与可靠性保障（P20） {#practice-20}
 
 监测值越界，要先找出阈值适用的对象、环境和测量办法。
 
 **定义**　[非功能需求文档](#aws-l184)。
+
+**规划**　[遥测计划](#aws-l328)、[服务水平目标](#aws-l332)。
+
+### 异常响应与复发预防（P21） {#practice-21}
+
+安全事件发生后，先查值守、通知、控制影响和证据保全的安排。判断能否恢复以及改进是否有效，还需要现场证据。
+
+**规划**　[安全事件响应计划与手册](#aws-l343)。
 
 ### 用户支持与知识维护（P22） {#practice-22}
 
@@ -178,6 +222,14 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[管理层对架构的批准](#aws-l244)、[范围与预算确认或变更请求](#aws-l245)、[风险处置决定获核准](#aws-l246)、[指导委员会阶段决定](#aws-l248)、[架构决策日志](#aws-l251)、[设计评议决策日志](#aws-l276)。
 
+**规划**　[资源承诺获批](#aws-l318)、[项目组合优先次序决定](#aws-l320)、[进度与预算基线承诺](#aws-l321)、[升级处理规则](#aws-l323)、[收益计划获批](#aws-l346)。
+
+### 岗位能力与接续（P27） {#practice-27}
+
+先查工作要求谁在何时具备什么能力，再查实际接任者是否有权限、环境和独立完成工作的证据。
+
+**规划**　[技术技能需求](#aws-l319)、[成员完成入组准备](#aws-l333)。
+
 ### 交付依赖与偏差干预（P28） {#practice-28}
 
 发现时间不够，先分辨工作量区间变化还是交接日期冲突。
@@ -188,11 +240,15 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **设计**　[指导委员会阶段决定](#aws-l248)、[设计阶段计划](#aws-l274)。
 
+**规划**　[资源承诺获批](#aws-l318)、[进度与预算基线承诺](#aws-l321)、[技术里程碑计划](#aws-l322)、[升级处理规则](#aws-l323)、[迭代计划](#aws-l334)、[工作项分派与每日状态](#aws-l335)、[功能与大型需求进度报告](#aws-l336)、[资源投入时间表](#aws-l337)、[风险登记册](#aws-l338)、[风险、假设、问题与依赖日志](#aws-l349)、[治理日程](#aws-l350)。
+
 ### 重要信息转达与更正（P29） {#practice-29}
 
 研讨结论被更正，找谁重核先前据此作出的承诺？
 
 **定义**　[相关方研讨结果](#aws-l196)、[跨专业需求确认](#aws-l199)。
+
+**规划**　[内部启动公告](#aws-l324)、[相关方沟通计划](#aws-l347)、[按计划开展的沟通记录](#aws-l348)。
 
 ## 发现 {#discovery}
 
@@ -1357,3 +1413,485 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **加速安排。** 可由更新后的架构决定记录覆盖。
 
 [原卡 decision log from design reviews](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/decision-log-from-design-reviews.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L559-L573)
+
+## 规划 {#plan}
+
+决定投入后，谁会在什么时候到岗？工作能不能实际接手？先查[资源承诺获批](#aws-l318)和[进度与预算基线承诺](#aws-l321)，再对照[可承接的交付工作项](#aws-l326)、[已配置可用的环境](#aws-l330)和[成员完成入组准备](#aws-l333)。只要关键条件仍未兑现，已排进日程的工作也可能无法启动。
+
+以下二十八件工作产物和六项实际结果沿用 [AWS 固定流程表的分类和行号](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318-L351)。编号便于追查原件。排先后要看实际依赖，例如确认资源时就可能需要下一条所列的技术技能需求。各条的加速安排适用于样例所述条件，采用时仍须满足实际约定。
+
+### 资源承诺获批（L318） {#aws-l318}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+核一项人力承诺，先问“谁从哪一天起能投入”。[获批预算与投入承诺](#aws-l138)划出的额度不能替代这份逐人的约定。外部人员要等合同生效才能到位，就不能把签约前的日子排成可用工时。
+
+按人员与资源计划草案和架构师提出的技能需求，落实交付所需的人、环境和资金。每个已配备角色均列明人员和到岗日期，写清环境与基础设施承诺、附条件资源的触发条件，留存产品发起人对这份承诺的批准。
+
+团队据实名名单开始入组准备。名单不能证明成员已经能够独立工作。
+
+**加速安排。** 必需。即使只有一个小组也要知道谁已承诺投入。
+
+[原卡 approved resource commitment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-resource-commitment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L30-L44)
+
+### 技术技能需求（L319） {#aws-l319}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+如果两项工作同日都要同一位专家主导，团队的总人数即使足够，关键路径也可能无法兑现。先找出工作在哪一天需要何种判断，再查能独立作出判断的人届时是否有空。
+
+按获准的架构及决策、里程碑顺序、性能与安全可靠性目标，对照现有人员技能和外部承诺，推导各组件需要的专长。逐项列出对应组件、人数、熟练程度（主导或参与）和到位时间。为缺口提出招聘、外包、培养或合作方案，标明跨团队争用和关键路径仅一人胜任的风险。
+
+产品发起人据此批准资源和预算，项目经理安排投入与迭代，工程管理者和招聘人员落实调配与引进。
+
+**加速安排。** 现有小组已具备所需技能时可省。
+
+[原卡 skills requirement input](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/skills-requirement-input.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L192-L204)
+
+### 项目组合优先次序决定（L320） {#aws-l320}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[架构师](./roles.md#role-5)共同承担。
+
+两个团队各有一个获准的方案，共用平台只能先支持一个。要查的是谁决定让哪项工作先做、另一方须调整哪些承诺。单有一份冲突清单还不能排出次序。
+
+依赖和共享平台需求已经识别，架构师指出多个项目间的争用。由有权者权衡资源与次序。逐项写明冲突、选定方案、对每项相关工作的影响和重新讨论的触发条件，记录产品发起人的决定与日期。
+
+各项目据此协调计划，避免同时占用同一资源。调整优先级后仍须处理受影响的承诺。
+
+**加速安排。** 不存在组合层面的争用时可省。
+
+[原卡 portfolio priority decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/portfolio-priority-decision.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L90-L104)
+
+### 进度与预算基线承诺（L321） {#aws-l321}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[项目经理](./roles.md#role-8)共同承担。
+
+若本周预测的完成日推迟了十天，比较对象仍是原来获准的日期。只有约定的变更程序生效，才可以换用新的比较基准。[提出变更请求](#aws-l245)本身不会改动基线。
+
+进度草案已完成、估算可信且资源已确认。把关键路径和预算落实为共同采用的计划基准。记录关键路径进度基线、含支出计划的预算基线、启动变更控制的阈值及处理办法，留存产品发起人与项目经理对该版本的签认。
+
+周报据此比较实际进展和开支，滚动预测应单列，保留原基线和变更依据。
+
+**加速安排。** 可精简到承诺首轮迭代的时间窗口。
+
+[原卡 baselined schedule & budget commitment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/baselined-schedule-budget-commitment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L45-L59)
+
+### 技术里程碑计划（L322） {#aws-l322}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+“接口开发完毕”能否让联调开始？对接方、可用数据和联通环境少一项，下一项工作就可能仍然受阻。
+
+结合获准架构、集成图、依赖、技术准备事项、组件估算及供应商承诺，与外部团队路线图对齐。里程碑按依赖排序，逐一给出技术接受条件、外部对接日期、环境与网络及数据就绪要求。列入性能基准、负载和故障切换验证，在承诺锁定前安排高风险技术试探。
+
+项目经理排关键路径，开发负责人安排各轮技术工作，站点可靠性工程师配合环境与流水线，产品发起人据此了解进度基线。
+
+**加速安排。** 可以各轮迭代本身作为里程碑。
+
+[原卡 technical milestone plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/technical-milestone-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L205-L217)
+
+### 升级处理规则（L323） {#aws-l323}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+遇到延期风险，现场需要知道还有多少时间可以处理，越过什么界限应当请谁决定。这里核的是已获准的处置权限和时限，具体事件是否已得到响应要看处置记录。
+
+已有风险登记和治理安排，结合团队可承受的风险，约定遇到什么情况须请谁介入。定义严重程度和相应响应时限，按角色说明升级路径，列明不必升级的可承受范围，留存产品发起人的批准。
+
+团队知道何时应请产品发起人介入，产品发起人能辨认需本人处理的事项。
+
+**加速安排。** 可用一段话说明何时联系谁。
+
+[原卡 escalation policy](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/escalation-policy.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L60-L74)
+
+### 内部启动公告（L324） {#aws-l324}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+这里确认发起人已经签发启动消息，其他团队有了可以提出依赖的联络途径。公告草稿不能证明已经启动，签发也不能证明所有接收方都理解了安排。
+
+资源和计划基线已获承诺，已有相关方沟通计划，向组织内有关团队说明工作正式启动。说明要做什么及原因，列出团队、产品发起人、产品负责人和核心分工，指明其他团队提出依赖的渠道，附产品发起人签署。
+
+其他团队据此了解工作和联络方式，及时提出可能影响双方的依赖。
+
+**加速安排。** 小组已达成共同理解时可省。
+
+[原卡 internal kickoff announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/internal-kickoff-announcement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L75-L89)
+
+### 已排序待办事项（L325） {#aws-l325}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责。
+
+排在首位回答“为何先做这件”。能否马上分给开发人员，还要看[可承接的交付工作项](#aws-l326)。
+
+从获准需求和最小可行产品范围出发，结合开发估算、技术准备事项、相关方意见和关键指标，按预期价值安排先后。前列事项有价值理由，近期项有接受条件或链接，就绪项有工程估算。逐项显示依赖和支撑工作、已有承诺与日期、从初提到整理、就绪或在办的状态。
+
+开发者选取近期工作，项目经理编制迭代计划并跟踪功能，业务分析师维护需求追踪，相关方可区分排序与承诺。
+
+**加速安排。** 必需。至少明确下一件要做的事。
+
+[原卡 prioritized backlog](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/prioritized-backlog.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L121-L133)
+
+### 可承接的交付工作项（L326） {#aws-l326}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[业务分析师](./roles.md#role-3)共同承担。
+
+“改善查阅体验”即使排在第一位，也难以直接估时。缩到一次具体查证，说明从哪里进入、哪份依据必须能找到、返回后要能继续做什么，才有可供开发和测试共同核对的边界。
+
+对优先事项结合可测试的接受条件、设计规格、交互原型、开发估算及技术前提，分解至可执行的故事或任务。每项都有清楚标题、问题、可测试的接受条件、工程量估算以及上游工作、外部团队、数据和设计依赖。链接上级功能或大型需求及原要求，标明就绪条件签认状态。
+
+开发者据此承接实现，测试人员设计用例，项目经理据数量和规模排期，业务分析师追溯并澄清原意。
+
+**加速安排。** 必需。每项都要能够实际着手。
+
+[原卡 delivery-ready work items](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/delivery-ready-work-items.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L108-L120)
+
+### 技术支撑待办事项（L327） {#aws-l327}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责，[开发人员](./roles.md#role-9)共同承担。
+
+两项功能都要等待同一段公共接口。把这段工作单列后，才能看清先投入多少、会让哪些功能提前具备实施条件。
+
+按架构及决策、集成图、数据模型和非功能要求，对照技术债与开发受阻处，找出须先形成的能力。逐项说明问题、目标能力和验收依据，可用开发效率或非功能指标。列明供应商、平台或其他支撑依赖及规模估算，说明先做能释放哪些功能，标出拖延会累积成本的事项。
+
+产品负责人协调功能与支撑工作的次序，开发及站点可靠性工程师分别落实，项目经理预留时间与容量。
+
+**加速安排。** 仅保留本次产品实际需要的支撑工作。
+
+[原卡 enabler backlog](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/enabler-backlog.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L166-L178)
+
+### 遥测计划（L328） {#aws-l328}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+若指标看的是“查证后继续阅读”，只采集进入查阅页的次数会漏掉最关键的一步。采集前先说清哪几次事件可以关联、允许保留多久，以及能支持什么推断。
+
+根据上线后要回答的产品问题、关键指标和服务目标，结合数据模型、隐私评估、跨服务集成及日志安全要求规划采集。事件目录列名称、属性、含义和看板、告警、计费等用途。逐流说明采样、留存、个人信息处理，写清链路追踪和关联标识、采集传送与存储结构、成本及增长估计。
+
+开发按目录埋点，站点可靠性工程师接入数据和告警，业务分析师把指标对应到事件，测试人员核实实际发出情况。
+
+**加速安排。** 必需。缺少遥测就无从评价试用结果。
+
+[原卡 telemetry plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/telemetry-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L218-L230)
+
+### 功能开关计划（L329） {#aws-l329}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责，[开发人员](./roles.md#role-9)共同承担。
+
+如果开关服务失联，已经开放和从未开放的用户各会看到什么？上线前就要约定默认行为，并分清谁能改变开放范围、谁负责回收不再需要的开关。
+
+结合部署回退手册、遥测维度、权限控制、现有开关工具及实验和试用范围，设计安全启停方式。区分发布、实验、运行和权限开关。定义开关类型与命名、人群、比例、区域或租户等定向规则，规定创建、归属和清理时限。写清平台接入、开关服务故障时的默认行为及变更审计要求。
+
+开发按约定接入，发布经理控制开放与回退，站点可靠性工程师监测开关服务，测试人员验证开、关和状态切换边界。
+
+**加速安排。** 必需。试用阶段也要能安全关闭功能。
+
+[原卡 feature flag plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-flag-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L179-L191)
+
+### 已配置可用的环境（L330） {#aws-l330}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+使用者应能凭实际受任身份在目标环境取得合规数据，运行必要工作并看到结果。只有环境名、基础设施脚本或一张权限申请单，都还不足以交给下一位使用者。
+
+按架构与集成关系、安全和数据分级、非功能要求、平台标准及成本基线，以基础设施代码搭建各环境并接入数据。列全开发、持续集成、测试、预发布、生产及适用的沙箱或演示环境。逐处记录基础设施代码库与模块版本、网络、域名解析、身份权限、密钥和配置管理，装好观测、日志和告警，约定临时环境成本限制与自动回收。
+
+开发部署调试，测试人员执行验证，发布经理逐级推进，安全人员审计。预发布规模、数据或网络差异会影响负载测试结论。
+
+**加速安排。** 必需。产品需要实际运行场所。
+
+[原卡 provisioned environments](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/provisioned-environments.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L302-L314)
+
+### 可运行的持续集成与交付流水线（L331） {#aws-l331}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[开发人员](./roles.md#role-9)共同承担。
+
+选一项真实变更，沿触发条件查到构建、测试、签名制品和目标环境。要能追查失败停在哪一步，哪些制品可以继续推进。[已有可用环境](#aws-l330)也可能还没有这条路径。
+
+针对备妥的环境和部署目标，结合流水线安全控制、测试计划、变更评议及开发反馈周期，配置自动化路径。说明构建、单元和集成测试、静态与依赖扫描、制品发布和部署步骤。按分支和环境约定触发方式、覆盖率及漏洞与测试门槛，配置制品签名、软件物料清单与来源证明，明确跨环境推进、运行观测和故障平均恢复时间。
+
+开发从提交获得反馈，测试人员接入自动化套件，安全人员审计扫描与证据，发布经理据此执行发布。
+
+**加速安排。** 必需。手工部署难以支撑持续交付。
+
+[原卡 working CI/CD pipeline](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/working-ci-cd-pipeline.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L328-L340)
+
+### 服务水平目标（L332） {#aws-l332}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+若用户要等到更正可以查到才能继续，服务指标就要量到可查那一刻。只量提交请求的响应时间，达标也可能掩盖等待。
+
+依据关键用户旅程与业务指标、性能和可用性要求、遥测方案、对客承诺及已有运行数据确定服务目标。为每条关键旅程定义服务水平指标，逐项给出目标、时间窗和事件来源。写清错误预算及消耗政策、对外协议承诺与内部目标间的余量、报告和复查周期。
+
+开发依延迟和正确性要求实现，架构师核实可行性，发布经理和产品负责人按预算权衡发布风险、功能与可靠性投入。
+
+**加速安排。** 可精简为一个可用性目标和一个错误率上限。
+
+[原卡 service-level objectives](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/service-level-objectives.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L315-L327)
+
+### 成员完成入组准备（L333） {#aws-l333}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+[资源承诺获批](#aws-l318)之后，接任者究竟能否独立工作？这里交给下一位安排工作的人的是逐人可核的准备证据。
+
+按技能需求和已批准资源，结合架构设计、开发环境、可用流水线及人事与技术支持安排，逐人落实工作条件。名册列角色、到岗日期和投入比例。核实每人代码库、环境、工单、文档、通信与云权限，完成安全、隐私和业务培训，以首个检查通过的合入请求验证本地环境。记录上下游对接及兼职、离岗通知期等风险。
+
+产品发起人与工程管理者据此判断实际投入能力，安全人员核实培训，发布及可靠性人员安排值守联系。
+
+**加速安排。** 成员已熟悉业务和工具时可省。
+
+[原卡 onboarded team](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/onboarded-team.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L409-L421)
+
+### 迭代计划（L334） {#aws-l334}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+若本轮最后一天才拿到对接数据，就不能同时把依赖这批数据的完整验证也承诺在当天结束。核排期时应连同交接后的实际工作一起计算。
+
+结合进度基线、技术里程碑、已排序且就绪的待办事项、实际资源与入组情况、依赖和估算，确定各轮投入与交付。列明迭代日期、时长和例会，按角色或技能给出容量，标出功能、支撑事项和里程碑、演示对象与评议节奏、外部交接或集成日期及假期和容量风险。
+
+设计与开发据此承诺工作，产品负责人核对价值次序，项目经理跟踪基线偏差，相关方了解演示安排。
+
+**加速安排。** 可只细排下一轮，粗排第二轮。
+
+[原卡 iteration plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/iteration-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L396-L408)
+
+### 工作项分派与每日状态（L335） {#aws-l335}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+从一项受阻工作查起。今天谁负责解除或跟进阻碍，向谁求助，交给下一人时哪些判断还能沿用？
+
+依据迭代计划、可承接事项、成员时间表、已知阻碍和例会安排，每日更新分派与进展。跨角色转交或换负责人时附交接说明。每个在办项只有一位直接负责人，标明未开始、进行中、受阻、评议中或完成，停留超期有提示。站会记录阻碍与求助，各项连接相关合入请求、设计和测试成果。
+
+开发和测试人员查看队列，产品负责人了解进度，工程管理者发现负载失衡和延期风险，项目经理汇总功能状态。
+
+**加速安排。** 小组直接用站会和看板协调时可省去单独记录。
+
+[原卡 assigned workitems & daily status](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/assigned-workitems-daily-status.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L344-L356)
+
+### 功能与大型需求进度报告（L336） {#aws-l336}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+一个功能的九项工作已经完成八项，最后一项却在等外部接入。判断功能何时能交付，关键在这项依赖的可信到位日期。
+
+从迭代计划、分派及每日状态、待办事项、风险与依赖记录汇总进度，对照进度基线和技术里程碑。逐项列负责人、目标迭代或里程碑，解释红黄绿状态，比较预测完成日与基线。说明首要风险和缓解办法、阻断依赖的负责人及预期到位时间、上期以来范围变化。
+
+产品负责人权衡范围和时间，产品发起人向管理层说明情况，相关方据此答复客户，发布经理选择有把握交付的功能。
+
+**加速安排。** 现场沟通和看板足以传递状态时可省。
+
+[原卡 feature/epic status report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/feature-epic-status-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L370-L382)
+
+### 资源投入时间表（L337） {#aws-l337}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+同一位专家在两项计划里都列为全时投入，合起来就排出了不存在的工时。先合并占用，再核对关键时段的可用能力。
+
+对照资源承诺、技能需求、实际入组情况、迭代与进度基线，纳入休假记录及供应商和合作方约定。矩阵列明每人每轮投入，合并共享专家在其他项目的预订与假期。注明新人与合同人员投入增减过程、技能缺口弥补办法和外部资源兑现日期。
+
+工程管理者查看负载，产品发起人判断借调请求，发布与可靠性人员核实值守和上线窗口覆盖，项目经理更新预测。
+
+**加速安排。** 小组专门投入本次产品时可省。
+
+[原卡 resource schedule](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/resource-schedule.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L435-L447)
+
+### 风险登记册（L338） {#aws-l338}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责，[产品发起人](./roles.md#role-1)共同承担。
+
+“供应商可能迟交”仍缺少作决定的依据。要查迟交会影响哪项承诺、什么信号会触发处置，以及谁有时间和权限采取措施。
+
+从可行性分析、依赖、安全合规事项、同类经验、每日站会与跨团队沟通中识别风险。每项说清成因、可能事件和后果，评估概率及影响，指定负责人、复查周期、缓解方案和升级条件。保留状态历史，适用时关联应急预算或进度余量。
+
+产品发起人向管理层说明主要风险，架构师和可靠性人员处理技术风险，安全人员核对合规影响，项目经理纳入状态报告与变更管理。
+
+**加速安排。** 可只列足以使工作失败的主要风险。
+
+[原卡 risk register](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/risk-register.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L448-L460)
+
+### 测试计划（L339） {#aws-l339}
+
+工作产物（Artifact）。[质量与测试人员](./roles.md#role-10)主责。
+
+若只抽查一部分组合，接收者还要知道抽样基于什么风险、哪些组合没有证据，以及出现什么情况就必须扩大验证。
+
+以获准需求和可测试的接受条件为依据，对照非功能要求、服务目标、架构与集成图、控制措施与需求测试追踪关系安排覆盖。说明范围、假设、排除项及全面、抽样、探索性测试的风险依据。为单元、集成、契约、端到端、性能、无障碍和安全测试明确分工，列出环境、测试数据和刷新安排、各类及整体验证的进入退出条件、自动化工具与报告方式。
+
+开发安排随实现进行的自动化测试，测试负责人组织验证，安全人员核实控制覆盖，发布经理按退出条件判断能否推进。
+
+**加速安排。** 可用一页说明各层测什么，其余由测试驱动开发覆盖。
+
+[原卡 test plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/test-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L464-L476)
+
+### 安全测试计划（L340） {#aws-l340}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责，[质量与测试人员](./roles.md#role-10)共同承担。
+
+沿威胁模型中的一条滥用路径，能否找到对应控制、实际可执行的用例和修复后的复测办法？
+
+以威胁模型、获准安全方案、法规和控制要求为依据，结合架构、数据分级、总体测试与流水线安排。列出范围和排除项，注明静态、依赖、密钥、容器、动态及交互式扫描的执行点。逐种威胁给出滥用与异常路径，规定渗透测试范围、时机和复测、控制与用例对应关系、漏洞分级与修复时限。
+
+测试人员合并执行和报告，开发修复问题，发布经理依据安全退出条件判断，内审人员取得控制验证证据。
+
+**加速安排。** 有适用法规或已有威胁模型时必需，其余可精简。
+
+[原卡 security test plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/security-test-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L273-L285)
+
+### 流水线安全控制（L341） {#aws-l341}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+安全检查发现问题后，是提示、阻断合入还是阻断部署？要在实际执行点核实规则、阈值及获准例外何时失效。
+
+针对可运行流水线，结合控制要求、适用法规、威胁模型、企业工具政策和证据计划配置安全检查。各控制项追溯到原要求，注明规则、严重程度阈值、允许清单及合入前后或部署前的执行点。规定制品签名和来源证明、例外豁免与复查周期、审计证据留存路径。
+
+开发和可靠性人员按控制执行，发布经理据此判断能否推进，安全人员处理例外，审计人员查取证据。
+
+**加速安排。** 必需。持续集成中应保留静态分析与软件成分分析。
+
+[原卡 pipeline security controls](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/pipeline-security-controls.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L260-L272)
+
+### 合规证据采集计划（L342） {#aws-l342}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+如果到了审计日才发现构建记录已经过期，临时补做一次检查无法证明当时的状态。应从需要证明的事实倒推采集时间与保存期限。
+
+对照适用法规、控制要求与审计方案，结合已建环境、流水线控制及现有治理和证据管理工具安排采集。逐项指定证据内容、产生者、频率和源系统，按类型规定保存位置与期限。标出自动化情况及人工缺口处理办法，明确复查与签认安排、审计导出格式和负责人。
+
+开发与可靠性人员保留必要制品，内审核对控制，外审及客户取得成套证据，发布经理确认必需证据是否齐备。
+
+**加速安排。** 受监管时必需，否则可省。
+
+[原卡 evidence collection plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/evidence-collection-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L234-L246)
+
+### 安全事件响应计划与手册（L343） {#aws-l343}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+技术处置、保全证据和对外通报可能同时有时限。值守人员要能判断谁先行动、哪些决定须请示、怎样交接而不断掉证据。
+
+根据威胁和法规、架构与数据分级、安全监测能力、运行事件处理方式及法务和沟通安排，制定分级响应办法。说明各级判据、指挥与沟通、法务及管理层的值守通知顺序。各类事件都有操作步骤，列明监管通报时限和模板、证据保全与交接追踪方法、事后复盘和改进办法。
+
+安全和值守人员现场处置，可靠性人员协调技术响应，法务和沟通人员启动通知。样例由产品发起人批准一级事件的对外沟通。
+
+**加速安排。** 可用一页说明谁通知谁、到哪里查处置手册。
+
+[原卡 IR plan & runbook](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/ir-plan-runbook.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L247-L259)
+
+### 部署操作手册（L344） {#aws-l344}
+
+工作产物（Artifact）。[发布经理](./roles.md#role-11)主责，[站点可靠性工程师](./roles.md#role-7)共同承担。
+
+能照着步骤部署，还要能在健康信号恶化时及时停下。查清谁有权暂停、谁执行回退，以及上一次在预发布环境实际试回退的结果。
+
+结合可用流水线与环境、服务目标和看板、功能开关、数据迁移与集成依赖、变更评议或批准程序安排发布。部署前有准备清单和准入条件，每步列时点、负责人和预计耗时。明确小流量试放阈值、扩围标准、健康信号、暂停与回退触发条件，在预发布环境实际验证回退步骤，覆盖内部和客户通知。
+
+发布经理统筹，可靠性值守人员执行并监测，开发参与处置，高风险发布暂停或不放行时征询产品负责人和产品发起人。
+
+**加速安排。** 必需。应能按同一做法重复部署。
+
+[原卡 deployment runbook](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/deployment-runbook.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L480-L492)
+
+### 收益实现计划（L345） {#aws-l345}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+[投入理由](#aws-l167)获准时可能预计能节省工时。这里要说明与什么基准比较、怎样排除业务量变化、节省的时间能否兑现，以及偏离多少就该重新估算。
+
+从获准的商业论证与投资回报模型、指标定义和采集安排出发，结合数据访问限制及相关方对成功的约定设计衡量办法。说明预计何时兑现收益，怎样识别由本项工作带来的变化。逐项说明收益口径、基线、目标、归因办法、数据来源和负责人，明确复查周期、签认标准、未达预期的触发条件和重估商业论证的路径。
+
+产品发起人批准并用于组合评议，产品负责人调整路线图，业务分析师在运行中跟踪，财务核对实际账务影响。
+
+**加速安排。** 能直接根据关键指标遥测衡量收益时可省。
+
+[原卡 benefits plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/benefits-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L137-L149)
+
+### 收益计划获批（L346） {#aws-l346}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+核对签认对象是否正是这版[收益实现计划](#aws-l345)。同意按月衡量一项目标，只确立了要追踪的承诺。目标是否达到、改善能否归因于这项投入，仍取决于运行证据。
+
+关键指标已定义，业务分析师已有收益计划草案，提请产品发起人确认。逐项列出收益指标、目标值、衡量频率和负责人，注明遥测、看板等依赖，记录产品发起人对这份计划的批准。
+
+业务分析师和各项收益负责人据此安排后续复查，实际读数应能追溯到当时选定的口径。
+
+**加速安排。** 收益计划本身可省时，此项也可省。
+
+[原卡 approved benefits plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/outcomes/approved-benefits-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L15-L29)
+
+### 相关方沟通计划（L347） {#aws-l347}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+当范围收窄时，谁要立即知道，谁可以等到下一次例会？若原联系人不在，替补应能查到应该向谁说明哪一版决定。
+
+按相关方分布和受影响群体，结合治理日程、收益指标、风险登记、变更与升级规则，设计沟通内容与时机。逐类列出关注点、影响力、信息需要和沟通目标，指定渠道、格式与频率。每条沟通线有负责人和替补，写清改变频率或接收范围的触发条件，引用常规沟通模板。
+
+项目经理安排并记录执行，产品负责人和产品发起人准备说明，业务分析师随范围和风险调整，销售、支持与市场人员了解接收方式。
+
+**加速安排。** 相关方都在小组内时可省。
+
+[原卡 stakeholder comms plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/stakeholder-comms-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L150-L162)
+
+### 按计划开展的沟通记录（L348） {#aws-l348}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+计划规定每周通知，实际漏掉一个接收方。这里既要查得到已发送的材料，也要看漏发何时发现、怎样补救，以及接收方提出了什么意见。
+
+依据沟通计划和治理日程，汇集功能进展、周报、需披露的风险与依赖变化及产品负责人、产品发起人和业务分析师的材料。每次记录日期、对象、渠道、主题、材料链接和对应计划项。纪要留决定与跟进，集中保存演示稿和邮件快照，标出漏项、补救措施及相关反馈。
+
+业务分析师改进沟通，产品发起人了解信息传达层次，审计人员追查披露日期，接任项目经理据此接续。
+
+**加速安排。** 沟通计划可省时，此项也可省。
+
+[原卡 executed comms per cadence](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/executed-comms-per-cadence.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L357-L369)
+
+### 风险、假设、问题与依赖日志（L349） {#aws-l349}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+“外部数据周五会到”可能只是内部估计，也可能已有对方承诺。到期未交又是一个已经发生的问题。三种情况分别需要验证、跟踪和处置。
+
+结合风险登记、依赖清单、相关方研讨、站会、跨团队同步及变更材料，区分潜在风险、待验证假设、已发生问题和依赖。风险摘要回指登记册，假设列验证状态和负责人，问题列处置办法和预计解决时间，依赖列方向、对方、承诺日期与可信程度。每项保留变更历史，并关联决定、会议或成果。
+
+产品发起人了解重要问题，架构和安全人员跟踪职责范围内事项，治理人员定期评议，接任项目经理据此交接。
+
+**加速安排。** 可只保留风险登记册和未解决问题清单。
+
+[原卡 RAID log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/raid-log.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L422-L434)
+
+### 治理日程（L350） {#aws-l350}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+评议定在周三，是否赶得上周四的开放窗口？还要核实能作决定的人是否参加，必要材料何时齐备，若须修订是否留有时间。
+
+按计划基线、迭代、相关方沟通、升级与变更程序，协调企业安全和架构评议节奏及发布窗口。每类会议写明频率、时长、参加者、主持和决策权限、固定议程、预读材料及输入输出，显式标出准入和批准节点，说明日历同步与时区处理。
+
+各专业安排工作，产品发起人知道何时须作决定，治理部门跟踪执行，新成员了解运作节奏。
+
+**加速安排。** 只有小组自身的工作节奏时可省。
+
+[原卡 governance calendar](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/governance-calendar.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L383-L395)
+
+### 变更记录评议办法（L351） {#aws-l351}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+从一次紧急变更查起。事先少做了哪一步、谁有权同意、事后由谁在何时补评？这里规定评议的办法，某次变更是否实际遵守还要回查该次记录。
+
+结合流水线和安全控制、部署手册、发布频率和窗口、适用的组织变更政策及开关风险，规定不同变更怎样评议。明确分类与分派规则，各类评议时限和最少评议人数、合入标准及自动约束、变更记录格式与自动采集办法、紧急处理及事后复查步骤，跟踪评议耗时和漏失率。
+
+开发者按此提交变更，发布经理编写说明，安全人员审计常规与紧急处理，值守人员据近期变更排查事件。
+
+**加速安排。** 可简化为每个合入请求都安排评议人。
+
+[原卡 changelog review process](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/changelog-review-process.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/plan.md#L289-L301)
