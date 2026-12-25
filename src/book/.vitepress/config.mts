@@ -26,6 +26,17 @@ const sidebar: DefaultTheme.SidebarItem[] = [
     }]
   },
   {
+    text: '工程体系',
+    items: [{
+      text: '工程', link: '/chapters/engineering',
+      items: [
+        { text: '规则', link: '/chapters/rules' },
+        { text: '环境', link: '/chapters/environment' },
+        { text: '工作', link: '/chapters/work' }
+      ]
+    }]
+  },
+  {
     text: '产品实践',
     items: [{
       text: '产品', link: '/chapters/product',

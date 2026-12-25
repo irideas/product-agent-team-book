@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
-import { expected, signOffSources } from './selection.mjs'
+import { expected, signOffSources, stages } from './selection.mjs'
 
 const root = 'src/book/.vitepress/dist/'
 const files = readdirSync(root, { recursive: true }).map(s => s.replaceAll('\\', '/'))
@@ -16,22 +16,53 @@ const addresses = chapters.map(page => '/' + page.source.replace(/^index\.md$/, 
 const resultPath = 'lookup/results.html'
 const references = name => JSON.parse(readFileSync('src/references/' + name + '.json', 'utf8'))
 const owners = references('primary-owners')
-const define = owners.rows.filter(row => row[0] === 2)
+const selectedRows = owners.rows.filter(row => stages.some(stage => stage.phase === row[0]))
 const shared = references('shared-work').responsible
 const practices = references('practice-links')
-const names = [
-  '获批的投入理由', '签署生效的产品章程', '商业模式决定', '产品路线图',
-  '关键绩效指标定义', '最小可行产品范围', '需求文档', '获准采用的需求',
-  '可测试的接受条件', '数据清单与分级', '需求追溯矩阵', '解决方案建议',
-  '业务流程模型', '系统与流程映射', '变更影响分析', '能力差距分析',
-  '技术可行性结论', '非功能需求文档', '依赖清单', '适用法规清单',
-  '安全控制要求', '控制与测试覆盖关系', '隐私影响评估', '确认数据分类',
-  '工作量估算', '测试与需求覆盖关系', '支持流程模型', '受影响群体清单',
-  '章程草案', '相关方研讨结果', '项目日程草案', '市场进入计划草案',
-  '跨专业需求确认', '定义阶段出口决定'
-]
-const cards = new Map(names.map((name, i) => ['aws-l' + (167 + i), name + '（L' + (167 + i) + '）']))
-const lines = new Set(define.map(row => row[7]))
+const names = new Map([
+  [119, '机会说明'], [120, '产品愿景'],
+  [121, '预期结果假设'], [122, '商业论证'],
+  [123, '利益相关者分布'], [124, '可行性初评'],
+  [125, '市场分析报告'], [126, '有证据的问题陈述'],
+  [127, '机会规模估算'], [128, '投资回报模型'],
+  [129, '用户画像'], [130, '竞争格局报告'],
+  [131, '定价基准报告'], [132, '投资回报的技术成本依据'],
+  [133, '初步监管风险提示'], [134, '数据敏感性初判'],
+  [135, '初始项目说明'], [136, '领导层对问题与目标的共识'],
+  [137, '战略契合说明'], [138, '获批预算与投入承诺'],
+  [139, '发现阶段的去留决定'],
+  [167, '获批的投入理由'],
+  [168, '签署生效的产品章程'], [169, '商业模式决定'],
+  [170, '产品路线图'], [171, '关键绩效指标定义'],
+  [172, '最小可行产品范围'], [173, '需求文档'],
+  [174, '获准采用的需求'], [175, '可测试的接受条件'],
+  [176, '数据清单与分级'], [177, '需求追溯矩阵'],
+  [178, '解决方案建议'], [179, '业务流程模型'],
+  [180, '系统与流程映射'], [181, '变更影响分析'],
+  [182, '能力差距分析'], [183, '技术可行性结论'],
+  [184, '非功能需求文档'], [185, '依赖清单'],
+  [186, '适用法规清单'], [187, '安全控制要求'],
+  [188, '控制与测试覆盖关系'], [189, '隐私影响评估'],
+  [190, '确认数据分类'], [191, '工作量估算'],
+  [192, '测试与需求覆盖关系'], [193, '支持流程模型'],
+  [194, '受影响群体清单'], [195, '章程草案'],
+  [196, '相关方研讨结果'], [197, '项目日程草案'],
+  [198, '市场进入计划草案'], [199, '跨专业需求确认'],
+  [200, '定义阶段出口决定']
+])
+const stageOf = new Map(stages.flatMap(({ id, lines }) => lines.map(n => [n, id])))
+
+function checkScope(lines, counts, sharing, usage) {
+  const selected = new Set(lines)
+  const groups = lists => {
+    const included = Object.values(lists).map(ns => ns.filter(n => selected.has(n))).filter(ns => ns.length)
+    return [included.length, included.flat().length, new Set(included.flat()).size]
+  }
+  const rows = selectedRows.filter(r => selected.has(r[7]))
+  assert.deepEqual(['Artifact', 'Outcome'].map(kind => rows.filter(r => r[1] === kind).length), counts)
+  assert.deepEqual(groups(shared), sharing)
+  assert.deepEqual(groups(practices), usage)
+}
 
 // 从交验对象取实际关系，用原专业记录按阶段过滤，不能从导航或选稿反推期望。
 function relations(html) {
@@ -45,23 +76,34 @@ function cardRefs(section, path) {
     .filter(m => !m[0].includes('class="header-anchor"'))
     .map(([, href, n, label]) => {
       assert.equal(href, path + '#aws-l' + n, '成果去向 ' + n)
-      assert.equal(label, names[Number(n) - 167], '引用名实 ' + n)
+      assert.equal(label, names.get(Number(n)), '引用名实 ' + n)
       return Number(n)
     })
 }
 
-function checkDefine(results, roles) {
+function checkAssignments(results, roles) {
   const items = relations(results)
   const contributions = relations(roles)
-  const inPhase = list => list.filter(n => lines.has(n)).sort((a, b) => a - b)
-  assert.equal(define.length, 34)
-  assert.equal(define.filter(r => r[1] === 'Outcome').length, 6)
-  assert.equal(define.find(r => r[7] === 199)[3], 'All roles')
-  const co = Object.values(shared).map(inPhase).filter(group => group.length)
-  assert.deepEqual([co.length, co.flat().length, new Set(co.flat()).size], [6, 16, 15])
+  for (const section of [...contributions.values(), ...[...items].filter(([id]) => id.startsWith('practice-')).map(([, s]) => s)]) {
+    for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
+      const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
+      if (!numbers.length) continue
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义)/)?.[1]
+      assert.ok(label, '缺阶段标识')
+      for (const n of numbers) assert.equal(stageOf.get(n), label === '发现' ? 'discovery' : 'definition', '引用错阶段 L' + n)
+    }
+  }
+  const inPhase = list => list.filter(n => stageOf.has(n)).sort((a, b) => a - b)
+  assert.deepEqual([...names.keys()], [...stageOf.keys()])
+  for (const { phase, lines } of stages) {
+    assert.deepEqual(selectedRows.filter(r => r[0] === phase).map(r => r[7]).sort((a, b) => a - b), lines)
+  }
+  checkScope(stages[0].lines, [18, 3], [4, 7, 6], [10, 26, 21])
+  checkScope(stages[1].lines, [28, 6], [6, 16, 15], [20, 54, 34])
+  checkScope([...stageOf.keys()], [46, 9], [7, 23, 21], [22, 80, 55])
+  assert.deepEqual(selectedRows.filter(r => r[0] === 1 && r[1] === 'Outcome').map(r => r[7]).sort(), [136, 138, 139])
+  assert.equal(selectedRows.find(r => r[7] === 199)[3], 'All roles')
   const expectedPractices = Object.entries(practices).filter(([, list]) => inPhase(list).length)
-  const uses = expectedPractices.flatMap(([, list]) => inPhase(list))
-  assert.deepEqual([expectedPractices.length, uses.length, new Set(uses).size], [20, 54, 34])
   assert.deepEqual([...items.keys()].filter(k => k.startsWith('practice-')).sort(),
     expectedPractices.map(([id]) => 'practice-' + id).sort())
   for (const [id, list] of expectedPractices) {
@@ -74,12 +116,12 @@ function checkDefine(results, roles) {
     assert.ok(section.includes('>' + role.replaceAll('&', '&amp;') + '</a>'), '角色身份 ' + role)
     const assignments = [...section.matchAll(/<p><strong>(主责|共同承担)<\/strong>(.*?)<\/p>/gs)]
     const get = kind => assignments.filter(m => m[1] === kind).flatMap(m => cardRefs(m[2], './results.html'))
-    const primary = define.filter(row => row[3] === role).map(row => row[7]).sort((a, b) => a - b)
+    const primary = selectedRows.filter(row => row[3] === role).map(row => row[7]).sort((a, b) => a - b)
     assert.deepEqual(get('主责'), primary, '主责错配 ' + role)
     assert.deepEqual(get('共同承担'), inPhase(shared[role]), '共同承担错配 ' + role)
     assert.deepEqual(cardRefs(section, './results.html'), [...primary, ...inPhase(shared[role])], '多余分派 ' + role)
   }
-  for (const [, kind, , owner, , , path, n] of define) {
+  for (const [, kind, , owner, , , path, n] of selectedRows) {
     const card = items.get('aws-l' + n)
     assert.ok(card?.includes('（' + kind + '）') && card.includes('href="' + owners.sourceBase + path + '"'),
       '类别或原典错配 L' + n)
@@ -103,12 +145,23 @@ function checkDefine(results, roles) {
 function checkLookup(body, path, source) {
   const sections = body.split(/(?=<h[1-6]\b)/)
   const sources = []
+  let stage
   for (const section of sections) {
     const id = section.match(/^<h[1-6]\b[^>]*\sid="([^"]+)"/)?.[1]
+    if (section.startsWith('<h2 ')) {
+      stage = id
+      if (path === resultPath && (stage === 'discovery' || stage === 'definition')) {
+        assert.equal(section.match(/^<h2[^>]*>([^<]+)/)?.[1].trim(), stage === 'discovery' ? '发现' : '定义', '阶段标题')
+      }
+    }
+    if (path === resultPath && id?.startsWith('practice-')) assert.equal(stage, 'practices')
     if (id?.startsWith('aws-l')) {
       assert.equal(path, resultPath, '成果不在唯一主稿')
-      assert.ok(cards.has(id) && section.match(/^<h3\b[^>]*>([^<]+)/)?.[1].trim() === cards.get(id),
+      const n = Number(id.slice(5))
+      assert.ok(names.has(n) && id === 'aws-l' + n &&
+        section.match(/^<h3\b[^>]*>([^<]+)/)?.[1].trim() === names.get(n) + '（L' + n + '）',
         '卡名与原行不符 ' + id)
+      assert.equal(stage, stageOf.get(n), '成果错阶段 ' + id)
       if (id === 'aws-l199') {
         const uses = links(section).map(([, href]) => new URL(href, origin + '/' + path))
           .filter(url => url.origin === origin && url.pathname.startsWith('/chapters/'))
@@ -228,6 +281,13 @@ test('同名同址引证少一处、错指相邻卡、重复卡、错用例和�
     assert.throws(() => checkPages(new Map(pages).set(path, html)), reason)
   }
   const citation = /<a href="[^"]*results.html#aws-l199">跨专业需求确认<\/a>/
+  change(resultPath, 'id="discovery" tabindex="-1">发现 ', 'id="discovery" tabindex="-1">定义 ', /阶段标题/)
+  change(resultPath, 'id="discovery"', 'id="definition-other"', /断锚/)
+  change(resultPath, '<h3 id="aws-l139"', '<h2 id="wrong-phase">定义</h2><h3 id="aws-l139"', /成果错阶段/)
+  change(resultPath, '发现阶段的去留决定（L139）', '定义阶段出口决定（L200）', /卡名与原行/)
+  change(resultPath, 'id="aws-l139"', 'id="aws-l140"', /断锚/)
+  change(resultPath, 'id="aws-l167"', 'id="aws-l166"', /断锚/)
+  change(resultPath, 'id="practice-07"', 'id="practice-01"', /重复节锚/)
   change(req, citation, '', /引证缺失/)
   change(req, /(<h3 id="reservations"[\s\S]*?)(<a href="[^"]*results.html#aws-l199">跨专业需求确认<\/a>)([\s\S]*?<h2 id="design-entry"[^>]*>.*?<\/h2>)/,
     '$1$3$2', /不在原节/)
@@ -246,15 +306,20 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   }
 })
 
-test('定义原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+test('发现与定义原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
   const results = pages.get(resultPath)
   const roles = pages.get('lookup/roles.html')
-  checkDefine(results, roles)
+  checkAssignments(results, roles)
   function reject(page, before, after, reason) {
     const changed = page.replace(before, after)
     assert.notEqual(changed, page)
-    assert.throws(() => page === results ? checkDefine(changed, roles) : checkDefine(results, changed), reason)
+    assert.throws(() => page === results ? checkAssignments(changed, roles) : checkAssignments(results, changed), reason)
   }
+  reject(results, 'href="#aws-l138">获批预算与投入承诺', 'href="#aws-l139">发现阶段的去留决定', /实践错配/)
+  reject(results, 'href="./roles.html#role-2">产品负责人</a>主责，<a href="./roles.html#role-1">产品发起人</a>、<a href="./roles.html#role-5">架构师</a>',
+    'href="./roles.html#role-5">架构师</a>主责，<a href="./roles.html#role-1">产品发起人</a>、<a href="./roles.html#role-2">产品负责人</a>', /卡片职责/)
+  reject(roles, /<a href="\.\/results.html#aws-l124">可行性初评<\/a>(?=、<a href="\.\/results.html#aws-l137")/, '', /共同承担错配/)
+  reject(results, '<strong>发现</strong>', '<strong>定义</strong>', /引用错阶段/)
   reject(results, '实际结果（Outcome）', '工作产物（Artifact）', /类别或原典/)
   reject(results, 'data-inventory-classification.md', 'testable-acceptance-criteria.md', /原典错配/)
   reject(results, 'href="#aws-l188">控制与测试覆盖关系', 'href="#aws-l192">测试与需求覆盖关系', /实践错配/)
