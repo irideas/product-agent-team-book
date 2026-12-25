@@ -15,28 +15,37 @@ function citations() {
 }
 
 function resumeCitation(router: ReturnType<typeof useRouter>) {
-  let source: { path: string, section: string, text: string, target: string } | undefined
+  let source: { origin: string, section: string, text: string, target: string } | undefined
   // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
   router.onBeforeRouteChange = href => {
     source = undefined
     const link = document.activeElement
-    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.pathname === location.pathname) return
+    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.href === location.href || link.classList.contains('header-anchor')) return
     if (link.origin !== location.origin || link.search || link.href !== new URL(href, location.href).href) return
     const citation = citations().find(item => item.link === link)
     if (citation) source = {
-      path: location.pathname, section: citation.section, text: link.innerText, target: link.href
+      origin: location.href, section: citation.section, text: link.innerText, target: link.href
     }
   }
   router.onAfterRouteChange = () => {
     if (!source || location.href === source.target) return
     const back = source
     source = undefined
-    if (location.pathname !== back.path) return
+    if (location.href !== back.origin) return
     const active = document.activeElement
-    if (active !== document.body && !active?.nextElementSibling?.matches('a.VPSkipLink')) return
+    // 同页查证时框架恢复滚动，但焦点可留在刚查过的标题。只接回这一次，
+    // 不抢走读者已移到其他链接、菜单或控件上的焦点。
+    const target = new URL(back.target)
+    const atHeading = target.pathname === location.pathname &&
+      active?.matches('main :is(h2,h3)') && target.hash === '#' + active.id
+    const atOrigin = target.pathname === location.pathname &&
+      active?.matches('main :is(h2,h3)') && location.hash === '#' + active.id
+    if (!atHeading && !atOrigin && active !== document.body && !active?.nextElementSibling?.matches('a.VPSkipLink')) return
     const matches = citations().filter(({ section, link }) =>
       section === back.section && link.href === back.target && link.innerText === back.text)
-    if (matches.length === 1) matches[0].link.focus({ preventScroll: true })
+    if (matches.length !== 1) return
+    const { link } = matches[0]
+    link.focus({ preventScroll: true })
   }
 }
 

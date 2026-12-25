@@ -14,12 +14,91 @@ const origin = 'https://book.invalid'
 const chapters = expected.filter(page => !page.source.startsWith('lookup/'))
 const addresses = chapters.map(page => '/' + page.source.replace(/^index\.md$/, '').replace(/\.md$/, '.html'))
 const resultPath = 'lookup/results.html'
-const cards = new Map([
-  ['aws-l175', '可测试的接受条件（L175）'],
-  ['aws-l174', '获准采用的需求（L174）'],
-  ['aws-l199', '跨专业需求确认（L199）'],
-  ['aws-l200', '定义阶段出口决定（L200）']
-])
+const references = name => JSON.parse(readFileSync('src/references/' + name + '.json', 'utf8'))
+const owners = references('primary-owners')
+const define = owners.rows.filter(row => row[0] === 2)
+const shared = references('shared-work').responsible
+const practices = references('practice-links')
+const names = [
+  '获批的投入理由', '签署生效的产品章程', '商业模式决定', '产品路线图',
+  '关键绩效指标定义', '最小可行产品范围', '需求文档', '获准采用的需求',
+  '可测试的接受条件', '数据清单与分级', '需求追溯矩阵', '解决方案建议',
+  '业务流程模型', '系统与流程映射', '变更影响分析', '能力差距分析',
+  '技术可行性结论', '非功能需求文档', '依赖清单', '适用法规清单',
+  '安全控制要求', '控制与测试覆盖关系', '隐私影响评估', '确认数据分类',
+  '工作量估算', '测试与需求覆盖关系', '支持流程模型', '受影响群体清单',
+  '章程草案', '相关方研讨结果', '项目日程草案', '市场进入计划草案',
+  '跨专业需求确认', '定义阶段出口决定'
+]
+const cards = new Map(names.map((name, i) => ['aws-l' + (167 + i), name + '（L' + (167 + i) + '）']))
+const lines = new Set(define.map(row => row[7]))
+
+// 从交验对象取实际关系，用原专业记录按阶段过滤，不能从导航或选稿反推期望。
+function relations(html) {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1]
+  return new Map(main.split(/(?=<h[1-3]\b)/).filter(s => s.startsWith('<h3 '))
+    .map(s => [s.match(/\sid="([^"]+)"/)[1], s]))
+}
+
+function cardRefs(section, path) {
+  return [...section.matchAll(/<a href="([^"]*#aws-l(\d+))"[^>]*>([^<]+)<\/a>/g)]
+    .filter(m => !m[0].includes('class="header-anchor"'))
+    .map(([, href, n, label]) => {
+      assert.equal(href, path + '#aws-l' + n, '成果去向 ' + n)
+      assert.equal(label, names[Number(n) - 167], '引用名实 ' + n)
+      return Number(n)
+    })
+}
+
+function checkDefine(results, roles) {
+  const items = relations(results)
+  const contributions = relations(roles)
+  const inPhase = list => list.filter(n => lines.has(n)).sort((a, b) => a - b)
+  assert.equal(define.length, 34)
+  assert.equal(define.filter(r => r[1] === 'Outcome').length, 6)
+  assert.equal(define.find(r => r[7] === 199)[3], 'All roles')
+  const co = Object.values(shared).map(inPhase).filter(group => group.length)
+  assert.deepEqual([co.length, co.flat().length, new Set(co.flat()).size], [6, 16, 15])
+  const expectedPractices = Object.entries(practices).filter(([, list]) => inPhase(list).length)
+  const uses = expectedPractices.flatMap(([, list]) => inPhase(list))
+  assert.deepEqual([expectedPractices.length, uses.length, new Set(uses).size], [20, 54, 34])
+  assert.deepEqual([...items.keys()].filter(k => k.startsWith('practice-')).sort(),
+    expectedPractices.map(([id]) => 'practice-' + id).sort())
+  for (const [id, list] of expectedPractices) {
+    const section = items.get('practice-' + id)
+    assert.ok(section.includes('（P' + id + '）'))
+    assert.deepEqual(cardRefs(section, ''), inPhase(list), '实践错配 P' + id)
+  }
+  for (const [i, role] of owners.roles.entries()) {
+    const section = contributions.get('role-' + (i + 1))
+    assert.ok(section.includes('>' + role.replaceAll('&', '&amp;') + '</a>'), '角色身份 ' + role)
+    const assignments = [...section.matchAll(/<p><strong>(主责|共同承担)<\/strong>(.*?)<\/p>/gs)]
+    const get = kind => assignments.filter(m => m[1] === kind).flatMap(m => cardRefs(m[2], './results.html'))
+    const primary = define.filter(row => row[3] === role).map(row => row[7]).sort((a, b) => a - b)
+    assert.deepEqual(get('主责'), primary, '主责错配 ' + role)
+    assert.deepEqual(get('共同承担'), inPhase(shared[role]), '共同承担错配 ' + role)
+    assert.deepEqual(cardRefs(section, './results.html'), [...primary, ...inPhase(shared[role])], '多余分派 ' + role)
+  }
+  for (const [, kind, , owner, , , path, n] of define) {
+    const card = items.get('aws-l' + n)
+    assert.ok(card?.includes('（' + kind + '）') && card.includes('href="' + owners.sourceBase + path + '"'),
+      '类别或原典错配 L' + n)
+    const duty = card.match(/<p>(.*?)<\/p>/s)[1]
+    if (n === 199) {
+      assert.ok(duty.includes('实际执行') && duty.includes('All roles 指这些执行角色共同承担') && !duty.includes('主责，'))
+    } else if ([174, 175, 200].includes(n)) {
+      const existing = { 174: '业务分析师主责', 175: '业务分析师（Business Analyst）主责', 200: '产品发起人（Product Sponsor）主责' }
+      assert.ok(duty.includes(existing[n]), '原主责 L' + n)
+      if (n === 175) assert.ok(duty.includes('质量与测试人员（QA/Tester）共同承担'))
+      if (n === 200) assert.ok(duty.includes('与架构师共同判断'))
+    } else {
+      const assigned = [owner, ...owners.roles.filter(role => shared[role].includes(n))]
+      assert.deepEqual(links(duty).map(m => m[1]), assigned.map(role =>
+        './roles.html#role-' + (owners.roles.indexOf(role) + 1)), '卡片职责 L' + n)
+      assert.ok(duty.includes('</a>主责') && duty.includes('共同承担') === (assigned.length > 1))
+    }
+  }
+}
 
 function checkLookup(body, path, source) {
   const sections = body.split(/(?=<h[1-6]\b)/)
@@ -76,10 +155,12 @@ function checkPages(output) {
     for (const [position, [tag, src]] of pictures.entries()) {
       const asset = new URL(src, base)
       const name = decodeURIComponent(asset.pathname.slice(1))
-      assert.ok(asset.origin === origin && files.includes(name), '图不可取 ' + src)
+      const inline = /^data:image\/svg\+xml;base64,([A-Za-z0-9+/]+=*)$/.exec(src)
+      if (!inline) assert.ok(asset.origin === origin && files.includes(name), '图不可取 ' + path)
       assert.ok(tag.match(/\salt="([^"]*)"/)?.[1].trim(), '缺图示说明 ' + src)
       const original = readFileSync('src/book/chapters/assets/' + images[position])
-      assert.ok(readFileSync(root + name).equals(original), '图稿与正文错配 ' + path)
+      const actual = inline ? Buffer.from(inline[1], 'base64') : readFileSync(root + name)
+      assert.ok(actual.equals(original), '图稿与正文错配 ' + path)
     }
     const sidebar = html.match(/<nav [^>]*id="VPSidebarNav"[^>]*>([\s\S]*?)<\/nav>/)?.[1]
     assert.ok(sidebar, '缺书目 ' + path)
@@ -163,4 +244,21 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   for (const [path, html] of pages) {
     assert.doesNotMatch(html, /library-file:|chatgpt\.com\/space|Sentinel_|page_[a-f0-9]{32}/i, path)
   }
+})
+
+test('定义原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+  const results = pages.get(resultPath)
+  const roles = pages.get('lookup/roles.html')
+  checkDefine(results, roles)
+  function reject(page, before, after, reason) {
+    const changed = page.replace(before, after)
+    assert.notEqual(changed, page)
+    assert.throws(() => page === results ? checkDefine(changed, roles) : checkDefine(results, changed), reason)
+  }
+  reject(results, '实际结果（Outcome）', '工作产物（Artifact）', /类别或原典/)
+  reject(results, 'data-inventory-classification.md', 'testable-acceptance-criteria.md', /原典错配/)
+  reject(results, 'href="#aws-l188">控制与测试覆盖关系', 'href="#aws-l192">测试与需求覆盖关系', /实践错配/)
+  reject(roles, 'href="./results.html#aws-l167">获批的投入理由', 'href="./results.html#aws-l168">签署生效的产品章程', /主责错配/)
+  reject(roles, /<a href="\.\/results.html#aws-l169">商业模式决定<\/a>(?=。<\/p>)/, '', /共同承担错配/)
+  reject(results, 'href="./roles.html#role-2">产品负责人</a>、', '', /卡片职责/)
 })

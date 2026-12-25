@@ -42,6 +42,32 @@ export const expected = [
     references: ['./delegation.html#arrangements', './product.html#continuing-duty']
   },
   {
+    source: 'chapters/representation.md', label: '代表',
+    title: '怎样委任和维护产品负责方的代表', excerpt: '原代表说',
+    anchors: ['mandate', 'intent-check', 'discovery', 'definition', 'division', 'services', 'cooperation',
+      'authority', 'decisions', 'withdrawal', 'handover', 'continuity', 'stewardship'],
+    references: ['./organization.html#two-teams', './appointments.html#term'],
+    images: ['team-mandate.svg']
+  },
+  {
+    source: 'chapters/appointments.md', label: '任职',
+    title: '选人、任用与替补怎样成立', excerpt: '用户的取件资格已经撤销',
+    anchors: ['roles', 'contribution', 'role-fit', 'specialization', 'appointment', 'term', 'profiles',
+      'trial', 'counterexample', 'succession', 'takeover', 'independence', 'development'],
+    references: ['./organization.html#post-categories', './organization.html#post-and-role',
+      './organization.html#role-signoff', './autonomy.html#activity'],
+    images: ['organization-posts.svg']
+  },
+  {
+    source: 'chapters/autonomy.md', label: '自主',
+    title: '何时可以少监督，何时必须接管', excerpt: '签字的人没换',
+    anchors: ['activity', 'regression', 'conditions', 'levels', 'release-advice', 'coverage', 'references',
+      'authority', 'takeover', 'window', 'fallback', 'incident', 'evidence', 'missed', 'denominator',
+      'evaluation', 'adjustment', 'recovery', 'sources'],
+    references: ['./representation.html#decisions', './appointments.html#term'],
+    images: ['authority.svg', 'takeover-time.svg', 'autonomy.svg']
+  },
+  {
     source: 'chapters/product.md', label: '产品',
     title: '九阶段怎样交接同一项产品责任', excerpt: '更正申请已收到',
     anchors: ['continuing-duty', 'discover', 'define', 'design', 'plan', 'build', 'verify', 'launch',
@@ -69,14 +95,20 @@ export const expected = [
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
-    references: ['./results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
+    references: ['./roles.html', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
       './results.html#aws-l200', './results.html#definition', '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
   {
+    source: 'lookup/roles.md', label: '职责',
+    title: '角色和贡献', excerpt: '谁能批准，谁要兑现',
+    anchors: ['definition', ...Array.from({ length: 14 }, (_, i) => 'role-' + (i + 1))],
+    references: ['./results.html#aws-l199', './results.html#practices', '../chapters/appointments.html#appointment']
+  },
+  {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['definition', 'aws-l175', 'aws-l174', 'aws-l199', 'aws-l200'],
+    anchors: ['practices', 'definition', ...Array.from({ length: 34 }, (_, i) => 'aws-l' + (167 + i))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]

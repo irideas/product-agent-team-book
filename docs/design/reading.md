@@ -4,7 +4,7 @@
 
 [站点配置](../../src/book/.vitepress/config.mts)是唯一编排处。`sidebar` 编排正文。根链接对应 `index.md`，分组中的每个 `text` 是短名，`link` 是省略扩展名的主稿路径。分组首篇供顶栏定位，书目按相同次序展开。配置排除未选 Markdown，保留作者原件。用相对的 `.md` 链接引用另一篇，节引用优先用源标题上稳定的 `{#id}`。
 
-同一配置的 `lookup` 选择查阅入口和分稿。默认主题在左树末尾通过 `sidebar-nav-after` 放一个入口，查阅内部沿文章链接查找条目。目录地址 `/lookup/` 落在 `lookup/index.html`，成果页为 `/lookup/results.html`。这两页不加入频道或顺读，也关闭默认上下篇，避免框架在目录外误推首页。
+同一配置的 `lookup` 选择查阅入口和分稿。默认主题在左树末尾通过 `sidebar-nav-after` 放一个入口，查阅内部沿文章链接查找条目。目录地址 `/lookup/` 落在 `lookup/index.html`，职责页为 `/lookup/roles.html`，成果页为 `/lookup/results.html`。这些页面不加入频道或顺读，也关闭默认上下篇，避免框架在目录外误推首页。
 
 VitePress 从每份原稿生成独立 HTML。例：`chapters/introduction.md` 在浏览器中对应 `/chapters/introduction.html`。默认 Layout 提供当前项、上下篇及二、三级本文目录。[主题](../../src/book/.vitepress/theme/)适配左底入口、阅读尺度、实录样式和焦点。直接进入或刷新有效标题锚时，若焦点尚在文档且读者未操作，就把焦点放到可见标题，保留原生滚动和浏览器历史。跨篇查节后直接后退时，框架恢复位置，主题仅在原篇、原节、目的和链接文字唯一相符且焦点未被接管时恢复到引证。刷新、另开页、来源失配时不推测来路。
 
@@ -16,7 +16,9 @@ VitePress 从每份原稿生成独立 HTML。例：`chapters/introduction.md` �
 
 ## 查阅与查证返回
 
-“组织与任职”从组织主稿及图三进入。“产品实践”以产品为主稿，需求和体验是子目。用需求的 `reservations`、`design-entry` 和组织的 `role-signoff` 三处同名引证，分别进入 `/lookup/results.html#aws-l199`。原稿用相对 Markdown 链接。按所在节逐个比对，不能只看整页有没有该地址。L199 的三个具名用例分别指向需求的 `reservations`、`design-entry` 和组织的 `role-signoff`，查阅首页仍指向需求的 `commitments` 和组织的 `responsibility`，这些固定链接与浏览器后退到本次原引证的作用不同。L200 是独立的出口决定，不能替代 L199。
+“组织与任职”从组织主稿及图三进入，下接代表、任职、自主三篇。“产品实践”以产品为主稿，需求和体验是子目。用需求的 `reservations`、`design-entry` 和组织的 `role-signoff` 三处同名引证，分别进入 `/lookup/results.html#aws-l199`。原稿用相对 Markdown 链接。按所在节逐个比对，不能只看整页有没有该地址。L199 的三个具名用例分别指向需求的 `reservations`、`design-entry` 和组织的 `role-signoff`，查阅首页仍指向需求的 `commitments` 和组织的 `responsibility`，这些固定链接与浏览器后退到本次原引证的作用不同。L200 是独立的出口决定，不能替代 L199。
+
+职责页的主责、共同承担和成果页的实践引证共用定义阶段 34 个 `aws-l` 标题。分别按原角色表和本书的实践关系核对。按 P06、P18、P26 和 P29 进入同页 L199，后退应回本次原链接。框架恢复滚动时，若焦点还在目标标题，主题才将它移回对应引证。本文目录和标题自身的永久链接不记作正文引证。
 
 ## 维护专业材料
 
