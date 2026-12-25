@@ -15,6 +15,26 @@ function citations() {
   return result
 }
 
+// 已清除引证后，框架按滚动值恢复位置，焦点却可能仍在远处的旧标题。
+// 只从恢复处可见的正文续读，不保存或反推来路。
+function resumeVisibleText() {
+  const active = document.activeElement
+  if (!active?.matches('main :is(h1,h2,h3,h4,h5,h6)')) return
+  const rect = active.getBoundingClientRect()
+  if (rect.bottom > 0 && rect.top < innerHeight) return
+  const middle = innerHeight / 2
+  for (const block of document.querySelectorAll<HTMLElement>('main :is(p,h2,h3,li)')) {
+    const { top, bottom } = block.getBoundingClientRect()
+    if (bottom < middle || top >= innerHeight || !block.getClientRects().length) continue
+    if (!block.hasAttribute('tabindex')) {
+      block.tabIndex = -1
+      block.addEventListener('blur', () => block.removeAttribute('tabindex'), { once: true })
+    }
+    block.focus({ preventScroll: true })
+    break
+  }
+}
+
 function resumeCitation(router: ReturnType<typeof useRouter>) {
   let source: { origin: string, section: string, text: string, target: string } | undefined
   // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
@@ -51,7 +71,11 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
   router.onAfterRouteChange = () => {
     const backNavigation = returning
     returning = false
-    if (!source || (!backNavigation && location.href === source.target)) return
+    if (!source) {
+      if (backNavigation && history.state?.scrollPosition) resumeVisibleText()
+      return
+    }
+    if (!backNavigation && location.href === source.target) return
     const back = source
     source = undefined
     if (location.href !== back.origin) return
@@ -95,15 +119,22 @@ export default {
       const entry = location.href
       const pending = new AbortController()
       const cancel = () => pending.abort()
-      for (const event of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'focusin', 'popstate', 'hashchange']) {
+      for (const event of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'popstate', 'hashchange']) {
         window.addEventListener(event, cancel, { signal: pending.signal, capture: true })
       }
       function restore() {
         if (pending.signal.aborted) return
         cancel()
-        if (location.href !== entry || document.activeElement !== document.body) return
+        if (location.href !== entry) return
         const heading = document.querySelector<HTMLElement>('main :is(h1,h2,h3,h4,h5,h6):target[tabindex]')
-        if (heading?.getClientRects().length) heading.focus({ preventScroll: true })
+        if (!heading?.getClientRects().length ||
+          (document.activeElement !== document.body && document.activeElement !== heading)) return
+        // 刷新时旧宽度下的滚动值可能落在另一节。只纠正未露出的有效标题。
+        const { top, bottom } = heading.getBoundingClientRect()
+        if (top < parseFloat(getComputedStyle(heading).scrollMarginTop) || bottom > innerHeight) {
+          heading.scrollIntoView({ block: 'start' })
+        }
+        heading.focus({ preventScroll: true })
       }
       if (document.readyState === 'complete') setTimeout(restore, 0)
       else window.addEventListener('pageshow', () => setTimeout(restore, 0), { once: true, signal: pending.signal })
