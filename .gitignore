@@ -1,3 +1,4 @@
 node_modules/
-build/
-__pycache__/
+src/book/.vitepress/dist/
+src/book/.vitepress/cache/
+*.local
