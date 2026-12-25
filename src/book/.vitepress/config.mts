@@ -16,7 +16,14 @@ const sidebar: DefaultTheme.SidebarItem[] = [
   },
   {
     text: '组织与任职',
-    items: [{ text: '组织', link: '/chapters/organization' }]
+    items: [{
+      text: '组织', link: '/chapters/organization',
+      items: [
+        { text: '代表', link: '/chapters/representation' },
+        { text: '任职', link: '/chapters/appointments' },
+        { text: '自主', link: '/chapters/autonomy' }
+      ]
+    }]
   },
   {
     text: '产品实践',
@@ -33,7 +40,7 @@ const sidebar: DefaultTheme.SidebarItem[] = [
 // 查阅内的分稿可直接取用，但不加入频道或正文顺读。
 const lookup = {
   text: '查阅', link: '/lookup/',
-  items: [{ text: '成果', link: '/lookup/results' }]
+  items: [{ text: '职责', link: '/lookup/roles' }, { text: '成果', link: '/lookup/results' }]
 }
 
 function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {

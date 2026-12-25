@@ -16,6 +16,12 @@
   line-height: 1.4;
 }
 
+/* 一串成果名按完整链接换行，窄屏下保留可见的点击与返焦范围。 */
+.vp-doc p a[href*="#aws-l"] {
+  display: inline-block;
+  max-width: 100%;
+}
+
 .VPSidebar:has(.lookup-link) {
   padding-bottom: 0;
   scroll-padding-bottom: 3.5rem;
