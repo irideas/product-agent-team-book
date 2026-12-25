@@ -1,4 +1,10 @@
 // 仅供独立交验。依当轮稿图逐项取证，不由站点配置反向生成，也不参与构建。
+// 原流程表中两段之间另有材料清单，重复出现的原件不另编卡号。
+export const stages = [
+  { id: 'discovery', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
+  { id: 'definition', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) }
+]
+
 export const expected = [
   {
     source: 'index.md', label: '首页',
@@ -68,6 +74,40 @@ export const expected = [
     images: ['authority.svg', 'takeover-time.svg', 'autonomy.svg']
   },
   {
+    source: 'chapters/engineering.md', label: '工程',
+    title: '工程体系如何跨产品复用', excerpt: '旧客户端也可能把出库数量记成入库数量',
+    anchors: ['loss', 'capability', 'trial', 'same-request', 'columns', 'receipt', 'judgment', 'adoption',
+      'selection', 'controls', 'evidence', 'feedback'],
+    references: ['./organization.html#two-teams', './requirements.html#specification', './rules.html#force',
+      './rules.html#decisions', './environment.html#handover', './work.html#acceptance'],
+    images: ['r3-engineering-adoption.svg', 'topic-rule-evidence.svg']
+  },
+  {
+    source: 'chapters/rules.md', label: '规则',
+    title: '一条规范怎样生效', excerpt: '实施人员准备改默认选项',
+    anchors: ['versions', 'agreements', 'intent', 'history', 'coordination', 'information', 'expression',
+      'learning', 'force', 'decisions', 'agent-notes', 'supersession', 'correction'],
+    references: ['./engineering.html#selection', './appointments.html#appointment', '../lookup/results.html#practice-29',
+      './environment.html#handover', './engineering.html#controls'],
+    images: ['decision-history.svg']
+  },
+  {
+    source: 'chapters/environment.md', label: '环境',
+    title: '怎样让下一位接任者能开工', excerpt: '昨天那一批用户取到的是不是约定的报表',
+    anchors: ['responsibilities', 'scale', 'personal', 'group', 'continuous', 'records', 'effective-time',
+      'baseline', 'handover', 'first-action', 'resources', 'recovery'],
+    references: ['./rules.html#decisions', './work.html#work-set', './appointments.html#appointment', './work.html#resume'],
+    images: ['topic-record-links.svg', 'topic-report-conditions.svg', 'topic-environment-recovery.svg']
+  },
+  {
+    source: 'chapters/work.md', label: '工作',
+    title: '一项工作从提出到真正接收', excerpt: '连该查的工作都没有出现在交班清单上',
+    anchors: ['book-handoff', 'work-set', 'scope', 'commission', 'dependencies', 'acceptance', 'execution',
+      'claim', 'assignment', 'resume', 'learning'],
+    references: ['../lookup/results.html#practice-28', './environment.html#recovery', './engineering.html#adoption'],
+    images: ['r6-pickup.svg']
+  },
+  {
     source: 'chapters/product.md', label: '产品',
     title: '九阶段怎样交接同一项产品责任', excerpt: '更正申请已收到',
     anchors: ['continuing-duty', 'discover', 'define', 'design', 'plan', 'build', 'verify', 'launch',
@@ -95,7 +135,7 @@ export const expected = [
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
-    references: ['./roles.html', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
+    references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
       './results.html#aws-l200', './results.html#definition', '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
@@ -108,7 +148,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'definition', ...Array.from({ length: 34 }, (_, i) => 'aws-l' + (167 + i))],
+    anchors: ['practices', 'discovery', 'definition', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]

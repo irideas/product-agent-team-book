@@ -2,106 +2,128 @@
 
 同一份需求，谁负责把它说清，谁能批准，谁要兑现？先按下面的专业分工找到工作依据，再查[实际任职及授权](../chapters/appointments.md#appointment)。例如，业务分析师负责组织需求评议，执行方确认各自的承接条件，有权人据自己的授权作决定。三者可以由同一个人参与，却要分别说明依据。
 
-## 定义阶段的专业分工 {#definition}
+## 发现与定义的专业分工 {#definition}
 
-角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。**主责**按成果原卡的 Primary owner 归属，与这里的角色表 A 栏对读。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
+角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。下列链接按发现、定义的顺序排列。**主责**按成果原卡的 Primary owner 归属，与这里的角色表 A 栏对读。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
 
 [从实践查所需依据](./results.md#practices)，可按具体任务核对下游怎样使用这些成果。
 
-定义阶段有十类专业角色分任三十三项主责。另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
+发现阶段由八类专业角色分任二十一项主责，定义阶段有十类专业角色分任三十三项主责。另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
 
 ### 产品发起人 {#role-1}
 
 [Product Sponsor](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-sponsor.md)　判断投入是否仍有根据、由谁在什么边界内决定。核首版范围和指标时要把继续、改向和停止的条件说清，不能把经济性获准当成已经决定进入设计。
 
-**主责**　[获批的投入理由](./results.md#aws-l167)、[签署生效的产品章程](./results.md#aws-l168)、[商业模式决定](./results.md#aws-l169)、[定义阶段出口决定](./results.md#aws-l200)。
+**主责**　发现阶段的[战略契合说明](./results.md#aws-l137)、[获批预算与投入承诺](./results.md#aws-l138)、[发现阶段的去留决定](./results.md#aws-l139)。
 
-**共同承担**　[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
+**主责**　定义阶段的[获批的投入理由](./results.md#aws-l167)、[签署生效的产品章程](./results.md#aws-l168)、[商业模式决定](./results.md#aws-l169)、[定义阶段出口决定](./results.md#aws-l200)。
+
+**共同承担**　发现阶段的[商业论证](./results.md#aws-l122)、[利益相关者分布](./results.md#aws-l123)、[可行性初评](./results.md#aws-l124)。
+
+**共同承担**　定义阶段的[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
 
 ### 产品负责人 {#role-2}
 
 [Product Owner](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/product-owner.md)　选择先为谁解决什么问题，明确何种变化值得继续投入。章程中的取舍权限和商业模式会约束路线图，排在近期的事项也可能还没有资源承诺。
 
-**主责**　[产品路线图](./results.md#aws-l170)、[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
+**主责**　发现阶段的[机会说明](./results.md#aws-l119)、[产品愿景](./results.md#aws-l120)、[预期结果假设](./results.md#aws-l121)、[商业论证](./results.md#aws-l122)、[利益相关者分布](./results.md#aws-l123)、[可行性初评](./results.md#aws-l124)。
 
-**共同承担**　[签署生效的产品章程](./results.md#aws-l168)、[商业模式决定](./results.md#aws-l169)。
+**主责**　定义阶段的[产品路线图](./results.md#aws-l170)、[关键绩效指标定义](./results.md#aws-l171)、[最小可行产品范围](./results.md#aws-l172)。
+
+**共同承担**　定义阶段的[签署生效的产品章程](./results.md#aws-l168)、[商业模式决定](./results.md#aws-l169)。
 
 ### 业务分析师 {#role-3}
 
 [Business Analyst](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)　把用户的工作、流程和业务规则转成可核对的要求。遇到监管限制或质量目标，查清哪条要求受影响，并把对应判据和变更依据交给设计与测试。负责组织需求获准，并不因此获得批准权。
 
-**主责**　[需求文档](./results.md#aws-l173)、[获准采用的需求](./results.md#aws-l174)、[可测试的接受条件](./results.md#aws-l175)、[数据清单与分级](./results.md#aws-l176)、[需求追溯矩阵](./results.md#aws-l177)、[解决方案建议](./results.md#aws-l178)、[业务流程模型](./results.md#aws-l179)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)。
+**主责**　发现阶段的[市场分析报告](./results.md#aws-l125)、[有证据的问题陈述](./results.md#aws-l126)、[机会规模估算](./results.md#aws-l127)、[投资回报模型](./results.md#aws-l128)。
 
-**共同承担**　[非功能需求文档](./results.md#aws-l184)、[适用法规清单](./results.md#aws-l186)。
+**主责**　定义阶段的[需求文档](./results.md#aws-l173)、[获准采用的需求](./results.md#aws-l174)、[可测试的接受条件](./results.md#aws-l175)、[数据清单与分级](./results.md#aws-l176)、[需求追溯矩阵](./results.md#aws-l177)、[解决方案建议](./results.md#aws-l178)、[业务流程模型](./results.md#aws-l179)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)。
+
+**共同承担**　发现阶段的[用户画像](./results.md#aws-l129)。
+
+**共同承担**　定义阶段的[非功能需求文档](./results.md#aws-l184)、[适用法规清单](./results.md#aws-l186)。
 
 ### 界面与用户体验设计师 {#role-4}
 
 [UI/UX Designer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/ui-ux-designer.md)　用户能否完成关键任务会改变范围选择。可用研究证据质疑预设的用户或操作条件，把观察与限制交给产品负责人和业务分析师。交互原型的可用性证据不能替用户决定是否值得投入。
 
-本阶段原表未单列主责或共同承担项。
+**主责**　发现阶段的[用户画像](./results.md#aws-l129)。
+
+**共同承担**　发现阶段的[有证据的问题陈述](./results.md#aws-l126)。
 
 ### 架构师 {#role-5}
 
 [Architect](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/architect.md)　核实技术约束会改变哪些承诺。把业务步骤映射到实际系统，对照处理能力、接口和数据边界，指出哪些条件下做不到、需要怎样调整，并向作取舍的人说明代价。
 
-**主责**　[系统与流程映射](./results.md#aws-l180)、[技术可行性结论](./results.md#aws-l183)、[非功能需求文档](./results.md#aws-l184)、[依赖清单](./results.md#aws-l185)。
+**主责**　发现阶段的[投资回报的技术成本依据](./results.md#aws-l132)。
 
-**共同承担**　[商业模式决定](./results.md#aws-l169)、[数据清单与分级](./results.md#aws-l176)、[解决方案建议](./results.md#aws-l178)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)、[定义阶段出口决定](./results.md#aws-l200)。
+**主责**　定义阶段的[系统与流程映射](./results.md#aws-l180)、[技术可行性结论](./results.md#aws-l183)、[非功能需求文档](./results.md#aws-l184)、[依赖清单](./results.md#aws-l185)。
+
+**共同承担**　发现阶段的[可行性初评](./results.md#aws-l124)、[战略契合说明](./results.md#aws-l137)。
+
+**共同承担**　定义阶段的[商业模式决定](./results.md#aws-l169)、[数据清单与分级](./results.md#aws-l176)、[解决方案建议](./results.md#aws-l178)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)、[定义阶段出口决定](./results.md#aws-l200)。
 
 ### 安全与合规专业 {#role-6}
 
 [Security & Compliance](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/security-compliance.md)　从适用条款和数据用途推导可检验的控制。对数据的分类判断要能追到具体要素，对剩余风险还要找到有资格承担它的人。
 
-**主责**　[适用法规清单](./results.md#aws-l186)、[安全控制要求](./results.md#aws-l187)、[控制与测试覆盖关系](./results.md#aws-l188)、[隐私影响评估](./results.md#aws-l189)、[确认数据分类](./results.md#aws-l190)。
+**主责**　发现阶段的[初步监管风险提示](./results.md#aws-l133)、[数据敏感性初判](./results.md#aws-l134)。
+
+**主责**　定义阶段的[适用法规清单](./results.md#aws-l186)、[安全控制要求](./results.md#aws-l187)、[控制与测试覆盖关系](./results.md#aws-l188)、[隐私影响评估](./results.md#aws-l189)、[确认数据分类](./results.md#aws-l190)。
 
 ### 站点可靠性工程师 {#role-7}
 
 [Site Reliability Engineer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/site-reliability-engineer.md)　可提供容量、故障恢复和实际可观测性依据。若后续由该专业保障服务，就要核实服务目标可否兑现，不能从“平台可用”直接推出某项服务达标。
 
-本阶段原表未单列主责或共同承担项。
+这两个阶段的原表未单列主责或共同承担项。
 
 ### 项目经理 {#role-8}
 
 [Project Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)　把分散在各方手里的时间、资源和决定条件对齐。跟踪依赖时要能说出需要谁在何时提供什么。编制日程草案不能代替取得资源。
 
-**主责**　[受影响群体清单](./results.md#aws-l194)、[章程草案](./results.md#aws-l195)、[相关方研讨结果](./results.md#aws-l196)、[项目日程草案](./results.md#aws-l197)。
+**主责**　发现阶段的[初始项目说明](./results.md#aws-l135)、[领导层对问题与目标的共识](./results.md#aws-l136)。
 
-**共同承担**　[依赖清单](./results.md#aws-l185)、[工作量估算](./results.md#aws-l191)。
+**主责**　定义阶段的[受影响群体清单](./results.md#aws-l194)、[章程草案](./results.md#aws-l195)、[相关方研讨结果](./results.md#aws-l196)、[项目日程草案](./results.md#aws-l197)。
+
+**共同承担**　定义阶段的[依赖清单](./results.md#aws-l185)、[工作量估算](./results.md#aws-l191)。
 
 ### 开发人员 {#role-9}
 
 [Developer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/developer.md)　说明实现工作怎样估出来。指出哪些接口、迁移或加固工作尚未算入，哪些未知需要先试验，让排期人知道区间为什么会变。
 
-**主责**　[工作量估算](./results.md#aws-l191)。
+**主责**　定义阶段的[工作量估算](./results.md#aws-l191)。
 
 ### 质量与测试人员 {#role-10}
 
 [QA / Tester](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/qa-tester.md)　让业务规则变成能观察的通过或失败。先与业务分析师核判据，再查覆盖缺口。安全控制和功能要求可以共用一次测试，论证各自覆盖时仍须分别取证。
 
-**主责**　[测试与需求覆盖关系](./results.md#aws-l192)。
+**主责**　定义阶段的[测试与需求覆盖关系](./results.md#aws-l192)。
 
-**共同承担**　[可测试的接受条件](./results.md#aws-l175)、[控制与测试覆盖关系](./results.md#aws-l188)。
+**共同承担**　定义阶段的[可测试的接受条件](./results.md#aws-l175)、[控制与测试覆盖关系](./results.md#aws-l188)。
 
 ### 发布经理 {#role-11}
 
 [Release Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/release-manager.md)　可核实哪些依赖影响发布窗口、什么环境能给出有效的测试证据。定义阶段预见了交付条件，实际开放时仍要看对应版本是否满足它们。
 
-本阶段原表未单列主责或共同承担项。
+这两个阶段的原表未单列主责或共同承担项。
 
 ### 技术写作者 {#role-12}
 
 [Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)　从真实操作与求助路径辨认用户需要哪些说明。若说明所需的限制或例外尚不明确，应请承担要求的一方澄清，避免把内部意向写成用户承诺。
 
-本阶段原表未单列主责或共同承担项。
+这两个阶段的原表未单列主责或共同承担项。
 
 ### 销售与市场专业 {#role-13}
 
 [Sales & Marketing](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)　提出先面向哪些客户、通过什么渠道传达怎样的价值。草案中的定价假设需要验证，向客户承诺条件还要核定价和签约权限。
 
-**主责**　[市场进入计划草案](./results.md#aws-l198)。
+**主责**　发现阶段的[竞争格局报告](./results.md#aws-l130)、[定价基准报告](./results.md#aws-l131)。
+
+**主责**　定义阶段的[市场进入计划草案](./results.md#aws-l198)。
 
 ### 客户支持与客户成功专业 {#role-14}
 
 [Customer Support / Success](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/customer-support.md)　说明用户遇到问题后如何求助、谁在什么条件下接手。要把服务承诺同实际值守、升级能力和知识维护联系起来。原卡 Customer Support 按流程表第十四类角色对应到此。
 
-**主责**　[支持流程模型](./results.md#aws-l193)。
+**主责**　定义阶段的[支持流程模型](./results.md#aws-l193)。

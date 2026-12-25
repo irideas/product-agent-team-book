@@ -84,20 +84,20 @@ body :focus-visible {
 }
 
 /* 正文实录止于下一节，保留原生标题锚点和本文目录。 */
-.vp-doc :is(#book-case, #case-reading),
-.vp-doc :is(#book-case ~ p:has(~ #map), #case-reading ~ p:has(~ #evidence)) {
+.vp-doc :is(#book-case, #case-reading, #book-handoff),
+.vp-doc :is(#book-case ~ p:has(~ #map), #case-reading ~ p:has(~ #evidence), #book-handoff ~ p:has(~ #work-set)) {
   background-color: #f4efff;
   padding: .5rem 1.25rem;
   margin-block-end: 0;
 }
 
-.vp-doc :is(#book-case, #case-reading) {
+.vp-doc :is(#book-case, #case-reading, #book-handoff) {
   padding-block-start: 1.25rem;
   border-radius: .5rem .5rem 0 0;
 }
 
-.vp-doc :is(#book-case ~ p:has(~ #map), #case-reading ~ p:has(~ #evidence)) { margin-block-start: 0; }
-.vp-doc :is(#book-case ~ p:has(+ #map), #case-reading ~ p:has(+ #evidence)) {
+.vp-doc :is(#book-case ~ p:has(~ #map), #case-reading ~ p:has(~ #evidence), #book-handoff ~ p:has(~ #work-set)) { margin-block-start: 0; }
+.vp-doc :is(#book-case ~ p:has(+ #map), #case-reading ~ p:has(+ #evidence), #book-handoff ~ p:has(+ #work-set)) {
   padding-block-end: 1.25rem;
   border-radius: 0 0 .5rem .5rem;
 }

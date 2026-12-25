@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="388" viewBox="0 0 800 388" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">规则生效、功能上线与用户迁移各有依据</title><desc id="dsp">负责人承诺给旧文件三个月迁移期。生效规格约束实现，实际迁移结果用于重新评估安排。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="388" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="39" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">规则生效、功能上线与用户迁移各有依据</text>
+<rect x="24" y="65" width="214" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="131" y="95" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">调查与方案</text>
+<text x="131" y="123" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">旧文件的使用情况</text>
+<rect x="292" y="65" width="216" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="400" y="95" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">有权者决定</text>
+<text x="400" y="123" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">迁移期与适用对象</text>
+<rect x="562" y="65" width="214" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="669" y="95" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">生效的规格</text>
+<text x="669" y="123" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">旧文件可迁移三个月</text>
+<path d="M238 103H285" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M508 103H556" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M669 141V215" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="607" y="187" text-anchor="middle" fill="#075A8F" font-size="17" font-weight="400">约束实现</text>
+<rect x="562" y="222" width="214" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="669" y="252" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">代码与配置</text>
+<text x="669" y="280" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">实现迁移规则</text>
+<rect x="292" y="222" width="216" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="400" y="252" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">构建与部署</text>
+<text x="400" y="280" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">确认实际运行版本</text>
+<rect x="24" y="222" width="214" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="131" y="252" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">用户结果</text>
+<text x="131" y="280" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">旧文件能否迁移</text>
+<path d="M562 260H515" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M292 260H245" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M131 222V148" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="214" y="187" text-anchor="middle" fill="#924100" font-size="17" font-weight="400">重新评估安排</text>
+<text x="400" y="347" text-anchor="middle" fill="#142D44" font-size="18" font-weight="400">实线表示工作依据，虚线表示反馈。每一项结果都需从相应记录中确认。</text></g></svg>
