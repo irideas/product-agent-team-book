@@ -16,7 +16,7 @@ VitePress 从每份原稿生成独立 HTML。例：`chapters/introduction.md` �
 
 ## 查阅与查证返回
 
-“组织与任职”从组织主稿及图三进入。“产品实践”以产品为主稿，需求和体验是子目。用需求的 `reservations`、`design-entry` 和组织的 `role-signoff` 三处同名引证，分别进入 `/lookup/results.html#aws-l199`。原稿用相对 Markdown 链接。按所在节逐个比对，不能只看整页有没有该地址。条目中两个具名用例去需求 `commitments` 和组织 `responsibility`，与浏览器返回原引用是两种行为。L200 是独立的出口决定，不能替代 L199。
+“组织与任职”从组织主稿及图三进入。“产品实践”以产品为主稿，需求和体验是子目。用需求的 `reservations`、`design-entry` 和组织的 `role-signoff` 三处同名引证，分别进入 `/lookup/results.html#aws-l199`。原稿用相对 Markdown 链接。按所在节逐个比对，不能只看整页有没有该地址。L199 的三个具名用例分别指向需求的 `reservations`、`design-entry` 和组织的 `role-signoff`，查阅首页仍指向需求的 `commitments` 和组织的 `responsibility`，这些固定链接与浏览器后退到本次原引证的作用不同。L200 是独立的出口决定，不能替代 L199。
 
 ## 维护专业材料
 

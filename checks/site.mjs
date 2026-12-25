@@ -34,7 +34,7 @@ function checkLookup(body, path, source) {
         const uses = links(section).map(([, href]) => new URL(href, origin + '/' + path))
           .filter(url => url.origin === origin && url.pathname.startsWith('/chapters/'))
         assert.deepEqual(uses.map(url => url.pathname + url.hash).sort(),
-          ['/chapters/organization.html#responsibility', '/chapters/requirements.html#commitments'],
+          ['/chapters/organization.html#role-signoff', '/chapters/requirements.html#design-entry', '/chapters/requirements.html#reservations'],
           '具名用例应指向相应专业判断')
       }
     }
@@ -152,7 +152,7 @@ test('同名同址引证少一处、错指相邻卡、重复卡、错用例和�
     '$1$3$2', /不在原节/)
   change(req, 'results.html#aws-l199', 'results.html#aws-l200', /确认引证错指/)
   change(resultPath, /<h3 id="aws-l199"[^>]*>.*?<\/h3>/, '$&$&', /重复节锚/)
-  change(resultPath, 'requirements.html#commitments', 'requirements.html#reservations', /具名用例/)
+  change(resultPath, 'requirements.html#reservations', 'requirements.html#commitments', /具名用例/)
   change(resultPath, '定义阶段出口决定（L200）', '跨专业需求确认（L199）', /卡名与原行/)
   change(req, 'href="/lookup/"', 'href="/"', /查阅入口/)
   change(resultPath, '</main>', '</main><a class="pager-link next" href="/">下一篇</a>', /虚假返回/)
