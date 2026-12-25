@@ -1,0 +1,50 @@
+name: 工作项
+description: 约定一件能独立交付和验收的结果，标题写明要达到的结果。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **本仓公开。** 只填允许公开的事实和链接。请勿粘贴内部记录、身份映射、敏感路径或凭据。
+        先查是否已有同一工作项。已有项请在原处补充。提交表单不表示已获授权或已经开工。
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 谁需要什么结果
+      description: 说明要交出的具体成果、谁将怎样使用，以及预期解决的问题。能分别验收的结果请分别说明。
+    validations:
+      required: true
+  - type: textarea
+    id: basis
+    attributes:
+      label: 依据与适用版本
+      description: 写明可公开的需求或问题、适用对象和版本。引用源码时固定到提交；没有公开链接时概述已确认的要求。
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 本次边界
+      description: 要改什么、必须维持什么、明确不做什么？涉及共享输入或既有使用者时说明影响。
+    validations:
+      required: true
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: 前件与影响
+      description: 哪些输入、许可或使用条件必须先具备？缺少时具体阻断什么，哪些工作仍可继续？没有前件可写无。用原生关系关联父子和阻塞项。
+    validations:
+      required: true
+  - type: textarea
+    id: responsibility
+    attributes:
+      label: 承担与接收职责
+      description: 按公开职责写谁交付、谁独立核验、谁有权接收。尚未落实的职责标明待定，落实前不得派工。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收、退回与退出
+      description: 接收者如何取得同一版本，观察什么可接受，什么须退回？异常或中止由谁接续，怎样交清余责并退出临时资源？
+    validations:
+      required: true

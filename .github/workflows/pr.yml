@@ -1,0 +1,45 @@
+name: Verify pull request
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-baseline:
+    name: pr-baseline
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Verify the proposed merge and both parents
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git show --no-patch --format='merge=%H parents=%P tree=%T' HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git show --no-patch --format=%P HEAD)" = "$BASE_SHA $HEAD_SHA"
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.22.1'
+          package-manager-cache: false
+      - name: Check locked inputs, frozen distribution and reading baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(node --version)" = v24.22.1
+          test "$(npm --version)" = 11.19.1
+          git fetch --depth=1 --no-tags origin refs/tags/v1.0:refs/tags/v1.0 refs/heads/distribution/1.0:refs/remotes/origin/distribution/1.0
+          npm ci --engine-strict --ignore-scripts --no-fund --no-audit
+          npm run check
+          git diff --exit-code HEAD
+          untracked=$(git ls-files --others --exclude-standard)
+          test -z "$untracked"
