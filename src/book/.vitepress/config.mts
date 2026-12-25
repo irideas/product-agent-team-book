@@ -32,7 +32,10 @@ const sidebar: DefaultTheme.SidebarItem[] = [
       items: [
         { text: '规则', link: '/chapters/rules' },
         { text: '环境', link: '/chapters/environment' },
-        { text: '工作', link: '/chapters/work' }
+        { text: '工作', link: '/chapters/work' },
+        { text: '方法', link: '/chapters/methods' },
+        { text: '行为', link: '/chapters/behavior' },
+        { text: '形式', link: '/chapters/formal' }
       ]
     }]
   },

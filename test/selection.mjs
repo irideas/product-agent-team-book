@@ -1,8 +1,9 @@
 // 仅供独立交验。依当轮稿图逐项取证，不由站点配置反向生成，也不参与构建。
-// 原流程表中两段之间另有材料清单，重复出现的原件不另编卡号。
+// 原流程表中阶段之间另有材料清单，重复出现的原件不另编卡号。
 export const stages = [
-  { id: 'discovery', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
-  { id: 'definition', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) }
+  { id: 'discovery', title: '发现', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
+  { id: 'definition', title: '定义', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) },
+  { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) }
 ]
 
 export const expected = [
@@ -108,6 +109,32 @@ export const expected = [
     images: ['r6-pickup.svg']
   },
   {
+    source: 'chapters/methods.md', label: '方法',
+    title: '怎样选择并检验专业方法', excerpt: '设想一位客户想再下载三月的账单',
+    anchors: ['purpose', 'writing', 'adoption', 'port', 'tools', 'transfer'],
+    references: ['./engineering.html#adoption', './rules.html#versions', './formal.html#evidence', './behavior.html#obligation'],
+    images: ['writing01-1.svg']
+  },
+  {
+    source: 'chapters/behavior.md', label: '行为',
+    title: '从专业判断到可检验的系统行为', excerpt: '仓库实际加载了另一份导出配置',
+    anchors: ['obligation', 'sequence', 'migration', 'candidate', 'lint', 'diagnosis'],
+    references: ['../lookup/results.html#practice-16', '../lookup/results.html#practice-17',
+      '../lookup/results.html#aws-l177', '../lookup/results.html#aws-l175', './formal.html#race'],
+    images: ['design-one-behaviour.svg', 'migration-use.svg', 'submission.svg']
+  },
+  {
+    source: 'chapters/formal.md', label: '形式',
+    title: '怎样证明取到的仍是约定版本', excerpt: '读者打开第一章时只有第一版',
+    anchors: ['session', 'race', 'protection', 'disclosure', 'evidence', 'sources'],
+    references: ['CHANGELOG.md', 'COUNTEREXAMPLES.md', 'DESIGN.md', 'README.md', 'SOURCES.md', '使用条件.md',
+      'diagrams/01-structure.mmd', 'diagrams/02-session-state.mmd', 'diagrams/03-reading-activity.mmd',
+      'diagrams/04-unsafe-interleaving.mmd', 'diagrams/README.md', 'model/README.md',
+      'model/VersionedReading.cfg', 'model/VersionedReading.tla', 'model/VersionedReadingRace.cfg',
+      'model/VersionedReadingRace.tla'].map(path => 'https://github.com/irideas/product-agent-team-book/blob/5a50d4008dea49a44f2b5155516cad5b9bd02ddd/src/materials/versioned-reading/' + path),
+    images: ['arch-2.svg', 'arch-3.svg', 'arch-5.svg', 'arch-4.svg', 'arch-6.svg']
+  },
+  {
     source: 'chapters/product.md', label: '产品',
     title: '九阶段怎样交接同一项产品责任', excerpt: '更正申请已收到',
     anchors: ['continuing-duty', 'discover', 'define', 'design', 'plan', 'build', 'verify', 'launch',
@@ -136,7 +163,8 @@ export const expected = [
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
-      './results.html#aws-l200', './results.html#definition', '../chapters/requirements.html#commitments',
+      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#aws-l245',
+      '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
   {
@@ -148,7 +176,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    anchors: ['practices', 'discovery', 'definition', 'design', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]
