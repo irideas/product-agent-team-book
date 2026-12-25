@@ -12,10 +12,12 @@ npm run check
 npm run preview
 ```
 
+`npm run check` 先用 `npm test` 核对源文件、冻结输入与准入逻辑，再用 `npm run build` 生成站点，最后用 `npm run test:site` 检查本次输出。前测无需已有站点或项目看板权限。实际派工另按[维护者的只读检查](docs/standards/change.md#维护者的只读检查)办理。
+
 打开 http://127.0.0.1:47117/ ，从书目或正文进入文章，定位一节并刷新，确认篇名、节位和返回路径。预览后按 Ctrl+C，确认端口释放。`npm run dev` 使用同一地址，须与预览分时运行。
 
 ## 维护入口
 
 - [作者源](src/book/)与[阅读设计](docs/design/reading.md)说明选稿、原生页面与图片的关系。
 - [工程文档](docs/README.md)说明资料出处、变更与验证。[协作入口](AGENTS.md)面向本仓受托人员。
-- [1.0 原版](https://github.com/irideas/product-agent-team-book/tree/v1.0)与[固定分发](https://github.com/irideas/product-agent-team-book/tree/4aa21aa4f42780fff1c5b1c9256879fa6d32e909)独立保留。[变更记录](CHANGELOG.md)按实际版本追溯。
+- [1.0 原版](https://github.com/irideas/product-agent-team-book/tree/v1.0)与[固定分发](https://github.com/irideas/product-agent-team-book/tree/4aa21aa4f42780fff1c5b1c9256879fa6d32e909)独立保留。[2.0 变更记录](CHANGELOG.md)按合入时间和提交追溯当前阅读工程。

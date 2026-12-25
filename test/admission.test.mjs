@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { inspect } from '../checks/admission.mjs'
+import { inspect } from '../scripts/admission.mjs'
 
 // 纯本地夹具，不读登录、看板或网络。六问直接取自受审的表单。
 const labels = [...readFileSync('.github/ISSUE_TEMPLATE/work-item.yml', 'utf8')

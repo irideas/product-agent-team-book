@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { hash } from 'node:crypto'
 import { posix } from 'node:path'
 import config from '../src/book/.vitepress/config.mts'
-import { expected, signOffSources } from '../checks/selection.mjs'
+import { expected, signOffSources } from './selection.mjs'
 
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes)
 const read = path => decode(readFileSync('src/' + path))
