@@ -1,4 +1,4 @@
-// 仅供独立交验。依开篇稿图逐项取证，不由站点配置反向生成，也不参与构建。
+// 仅供独立交验。依当轮稿图逐项取证，不由站点配置反向生成，也不参与构建。
 export const expected = [
   {
     source: 'index.md', label: '首页',
@@ -33,5 +33,56 @@ export const expected = [
     anchors: ['intent', 'inquiry', 'evidence', 'initiative', 'arrangements', 'fit', 'decisions',
       'practice-26', 'return', 'correction', 'silence', 'handover', 'benefit'],
     references: ['/chapters/introduction.html#continuity']
+  },
+  {
+    source: 'chapters/organization.md', label: '组织',
+    title: '如何建立可接任的专业团队', excerpt: '昨天还能查到的原文',
+    anchors: ['two-teams', 'post-categories', 'post-and-role', 'responsibility', 'role-signoff', 'succession'],
+    images: ['core-3.svg'],
+    references: ['./delegation.html#arrangements', './product.html#continuing-duty']
+  },
+  {
+    source: 'chapters/product.md', label: '产品',
+    title: '九阶段怎样交接同一项产品责任', excerpt: '更正申请已收到',
+    anchors: ['continuing-duty', 'discover', 'define', 'design', 'plan', 'build', 'verify', 'launch',
+      'operate', 'iterate', 'handback'],
+    references: ['./foundations.html#studies', './requirements.html#specification', './requirements.html#design-entry',
+      './organization.html#post-categories', './experience.html#decision', './requirements.html#context',
+      './experience.html#feedback']
+  },
+  {
+    source: 'chapters/requirements.md', label: '需求',
+    title: '如何知道需求已经可以交接', excerpt: '切换频道以后，左边仍要有全书目录',
+    anchors: ['context', 'reader-task', 'analysis', 'specification', 'navigation', 'limits', 'baseline',
+      'commitments', 'reservations', 'design-entry'],
+    references: ['./product.html#continuing-duty', '../lookup/results.html#aws-l175', '../lookup/results.html#aws-l174',
+      './organization.html#responsibility', '../lookup/results.html#aws-l200', './experience.html#decision']
+  },
+  {
+    source: 'chapters/experience.md', label: '体验',
+    title: '从原型判断人能否完成任务', excerpt: '请他回到刚才那句引文',
+    anchors: ['decision', 'technical-trial', 'journey', 'feedback', 'access', 'case-reading', 'evidence'],
+    references: ['./requirements.html#navigation', './requirements.html#reservations', './requirements.html#design-entry',
+      './organization.html#role-signoff', './product.html#continuing-duty', './foundations.html#book-case']
+  },
+  {
+    source: 'lookup/index.md', label: '查阅',
+    title: '查阅', excerpt: '先看自己准备依据这句话做什么',
+    anchors: ['decide'],
+    references: ['./results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
+      './results.html#aws-l200', './results.html#definition', '../chapters/requirements.html#commitments',
+      '../chapters/organization.html#responsibility']
+  },
+  {
+    source: 'lookup/results.md', label: '成果',
+    title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
+    anchors: ['definition', 'aws-l175', 'aws-l174', 'aws-l199', 'aws-l200'],
+    references: ['../chapters/foundations.html#outcomes']
   }
 ]
+
+// 相同的链接文字和地址不能区分同篇的两次引证。按交稿所在节独立比对。
+export const signOffSources = {
+  'chapters/organization.md': ['role-signoff'],
+  'chapters/requirements.md': ['reservations', 'design-entry']
+}

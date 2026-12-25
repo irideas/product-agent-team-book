@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { hash } from 'node:crypto'
 import { posix } from 'node:path'
 import config from '../src/book/.vitepress/config.mts'
-import { expected } from '../checks/selection.mjs'
+import { expected, signOffSources } from '../checks/selection.mjs'
 
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes)
 const read = path => decode(readFileSync('src/' + path))
@@ -12,7 +12,7 @@ const records = name => JSON.parse(read('references/' + name + '.json'))
 
 function selected(items) {
   return items.flatMap(({ link, items }) => [
-    ...(link ? [link === '/' ? 'index.md' : link.slice(1) + '.md'] : []),
+    ...(link ? [link.replace(/^\//, '').replace(/(^|\/)$/, '$1index') + '.md'] : []),
     ...selected(items ?? [])
   ])
 }
@@ -26,7 +26,7 @@ test('选稿符合独立交验依据，源和导航一起丢失仍会报错', ()
   const current = readdirSync('src/book', { recursive: true })
     .map(path => path.replaceAll('\\', '/'))
     .filter(path => !path.startsWith('.vitepress/') && path.endsWith('.md') && !config.srcExclude.includes(path))
-  const links = selected(config.themeConfig.sidebar)
+  const links = selected([...config.themeConfig.sidebar, config.themeConfig.lookup])
   check(current, links)
   const missing = approved.at(-1)
   assert.throws(() => check(current.filter(path => path !== missing), links.slice(0, -1)), assert.AssertionError)
@@ -37,7 +37,8 @@ test('保留归档稿，逐篇核本轮新增稿、首页和章内用图', () =>
   const originals = records('manuscripts').map(item => item.id)
   assert.equal(originals.length, new Set(originals).size)
   const retained = [...originals, 'glossary', 'refs'].map(id => 'chapters/' + id + '.md')
-  const files = ['index.md', ...readdirSync('src/book/chapters').filter(f => f.endsWith('.md')).map(f => 'chapters/' + f)]
+  const files = ['index.md', ...['chapters', 'lookup'].flatMap(dir =>
+    readdirSync('src/book/' + dir).filter(f => f.endsWith('.md')).map(f => dir + '/' + f))]
   assert.deepEqual(files.sort(), [...new Set([...retained, ...expected.map(page => page.source)])].sort())
   const images = new Set()
   for (const file of files) {
@@ -56,6 +57,26 @@ test('保留归档稿，逐篇核本轮新增稿、首页和章内用图', () =>
     if (selected) assert.deepEqual(used, selected.images ?? [], '当轮图稿不符 ' + file)
   }
   assert.deepEqual([...images].sort(), readdirSync('src/book/chapters/assets').filter(f => f !== 'sources').sort())
+})
+
+test('原稿中三处跨专业确认按各自所在节核实，出口决定另指', () => {
+  for (const [file, sections] of Object.entries(signOffSources)) {
+    const source = read('book/' + file)
+    const check = text => {
+      let section
+      const actual = []
+      for (const match of text.matchAll(/^#{2,6} .+\{#([^}]+)\}$|\[跨专业需求确认\]\(([^)]+)\)/gm)) {
+        if (match[1]) section = match[1]
+        else {
+          assert.equal(match[2], '../lookup/results.md#aws-l199')
+          actual.push(section)
+        }
+      }
+      assert.deepEqual(actual, sections)
+    }
+    check(source)
+    assert.throws(() => check(source.replace('aws-l199', 'aws-l200')), assert.AssertionError)
+  }
 })
 
 test('中文正文严格使用 UTF-8，拒绝损坏的输入', () => {

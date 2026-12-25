@@ -1,6 +1,6 @@
 import DefaultTheme from 'vitepress/theme-without-fonts'
-import { useRouter } from 'vitepress'
-import { onMounted } from 'vue'
+import { useData, useRouter } from 'vitepress'
+import { h, onMounted } from 'vue'
 import './reading.css'
 
 // 只认本次同标签跳转中的原引证。链接文字和目的相同时再用所在节区分。
@@ -42,6 +42,17 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
 
 export default {
   extends: DefaultTheme,
+  Layout() {
+    const { page, theme } = useData()
+    const { text, link } = theme.value.lookup
+    return h(DefaultTheme.Layout, null, {
+      'sidebar-nav-after': () => h('a', {
+        class: 'lookup-link',
+        href: link,
+        'aria-current': ('/' + page.value.relativePath).startsWith(link) ? 'location' : undefined
+      }, text)
+    })
+  },
   setup() {
     const router = useRouter()
     // 直接进入或刷新节链接时保留原生滚动。用户已操作则不抢回焦点。
