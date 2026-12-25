@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="353" viewBox="0 0 760 353" role="img" aria-labelledby="title"><title id="title">异步研发　·　从成果形成到真正接手</title><defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3"><path d="M0 0L6 3L0 6Z" fill="#32637e"/></marker></defs><rect width="760" height="353" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#203d54" font-size="22" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">异步研发　·　从成果形成到真正接手</text>
+<rect x="14.0" y="70.0" width="224" height="72" rx="10" fill="#e8f4fb"/>
+<text x="126" y="101" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">实现者</text>
+<text x="126" y="128" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">交出固定候选与依据</text>
+<rect x="275.0" y="70.0" width="216" height="72" rx="10" fill="#e8f4fb"/>
+<text x="383" y="101" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">交接通知</text>
+<text x="383" y="128" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">指向工作项和候选</text>
+<rect x="527.0" y="70.0" width="218" height="72" rx="10" fill="#e8f4fb"/>
+<text x="636" y="101" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">接手者</text>
+<text x="636" y="128" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">取得候选与集成权限</text>
+<path d="M239 106H271" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M492 106H524" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="31.5" y="210.0" width="373" height="72" rx="10" fill="#fff1df"/>
+<text x="218" y="241" text-anchor="middle" fill="#a84d16" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">通知遗漏　·　指定成员限时查询</text>
+<text x="218" y="268" text-anchor="middle" fill="#a84d16" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">找回确切结果，移交通知后终止查询</text>
+<rect x="466.0" y="210.0" width="272" height="72" rx="10" fill="#e8f4fb"/>
+<text x="602" y="241" text-anchor="middle" fill="#203d54" font-size="20" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="700">接续实际工作</text>
+<text x="602" y="268" text-anchor="middle" fill="#32637e" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">集成或说明受阻范围</text>
+<path d="M126 142V208" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M405 246H432V168H636V145" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M684 142V207" stroke="#32637e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="176" y="184" text-anchor="middle" fill="#a84d16" font-size="16" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">查原工作项</text>
+<text x="531" y="193" text-anchor="middle" fill="#32637e" font-size="16" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="400">补送</text>
+<text x="379" y="325" text-anchor="middle" fill="#203d54" font-size="17" font-family="Noto Sans CJK SC, Microsoft Yahei, sans-serif" font-weight="600">确认谁实际接手后，再更新工作状态。服务执行结束不等于产品已获接受。</text>
+</svg>

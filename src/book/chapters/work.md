@@ -1,12 +1,41 @@
-# 一项工作如何接续
+# 一项工作从提出到真正接收
 
-换人接手时，上一位留下的运行记录能说明做过什么。接手的人还要据此决定，哪些结果现在就能用，哪些操作重做一次反而会出错，剩下的责任从什么时候起由自己承担。要让他作出这些判断，组织工作时就得约定好，下一位要拿到什么才能继续。
+试想交班时，有人说“修复已经完成”，理由是服务返回了成功。接班人打开原来报错的资料，屏幕上却是同名的另一份文件。他该重跑修复程序，退回交件，还是先保住刚才读到的记录？
 
-## 从接收人的用途划分工作
+先找用户当时得到的承诺，再看这一次委托谁解决哪部分问题。把原约定、这次执行和用户实际取得的结果分开查，才能知道现在还欠谁什么。管理者还会碰到一个更早的问题。连该查的工作都没有出现在交班清单上时，谁能发现它漏了？
 
-**目标（Goal）**说明谁遇到什么困难，要让什么情况发生改变。这项改变值得投入多少，有哪些损失不能接受，会影响团队对方案的选择。**规划（Plan）**把选定的方案落实到人员、资源和时间上，说明哪些条件要先具备，出现什么偏差时由谁调整。**任务（Task）**描述其中要做的事。调查阶段也可能有需要正式委托的任务。
+## 本书实录　已经建项，为什么看不到工作 {#book-handoff}
 
-需要明确责任并持续跟进的一份工作约定，称为**工作项（Work Issue）**。组织者先问接收人，哪一部分今天拿到就能用，哪一部分还得等别的条件才能接受。再看这些结果各自依赖什么，是否需要分开跟踪、交验或转交，以及谁有能力和时间在现有条件下承担。尚未说清用途的疑问可以先留在讨论里。待查对象和要支持的决定明确后，才适合交给人调查。
+本书曾把[全书编排](https://github.com/irideas/product-agent-team-book/issues/16)、[阅读体验](https://github.com/irideas/product-agent-team-book/issues/17)和[工程交付设计](https://github.com/irideas/product-agent-team-book/issues/18)分别建成工作项。前两项已经有人接下并开始工作，第三项仍在等输入。负责统筹的人从约定的看板上却找不到这三项。只看这张板，既会低估已经占用的人力，又看不出哪项工作还得等。
+
+逐项核对可以确认，三个工作项都能单独打开，却都没有进入约定的工作集。补入并按实际进度核对两端，恢复了当时的可见性。可是，下一次创建工作项的人仍可能在发出交接请求后就认为安排完毕，连转交失败时也没有确认到底谁能接手。**创建、归入工作集、确认谁能实际维护、从工作项和看板查到相同进度**，这几件事在当时的派工中可以彼此脱开。即使规则中已写明工作要入板，遗漏仍然发生了。
+
+团队把正在做的产品工作停在可接续处，另用[这一次纠错](https://github.com/irideas/product-agent-team-book/issues/19)检查实际流程。创建时指定项目，第一次读回仍可能只有归属、没有状态。团队撤掉没有实际依据的人工纳入限制，改由服务自动收取书仓中处于打开状态的工作项，核对初态和同步，并把[从工作项查到唯一有效板项的检查](https://github.com/irideas/product-agent-team-book/pull/20)用在派工前。当时用同一项重复派工和前件未完的情形，验证了检查会拒绝放行。至于普通建项能否自然入板，纠错交件时还没有下一笔真实工作可以证明。
+
+随后真正需要的[实施规划](https://github.com/irideas/product-agent-team-book/issues/21)按普通方式建项，维护者观察到它自动进入工作集，又从原项和板项核对了当时状态。这个后例证明该次路径走通。它没有替下一位专业人员答应接手，也不能保证下一次服务一定送达事件。
+
+## 一份约定怎样进入工作集 {#work-set}
+
+需要明确责任并持续跟进的一份工作约定，称为**工作项（Work Issue）**。**工作集（Work Set）**把需要一起管理的工作项组织起来。**工作看板（Work Board）**按当前用途呈现其中的事实。组织者要看谁在争用同一环境，接收人要看哪些交件正在等他。两种视图可以有不同的行和排序，同一工作项仍有同一份承诺。
+
+派工前，组织者要能从约定的入口查到当前工作项、它在目标工作集中的唯一有效记录和两端一致的原生状态，逐一核清未完成的前件及其阻碍范围。用表格看和按列看，都应回到这份事实。若少了一行，先弄清少在哪一层。
+
+| 已经查到什么 | 还要辨明什么 | 当次如何处理 |
+|---|---|---|
+| 原项能打开，目标工作集找不到对应项 | 所用身份能否看到该工作集，目标是否正确，有无筛选、归档或事件延迟 | 当次指定的维护责任人从可实际操作的入口查关系，确定遗漏才补入。归属不明时暂停依赖它的派工 |
+| 同一工作项在目标集中只有一条有效记录，状态为空 | 原项有没有真实初态，两端是否按同一含义同步 | 依据真实承诺在状态的维护处设定初态，再读两处。已承诺待开始和已经动手有不同依据 |
+| 原项已经完成，板上仍在进行 | 是否对到同一对象、同一字段，最近事件何时发生 | 查看原事件和同步设置，稍后重查，保留仍有差异的范围。不要再关一次、删了重加或两头各填一次 |
+| 板项、状态都对，指定的人却打不开交件 | 任职、业务授权、服务访问和本次实际承担各自是否成立 | 由组织者解决缺少的条件，接任者本人取得同一版原件、确认责任并做第一步 |
+
+交接请求返回 404 时，单凭这个响应，既无法证明原工作项不存在，也无法证明有人接手。先请当次维护责任人按同一标识从有效入口核实。承担者能取得已核对的工作约定和所需依据，就能在授权范围内接着做。若不具备某项实际操作条件，说明缺哪一步、谁能补足。不能把维护者查得到写成接任者做得到。
+
+团队可以在 Wiki 保存生效决定及适用范围，在版本库（Code）保存规格、实现和配置，在工作项里关联采用的修订、各次尝试、实际交件和接收意见。一个服务也能兼任几种用途，前提是每项事实都能找到负责维护的那一处。
+
+例如，用 [GitHub Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies) 维护工作项及其依赖，[Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) 可以把它们排成不同视图。若[合并代码变更会自动关项](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)，而恢复工作还须核实用户能否取回资料，就用普通引用关联这笔变更，避开会触发自动关闭的写法，把结束恢复项的决定留给约定的接收人。
+
+产品生命周期中的规划（Plan）安排实现方案、资源和交付次序。工作管理贯穿研究、定义、设计、规划、制作、验证和服务期间。前期调查就可以有自己的工作项，已在服务的产品也可能因一次投诉开始新的调查。要查一项工作为什么存在，沿原项找它服务的目的、有效决定和当前用途。不要让它等到编计划才有归属，也不要按每次换阶段重新抄一份状态。
+
+## 从接收人的用途划分工作 {#scope}
 
 **以下用一组教学条件说明。** 用户在服务中断前已取得保存回执。目标是让受影响的用户从原入口重新打开自己的资料，内容符合中断前已确认的保存记录。假定中断期间暂停新写入，团队能在获准的隔离环境中用脱敏样本重现故障。生产操作另有授权。
 
@@ -18,9 +47,9 @@
 
 本例中，修复者能先用诊断，运行责任人还要等现场核对，两项工作值得分开跟进。**能把一步交给别人做，未必需要另建工作项。** 若只委托恢复服务，排查由承担者自行安排，诊断就留在恢复项下。本人为此提取一份样本、比对一条记录，保留必要的操作依据即可。工具重试三次，仍属同一项委托。
 
-## 接下工作时要认准哪一版约定
+假如有人提出“解决所有资料问题”，先追问六件事。谁需要什么可用的结果？据哪个版本的承诺判断？本次做哪些，哪些现状必须保留？缺哪些前件，又会影响谁？实际由谁承担、谁能接收？怎样验、退回后谁接着做、用过的资源由谁退出？对诊断项来说，只交一张报错截图还不能让修复者复现。对恢复项来说，复现一百次也没有让用户取回资料。
 
-组织者给工作项一个持续可查的标识，指向它所属的目标、规划和生效决定。几项计划共用一份诊断时，明确它主要归哪项计划，由谁在何处维护原项，其他计划引用它，并说明各自打算用在什么范围。这样，诊断有误时才找得到已经依赖它的人。
+### 接下工作时要认准哪一版约定 {#commission}
 
 受托人要能说清自己负责的对象、范围、时限和允许采取的动作。接手前，受托人要用自己的身份试取所需输入，查明可以改动什么、谁有权接受、怎样交件。如果只能读脱敏样本，就可以接下相应的排查，把生产操作留给有权且能到场的人。条件不足时，也可以先承诺负责补齐条件，并写清哪一步还不能启动。
 
@@ -28,7 +57,7 @@
 
 工作项修订后，仍须能取回前一版约定和按它交出的对象。若原来只需复现错误，后来要求再判明原因，先确认谁有权改变范围，再由承担者明确能否接下增加的工作，指出要重做的分析和需要通知的下游人员。原复现记录对相同条件仍有用，新增的因果判断尚待交付。若目的未改，只需补全缺失的配置记录，在原工作项下补交即可。
 
-## 交付依赖与偏差干预（P28）
+## 交付依赖与偏差干预（P28） {#dependencies}
 
 组织团队、制订计划、并行实施、跨阶段交接和处置运行异常时，负责人都要及时发现会破坏目标或承诺的偏差。要判断能否调整先后次序，先找出下一步究竟在等什么。下表中的四种关系可以同时存在。
 
@@ -49,7 +78,11 @@
 
 调整安排后，组织者还要确认提供方实际交出了什么，受阻者能否按新约定继续。比如环境管理员恢复了连接，原样本的使用许可却已过期。此时网络故障已经解除，联调仍须等待资料管理者处理。把原来的依赖、偏差造成的影响、谁作了什么决定和实际恢复到哪一步留在同一项工作中，下一班就知道该找谁。
 
-## 一次恢复失败后，哪些工作可以交清
+用模拟的保存回执检查界面文义，可以先行。两组人各自准备记录，只有在写入互不干扰时才能并行。查真实服务要等适当的查询授权。若接口只传文件名，同名记录根本分不开，回到设计检查标识方案。若打算让原先保证取回指定版本的用户改为只能取回最新版，就须回到产品定义，由有权者重议承诺。模拟成功不能证明真实服务能按回执取回原件。
+
+查[工作量估算与项目日程草案](../lookup/results.md#practice-28)时，再问一次，是要做的事变多了，还是等待前件压缩了可以动手的时段？前一种情况要重估工作量，后一种情况即使工时未变，交期也可能已经守不住。
+
+## 一次恢复失败后，哪些工作可以交清 {#acceptance}
 
 先区分平时规定的做法和现场发生的事。实践指南（Playbook）说明什么条件下适合采用哪种办法。[工作流（Workflow）](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)可以把已知的触发、分支和停止条件预先编排好。若发现同一份资料还有此前未知的写入渠道，应先查明哪一份记录有效、由谁决定。这种[预定步骤之外的调查](https://www.anthropic.com/research/building-effective-agents)要另行明确负责人、权限和结束条件。重复运行旧流程无法解决这个疑问。
 
@@ -63,19 +96,45 @@
 | 执行状态 | 这一次运行以失败结束。此前是否已部分写入，单凭退出信息无法判断 | 操作人先核对实际写入和仍在途的请求，确认哪些可以安全重试 |
 | 成果状态 | 可复现的诊断已交付并获接受。仍有人无法取回资料，全部恢复的条件尚未满足 | 保留报告所据的版本和配置。修正后从原入口重新核对受影响的资料 |
 
-可取回的诊断报告是**工作产物（Artifact）**。修复者接受了哪一版报告、哪些资料恢复可读，属于能分别查证的**过程结果（Outcome）**。拒收也是一种结果。假如最初委托的就是“查明根因”，而现有材料只能重现症状，同一份报告仍能供排查使用，诊断项却还不能交清。
+可取回的诊断报告是**工作产物（Artifact）**。修复者接受了哪一版报告、哪些资料恢复可读，属于能分别查证的**实际结果（Outcome）**。拒收也是一种结果。假如最初委托的就是“查明根因”，而现有材料只能重现症状，同一份报告仍能供排查使用，诊断项却还不能交清。
 
 交件时，承担者要从原工作项指到确切的报告、制品或配置，说明验证条件和未覆盖的范围。接收人从交件也应找得回当时有效的要求。若报告已经被修订，保留对旧版的意见，说明新版替代了哪些内容，请原使用者复核受影响的结论。即便诊断和修正分别获接收，实际组合能否投入使用仍由对此负责的人按组合判断。
 
 团队可按需要区分待准备、已具备条件、实际开展、待接收或集成、完成。阻碍可能发生在其中任何一步。比如报告待接收时，接收人的样本资格失效，报告仍然存在，受阻的是复现。状态名称可以因工具而异，但组织者要能找出受影响的动作、解除条件和负责的人。
 
-## 中断后从已经发生的事实继续
+若委托要求独立核验，由未参与制作且具备相应专业能力的人从同一原件复核，说明能确认的范围和真实缺口。是否接收仍由有决定权的人判断。已经按原约独立接收的部分可以交下游使用，写清谁接了什么、还差什么、由谁接续。若接收人发现同名文件的内容不对，保留当时的回执、版本及实际差异，退回原项修正。同一批修正合用时，按实际受影响的读写路径重验。各子项都显示完成，仍要有人从原入口核对组合后能不能履约。
+
+## 为什么一次运行有好几个编号 {#execution}
+
+拿“把同一份诊断改交给下一班”来比较几种实现。先让接班人指出哪一个标识能找到原约定，哪一个指向当次承担，哪一个只能找回运行记录。下面按各自链接所指的源版本说明。
+
+### 领取与实际动手 {#claim}
+
+DeepSeek Harness（DSH）的 [TeamTask](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/types.ts#L61-L91) 有自己的编号和修订，另记持有它的会话、所等的前件和可能写入的范围。[任务视图](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/task-view.ts#L22-L54)中的 ready 由 pending 及前件都已完成推得。两人看到同一版，第一人领取后，第二人按旧修订写入会被[变更入口](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/task-board.ts#L118-L228)拒绝。此时应重读当前归属。写入范围重叠会得到提示，仍得安排谁能在现场写入。
+
+[该版测试](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/tests/team.spec.ts#L828-L888)专门检查建任务、领取与通知、唤起空闲成员之间的区别。领取可把任务从 pending 转为 in_progress，接班人却可能尚未开始读取样本。持有者或团队负责人能标为 completed，程序在这一步并不要求传入独立接收人的意见。要查修复者能否复现，仍须取那一版报告和复现结果。deleted 也有条件，仍有未删除的任务依赖它时，不能直接删去。
+
+### 工作、承接与执行会话 {#assignment}
+
+**辨明阻塞方向。** [OpenWorker 的团队模型](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/coworker/teams/model.py#L64-L66)把三种关系分开记录。甲以乙为父项（parent），说明甲在乙的范围内。甲阻塞乙（blocks），说明乙的相应工作须等甲。甲复核乙的修正（verifies），说明甲要查的是乙改过的对象。排查故障和统计影响范围可以同属服务恢复，两者之间有无先后关系仍须看各自需要的输入。
+
+同一项目中的 [WorkerBots 工作板](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L28-L165)把一张工作票的编号和修订与本次承接引用（assignmentRef）联系起来。改派后，仍须找得到原票及先前交件，又要辨明当前执行者依据哪次安排。工作会话、服务商会话和[消息服务 Mailroom 的 taskId](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/harness/typescript-sdk/src/mailroom.ts#L4-L29)分别帮助追查具体执行。换一个会话并不能说明用户又提出了一份委托。相反，同一会话里完成两件工作，也得把各自的结果交回正确的票。
+
+[一项长工作里的里程碑](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/milestones.ts#L26-L93)可以保存已经取得的证据，让后续人接着做余下部分。若拆成[不同子项](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/subtasks.ts#L72-L135)，先核结束与取消的区别，再看组合接收的条件。假如前件交验后又被退回，已经引用该结果的组合也须重新判断。
+
+[工作报告与接收](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L2050-L2134)有各自的动作。没有里程碑时，消息服务完成，即使还缺显式报告，也可能进入待评议。接手代码的人还要从[实际交件](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/git-team.ts#L427-L510)找出固定提交、所据基线和集成目标。交件只缺报告时，先取回已有提交并核实观察结果，避免重做已有的修改。用哪种[评议程序](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/procedures.ts#L3-L29)、评议人与提交人是否独立，要按本次采用的条件查实。
+
+只看[板上的列](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/mailroom-client.ts#L3517-L3528)也会误判。Active 包含已指派和运行中，Blocked 包含受阻和仍待查实，Closed 包含完成和取消。若接班人只知道“已结束”，就追查这次结束到底免除了哪一项义务，是否还有用户拿不到资料。
+
+从一种服务迁到另一种服务时，保留新旧标识的对应关系。让接手人从新入口取到实际版本和未结责任，也能从旧交件找到现在的负责人。切换时明确旧处何时停止写入，核清切换期间的变更，避免两处各自改动同一约定。
+
+## 中断后从已经发生的事实继续 {#resume}
 
 先保护只留在原环境里的修改，查明最后一次操作有没有生效。例如，程序写入了部分资料，随后丢失回执。若另一项获准的修复已纠正了其中一条记录，直接重跑可能把它改回去。操作人应按原请求标识和资料版本核对实际写入，保留已成功的部分。无法排除重复影响时，暂停相应写入，交有权核实和补救的人处理。
 
 [A2A 协议中的 Task](https://a2a-protocol.org/v1.0.1/specification/)描述服务执行。请求取消只表示要求服务尝试停止。进入终态后若仍需执行，就要另建协议任务。原委托仍然有效时，新的执行仍归到原工作项，保留它与上次尝试的联系。
 
-[Codex App Server](https://learn.chatgpt.com/docs/app-server) 发出 `turn/completed` 事件，说明这一轮执行已结束。要分辨成功完成、中断或失败，还要读该轮的状态。即使成功，接收人仍须核对这次执行交出了什么。
+[Codex App Server](https://developers.openai.com/codex/app-server/) 发出 `turn/completed` 事件，说明这一轮执行已结束。要分辨成功完成、中断或失败，还要读该轮的状态。即使成功，接收人仍须核对这次执行交出了什么。
 
 [Temporal 的持久执行](https://docs.temporal.io/durable-execution)可以根据保存的事件历史恢复工作流。若外部服务已写入资料，工作流却没收到回执，恢复执行时仍可能再次请求写入。这类重试能否保持幂等，取决于写入方能否识别同一次请求，避免重复产生业务效果。无法确认时，操作人须先核实原请求的实际影响再决定能否重试。
 
@@ -85,45 +144,19 @@
 
 [检查点](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/assess-agent-run-resumption/assets/templates/run-checkpoint-and-receipt.md)记录了上一次安全停留的位置。恢复写入前，还要确认原成员和后台任务已经停写，或已与本次写入范围隔离。换人时查明旧控制何时失效、新控制何时生效，再由接替者确认自己能控制目标环境。此时若还有疑问，已获许可且不受写入影响的只读分析仍可继续。
 
+![固定候选交出后，接手人须按通知取得它。通知遗漏时由指定人员限时查原工作项，实际接手后更新工作状态。](./assets/r6-pickup.svg)
+
+**图　从成果形成到真正接手。** 图中查询用来弥补交接缺口。即使已经补送通知，仍要查清谁实际取得了哪一件。
+
 **收到通知后，接收人还要取得对应的成果。** 制品生成后，由构建服务通知集成人。集成人收到消息，按其中的标识取得指定版本，核对条件后明确接下集成，或说明退回哪一件、缺什么。工作项据实更新，不能在通知发出时就写成已接手。
 
 若通知不可靠，指定成员可在最迟决策时点以前按风险和查询成本主动查取。查到制品就不必再轮询构建状态。若无人取得制品，应查通知是否送达、接收人能否取件。到时仍无人承接，由组织者改派或向有权者说明受影响的承诺。
 
 研发工作恢复，说明承担者又能继续操作。[服务是否恢复](https://sre.google/sre-book/monitoring-distributed-systems/)，还得回到用户的原入口和受影响的记录。若决定延期、取消或另项替代，要保留有权者的决定及生效范围，告知下游哪些旧依据须停用，落实已受影响用户的后续责任。取消一项工作不会撤销已经发生的写入。
 
-## 让同一项工作在不同服务中可查
+定时回查还可以服务于持续工作中的风险观察。例如在恢复时段内，负责人定期比对剩余时间和仍未核实的记录数。事先说明观察对象、依据、负责人、干预条件及结束时点。风险已经解除，就结束相应回查。环境曾经中断时，按[三条恢复路径](./environment.md#recovery)分别核对已有版本、独有修改和外部实际影响。后续人能从正式入口接续后，原使用者退出自己占用的临时工作区、进程和访问，不能顺带清掉他人仍在使用的材料。
 
-团队可以在 Wiki 保存生效决定及适用范围，在版本库（Code）保存规格、实现和配置，在工作项里关联采用的修订、各次尝试、实际交件和接收意见。一个服务也能兼任几种用途，前提是每项事实都能找到负责维护的那一处。
-
-**工作看板（Work Board）**按需要呈现同一组工作项。组织者可以看哪些工作在等同一环境，接收人可以只看待自己处理的交件。若状态由事件自动更新，要查自动化有没有权限、是否启用、是否真的收到事件。更新失败时由明确的责任人补上关联，标明何时补记、实际何时发生。
-
-例如，用 [GitHub Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies) 维护工作项及其依赖，[Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) 可以把它们排成不同视图。若[合并代码变更会自动关项](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)，而恢复工作还须核实用户能否取回资料，就用普通引用关联这笔变更，避开会触发自动关闭的写法，把结束恢复项的决定留给约定的接收人。
-
-换用另一种协作服务，先看它用什么事实推动状态变化。下面三处实现分别说明关系、修订和领取对接手人的影响。
-
-**辨明阻塞方向。** [OpenWorker 的团队模型](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/coworker/teams/model.py#L64-L66)把三种关系分开记录。甲以乙为父项（parent），说明甲在乙的范围内。甲阻塞乙（blocks），说明乙的相应工作须等甲。甲复核乙的修正（verifies），说明甲要查的是乙改过的对象。排查故障和统计影响范围可以同属服务恢复，两者之间有无先后关系仍须看各自需要的输入。
-
-**找回受检的修订。** 同一项目里的 [WorkerBots 工作板](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L78-L103)可以分别关联工作修订、替代的提交、复核对象、集成结果和执行会话。若实现已经保留，只缺工作报告，[恢复交件的操作](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts#L233-L255)要求先查验确切的提交并提供观察结果。恢复到待评议时，接收和集成仍有各自的条件。
-
-**防止按过期安排接手。** [DeepSeek Harness（DSH）的任务板](https://github.com/deepseek-ai/deepseek-harness/blob/9bf478edde5b14e6a15d3802a8834bdca83f2d97/packages/team/agent-team/src/task-board.ts#L128-L150)会拒绝针对旧修订的写入。遇到拒绝，先重读当前归属和前置依赖。任务待领、条件满足且没有他人持有时，成员才能领取。领取成功就显示进行中，是否开始操作还得看执行记录。[改派、重开和删除](https://github.com/deepseek-ai/deepseek-harness/blob/9bf478edde5b14e6a15d3802a8834bdca83f2d97/packages/team/agent-team/src/task-board.ts#L178-L211)各有条件。若仍有未删除的任务依赖这一项，服务会拒绝删除它。 即使看板能提示写入范围重叠，仍须另查谁有权改动该处，以及现场是否已防止同时写入。
-
-从一种服务迁到另一种服务时，保留新旧标识的对应关系。让接手人从新入口取到实际版本和未结责任，也能从旧交件找到现在的负责人。切换时明确旧处何时停止写入，核清切换期间的变更，避免两处各自改动同一约定。
-
-## 从专业分工查到这次交件
-
-在亚马逊云科技（AWS）的产品开发示例中，项目经理维护[工作分派与日常状态](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/4-plan/artifacts/assigned-workitems-daily-status.md)，开发者按[已实现工作项](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/implemented-workitems.md)说明与该项有关的提交、变更请求和测试，解释偏离接收条件的原因并交代后续工作。前一份资料可用来发现工作停滞，后一份资料可用来追查实现。要判断某次修正是否已经进入用户正在用的服务，还须从对应交件查到实际启用的组合。
-
-**交付依赖与偏差干预的原始参照。** 下表保留 AWS 样例中同一类判断在不同阶段的去向。阶段名称表示查阅位置。是否要另出文件，取决于现有记录能否支持所需决定。本章对智能体成员接替和执行中断的处理，是在这些专业工作基础上提出的协作办法。
-
-| 要支持的判断 | 原始工作及使用关系 |
-|---|---|
-| 谁要在何时交出什么 | [发现](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L135)确认起始分工。[定义](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L191-L197)把估算的假设与不确定性带入进度草案。[设计决定](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/outcomes/steering-checkpoint.md)影响后续投入，[设计计划](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-phase-plan.md)据此安排依赖与评议 |
-| 哪些承诺有落实条件 | [计划中的资源、基准、里程碑和升级规则](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L318-L323)界定投入及变更权限。[迭代、分派、进度、可用人力和风险](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L334-L338)与[依赖记录、议事安排](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L349-L350)合看，才能判断偏差何时必须处理 |
-| 阻碍是否已解除 | 实现期间核对[跨组织障碍的处置及后续承诺](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/outcomes/unblocked-dependencies.md)，再看[更新后的依赖记录](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/5-build/artifacts/updated-raid-log.md)及现场可用条件 |
-| 还能否按约定时间开放 | 验证期间把[开放时间与可调整条件](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/outcomes/committed-launch-date.md)同[环境争用、修复时段和未结事项](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L498-L499)对照。开放时根据[现场信号](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/live-launch-day-status.md)和[当日分工及决定时点](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-run-of-show.md)行动 |
-| 哪些影响还要有人处理 | 运行期间按[生产问题及其用户影响](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/prioritized-prod-issue-log.md)安排修正，沿[运行评议的决定和后续工作](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/operating-review-meetings.md)追查处置结果 |
-
-## 依据工作事实改善工程能力
+## 依据工作事实改善工程能力 {#learning}
 
 **先找出工作在哪一步失去了进展。** 多项工作启动后迟迟没有可用结果，先看承担者拿到的输入和应当回答的问题。研究虽久，若已排除代价过高的方案，可能已经改变了投入决定。若几组人都在等同一份样本，组织者应先落实样本资格，再按可用环境安排并行工作。
 
@@ -136,3 +169,5 @@
 调整安排后，沿着同类工作看返工是否减少、候选能否及时被接用，以及用户能否取得原先需要的结果。单看关闭了多少工作项、增派了多少人或做了多少次检查，无法判断这些损失是否减少。
 
 交班时，接替者可以直接说清下一步该做什么。失败条件已由修复者重现，诊断可供沿用。上一笔写入的影响尚未核清，先查原记录，暂缓重试。等到权限和操作时段都落实，再从原入口对照保存回执。如果仍有用户取不到资料，交班记录就要指明还欠谁什么、由谁接着处理。
+
+最后回到[工程体系采用的判断](./engineering.md#adoption)。另一支队伍能把同一套判断用到自己的工作中，认得出漏掉的委托、空有运行记录的交件和真正可接续的结果，才有理由把它作为可复用的能力保留下来。

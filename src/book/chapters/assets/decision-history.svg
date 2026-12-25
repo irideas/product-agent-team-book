@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="378" viewBox="0 0 800 378" role="img" aria-labelledby="ttl dsp">
+<title id="ttl">事项建立、决定作出和决定生效的时间可以不同</title><desc id="dsp">周一建立事项，周三作出新决定，下周生效。按事项回看和按发生日查找，都能读到周三的同一份决定。</desc>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#075A8F"/></marker><marker id="o" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#924100"/></marker></defs>
+<rect width="800" height="378" rx="14" fill="#ffffff"/><g font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="39" text-anchor="start" fill="#142D44" font-size="24" font-weight="700">事项建立、决定作出和决定生效的时间可以不同</text>
+<rect x="24" y="78" width="208" height="76" rx="10" fill="#EBF6FF" stroke="#075A8F" stroke-opacity=".26"/>
+<text x="128" y="108" text-anchor="middle" fill="#075A8F" font-size="20" font-weight="700">周一</text>
+<text x="128" y="136" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">建立工作事项</text>
+<rect x="296" y="78" width="208" height="76" rx="10" fill="#FFF3E3" stroke="#924100" stroke-opacity=".26"/>
+<text x="400" y="108" text-anchor="middle" fill="#924100" font-size="20" font-weight="700">周三</text>
+<text x="400" y="136" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">作出新的决定</text>
+<rect x="568" y="78" width="208" height="76" rx="10" fill="#ECF8F6" stroke="#17645C" stroke-opacity=".26"/>
+<text x="672" y="108" text-anchor="middle" fill="#17645C" font-size="20" font-weight="700">下周</text>
+<text x="672" y="136" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">按适用范围生效</text>
+<path d="M232 116 H294" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<path d="M504 116 H566" fill="none" stroke="#075A8F" stroke-width="2.5"  marker-end="url(#a)"/>
+<rect x="45" y="236" width="302" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="196" y="266" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">沿事项回看</text>
+<text x="196" y="294" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">查完整历史和前后变化</text>
+<rect x="453" y="236" width="302" height="76" rx="10" fill="#F3F6F9" stroke="#142D44" stroke-opacity=".26"/>
+<text x="604" y="266" text-anchor="middle" fill="#142D44" font-size="20" font-weight="700">按发生日查找</text>
+<text x="604" y="294" text-anchor="middle" fill="#142D44" font-size="17" font-weight="400">查周三有哪些新决定</text>
+<path d="M196 236 V193 H349 V156" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<path d="M604 236 V193 H451 V156" fill="none" stroke="#924100" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#o)"/>
+<text x="400" y="356" text-anchor="middle" fill="#142D44" font-size="18" font-weight="400">两条虚线指向同一份决定。生效前仍须查明哪些旧规则适用。</text></g></svg>
