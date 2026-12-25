@@ -10,7 +10,7 @@ body:
     id: outcome
     attributes:
       label: 谁需要什么结果
-      description: 说明要交出的具体成果、谁将怎样使用，以及预期解决的问题。能分别验收的结果请分别说明。
+      description: 说明要交出的具体成果、谁将怎样使用，以及预期解决的问题。多个可独立交付和验收的结果请分别立项。
     validations:
       required: true
   - type: textarea
@@ -45,6 +45,6 @@ body:
     id: acceptance
     attributes:
       label: 验收、退回与退出
-      description: 接收者如何取得同一版本，观察什么可接受，什么须退回？异常或中止由谁接续，怎样交清余责并退出临时资源？
+      description: 接收者如何取得同一版本，观察什么可接受，什么须退回？部分接收时在原项写清已接范围、未接余责和谁实际接续。子项全部完成或部分接收均不代表整项完成。异常或中止时如何交接并退出临时资源？
     validations:
       required: true
