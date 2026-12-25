@@ -243,6 +243,8 @@ function checkPages(output) {
     }
     const pictures = [...body.matchAll(/<img\b[^>]*\ssrc="([^"]+)"[^>]*>/g)]
     assert.equal(pictures.length, images.length, '缺图或多图 ' + path)
+    const openers = body.match(/<button\b[^>]*class="figure-open"[^>]*aria-haspopup="dialog"[^>]*>\s*<img\b[^>]*>\s*<\/button>/g)
+    assert.equal(openers?.length ?? 0, images.length, '图示缺键盘入口 ' + path)
     for (const [position, [tag, src]] of pictures.entries()) {
       const asset = new URL(src, base)
       const name = decodeURIComponent(asset.pathname.slice(1))
@@ -326,6 +328,7 @@ test('同名同址引证少一处、错指相邻卡、重复卡、错用例和�
   change(resultPath, 'id="aws-l139"', 'id="aws-l140"', /断锚/)
   change(resultPath, 'id="aws-l167"', 'id="aws-l166"', /断锚/)
   change(resultPath, 'id="aws-l242"', 'id="aws-l241"', /断锚/)
+  change('chapters/formal.html', 'class="figure-open"', 'class="no-trigger"', /图示缺键盘入口/)
   change('chapters/formal.html', '/model/VersionedReadingRace.cfg"', '/model/VersionedReading.cfg"', /缺正文引用/)
   change(resultPath, 'id="practice-07"', 'id="practice-01"', /重复节锚/)
   change(req, citation, '', /引证缺失/)

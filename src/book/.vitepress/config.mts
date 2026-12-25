@@ -80,6 +80,17 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
+  markdown: {
+    config(md) {
+      const render = md.renderer.rules.image!
+      md.renderer.rules.image = (tokens, index, ...args) => {
+        const image = render(tokens, index, ...args)
+        // 只增强独立图示，保留原生资产解析、替代文字和已有链接。
+        if (tokens.length !== 1) return image
+        return '<button type="button" class="figure-open" aria-haspopup="dialog" title="放大图示">' + image + '</button>'
+      }
+    }
+  },
   srcExclude: excluded(root),
   transformPageData(page) {
     if (referencePages.includes(page.relativePath)) {

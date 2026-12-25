@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData, useRouter } from 'vitepress'
 import { h, onMounted } from 'vue'
+import FigureDialog from './FigureDialog.vue'
 import './reading.css'
 
 // 只认本次同标签跳转中的原引证。链接文字和目的相同时再用所在节区分。
@@ -17,18 +18,40 @@ function citations() {
 function resumeCitation(router: ReturnType<typeof useRouter>) {
   let source: { origin: string, section: string, text: string, target: string } | undefined
   // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
+  let returning = false
   router.onBeforeRouteChange = href => {
+    returning = false
     source = undefined
     const link = document.activeElement
-    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.href === location.href || link.classList.contains('header-anchor')) return
+    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.classList.contains('header-anchor')) return
     if (link.origin !== location.origin || link.search || link.href !== new URL(href, location.href).href) return
     const citation = citations().find(item => item.link === link)
     if (citation) source = {
       origin: location.href, section: citation.section, text: link.innerText, target: link.href
     }
   }
+  // VitePress 在 window 捕获点击并调用 before，同址时只滚动。只为本次
+  // 真实正文引证补上它省略的原生历史步，按路由器的格式保存来源滚动位置。
+  document.addEventListener('click', event => {
+    if (!event.isTrusted || !event.defaultPrevented || event.button !== 0 ||
+      event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    const link = event.target instanceof Element && event.target.closest('a')
+    if (!link || link !== document.activeElement || !source || link.href !== source.target ||
+      source.origin !== source.target || !link.closest('main p, main li, main td')) return
+    history.replaceState({ ...history.state, scrollPosition: window.scrollY }, '')
+    history.pushState({}, '', link.href)
+  })
+
+  // 同址无法从 URL 区别去程和后退。仅在浏览器真实遍历时复用同一份来源。
+  window.addEventListener('popstate', event => {
+    // 地址栏直接换锚等空状态不经路由器的 after，不能遗留一次后退。
+    returning = event.state !== null
+    if (!returning) source = undefined
+  })
   router.onAfterRouteChange = () => {
-    if (!source || location.href === source.target) return
+    const backNavigation = returning
+    returning = false
+    if (!source || (!backNavigation && location.href === source.target)) return
     const back = source
     source = undefined
     if (location.href !== back.origin) return
@@ -55,6 +78,7 @@ export default {
     const { page, theme } = useData()
     const { text, link } = theme.value.lookup
     return h(DefaultTheme.Layout, null, {
+      'layout-bottom': () => h(FigureDialog),
       'sidebar-nav-after': () => h('a', {
         class: 'lookup-link',
         href: link,
