@@ -4,11 +4,34 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { hash } from 'node:crypto'
 import { posix } from 'node:path'
 import config from '../src/book/.vitepress/config.mts'
-import { expected, signOffSources } from '../checks/selection.mjs'
+import { expected, signOffSources } from './selection.mjs'
 
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes)
 const read = path => decode(readFileSync('src/' + path))
 const records = name => JSON.parse(read('references/' + name + '.json'))
+
+test('根目录不恢复旧入口，三项前测与站点后测分处原生构建两侧', () => {
+  const root = readdirSync('.')
+  const { scripts } = JSON.parse(readFileSync('package.json', 'utf8'))
+  const check = (entries, commands) => {
+    for (const name of ['checks', 'changes']) assert.ok(!entries.includes(name), `仓根仍有 ${name}`)
+    assert.equal(commands.test, 'node --test --test-concurrency=1 test/admission.test.mjs test/sources.test.mjs test/frozen.test.mjs')
+    assert.equal(commands.build, 'vitepress build src/book')
+    assert.equal(commands['test:site'], 'node --test test/site.test.mjs')
+    assert.equal(commands.check, 'npm test && npm run build && npm run test:site')
+  }
+  check(root, scripts)
+  for (const name of ['checks', 'changes']) {
+    assert.throws(() => check([...root, name], scripts), assert.AssertionError)
+  }
+  for (const change of [
+    { test: 'node --test' },
+    { test: scripts.test + ' test/site.test.mjs' },
+    { check: 'npm test && npm run build' },
+    { check: 'npm test && npm run test:site && npm run build' },
+    { 'test:site': 'node --test test/frozen.test.mjs' }
+  ]) assert.throws(() => check(root, { ...scripts, ...change }), assert.AssertionError)
+})
 
 function selected(items) {
   return items.flatMap(({ link, items }) => [

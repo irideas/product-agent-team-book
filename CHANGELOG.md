@@ -1,3 +1,10 @@
-# 变更记录
+# 2.0 变更记录
 
-[1.0](changes/1.0.md) 和 [2.0](changes/2.0.md) 记录各次交付时的范围。历史记录中的构建、入口及制品只说明当时状态。当前工程核验没有发布新版本。
+当前阅读工程尚未发布。以下时间为变更合入主干的北京时间。
+
+## 2026 年 12 月 26 日
+
+- 04:43:19 · [ebdc2ec](https://github.com/irideas/product-agent-team-book/commit/ebdc2ec6234753fc73a49a665d117fc282cc7d59) 加入工程体系、协作规则、工作环境与工作管理四篇和七幅图。新增发现阶段 21 项成果，与定义阶段共 55 项，可按职责、实践或阶段查阅。
+- 03:21:30 · [6ae7add](https://github.com/irideas/product-agent-team-book/commit/6ae7addb18250f17b44db0742e1f2e73c52f6028) 补入代表、任职与自主工作三篇，串联 14 个专业角色、20 项实践与定义阶段的 34 项成果。
+- 02:07:33 · [68fd21e](https://github.com/irideas/product-agent-team-book/commit/68fd21ec5272e3a656e8b0839718efd9af64633e) 加入组织、产品、需求和体验四篇，开通统一查阅入口。从组织与需求正文的三处引证可查同一项跨专业需求确认，再返回各自的原引证。
+- 00:49:06 · [2e70580](https://github.com/irideas/product-agent-team-book/commit/2e70580f1794c70729a357dece0b763dc04e540b) 接入首页、起读、总纲与托付及三幅核心图，支持独立页面直达、按节定位和跨篇返回。

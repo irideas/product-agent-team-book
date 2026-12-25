@@ -11,7 +11,7 @@ VitePress 从每份原稿生成独立 HTML。例：`chapters/introduction.md` �
 ## 开篇交验和后续换稿
 
 1. 从交件逐篇核准正文、短名、次序、图、节锚及引用对象。本轮 `index.md` 为根页，`chapters/` 下 `introduction.md`、`foundations.md` 和 `delegation.md` 同级。原协助、接续保留为历史输入，退出选稿。后续换稿同步检查旧入口，未到的材料不以空页补位。
-2. 从独立交件把预期的相对路径、真实一级标题、辨识句、关键节锚（`anchors`）、正文必需跳转（`references`，用生成的 HTML 路径和节锚）及配图文件名（`images`，按出现次序）写入[核对依据](../../checks/selection.mjs)。它只供测试读取，不能从导航反向生成。核首页 overview、引言 intro-foundation、continuity 与 intro-next、总纲 studies、outcomes 与 map、托付 inquiry、arrangements、practice-26 与 return。由总纲回引言 intro-next，由托付回引言 continuity，检查刷新、返回和键盘续读。
+2. 从独立交件把预期的相对路径、真实一级标题、辨识句、关键节锚（`anchors`）、正文必需跳转（`references`，用生成的 HTML 路径和节锚）及配图文件名（`images`，按出现次序）写入[核对依据](../../test/selection.mjs)。它只供测试读取，不能从导航反向生成。核首页 overview、引言 intro-foundation、continuity 与 intro-next、总纲 studies、outcomes 与 map、托付 inquiry、arrangements、practice-26 与 return。由总纲回引言 intro-next，由托付回引言 continuity，检查刷新、返回和键盘续读。
 3. 对首页、引言、总纲依次核对 core-1、core-2、core-4 的源图、实际引用、替代文字与图义。根页用 `./chapters/assets/`，章稿用 `./assets/`。重新启动开发服务并按[操作说明](../operations/publishing.md)做干净构建，确认真实文章、图像和本轮合编结果。题名或路径变更还须核所有引用者。
 
 ## 查阅与查证返回
