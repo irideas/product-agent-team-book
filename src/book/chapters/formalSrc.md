@@ -1,6 +1,6 @@
 # 怎样取得并核对版本化阅读模型
 
-[版本化阅读模型及配套材料（16 件）](../../materials/versioned-reading/README.md)
+[版本化阅读模型及配套材料（16 件）](https://github.com/irideas/product-agent-team-book/blob/5a50d4008dea49a44f2b5155516cad5b9bd02ddd/src/materials/versioned-reading/README.md)
 
 ## 先确定想回答的问题
 

@@ -48,7 +48,42 @@ const names = new Map([
   [194, '受影响群体清单'], [195, '章程草案'],
   [196, '相关方研讨结果'], [197, '项目日程草案'],
   [198, '市场进入计划草案'], [199, '跨专业需求确认'],
-  [200, '定义阶段出口决定']
+  [200, '定义阶段出口决定'],
+  [242, '自研、采购、合作或复用决定'],
+  [243, '设计与商业价值的一致性复核'],
+  [244, '管理层对架构的批准'],
+  [245, '范围与预算确认或变更请求'],
+  [246, '风险处置决定获核准'],
+  [247, '供应商合作协议'],
+  [248, '指导委员会阶段决定'],
+  [249, '技术选项评估'],
+  [250, '架构文档'],
+  [251, '架构决策日志'],
+  [252, '系统集成关系图'],
+  [253, '数据模型'],
+  [254, '接口规格'],
+  [255, '威胁模型'],
+  [256, '获准采用的安全模式'],
+  [257, '设计安全与合规批准'],
+  [258, '用户旅程图与服务蓝图'],
+  [259, '信息架构规格'],
+  [260, '交互与界面设计规格'],
+  [261, '视觉设计稿'],
+  [262, '交互原型'],
+  [263, '可用性研究发现'],
+  [264, '无障碍设计报告'],
+  [265, '获准的体验设计成果'],
+  [266, '供实施使用的设计资料'],
+  [267, '设计对需求的覆盖核对'],
+  [268, '更新后的需求追溯矩阵'],
+  [269, '供应商评估表'],
+  [270, '业务规则目录'],
+  [271, '更新后的投资回报模型'],
+  [272, '与设计对应的测试设计'],
+  [273, '供应商风险评估'],
+  [274, '设计阶段计划'],
+  [275, '供应商选型过程记录'],
+  [276, '设计评议决策日志']
 ])
 const stageOf = new Map(stages.flatMap(({ id, lines }) => lines.map(n => [n, id])))
 
@@ -88,9 +123,10 @@ function checkAssignments(results, roles) {
     for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
       const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
       if (!numbers.length) continue
-      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义)/)?.[1]
-      assert.ok(label, '缺阶段标识')
-      for (const n of numbers) assert.equal(stageOf.get(n), label === '发现' ? 'discovery' : 'definition', '引用错阶段 L' + n)
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计)/)?.[1]
+      const phase = stages.find(stage => stage.title === label)
+      assert.ok(phase, '缺阶段标识')
+      for (const n of numbers) assert.equal(stageOf.get(n), phase.id, '引用错阶段 L' + n)
     }
   }
   const inPhase = list => list.filter(n => stageOf.has(n)).sort((a, b) => a - b)
@@ -100,7 +136,8 @@ function checkAssignments(results, roles) {
   }
   checkScope(stages[0].lines, [18, 3], [4, 7, 6], [10, 26, 21])
   checkScope(stages[1].lines, [28, 6], [6, 16, 15], [20, 54, 34])
-  checkScope([...stageOf.keys()], [46, 9], [7, 23, 21], [22, 80, 55])
+  checkScope(stages[2].lines, [24, 11], [7, 17, 13], [17, 48, 35])
+  checkScope([...stageOf.keys()], [70, 20], [10, 40, 34], [23, 128, 90])
   assert.deepEqual(selectedRows.filter(r => r[0] === 1 && r[1] === 'Outcome').map(r => r[7]).sort(), [136, 138, 139])
   assert.equal(selectedRows.find(r => r[7] === 199)[3], 'All roles')
   const expectedPractices = Object.entries(practices).filter(([, list]) => inPhase(list).length)
@@ -150,8 +187,9 @@ function checkLookup(body, path, source) {
     const id = section.match(/^<h[1-6]\b[^>]*\sid="([^"]+)"/)?.[1]
     if (section.startsWith('<h2 ')) {
       stage = id
-      if (path === resultPath && (stage === 'discovery' || stage === 'definition')) {
-        assert.equal(section.match(/^<h2[^>]*>([^<]+)/)?.[1].trim(), stage === 'discovery' ? '发现' : '定义', '阶段标题')
+      const selected = stages.find(item => item.id === stage)
+      if (path === resultPath && selected) {
+        assert.equal(section.match(/^<h2[^>]*>([^<]+)/)?.[1].trim(), selected.title, '阶段标题')
       }
     }
     if (path === resultPath && id?.startsWith('practice-')) assert.equal(stage, 'practices')
@@ -205,6 +243,8 @@ function checkPages(output) {
     }
     const pictures = [...body.matchAll(/<img\b[^>]*\ssrc="([^"]+)"[^>]*>/g)]
     assert.equal(pictures.length, images.length, '缺图或多图 ' + path)
+    const openers = body.match(/<button\b[^>]*class="figure-open"[^>]*aria-haspopup="dialog"[^>]*>\s*<img\b[^>]*>\s*<\/button>/g)
+    assert.equal(openers?.length ?? 0, images.length, '图示缺键盘入口 ' + path)
     for (const [position, [tag, src]] of pictures.entries()) {
       const asset = new URL(src, base)
       const name = decodeURIComponent(asset.pathname.slice(1))
@@ -287,6 +327,9 @@ test('同名同址引证少一处、错指相邻卡、重复卡、错用例和�
   change(resultPath, '发现阶段的去留决定（L139）', '定义阶段出口决定（L200）', /卡名与原行/)
   change(resultPath, 'id="aws-l139"', 'id="aws-l140"', /断锚/)
   change(resultPath, 'id="aws-l167"', 'id="aws-l166"', /断锚/)
+  change(resultPath, 'id="aws-l242"', 'id="aws-l241"', /断锚/)
+  change('chapters/formal.html', 'class="figure-open"', 'class="no-trigger"', /图示缺键盘入口/)
+  change('chapters/formal.html', '/model/VersionedReadingRace.cfg"', '/model/VersionedReading.cfg"', /缺正文引用/)
   change(resultPath, 'id="practice-07"', 'id="practice-01"', /重复节锚/)
   change(req, citation, '', /引证缺失/)
   change(req, /(<h3 id="reservations"[\s\S]*?)(<a href="[^"]*results.html#aws-l199">跨专业需求确认<\/a>)([\s\S]*?<h2 id="design-entry"[^>]*>.*?<\/h2>)/,
@@ -306,7 +349,7 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   }
 })
 
-test('发现与定义原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+test('发现、定义与设计原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
   const results = pages.get(resultPath)
   const roles = pages.get('lookup/roles.html')
   checkAssignments(results, roles)
@@ -315,6 +358,10 @@ test('发现与定义原典、主责、共同承担和实践逐项对照，拒�
     assert.notEqual(changed, page)
     assert.throws(() => page === results ? checkAssignments(changed, roles) : checkAssignments(results, changed), reason)
   }
+  reject(results, 'href="#aws-l245">范围与预算确认或变更请求', 'href="#aws-l244">管理层对架构的批准', /实践错配/)
+  reject(results, '<strong>设计</strong>', '<strong>定义</strong>', /引用错阶段/)
+  reject(roles, /<a href="\.\/results.html#aws-l245">范围与预算确认或变更请求<\/a>(?=。<\/p>)/, '', /共同承担错配/)
+  reject(results, 'href="#aws-l264">无障碍设计报告', 'href="#aws-l486">无障碍审查报告', /引用错阶段/)
   reject(results, 'href="#aws-l138">获批预算与投入承诺', 'href="#aws-l139">发现阶段的去留决定', /实践错配/)
   reject(results, 'href="./roles.html#role-2">产品负责人</a>主责，<a href="./roles.html#role-1">产品发起人</a>、<a href="./roles.html#role-5">架构师</a>',
     'href="./roles.html#role-5">架构师</a>主责，<a href="./roles.html#role-1">产品发起人</a>、<a href="./roles.html#role-2">产品负责人</a>', /卡片职责/)

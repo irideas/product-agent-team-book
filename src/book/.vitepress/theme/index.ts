@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData, useRouter } from 'vitepress'
 import { h, onMounted } from 'vue'
+import FigureDialog from './FigureDialog.vue'
 import './reading.css'
 
 // 只认本次同标签跳转中的原引证。链接文字和目的相同时再用所在节区分。
@@ -14,21 +15,67 @@ function citations() {
   return result
 }
 
+// 已清除引证后，框架按滚动值恢复位置，焦点却可能仍在远处的旧标题。
+// 只从恢复处可见的正文续读，不保存或反推来路。
+function resumeVisibleText() {
+  const active = document.activeElement
+  if (!active?.matches('main :is(h1,h2,h3,h4,h5,h6)')) return
+  const rect = active.getBoundingClientRect()
+  if (rect.bottom > 0 && rect.top < innerHeight) return
+  const middle = innerHeight / 2
+  for (const block of document.querySelectorAll<HTMLElement>('main :is(p,h2,h3,li)')) {
+    const { top, bottom } = block.getBoundingClientRect()
+    if (bottom < middle || top >= innerHeight || !block.getClientRects().length) continue
+    if (!block.hasAttribute('tabindex')) {
+      block.tabIndex = -1
+      block.addEventListener('blur', () => block.removeAttribute('tabindex'), { once: true })
+    }
+    block.focus({ preventScroll: true })
+    break
+  }
+}
+
 function resumeCitation(router: ReturnType<typeof useRouter>) {
   let source: { origin: string, section: string, text: string, target: string } | undefined
   // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
+  let returning = false
   router.onBeforeRouteChange = href => {
+    returning = false
     source = undefined
     const link = document.activeElement
-    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.href === location.href || link.classList.contains('header-anchor')) return
+    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.classList.contains('header-anchor')) return
     if (link.origin !== location.origin || link.search || link.href !== new URL(href, location.href).href) return
     const citation = citations().find(item => item.link === link)
     if (citation) source = {
       origin: location.href, section: citation.section, text: link.innerText, target: link.href
     }
   }
+  // VitePress 在 window 捕获点击并调用 before，同址时只滚动。只为本次
+  // 真实正文引证补上它省略的原生历史步，按路由器的格式保存来源滚动位置。
+  document.addEventListener('click', event => {
+    if (!event.isTrusted || !event.defaultPrevented || event.button !== 0 ||
+      event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    const link = event.target instanceof Element && event.target.closest('a')
+    if (!link || link !== document.activeElement || !source || link.href !== source.target ||
+      source.origin !== source.target || !link.closest('main p, main li, main td')) return
+    history.replaceState({ ...history.state, scrollPosition: window.scrollY }, '')
+    history.pushState({}, '', link.href)
+  })
+
+  // 同址无法从 URL 区别去程和后退。仅在浏览器真实遍历时复用同一份来源。
+  window.addEventListener('popstate', event => {
+    // 地址栏直接换锚等空状态不经路由器的 after，不能遗留一次后退。
+    returning = event.state !== null
+    if (!returning) source = undefined
+  })
   router.onAfterRouteChange = () => {
-    if (!source || location.href === source.target) return
+    const backNavigation = returning
+    returning = false
+    if (!source) {
+      if (backNavigation && history.state?.scrollPosition) resumeVisibleText()
+      return
+    }
+    if (!backNavigation && location.href === source.target) return
     const back = source
     source = undefined
     if (location.href !== back.origin) return
@@ -55,6 +102,7 @@ export default {
     const { page, theme } = useData()
     const { text, link } = theme.value.lookup
     return h(DefaultTheme.Layout, null, {
+      'layout-bottom': () => h(FigureDialog),
       'sidebar-nav-after': () => h('a', {
         class: 'lookup-link',
         href: link,
@@ -71,15 +119,22 @@ export default {
       const entry = location.href
       const pending = new AbortController()
       const cancel = () => pending.abort()
-      for (const event of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'focusin', 'popstate', 'hashchange']) {
+      for (const event of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'popstate', 'hashchange']) {
         window.addEventListener(event, cancel, { signal: pending.signal, capture: true })
       }
       function restore() {
         if (pending.signal.aborted) return
         cancel()
-        if (location.href !== entry || document.activeElement !== document.body) return
+        if (location.href !== entry) return
         const heading = document.querySelector<HTMLElement>('main :is(h1,h2,h3,h4,h5,h6):target[tabindex]')
-        if (heading?.getClientRects().length) heading.focus({ preventScroll: true })
+        if (!heading?.getClientRects().length ||
+          (document.activeElement !== document.body && document.activeElement !== heading)) return
+        // 刷新时旧宽度下的滚动值可能落在另一节。只纠正未露出的有效标题。
+        const { top, bottom } = heading.getBoundingClientRect()
+        if (top < parseFloat(getComputedStyle(heading).scrollMarginTop) || bottom > innerHeight) {
+          heading.scrollIntoView({ block: 'start' })
+        }
+        heading.focus({ preventScroll: true })
       }
       if (document.readyState === 'complete') setTimeout(restore, 0)
       else window.addEventListener('pageshow', () => setTimeout(restore, 0), { once: true, signal: pending.signal })

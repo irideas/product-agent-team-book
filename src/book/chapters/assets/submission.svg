@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 682" role="img" aria-labelledby="t d" font-family="'Microsoft YaHei','Noto Sans SC',sans-serif" fill="#17243A">
+<title id="t">同一个 PR，四种不同的判断依据</title>
+<desc id="d">从上往下依次看同一合入请求的源代码变化、实际构建、试验与开放范围。横向箭头只表示 A 后又提交了 B。A 的评议不覆盖 B 的新增改动，F17 在 E1 通过仍须核对生产路由和上线授权。</desc>
+<defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#194CCA"/></marker></defs>
+<rect width="800" height="682" rx="20" fill="#F4F8FF"/>
+<text x="34" y="53" font-size="30" font-weight="700">同一个 PR，哪些结论可以沿用？</text>
+<text x="35" y="91" font-size="19" fill="#415572">从上往下读。箭头表示追加提交，编号表示四种判断依据。</text>
+<path d="M51 136V577" stroke="#94AEDE" stroke-width="3" stroke-dasharray="6 5"/>
+<g fill="#194CCA"><circle cx="51" cy="143" r="21"/><circle cx="51" cy="308" r="21"/><circle cx="51" cy="433" r="21"/><circle cx="51" cy="560" r="21"/></g>
+<g fill="white" text-anchor="middle" font-size="21" font-weight="700">
+<text x="51" y="150">1</text><text x="51" y="315">2</text><text x="51" y="440">3</text><text x="51" y="567">4</text></g>
+<g font-size="23" font-weight="700">
+<text x="89" y="151">代码评议</text><text x="89" y="316">构建记录</text><text x="89" y="441">实际测试</text><text x="89" y="568">上线决定</text></g>
+<rect x="211" y="117" width="240" height="91" rx="11" fill="#DCE9FF"/>
+<rect x="527" y="117" width="240" height="91" rx="11" fill="#194CCA"/>
+<path d="M460 162H514" stroke="#194CCA" stroke-width="3" marker-end="url(#tip)"/>
+<g font-size="22" text-anchor="middle">
+<text x="331" y="151" font-weight="700">commit A</text><text x="331" y="186">只修通知入口</text>
+<g fill="white"><text x="647" y="151" font-weight="700">commit B</text><text x="647" y="186">另修重试查询</text></g></g>
+<text x="211" y="245" font-size="21" fill="#A92E4E">对 A 的认可未涉及 B 的新增改动。</text>
+<g stroke="#CEDBF1" stroke-width="2"><path d="M88 271H766M88 394H766M88 518H766"/></g>
+<g font-size="23" font-weight="600">
+<text x="211" y="316">用 B 和指定依赖构建候选制品 F17</text>
+<text x="211" y="441" fill="#08766A">F17 在测试环境 E1 通过两条路径的测试</text>
+<text x="211" y="568" fill="#924300">生产环境仍有请求走旧服务</text></g>
+<g font-size="21" fill="#374F70">
+<text x="211" y="356">查构建输入和产物摘要，辨认实际交付的文件。</text>
+<text x="211" y="481">旧预约的取消结果没有覆盖新预约。</text>
+<text x="211" y="608">先查影响能否隔离，再由有权者决定开放范围。</text></g>
+<text x="89" y="656" font-size="19" fill="#415572">教学示例　A、B 是提交代号，F17 是制品，E1 是测试环境。</text></svg>
