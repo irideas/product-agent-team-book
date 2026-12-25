@@ -66,9 +66,15 @@
 
 这里用的是形式化方法。用有明确语法和数学语义的语言写出允许行为和待查性质，得到形式规格。选择槽位、版本及动作组成的抽象系统，是为这个问题建立的模型。验证要说明规格中的命题在什么条件下对这个对象成立。义务是否选对，仍需回到使用者和有权作决定的人。
 
-[用 TLA+ 表达](https://lamport.org/tla/book.html)时，`Init` 规定初态，`Next` 列出可选的动作。带撇号的变量表示后继值，未修改的部分也要明确约束。`Spec == Init /\ [][Next]_vars` 还允许所观察的变量保持不变，这种停顿也保持上述性质。每个允许步骤均不直接替换一个非空绑定。由此可以手工推出，在这组动作与假设下，两条保留性质和连续绑定得以维持。
+只需确认“取件失败时说明原因”，通常用明确的规格和边界测试就够了。开读与回收却可能各自都符合局部规则，交错执行时让读者绑定到已删除的版本。这时才值得把允许的次序写进模型。
+
+Leslie Lamport 创制的 [TLA+](https://lamport.org/tla/book.html) 以集合论和动作时间逻辑为基础，用数学约束描述系统允许的行为。“会话已绑定 v1”是已发生的领域事件。动作则是前后两个状态上的谓词，规定什么样的变化能发生。一次开读的远程调用（RPC）可能包含多个步骤，回收动作可以插在其间。
+
+在这个规格里，`Init` 规定初态，`Next` 列出可选的动作。带撇号的变量表示后继值，未修改的部分也要明确约束。`Spec == Init /\ [][Next]_vars` 还允许所观察的变量保持不变，这种停顿也保持上述性质。每个允许步骤均不直接替换一个非空绑定。由此可以手工推出，在这组动作与假设下，两条保留性质和连续绑定得以维持。
 
 这里的“一步”指其他竞争动作看得见的生效点。实际实现可能先读目录、再争取保护。若在这期间当前版改变，须按有效约定重新判定或明确失败。只确认 v1 没被删就批准旧选择，仍可能违反“开读生效时取当前版”。反过来，回收方若先查无人使用，隔一段时间才删，也要确保这段时间没有新的保护成功建立。
+
+怎样说明低层实现**细化**了这份规格？先给出映射，例如从已生效的保护记录读出每个槽位的绑定。若内部试读不改变高层可见状态，就可映成停顿。保护生效的那一步须符合 `Begin(r)`。要证明的是每条允许的低层行为经映射都满足高层规格。两个模型分别通过不变量检查，仍不足以证明这种对应。
 
 ![工程活动中，设计人员追查写入与协调点，质量人员从同一承诺独立推导禁止结果，双方再比较。](./assets/arch-4.svg)
 
@@ -88,7 +94,9 @@
 
 ## 拿一份真实日志辨认结论的分量 {#evidence}
 
-下面换到 [Cursor PSTACK 的 Statechart](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/SKILL.md)，固定修订 `b7b93c36`。这里能够读到原作者保留的检查结果。TLA+ 表达动作和性质，[TLC](https://docs.tlapl.us/using:tlc:start)按所给配置检查模型，Pele 将结果投影成 Mermaid 图。图中若把两个状态合画在一起，读者可能看不到决定性差异。要核判定，回到模型、配置和判定那一轮的原始记录。
+先看[工具各自检查什么](https://lamport.azurewebsites.net/pubs/toolbox.pdf)。SANY 检查 TLA+ 文本的语法和静态语义。PlusCal 算法可翻译为 TLA+，翻译后还要核对动作边界。[TLC](https://docs.tlapl.us/using:tlc:start) 探索具体配置下的状态空间，检查指定性质。TLAPS 则支持对 TLA+ 定理作演绎证明。通过解析或翻译，并不能排除前面的回收竞态。
+
+下面换到 [Cursor PSTACK 的 Statechart](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/SKILL.md)，固定修订 `b7b93c36`。这里能够读到原作者保留的 TLC 检查结果。Pele 将结果投影成 Mermaid 图。图中若把两个状态合画在一起，读者可能看不到决定性差异。要核判定，回到模型、配置和判定那一轮的原始记录。
 
 **有反例，尚未搜完。** [TwoPhase](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhase/TwoPhase.tla) 中的 `TCConsistent` 要求不能一方已经提交、另一方却已经中止。[配置](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhase/TwoPhase.cfg)给出两个参与者。协调者只要求 `tmPrepared # {}`，也就是至少收到一方的准备消息。[原判定日志](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/statechart/scripts/test/corpus/TwoPhase/verdict-1.out#L25-L85)里，r1 准备好，协调者收到消息就决定提交，r1 收到决定并提交，仍在工作的 r2 却能自行中止。数上初态，第六个状态首次出现冲突。这一轮生成 117 个状态，52 个不同，队列还有 16 个。一个真实反例已经足以否定原命题。
 
