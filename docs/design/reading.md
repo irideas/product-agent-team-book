@@ -1,8 +1,16 @@
 # 从原稿到独立页面
 
-[首页](../../src/book/index.md)和 [chapters](../../src/book/chapters/) 内的文章使用 Markdown。文件路径确定页面，标题确定章内片段。[站点配置](../../src/book/.vitepress/config.mts)限定本次选稿并维护原生侧栏，上一页、下一页、本文目录由 VitePress 提供。侧栏只描述入口，不持有另一份正文。
+## 选稿与阅读
 
-`chapters/help.md` 和 `chapters/work.md` 分别生成 `/chapters/help.html` 和 `/chapters/work.html`。检查标题、正文可读性、刷新和返回。增加选稿时同时核对源路径、相对链接、已发引用、导航与测试期望，未经接收的文章不进入输出。预览只服务构建结果。
+[站点配置](../../src/book/.vitepress/config.mts)的 `sidebar` 是唯一编排处。根链接对应 `index.md`，分组中的每个 `text` 是短名，`link` 是省略扩展名的主稿路径。分组首篇供顶栏定位，书目按相同次序展开。配置排除未选 Markdown，保留作者原件。用相对的 `.md` 链接引用另一篇，节引用优先用源标题上稳定的 `{#id}`。
+
+VitePress 从每份原稿生成独立 HTML。例：`chapters/introduction.md` 在浏览器中对应 `/chapters/introduction.html`。默认 Layout 提供当前项、上下篇及二、三级本文目录。[主题](../../src/book/.vitepress/theme/)只调整阅读尺度、折行和焦点。直接进入或刷新有效标题锚时，若焦点尚在文档且读者未操作，就把焦点放到可见标题，保留原生滚动和浏览器历史。跨篇查节后直接后退时，框架恢复位置，主题仅在原篇、原节、目的和链接文字唯一相符且焦点未被接管时恢复到引证。刷新、另开页、来源失配时不推测来路。
+
+## 开篇交验和后续换稿
+
+1. 从交件逐篇核准正文、短名、次序、图、节锚及引用对象。本轮 `index.md` 为根页，`chapters/` 下 `introduction.md`、`foundations.md` 和 `delegation.md` 同级。原协助、接续保留为历史输入，退出选稿。后续换稿同步检查旧入口，未到的材料不以空页补位。
+2. 从独立交件把预期的相对路径、真实一级标题、辨识句、关键节锚（`anchors`）、正文必需跳转（`references`，用生成的 HTML 路径和节锚）及配图文件名（`images`，按出现次序）写入[核对依据](../../checks/selection.mjs)。它只供测试读取，不能从导航反向生成。核首页 overview、引言 intro-foundation、continuity 与 intro-next、总纲 studies、outcomes 与 map、托付 inquiry、arrangements、practice-26 与 return。由总纲回引言 intro-next，由托付回引言 continuity，检查刷新、返回和键盘续读。
+3. 对首页、引言、总纲依次核对 core-1、core-2、core-4 的源图、实际引用、替代文字与图义。根页用 `./chapters/assets/`，章稿用 `./assets/`。重新启动开发服务并按[操作说明](../operations/publishing.md)做干净构建，确认真实文章、图像和本轮合编结果。题名或路径变更还须核所有引用者。
 
 ## 维护专业材料
 

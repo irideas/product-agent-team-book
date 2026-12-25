@@ -1,21 +1,73 @@
-import { defineConfig } from 'vitepress'
+import { readdirSync } from 'node:fs'
+import { relative, resolve, sep } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { defineConfig, type DefaultTheme } from 'vitepress'
+
+// 唯一选稿处。分组只定位首稿，不生成栏目页。根页始终是 index.md。
+const sidebar: DefaultTheme.SidebarItem[] = [
+  { text: '首页', link: '/' },
+  {
+    text: '从个人托付出发',
+    items: [
+      { text: '起读', link: '/chapters/introduction' },
+      { text: '总纲', link: '/chapters/foundations' },
+      { text: '托付', link: '/chapters/delegation' }
+    ]
+  }
+]
+
+function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
+  return items.flatMap(({ link, items }) => [
+    ...(link ? [link === '/' ? 'index.md' : link.slice(1) + '.md'] : []),
+    ...manuscripts(items ?? [])
+  ])
+}
+
+const root = fileURLToPath(new URL('..', import.meta.url))
+const selected = new Set(manuscripts(sidebar))
+function excluded(directory: string): string[] {
+  return readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
+    const path = resolve(directory, entry.name)
+    if (entry.isDirectory()) return entry.name === '.vitepress' ? [] : excluded(path)
+    const source = relative(root, path).split(sep).join('/')
+    return source.endsWith('.md') && !selected.has(source) ? [source] : []
+  })
+}
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '产品智能体团队',
-  description: '从个人委托到工作交接',
-  // Only these two manuscripts are selected for the engineering check.
-  srcExclude: ['chapters/!(help|work).md'],
+  title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
+  appearance: false,
+  srcExclude: excluded(root),
   vite: {
+    publicDir: false,
     server: { strictPort: true },
-    preview: { strictPort: true }
+    plugins: [{
+      name: 'selected-book-pages',
+      apply: 'serve',
+      configureServer(server) {
+        // 开发服务器默认对任意 .html 返回同一个外壳，亦可直接请求未选的旧稿。
+        server.middlewares.use((req, res, next) => {
+          const path = decodeURI((req.url ?? '').split('?')[0]).slice(1)
+          if (!/\.(html|md)$/.test(path) || selected.has(path.replace(/\.html$/, '.md'))) return next()
+          res.statusCode = 404
+          res.end('Not Found')
+        })
+      }
+    }]
   },
   themeConfig: {
-    sidebar: [
-      { text: '个人智能体怎样协助', link: '/chapters/help' },
-      { text: '一项工作如何接续', link: '/chapters/work' }
-    ],
+    sidebar,
+    nav: sidebar.filter(group => group.items).map(group => ({
+      text: group.text!,
+      link: group.items![0].link!,
+      activeMatch: '^(' + manuscripts(group.items!).map(file => '/' + file.slice(0, -3)).join('|') + ')(?:\\.html)?$'
+    })),
+    sidebarMenuLabel: '书目',
+    returnToTopLabel: '回到顶部',
+    skipToContentLabel: '跳到正文',
     outline: { label: '本文目录', level: [2, 3] },
-    docFooter: { prev: '上一篇', next: '下一篇' }
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    notFound: { title: '找不到这一页', quote: '请核对链接或从首页重新选择。', linkLabel: '回到首页', linkText: '回到首页' }
   }
 })

@@ -1,114 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 874" width="800" height="874" role="img" aria-labelledby="title desc">
-<title id="title">四个目的共同提出三个研究问题</title><desc id="desc">工程方法与团队能力可以分别建设，在具体产品的开发经营中采用。实践遇到的问题还会反过来改进这两项基础。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="878" viewBox="0 0 800 878" role="img" aria-labelledby="ct2 cd2">
+<title id="ct2">同一组目的如何指导三项研究</title>
+<desc id="cd2">工程体系与团队能力可以独立建设，在具体产品上分别选用。真实经验分别回到方法维护者与组队者。停止投入和改善使用须分别举证。</desc>
+<!-- sources/core-2.mmd sha256:c9c2b5cf7e9282a6caf1f4178cb10b9296c0f7618a09ae485a68b46a5d3c9a3b -->
 <defs>
-<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
-<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
-<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
-<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+<marker id="c2p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#276394"/></marker>
+<marker id="c2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#207260"/></marker>
+<marker id="c2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a16416"/></marker>
+<marker id="c2v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6d5994"/></marker>
+<marker id="c2n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#74859b"/></marker>
 </defs>
-<rect width="800" height="874" fill="white" rx="14"/>
-<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
-<text x="400.0" y="41.7" font-size="22" font-weight="700" fill="#213749">四个目的共同提出三个研究问题</text>
-<path d="M24 59H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<g id="n-A">
-<rect x="24" y="86" width="176" height="90" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="112" y="125.45" font-size="17" font-weight="650" fill="#335e9c">取得有用结果</text>
-<text x="112" y="148.45" font-size="17" font-weight="650" fill="#335e9c">也能及时止损</text>
+<rect width="800" height="878" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
+<text x="400" y="37" text-anchor="middle" fill="#283e55" font-size="23" font-weight="650">我们希望改变什么？</text>
+<rect x="16" y="55" width="768" height="118" rx="12" fill="#fff4de" stroke="#a16416" stroke-width="1.6"/>
+<text x="112" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">价值与止损</text>
+<text x="112" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">谁真正受益？</text>
+<text x="112" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">何时值得停下？</text>
+<text x="304" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">减少托付总投入</text>
+<text x="304" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">算上等待返工，</text>
+<text x="304" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">共花多少力气？</text>
+<text x="496" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">沉淀可迁移能力</text>
+<text x="496" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">换人或换产品，</text>
+<text x="496" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">还能沿用什么？</text>
+<text x="688" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">知识可独立使用</text>
+<text x="688" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">离开原有工具，</text>
+<text x="688" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">仍能正确判断吗？</text>
+<path d="M400 173V234" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
+<text x="448" y="210" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">共同指导</text>
+<rect x="16" y="234" width="768" height="382" rx="12" fill="#ffffff" stroke="#a9bfd2" stroke-width="1.6"/>
+<text x="400" y="269" text-anchor="middle" fill="#283e55" font-size="21" font-weight="650">三项研究各自可以成立</text>
+<rect x="44" y="293" width="340" height="91" rx="12" fill="#e9f3fc" stroke="#276394" stroke-width="1.6"/>
+<text x="214" y="332.5" text-anchor="middle" fill="#123e63" font-size="20" font-weight="650">通用工程体系</text>
+<text x="214" y="358.5" text-anchor="middle" fill="#123e63" font-size="17" font-weight="400">提炼规范、方法与可复用资产</text>
+<rect x="416" y="293" width="340" height="91" rx="12" fill="#e5f5ef" stroke="#207260" stroke-width="1.6"/>
+<text x="586" y="332.5" text-anchor="middle" fill="#134d41" font-size="20" font-weight="650">组织与能力</text>
+<text x="586" y="358.5" text-anchor="middle" fill="#134d41" font-size="17" font-weight="400">研究组队、任用与胜任条件</text>
+<path d="M304 384V506" stroke="#276394" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2p)"/>
+<text x="222" y="461" text-anchor="middle" fill="#123e63" font-size="17" font-weight="600">按需选择采用</text>
+<path d="M496 384V506" stroke="#207260" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2g)"/>
+<text x="581" y="461" text-anchor="middle" fill="#134d41" font-size="17" font-weight="600">按需组建与赋能</text>
+<path d="M180 547H65V384" stroke="#276394" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c2p)"/>
+<text x="167" y="413" text-anchor="middle" fill="#123e63" font-size="17" font-weight="600">方法缺口反馈给维护者</text>
+<path d="M620 547H735V384" stroke="#207260" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c2g)"/>
+<text x="636" y="413" text-anchor="middle" fill="#134d41" font-size="17" font-weight="600">能力缺口反馈给组队者</text>
+<rect x="180" y="506" width="440" height="84" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
+<text x="400" y="542" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">具体软件产品工程实践</text>
+<text x="400" y="568" text-anchor="middle" fill="#283e55" font-size="17" font-weight="400">研究、交付和维护这一款产品</text>
+<path d="M400 590V673" stroke="#74859b" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2n)"/>
+<text x="503" y="651" text-anchor="middle" fill="#283e55" font-size="17" font-weight="600">依据实际证据取舍</text>
+<rect x="263" y="673" width="274" height="59" rx="12" fill="#fff4de" stroke="#a16416" stroke-width="1.6"/>
+<text x="400" y="709.5" text-anchor="middle" fill="#724909" font-size="20" font-weight="650">由有权者作产品决定</text>
+<path d="M305 732V754H207V796" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
+<text x="124" y="766" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">停下新投入</text>
+<path d="M495 732V754H593V796" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
+<text x="676" y="766" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">实际提供服务</text>
+<rect x="30" y="796" width="354" height="62" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
+<text x="207" y="834" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">查为何停下、还有谁要照顾</text>
+<rect x="416" y="796" width="354" height="62" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
+<text x="593" y="834" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">查谁已受益、谁仍受阻</text>
 </g>
-<g id="edge-A-Q">
-<path d="M112 176V206L275 247" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-B">
-<rect x="216" y="86" width="176" height="90" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="304" y="125.45" font-size="17" font-weight="650" fill="#335e9c">把专业工作</text>
-<text x="304" y="148.45" font-size="17" font-weight="650" fill="#335e9c">可靠地托付出去</text>
-</g>
-<g id="edge-B-Q">
-<path d="M304 176V206L359 247" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-C">
-<rect x="408" y="86" width="176" height="90" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="496" y="125.45" font-size="17" font-weight="650" fill="#335e9c">换人能接续</text>
-<text x="496" y="148.45" font-size="17" font-weight="650" fill="#335e9c">换产品能复用</text>
-</g>
-<g id="edge-C-Q">
-<path d="M496 176V206L443 247" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-D">
-<rect x="600" y="86" width="176" height="90" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="688" y="125.45" font-size="17" font-weight="650" fill="#335e9c">让专业知识可理解</text>
-<text x="688" y="148.45" font-size="17" font-weight="650" fill="#335e9c">可采用、可改进</text>
-</g>
-<g id="edge-D-Q">
-<path d="M688 176V206L527 247" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-Q">
-<rect x="208" y="247" width="384" height="66" rx="14" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
-<text x="400" y="285.95" font-size="17" font-weight="650" fill="#93500e">能独立使用，也能一起工作</text>
-</g>
-<g id="n-E">
-<rect x="82" y="397" width="272" height="88" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="218" y="435.45" font-size="17" font-weight="650" fill="#126b66">独立建设、维护和采用</text>
-<text x="218" y="458.45" font-size="17" font-weight="650" fill="#126b66">通用工程体系</text>
-</g>
-<g id="n-O">
-<rect x="446" y="397" width="272" height="88" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
-<text x="582" y="446.95" font-size="17" font-weight="650" fill="#72578c">组建和赋能专业团队</text>
-</g>
-<g id="edge-Q-E">
-<path d="M272 313L218 397" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-Q-O">
-<path d="M528 313L582 397" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-Q-P">
-<path d="M400 313V568" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-P">
-<rect x="208" y="568" width="384" height="82" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="400" y="614.95" font-size="17" font-weight="650" fill="#335e9c">在具体软件产品上持续开发和经营</text>
-</g>
-<g id="edge-E-P">
-<path d="M218 485L259 568" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-O-P">
-<path d="M582 485L541 568" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-F">
-<rect x="260" y="727" width="280" height="64" rx="14" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
-<text x="400" y="764.95" font-size="17" font-weight="650" fill="#93500e">实际使用与后果</text>
-</g>
-<g id="edge-P-F">
-<path d="M331 650V727" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-F-P">
-<path d="M470 727V650" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-F-E">
-<path d="M260 759H37V441H82" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-F-O">
-<path d="M540 759H763V441H718" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<rect x="159" y="344" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="219" y="361.25" font-size="15" font-weight="550" fill="#335e9c">研究建设和维护</text>
-<rect x="522" y="344" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="582" y="361.25" font-size="15" font-weight="550" fill="#335e9c">研究组建和赋能</text>
-<rect x="355" y="339" width="90" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="400" y="355.75" font-size="15" font-weight="550" fill="#335e9c">研究投入、</text>
-<text x="400" y="376.75" font-size="15" font-weight="550" fill="#335e9c">履约和纠偏</text>
-<rect x="136" y="517" width="182" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="227" y="534.25" font-size="15" font-weight="550" fill="#335e9c">提供可选用的依据与方法</text>
-<rect x="494.5" y="517" width="167" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="578" y="534.25" font-size="15" font-weight="550" fill="#335e9c">提供可组织的专业能力</text>
-<rect x="227" y="676" width="146" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="300" y="693.25" font-size="15" font-weight="550" fill="#335e9c">沿 PDLC 持续取证</text>
-<rect x="436" y="676" width="90" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="481" y="693.25" font-size="15" font-weight="550" fill="#126b66">重估原选择</text>
-<rect x="94.5" y="747" width="105" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="147" y="764.25" font-size="15" font-weight="550" fill="#126b66">反馈方法缺口</text>
-<rect x="577" y="747" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="653" y="764.25" font-size="15" font-weight="550" fill="#126b66">反馈组织与能力缺口</text>
-<path d="M24 822H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<text x="400.0" y="852.25" font-size="15" font-weight="500" fill="#435775">四个目的共同引出三个研究问题　·　前两项可独立建设　·　虚线表示实践反馈</text>
-</g><metadata>sha256:ca704ee7dee9f46212a1f4082a0997c68c4886187eb23df0db39b7bdafc68d6c</metadata></svg>
+</svg>
