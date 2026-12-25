@@ -153,7 +153,7 @@
 
 可用 AWS 样例中的[L608 监控看板与告警](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/monitoring-dashboards-alerts.md)检查发现和送达条件。原卡要求关注服务的延迟、可用性、饱和度和正确性，以及外部依赖。告警须有级别、通知去向和处置手册，配合免打扰、去重及升级规则。若规定已清楚却无人处理，沿原笔看告警是否被抑制、送到了谁、接手人是否有能力与权限、何时转给替补、实际保护有无生效。在追查期间先保护用户剩余的办理时间。
 
-接着核对[L605 事件通报的批准与送达](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)。按该样例，一级严重事件的对外通报须在发送前取得产品赞助人批准。还要把批准稿与发出内容对应，按受影响客户查准确通报是否在服务协议规定的时间内送达，并列明已经触发的监管或法律通知及办理状态。有批准而送达超时，有按时送达却缺事先批准，各自缺了一项结果。具体产品按自己的适用制度确定有权人和时限。
+接着核对[L605 事件通报的批准与送达](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)。按该样例，一级严重事件的对外通报须在发送前取得产品发起人（Product Sponsor）批准。还要把批准稿与发出内容对应，按受影响客户查准确通报是否在服务协议规定的时间内送达，并列明已经触发的监管或法律通知及办理状态。有批准而送达超时，有按时送达却缺事先批准，各自缺了一项结果。具体产品按自己的适用制度确定有权人和时限。
 
 接手者要从最后可信事实恢复工作。先问哪些意见尚在队列，哪些已被取走但仍能阻止采用，哪些已经生效，哪些状态不明。保存对应的决定、版本和采用记录。对不明项从实际办理方查回原笔，避免盲目重做。已经误停的客户要另查访问是否恢复、错失的办理机会怎样补救。服务重新在线，只回答了其中一部分问题。
 
