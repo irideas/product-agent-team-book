@@ -151,7 +151,22 @@ const names = new Map([
   [494, '收益衡量就绪报告'], [495, '经验证的关键指标遥测'],
   [496, '架构验证报告'], [497, '架构风险报告'],
   [498, '验证执行计划'], [499, '开放准备进展材料'],
-  [500, '缺陷状态与分类处置安排']
+  [500, '缺陷状态与分类处置安排'], [536, '董事会与投资人发布说明'],
+  [537, '内部发布通告'], [538, '发布当天的实时状态'],
+  [539, '继续或回退决定'], [540, '分析师意见与媒体报道'],
+  [541, '团队贡献与有效做法'], [542, '回退安全性确认'],
+  [543, '发布期间的架构信号'], [544, '发布现场执行安排'],
+  [545, '发布沟通执行记录'], [546, '开放决策材料'],
+  [547, '是否开放的决定'], [548, '法律许可'],
+  [549, '发布前指标基线'], [550, '版本说明'],
+  [551, '生产部署记录'], [552, '生产环境验证'],
+  [553, '发布窗口趋于稳定'], [554, '功能说明'],
+  [555, '用户指南'], [556, '市场推广材料'],
+  [557, '对外发布公告'], [558, '定价与套餐方案'],
+  [559, '销售及支持人员的培训结果'], [560, '发布邮件与通知'],
+  [561, '演示环境与样例'], [562, '发布关键指标实时看板'],
+  [563, '关键指标数据管道'], [564, '业务流程切换'],
+  [565, '正式运行的客户支持流程'], [566, '正式运行的销售流程']
 ])
 const stageOf = new Map(stages.flatMap(({ id, lines }) => lines.map(n => [n, id])))
 
@@ -191,7 +206,7 @@ function checkAssignments(results, roles) {
     for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
       const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
       if (!numbers.length) continue
-      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证)/)?.[1]
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证|开放)/)?.[1]
       const phase = stages.find(stage => stage.title === label)
       assert.ok(phase, '缺阶段标识')
       for (const n of numbers) assert.equal(stageOf.get(n), phase.id, '引用错阶段 L' + n)
@@ -209,14 +224,23 @@ function checkAssignments(results, roles) {
   checkScope(stages[4].lines, [31, 6], [7, 9, 9], [20, 54, 37])
   checkScope(stages.slice(0, 5).flatMap(s => s.lines), [129, 32], [11, 59, 53], [30, 228, 161])
   checkScope(stages[5].lines, [22, 7], [9, 20, 17], [17, 49, 29])
-  checkScope([...stageOf.keys()], [151, 39], [12, 79, 70], [30, 277, 190])
+  checkScope(stages.slice(0, 6).flatMap(s => s.lines), [151, 39], [12, 79, 70], [30, 277, 190])
+  checkScope(stages[6].lines, [22, 9], [7, 12, 10], [16, 55, 31])
+  checkScope([...stageOf.keys()], [173, 48], [13, 91, 80], [30, 332, 221])
+  const launch = selectedRows.filter(r => r[0] === 7)
+  assert.equal(new Set(launch.map(r => r[3])).size, 13)
+  assert.deepEqual(launch.filter(r => r[1] === 'Outcome').map(r => r[7]).sort(),
+    [538, 539, 541, 542, 546, 547, 548, 553, 562])
+  assert.deepEqual([546, 547, 551].map(n => launch.find(r => r[7] === n)[3]),
+    ['Project Manager', 'Product Owner', 'Release Manager'])
+  assert.deepEqual(owners.roles.filter(r => shared[r].includes(547)), ['Product Sponsor', 'Release Manager'])
   const verify = selectedRows.filter(r => r[0] === 6)
   assert.equal(new Set(verify.map(r => r[3])).size, 12)
   assert.deepEqual(verify.filter(r => r[1] === 'Outcome').map(r => r[7]).sort(), [473, 474, 475, 476, 481, 483, 484])
   assert.equal(verify.find(r => r[7] === 490)[3], 'Technical Writer')
   assert.deepEqual(owners.roles.filter(r => shared[r].includes(490)), ['QA / Tester'])
   assert.equal(selectedRows.find(r => r[7] === 409)[3], 'Developer')
-  assert.deepEqual(practices['23'].filter(n => stageOf.has(n)), [409, 490])
+  assert.deepEqual(practices['23'].filter(n => stageOf.has(n)), [409, 490, 550, 554, 555, 561])
   assert.deepEqual(selectedRows.filter(r => r[0] === 5 && r[1] === 'Outcome').map(r => r[7]).sort(),
     [393, 394, 395, 396, 398, 417])
   assert.equal(selectedRows.find(r => r[7] === 402)[3], 'Developer')
@@ -445,7 +469,7 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   }
 })
 
-test('发现至验证原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+test('发现至开放原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
   const results = pages.get(resultPath)
   const roles = pages.get('lookup/roles.html')
   checkAssignments(results, roles)
@@ -454,6 +478,12 @@ test('发现至验证原典、主责、共同承担和实践逐项对照，拒�
     assert.notEqual(changed, page)
     assert.throws(() => page === results ? checkAssignments(changed, roles) : checkAssignments(results, changed), reason)
   }
+  reject(results, 'outcomes/go-no-go-decision-package.md', 'outcomes/go-no-go-decision.md', /原典错配 L546/)
+  reject(results, /(<h3 id="aws-l551"[^>]*>.*?<\/h3>\s*<p>)工作产物（Artifact）/s,
+    '$1实际结果（Outcome）', /类别或原典错配 L551/)
+  reject(roles, /(<h3 id="role-11"[\s\S]*?)href="\.\/results.html#aws-l547">是否开放的决定/,
+    '$1href="./results.html#aws-l548">法律许可', /共同承担错配 Release Manager/)
+  reject(results, 'href="#aws-l550">版本说明', 'href="#aws-l551">生产部署记录', /实践错配 P23/)
   reject(results, 'href="#aws-l490">实测核对过的文档', 'href="#aws-l491">用户验收组织与结果', /实践错配 P23/)
   reject(roles, 'href="./results.html#aws-l490">实测核对过的文档', 'href="./results.html#aws-l491">用户验收组织与结果',
     /共同承担错配 QA/)

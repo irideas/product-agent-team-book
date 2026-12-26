@@ -2,11 +2,11 @@
 
 判断一项工作交出了什么，要把能取到的东西和已经发生的变化分开。读到一份列有接受条件的文稿，可以检查其中每一条是否可测。读到一份签认记录，还要查究竟发生了哪项确认，谁有资格确认，意见现在是否适用。[总纲中的工作产物与实际结果](../chapters/foundations.md#outcomes)说明了这种差别在实际交接中的影响。
 
-从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)或[验证阶段](#verify)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
+从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)或[开放阶段](#launch)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
 
 ## 从实践查依据 {#practices}
 
-P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证六个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
+P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证、开放七个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
 
 ### 持续发现与问题验证（P01） {#practice-01}
 
@@ -57,6 +57,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[已接入观测的代码](#aws-l408)、[假设与收益跟踪记录](#aws-l414)。
 
 **验证**　[收益衡量就绪报告](#aws-l494)、[经验证的关键指标遥测](#aws-l495)。
+
+**开放**　[发布前指标基线](#aws-l549)、[发布关键指标实时看板](#aws-l562)、[关键指标数据管道](#aws-l563)。
 
 ### 领域与业务规则建模（P05） {#practice-05}
 
@@ -126,6 +128,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[迁移手册演练结果](#aws-l480)、[回归测试结果](#aws-l487)。
 
+**开放**　[回退安全性确认](#aws-l542)。
+
 ### 安全设计与持续防护（P11） {#practice-11}
 
 控制要求弱化后，哪些证据还足以说明风险受控？
@@ -153,6 +157,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **规划**　[合规证据采集计划](#aws-l342)。
 
 **验证**　[合规放行或暂缓决定](#aws-l483)。
+
+**开放**　[法律许可](#aws-l548)。
 
 ### 外部依赖与供方评价（P13） {#practice-13}
 
@@ -194,6 +200,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[回归测试结果](#aws-l487)、[经确认的预发布环境](#aws-l488)、[稳定的构建部署流水线](#aws-l489)。
 
+**开放**　[生产部署记录](#aws-l551)。
+
 ### 基于风险的验证与回归防护（P17） {#practice-17}
 
 回归测试全过，哪项高风险要求还可能缺证？
@@ -207,6 +215,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[自动化测试套件](#aws-l410)、[集成测试结果](#aws-l411)。
 
 **验证**　[界面视觉质量报告](#aws-l477)、[韧性测试结果](#aws-l479)、[性能测试报告](#aws-l485)、[无障碍审查报告](#aws-l486)、[回归测试结果](#aws-l487)、[已分类处置的用户验收缺陷](#aws-l493)、[验证执行计划](#aws-l498)、[缺陷状态与分类处置安排](#aws-l500)。
+
+**开放**　[生产环境验证](#aws-l552)。
 
 ### 用户评价与成果接收（P18） {#practice-18}
 
@@ -228,6 +238,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[面向开放的综合就绪评估](#aws-l472)、[首批开放人群获批](#aws-l473)、[开放日期承诺](#aws-l474)、[已知问题与风险接受决定](#aws-l475)、[迁移手册演练结果](#aws-l480)、[生产就绪评议签认](#aws-l481)、[功能就绪评估](#aws-l482)、[经确认的预发布环境](#aws-l488)、[稳定的构建部署流水线](#aws-l489)、[开放准备进展材料](#aws-l499)。
 
+**开放**　[发布当天的实时状态](#aws-l538)、[继续或回退决定](#aws-l539)、[回退安全性确认](#aws-l542)、[发布期间的架构信号](#aws-l543)、[发布现场执行安排](#aws-l544)、[开放决策材料](#aws-l546)、[是否开放的决定](#aws-l547)、[生产部署记录](#aws-l551)、[生产环境验证](#aws-l552)、[发布窗口趋于稳定](#aws-l553)。
+
 ### 运行观测与可靠性保障（P20） {#practice-20}
 
 监测值越界，要先找出阈值适用的对象、环境和测量办法。
@@ -240,17 +252,23 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[韧性测试结果](#aws-l479)、[生产就绪评议签认](#aws-l481)、[性能测试报告](#aws-l485)、[经验证的关键指标遥测](#aws-l495)。
 
+**开放**　[发布期间的架构信号](#aws-l543)、[发布前指标基线](#aws-l549)、[生产环境验证](#aws-l552)、[发布窗口趋于稳定](#aws-l553)、[发布关键指标实时看板](#aws-l562)、[关键指标数据管道](#aws-l563)。
+
 ### 异常响应与复发预防（P21） {#practice-21}
 
 安全事件发生后，先查值守、通知、控制影响和证据保全的安排。判断能否恢复以及改进是否有效，还需要现场证据。
 
 **规划**　[安全事件响应计划与手册](#aws-l343)。
 
+**开放**　[继续或回退决定](#aws-l539)、[发布窗口趋于稳定](#aws-l553)。
+
 ### 用户支持与知识维护（P22） {#practice-22}
 
 工单转交工程后，谁继续向客户答复，按什么时限？
 
 **定义**　[支持流程模型](#aws-l193)。
+
+**开放**　[销售及支持人员的培训结果](#aws-l559)、[正式运行的客户支持流程](#aws-l565)。
 
 ### 产品说明与技术写作（P23） {#practice-23}
 
@@ -260,6 +278,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[实测核对过的文档](#aws-l490)。
 
+**开放**　[版本说明](#aws-l550)、[功能说明](#aws-l554)、[用户指南](#aws-l555)、[演示环境与样例](#aws-l561)。
+
 ### 发布沟通与采用支持（P24） {#practice-24}
 
 首批市场对象与工作受到改变的人是否一致？逐群核对沟通和支持。
@@ -268,6 +288,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[面向市场和分析师的预先说明](#aws-l476)。
 
+**开放**　[董事会与投资人发布说明](#aws-l536)、[内部发布通告](#aws-l537)、[分析师意见与媒体报道](#aws-l540)、[发布沟通执行记录](#aws-l545)、[市场推广材料](#aws-l556)、[对外发布公告](#aws-l557)、[销售及支持人员的培训结果](#aws-l559)、[发布邮件与通知](#aws-l560)、[演示环境与样例](#aws-l561)、[业务流程切换](#aws-l564)、[正式运行的客户支持流程](#aws-l565)。
+
 ### 定价、销售与客户关系维护（P25） {#practice-25}
 
 客户要求自建部署，原定价格与渠道覆盖这种方式吗？
@@ -275,6 +297,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **发现**　[定价基准报告](#aws-l131)。
 
 **定义**　[商业模式决定](#aws-l169)。
+
+**开放**　[定价与套餐方案](#aws-l558)、[正式运行的销售流程](#aws-l566)。
 
 ### 委托边界与决策治理（P26） {#practice-26}
 
@@ -291,6 +315,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[范围变更决定](#aws-l394)、[商业论证复核或重估](#aws-l395)、[增量接受决定](#aws-l398)。
 
 **验证**　[已知问题与风险接受决定](#aws-l475)、[合规放行或暂缓决定](#aws-l483)、[用户验收或试用签认](#aws-l484)。
+
+**开放**　[继续或回退决定](#aws-l539)、[是否开放的决定](#aws-l547)、[法律许可](#aws-l548)。
 
 ### 岗位能力与接续（P27） {#practice-27}
 
@@ -314,6 +340,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[开放日期承诺](#aws-l474)、[验证执行计划](#aws-l498)、[开放准备进展材料](#aws-l499)。
 
+**开放**　[发布当天的实时状态](#aws-l538)、[发布现场执行安排](#aws-l544)。
+
 ### 重要信息转达与更正（P29） {#practice-29}
 
 研讨结论被更正，找谁重核先前据此作出的承诺？
@@ -326,11 +354,16 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[面向开放的综合就绪评估](#aws-l472)、[开放准备进展材料](#aws-l499)。
 
+**开放**　[董事会与投资人发布说明](#aws-l536)、[内部发布通告](#aws-l537)、[发布沟通执行记录](#aws-l545)、[是否开放的决定](#aws-l547)、[发布邮件与通知](#aws-l560)。
+
 ### 实践改进与责任收尾（P30） {#practice-30}
 
 复盘发现旧客户端总在回归时漏测。共用方法遗漏了旧端，还是本产品选错了适用范围？也要查环境是否可用、承担者是否实际执行。分别修正方法、采用条件或执行，说明旧约由谁接手，通知受影响者，在后续工作中观察改善。
 
 **建设**　[过程改进行动](#aws-l399)。
+
+**开放**　[团队贡献与有效做法](#aws-l541)。
+
 ## 发现 {#discovery}
 
 一项机会即使有市场、有预算，也可能要暂缓。先看问题证据能否支持投入，再分清哪些资源已获承诺、哪些决定已经生效。下列二十一项沿用 [AWS 固定流程表的原行号](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L119-L139)。加速安排说明样例在什么条件下允许简化，实际采用时还须核对项目约定和决定权限。
@@ -2782,3 +2815,381 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 **加速安排。** 可共用一块缺陷看板。
 
 [原卡 defect status & triage cadence](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/6-verify/artifacts/defect-status-triage-cadence.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/verify.md#L240-L252)
+
+## 开放 {#launch}
+
+[首批开放人群获批](#aws-l473)，这一批人就能用了吗？先看证据是否[足供评议](#aws-l546)，再查[是否放行](#aws-l547)、[哪一版已部署](#aws-l551)和[哪些路径已在生产环境验证](#aws-l552)。回到[真实可用范围](../chapters/acceptance.md#exposure)，用当时的入口、身份、权限和实际业务结果核对具体用户能否取用，继续观察谁在持续使用。
+
+下列二十二件工作产物和九项实际结果以 [AWS 固定流程表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L536-L566) 的行号定位。加速安排说明原样例怎样裁剪首轮交付。执行时仍以适用的法律、合同、承诺和实际授权为准。
+
+### 董事会与投资人发布说明（L536） {#aws-l536}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责。
+
+董事会关心的是原先那笔投入还有多少根据。沿获批商业论证和最新复估，重述要解决的问题、选择这项投入的理由和战略理由。把已开放、延期和下一步分开，交代定价、经营方式及未来一至四个季度采用增长预期所依赖的假设。
+
+用[发布前指标基线](#aws-l549)说明董事会该看哪些数、何时再看。把主要风险、缓解措施、必要时怎么回退和需要董事会支持的事项写在一起，供下一次投入判断使用。
+
+**加速安排。** 无需提请董事会关注的发布可省。
+
+[原卡 board/investor launch narrative](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/board-investor-launch-narrative.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L28-L40)
+
+### 内部发布通告（L537） {#aws-l537}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责。
+
+从[生产环境验证](#aws-l552)和[版本说明](#aws-l550)核实谁现在可以用什么。向全体员工点明交付团队和个人，逐个职能讲清当天需要采取的行动，给出客户材料、支持手册和版本说明的实际入口。
+
+销售与支持负责人据此向当班人员交代观察哪些指标、在哪里看、异常交给谁。对外开放范围改变时，内部说明也要和客户收到的版本相符。
+
+**加速安排。** 一条面向全公司的短消息或邮件即可。
+
+[原卡 internal launch announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/internal-launch-announcement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L41-L53)
+
+### 发布当天的实时状态（L538） {#aws-l538}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+发起人和发布团队在开放窗口能否同时看到服务目标、错误、延迟和客户采用信号？从[经验证的关键指标遥测](#aws-l495)追到已接通的[实时看板](#aws-l562)，核对覆盖的人群、时间和访问权限。
+
+能在现场依据这些信息作决定，这项结果才成立。没有客户活动，先查数据是否延迟或漏采，再判断客户是否确实没有使用。信号可见与指标正常是两项判断。
+
+**加速安排。** 必须有人在开放时观察实际表现。
+
+[原卡 live launch-day status](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/live-launch-day-status.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L69-L83)
+
+### 继续或回退决定（L539） {#aws-l539}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[发布经理](./roles.md#role-11)共同承担。
+
+部署已执行，现场能看见[实际信号](#aws-l538)，回退手册也已演练。对照触发条件及允许影响的范围，明确是继续并集中保障，还是启动恢复。记录决定时刻、信号和依据。
+
+保存传给团队和客户的消息，指明谁负责向前修复或恢复。决定回退后，恢复到了哪个版本、哪些客户的业务仍需补救，须另查执行结果。
+
+**加速安排。** 必须明确遇到问题时如何取舍。
+
+[原卡 continue/rollback decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/continue-rollback-decision.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L54-L68)
+
+### 分析师意见与媒体报道（L540） {#aws-l540}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责，[销售与市场专业](./roles.md#role-13)共同承担。
+
+沿[面向市场和分析师的预先说明](#aws-l476)追到正式公告与实际报道。按场次记参与者及主要反馈，按媒体记覆盖量、倾向、禁发约定和刊发时间。逐条注明引语是否已获准再用。
+
+销售人员要引用报道时，应能从这里找回原话及许可。发现描述失实，保留勘误对象、处理进展和后续沟通机会，避免旧说法继续流入推广材料。
+
+**加速安排。** 不公开宣布时可省。
+
+[原卡 analyst/press coverage](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/analyst-press-coverage.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L15-L27)
+
+### 团队贡献与有效做法（L541） {#aws-l541}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+发布执行后，指出哪些团队和个人做了什么，把认可实际传达给他们，并简记对本次交付有帮助的做法及其发生条件。可从已经送达的消息或实际表彰及相应记录核实。
+
+后来团队借用经验时，还要比较当时的人员、风险和条件。一次成功的处置能提示下一次怎样准备，适用性仍须另判。
+
+**加速安排。** 小组已自行庆祝时可省去单独安排。
+
+[原卡 recognized team & captured wins](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/recognized-team-captured-wins.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L84-L98)
+
+### 回退安全性确认（L542） {#aws-l542}
+
+实际结果（Outcome）。[架构师](./roles.md#role-5)主责。
+
+对照[迁移演练](#aws-l480)和实际试过的回退手册，逐场景验证旧程序、配置和数据能否一起恢复。架构师书面说明各次迁移的可逆性，保留端到端演练结果，逐项列出不可逆变化和相应补救。
+
+程序切回旧版后，已按新规则受理的数据怎么办？这份确认应让发起人知道哪些条件下可安全回退。是否现在执行仍取决于[现场决定](#aws-l539)。
+
+**加速安排。** 首个版本也必须有回退保障。
+
+[原卡 rollback safety sign-off](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/rollback-safety-sign-off.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L177-L191)
+
+### 发布期间的架构信号（L543） {#aws-l543}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+把架构约束、性能和韧性实测、容量假设转成现场观察项。为延迟分位数、排队滞后、数据库争用、缓存命中率或合作方接口错误率逐项写出阈值及其依据，标明哪些现象要到生产环境才能首次观察。
+
+每项信号都连到可用的看板与告警去向，写清触发后由谁采取什么行动。发布经理和站点可靠性工程师据此解释异常，向决定人说明继续扩围的风险。
+
+**加速安排。** 已有指标和遥测看板覆盖时可合用。
+
+[原卡 architectural launch signals](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/architectural-launch-signals.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L164-L176)
+
+### 发布现场执行安排（L544） {#aws-l544}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+以部署手册、回退方案、值班安排和沟通计划为依据，把开放前后的步骤按相对时间排好。每一步标出执行者，值班表列出轮班和沟通渠道，注明何时通知团队和客户。
+
+把[是否开放](#aws-l547)与部署后[继续或回退](#aws-l539)分列，各自写明决定人。遇到异常能找到回退授权与操作步骤，集中保障人员也能查到何时可以退出。
+
+**加速安排。** 一页时间表即可。
+
+[原卡 launch run-of-show](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-run-of-show.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L242-L254)
+
+### 发布沟通执行记录（L545） {#aws-l545}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+按[现场安排](#aws-l544)把每条计划消息的受众、负责人、渠道、预定时刻和批准情况落到同一记录。涉及对外说法时，保留适用的法务或产品市场签认。
+
+发送后补入实发时刻、偏差、发送内容快照或原版链接，串起当天的修订与更正。据此可查哪条消息何时发往哪批人。具体送达、阅读及采取行动各需相应证据。
+
+**加速安排。** 仅限受邀试用时可省。
+
+[原卡 executed launch comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/executed-launch-comms.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L229-L241)
+
+### 开放决策材料（L546） {#aws-l546}
+
+实际结果（Outcome）。[项目经理](./roles.md#role-8)主责。
+
+验证结束后，项目经理从[开放准备进展材料](#aws-l499)和实际候选出发，列出未结事项及负责人，把每项风险与缓解措施、回退办法配对。支持、运行和沟通各方分别说明准备到了哪一步。
+
+这里要确认的是证据已足以让决定人取舍。仍有风险可以提交评议，只要决定人看得清影响和处置责任。材料备齐后，仍须另查[是否获准开放](#aws-l547)。
+
+**加速安排。** 产品负责人和技术负责人能直接沟通作出判断时，可省独立材料，仍须明确决定。
+
+[原卡 go/no-go decision package](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision-package.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L255-L269)
+
+### 是否开放的决定（L547） {#aws-l547}
+
+实际结果（Outcome）。[产品负责人](./roles.md#role-2)主责，[产品发起人](./roles.md#role-1)、[发布经理](./roles.md#role-11)共同承担。
+
+取回[开放决策材料](#aws-l546)、[合规决定](#aws-l483)和[生产就绪评议签认](#aws-l481)，对准获批人群、确切版本和窗口。产品负责人在实际授权范围内组织评议，结合发起人和发布经理的判断，写明放行、暂缓或附条件放行及其理由。
+
+附有条件时，谁来核实哪一条、满足后允许开放到哪里？逐项写下保留意见和各结果触发的沟通，让执行方明确照常部署、延期或取消。决定已作出并不能证明[部署已执行](#aws-l551)。
+
+**加速安排。** 必须明确决定是否发布。
+
+[原卡 go/no-go decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/go-no-go-decision.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L102-L116)
+
+### 法律许可（L548） {#aws-l548}
+
+实际结果（Outcome）。[安全与合规专业](./roles.md#role-6)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+依据合规就绪评议和实际[定价与套餐方案](#aws-l558)，核对合同、条款和监管要求。取得明确的书面法律意见，界定适用范围与限制，逐项说明阻止开放的问题是否解除。仍有阻断的范围不能放行。其余未结事项列出责任人和期限。
+
+同一产品在某个地区、套餐或客户合同下获准销售，换一个条件时应重新核对。法律意见解决适用法律问题，仍需结合其他准备证据决定是否发布。
+
+**加速安排。** 受监管或有合同要求时必须取得，否则原卡允许跳过。
+
+[原卡 legal approval](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/legal-approval.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L195-L209)
+
+### 发布前指标基线（L549） {#aws-l549}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+沿[指标定义](#aws-l171)、[遥测实测](#aws-l495)与商业论证，选择发布前最后一个可比的稳定时段。逐项保存定义、公式、来源系统、观察窗口、样本量和原值，列明数据局限与排除项。
+
+商业论证关注哪些人群、地区或套餐，就分别保存相应基线和目标变化轨迹。上线后在[实时看板](#aws-l562)并列同口径数值，才能判断观察到的差异是否值得追查。
+
+**加速安排。** 必须保留，才能衡量推出后的变化。
+
+[原卡 pre-launch metrics baseline](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/pre-launch-metrics-baseline.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L120-L132)
+
+### 版本说明（L550） {#aws-l550}
+
+工作产物（Artifact）。[发布经理](./roles.md#role-11)主责。
+
+用户决定是否升级，先要知道此说明适用的版本、日期与部署范围。从实际制品清单、文档和缺陷处置结果核出新增和改进项，链接操作说明，把修复对应到问题编号。
+
+对不兼容变化写明迁移办法和弃用时间，对已知问题列出绕行办法与预计处理时间，适用时说明安全修补和监管影响。客户及支持人员应能据此判断自己的版本还要做什么。
+
+**加速安排。** 必须保留，最简可用一句话说明首版提供了什么。
+
+[原卡 release notes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/release-notes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L305-L317)
+
+### 生产部署记录（L551） {#aws-l551}
+
+工作产物（Artifact）。[发布经理](./roles.md#role-11)主责。
+
+依据[放行决定](#aws-l547)、变更批准和[回退安全性确认](#aws-l542)，按部署手册执行发布，将流水线制品清单与生产实物逐项核对。记录版本、服务、镜像和迁移，逐环境、逐批次记下部署时刻、开关实值和已执行迁移的可逆性。
+
+留下部署后的冒烟测试、健康检查结果及发布经理、站点可靠性工程师和值班工程师的签认，供排障和[生产环境验证](#aws-l552)取用。这份记录只能说明当时的运行组合。制品已经运行而某批客户的开关仍关闭，两件事可以同时成立。
+
+**加速安排。** 必须实际部署。
+
+[原卡 released product in production](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/released-product-in-production.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L318-L330)
+
+### 生产环境验证（L552） {#aws-l552}
+
+工作产物（Artifact）。[质量与测试人员](./roles.md#role-10)主责，[发布经理](./roles.md#role-11)共同承担。
+
+拿[生产部署记录](#aws-l551)确认当前版本和波次，用获准的生产测试账号及合成数据走过关键用户路径。逐个核对上下游集成的健康状态，抽查关键指标事件是否真正发出。
+
+逐场景记录时刻和通过或失败，标出缺陷严重度、向前修复或回退的建议，取得测试负责人的签认。测试账号能走通的路径，对目标客户还要核[实际开放范围](../chapters/acceptance.md#exposure)、权限和取用结果。
+
+**加速安排。** 必须验证产品在生产环境中确实可用。
+
+[原卡 production validation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/production-validation.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L289-L301)
+
+### 发布窗口趋于稳定（L553） {#aws-l553}
+
+实际结果（Outcome）。[发布经理](./roles.md#role-11)主责，[站点可靠性工程师](./roles.md#role-7)共同承担。
+
+部署后进入集中保障，先确定观察起止和交回日常值守的条件。汇总这段时间的服务目标与实测表现，逐件记录异常、严重程度及解决状态，核对约定的退出条件是否已经满足。
+
+只有退出标准得到确认，才有依据结束集中保障。谁接下未结问题、何时开始日常值守，还要回到实际交接查清。
+
+**加速安排。** 可缩为短期集中保障并安排一名人员值守。
+
+[原卡 stabilized launch window](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/stabilized-launch-window.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L331-L345)
+
+### 功能说明（L554） {#aws-l554}
+
+工作产物（Artifact）。[技术写作者](./roles.md#role-12)主责。
+
+对照获准设计、界面文案、开发人员生成的[接口参考](#aws-l409)及[文档走查结果](#aws-l490)，逐个功能说明用途、前提、预期结果和版本。把设置步骤与相应截图或代码放在一起，列明角色权限、配额、边界行为与已知限制。
+
+给出做成一件事的完整例子和常用操作，让管理员能判断配置是否适用，客户支持人员也能指出失败发生在哪一步。
+
+**加速安排。** 可集中在一处讲清能做什么和怎样使用。
+
+[原卡 feature documentation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/feature-documentation.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L349-L361)
+
+### 用户指南（L555） {#aws-l555}
+
+工作产物（Artifact）。[技术写作者](./roles.md#role-12)主责。
+
+从使用者的实际任务和试用中常见的困难出发，在产品入口放上可达的入门说明。选出最重要的三至七项任务，从开始条件写到最后可辨认的结果，必要处链接[功能说明](#aws-l554)。
+
+同一操作出现不同结果时，按可观察的征象分支排查，给出替代办法和求助去向。用术语解释、可检索的标题和稳定节锚，方便用户与客服直接回到相应步骤。
+
+**加速安排。** 操作一目了然或仅供内部使用时可省。
+
+[原卡 user guides](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/user-guides.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L362-L374)
+
+### 市场推广材料（L556） {#aws-l556}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
+
+用实际能力、套餐和竞争资料说明产品给谁用、解决什么问题、为何值得选择。准备前线能取用的宣讲稿和可组合图页，按客户类型或场景提供单页说明，为主要竞争对象列出比较依据和应答办法。
+
+把价格异议和常见疑问对应到当前条件与[演示材料](#aws-l561)，对外引用只采用[已获许可的说法](#aws-l540)。渠道伙伴拿到材料后应能辨认适用产品与客户范围。
+
+**加速安排。** 不向外部推广时可省。
+
+[原卡 marketing collateral](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/marketing-collateral.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L417-L429)
+
+### 对外发布公告（L557） {#aws-l557}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
+
+围绕一句主要主张列出支撑证据，逐条标明法务、安全与合规审查状态。新闻稿中的客户、伙伴和内部发言人引述须与可用范围一致，公告主页链接到详细材料。
+
+安排发布活动的形式、时刻、伙伴转发和禁发时限。核对公告、演示及套餐说法是否一致，再从[沟通执行记录](#aws-l545)查实际发布的内容和时间。
+
+**加速安排。** 非公开发布时可省。
+
+[原卡 launch announcement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L391-L403)
+
+### 定价与套餐方案（L558） {#aws-l558}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责，[产品发起人](./roles.md#role-1)、[产品负责人](./roles.md#role-2)共同承担。
+
+从商业模式、定价比较和投资回报假设出发，逐档列明包含的能力和限制。按客户分组写清标价、底价、折扣权限，为每个销售单元（SKU）注明计费单位与用量计量办法。
+
+说明试用、产品内自助转付费、免费层及促销条件，标明条款和披露的法律审查状态。涉及旧客户时交代迁移安排，让销售能报价、财务能结算、客户成功人员能解释原约如何延续。
+
+**加速安排。** 尚未商业变现时可省。
+
+[原卡 pricing & packaging plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/pricing-packaging-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L430-L442)
+
+### 销售及支持人员的培训结果（L559） {#aws-l559}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责，[客户支持与客户成功专业](./roles.md#role-14)共同承担。
+
+按销售、售前、业务拓展、客户成功及各级支持的任务编排课程。用真实套餐限制、演示脚本、已知问题和升级路径考查操作，记录每人的完成情况、分数、演示资格及竞争与异议处理测验结果。
+
+结合手册演练和跟班记录，列出未达标者的补训安排。这里交出的依据是可供排班和开放评议查验的培训材料与考核记录，到岗后能否独立处理客户问题仍要看现场。
+
+**加速安排。** 尚无销售或支持活动时可省。
+
+[原卡 trained sales & support teams](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/trained-sales-support-teams.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L443-L455)
+
+### 发布邮件与通知（L560） {#aws-l560}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
+
+根据版本说明、计费变化和沟通约定，按客户类型或套餐准备邮件与产品内提示。逐个受影响的入口备好状态页和变更窗口通知，迁移通知点明哪些客户须采取什么行动。
+
+每类受众都有发送时刻和不应重复或不宜发送的条件，适用时另列伙伴与转售方。文稿准备妥当后，实际发送看[执行记录](#aws-l545)，用户是否完成迁移另查操作结果。
+
+**加速安排。** 非公开发布时可省。
+
+[原卡 launch announcement emails/notices](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/launch-announcement-emails-notices.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L378-L390)
+
+### 演示环境与样例（L561） {#aws-l561}
+
+工作产物（Artifact）。[开发人员](./roles.md#role-9)主责。
+
+从宣讲脚本、接口约定和功能说明反推需要的权限与数据。准备隔离的演示租户，用覆盖主要用户与场景的样例数据，避开真实客户资料。安排售前和伙伴的访问范围。
+
+逐步对照宣讲页走通流程，用重置与重新装载脚本恢复到指定初始状态。写明谁负责维护、多久更新一次，让下次演示能从已知状态重新开始。
+
+**加速安排。** 不安排外部演示时可省。
+
+[原卡 demo assets](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/demo-assets.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L273-L285)
+
+### 发布关键指标实时看板（L562） {#aws-l562}
+
+实际结果（Outcome）。[业务分析师](./roles.md#role-3)主责。
+
+按已批准的[指标定义](#aws-l171)，逐项核对已验证的事件能否经[数据管道](#aws-l563)到达看板。需要分群时可核到相应人群，实时值与[发布前基线](#aws-l549)以相同口径并列。
+
+要查的是决定人现在能否用生产数据判断变化。看板实时可见，即使显示结果低于目标，这项就绪结果也可以成立。是否达标以及变化因何发生仍是后续判断。
+
+**加速安排。** 必须具备，作为评估依据。
+
+[原卡 live launch KPI dashboard](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/outcomes/live-launch-kpi-dashboard.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L146-L160)
+
+### 关键指标数据管道（L563） {#aws-l563}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[开发人员](./roles.md#role-9)共同承担。
+
+从[经验证的指标遥测](#aws-l495)追到采集、转换和存储。为每项指标列明事件结构与数据约定，按处理环节标出新鲜度、完整性和延迟的目标值及异常观察办法。
+
+说明原始数据与汇总数据分别允许谁访问，备好能执行的回填和重放步骤。业务分析师看到看板数值突变时，能沿这条链判断是业务改变还是迟到、漏采或重复处理。
+
+**加速安排。** 必须接通，确保看板有数据可用。
+
+[原卡 connected KPI data pipeline](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/connected-kpi-data-pipeline.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L213-L225)
+
+### 业务流程切换（L564） {#aws-l564}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+对照现有和目标流程，逐个职能更新操作规程并说明差异。分团队、角色记录培训和权限核实情况，标明切换日期、并行期及例外如何处置。
+
+新旧流程交替时，旧渠道尚在处理的事项由谁接？为每项已切换流程明确日常负责人，按切换记录核实交接和异常去向，不能只凭规程修订认定已切换。
+
+**加速安排。** 业务流程不变时可省。
+
+[原卡 rolled-out process changes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/rolled-out-process-changes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L133-L145)
+
+### 正式运行的客户支持流程（L565） {#aws-l565}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+把支持方案和已知问题落实到工单系统。核实产品路由与优先级规则已配置，标签分类可供后续分析，不同严重度、渠道对应的服务时限清楚。列出值班覆盖和通往工程人员及集中保障团队的升级路径。
+
+从一线入口查到已发布的知识条目和常用回复，确认遇到无法自行解决的事项能够继续转交。流程已可用，具体客户的问题何时恢复仍须查相应工单与实际服务。
+
+**加速安排。** 没有正式支持业务时可省。
+
+[原卡 live support processes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-support-processes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L459-L471)
+
+### 正式运行的销售流程（L566） {#aws-l566}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
+
+将获准的[定价与套餐](#aws-l558)落到客户关系和配置报价系统，核实产品、销售单元与价格目录已经生效。沿一次报价查模板、审批流程、特殊交易规则和折扣权限。
+
+查明新销售单元的激励办法已签署生效，商机报表能单列这个产品，适用时核伙伴渠道配置。这些配置让销售可以按约交易，实际成交、收入确认及现金收回另有证据。
+
+**加速安排。** 没有销售业务时可省。
+
+[原卡 live sales processes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-sales-processes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L404-L416)
