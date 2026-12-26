@@ -1,0 +1,218 @@
+name: Prepare reviewed Pages artifact
+on:
+  workflow_dispatch:
+    inputs:
+      purpose:
+        description: Prepare without deployment (default), or separately authorized actual publish/restore
+        type: choice
+        options: [prepare, publish, restore]
+        default: prepare
+        required: true
+      dispatch_sha:
+        description: Exact authorized commit of this preparation workflow
+        type: string
+        required: true
+      dispatch_ref:
+        description: Exact authorized branch ref of this preparation workflow
+        type: string
+        default: refs/heads/main
+        required: true
+      kind:
+        description: New manufacture original or accepted historical Pages original
+        type: choice
+        options: [manufacture, legacy-r26]
+        default: manufacture
+        required: true
+      source_sha:
+        description: Exact original source commit
+        type: string
+        required: true
+      source_ref:
+        description: Original branch ref
+        type: string
+        required: true
+      build_run:
+        description: Original manufacture run ID
+        type: string
+        required: true
+      build_attempt:
+        description: Original manufacture attempt
+        type: string
+        required: true
+      artifact_id:
+        description: Original native artifact ID
+        type: string
+        required: true
+      platform_sha256:
+        description: Original native archive SHA-256 without prefix
+        type: string
+        required: true
+      original_sha256:
+        description: Original site.tar SHA-256 for manufacture, empty for legacy
+        type: string
+        required: false
+      manifest_sha256:
+        description: Independently recorded expanded manifest SHA-256
+        type: string
+        required: true
+      prepare_source_sha:
+        description: Exact prior preparation workflow commit (publish/restore manufacture only)
+        type: string
+        required: false
+      prepare_source_ref:
+        description: Exact prior preparation workflow branch ref
+        type: string
+        required: false
+      prepare_run:
+        description: Successful prior preparation run ID
+        type: string
+        required: false
+      prepare_attempt:
+        description: Successful prior preparation attempt
+        type: string
+        required: false
+      transport_id:
+        description: Exact prior Pages transport artifact ID
+        type: string
+        required: false
+      transport_platform_sha256:
+        description: Independently recorded prior transport native ZIP SHA-256
+        type: string
+        required: false
+permissions: {}
+jobs:
+  prepare:
+    if: inputs.purpose == 'prepare'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      actions: read
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PURPOSE: ${{ inputs.purpose }}
+      DISPATCH_SHA: ${{ inputs.dispatch_sha }}
+      DISPATCH_REF: ${{ inputs.dispatch_ref }}
+      ORIGINAL_KIND: ${{ inputs.kind }}
+      ORIGINAL_SOURCE_SHA: ${{ inputs.source_sha }}
+      ORIGINAL_SOURCE_REF: ${{ inputs.source_ref }}
+      ORIGINAL_RUN: ${{ inputs.build_run }}
+      ORIGINAL_ATTEMPT: ${{ inputs.build_attempt }}
+      ORIGINAL_ARTIFACT: ${{ inputs.artifact_id }}
+      ORIGINAL_PLATFORM_SHA: ${{ inputs.platform_sha256 }}
+      ORIGINAL_TAR_SHA: ${{ inputs.original_sha256 }}
+      ORIGINAL_MANIFEST_SHA: ${{ inputs.manifest_sha256 }}
+    steps:
+      - name: Bind the authorized preparation source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test "$GITHUB_REPOSITORY" = irideas/product-agent-team-book
+          [[ "$DISPATCH_SHA" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$DISPATCH_REF" = refs/heads/* ]]
+          test "$GITHUB_SHA" = "$DISPATCH_SHA"
+          test "$GITHUB_REF" = "$DISPATCH_REF"
+          test "$GITHUB_WORKFLOW_REF" = "$GITHUB_REPOSITORY/.github/workflows/pages.yml@$DISPATCH_REF"
+          test "$GITHUB_WORKFLOW_SHA" = "$DISPATCH_SHA"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ inputs.dispatch_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.22.1'
+          package-manager-cache: false
+      - name: Retrieve and validate the exact original without building
+        run: |
+          test "$(git rev-parse HEAD)" = "$DISPATCH_SHA"
+          test "$(node --version)" = v24.22.1
+          test "$(npm --version)" = 11.19.1
+          [[ "$ORIGINAL_SOURCE_SHA" =~ ^[a-f0-9]{40}$ ]]
+          git fetch --no-tags origin "$ORIGINAL_SOURCE_SHA" refs/tags/v1.0:refs/tags/v1.0 refs/heads/distribution/1.0:refs/remotes/origin/distribution/1.0
+          node scripts/pages.mjs prepare
+      - name: Upload only the verified Pages transport tar
+        if: inputs.kind == 'manufacture'
+        id: transport
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/book-pages-${{ github.run_id }}-${{ github.run_attempt }}/transport/artifact.tar
+          compression-level: 0
+          retention-days: 90
+          overwrite: false
+          if-no-files-found: error
+      - name: Verify and record actual preparation identity
+        env:
+          TRANSPORT_ID: ${{ steps.transport.outputs.artifact-id }}
+          TRANSPORT_PLATFORM_SHA: ${{ steps.transport.outputs.artifact-digest }}
+        run: node scripts/pages.mjs record
+  deploy:
+    if: inputs.purpose == 'publish' || inputs.purpose == 'restore'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PURPOSE: ${{ inputs.purpose }}
+      DISPATCH_SHA: ${{ inputs.dispatch_sha }}
+      DISPATCH_REF: ${{ inputs.dispatch_ref }}
+      ORIGINAL_KIND: ${{ inputs.kind }}
+      ORIGINAL_SOURCE_SHA: ${{ inputs.source_sha }}
+      ORIGINAL_SOURCE_REF: ${{ inputs.source_ref }}
+      ORIGINAL_RUN: ${{ inputs.build_run }}
+      ORIGINAL_ATTEMPT: ${{ inputs.build_attempt }}
+      ORIGINAL_ARTIFACT: ${{ inputs.artifact_id }}
+      ORIGINAL_PLATFORM_SHA: ${{ inputs.platform_sha256 }}
+      ORIGINAL_TAR_SHA: ${{ inputs.original_sha256 }}
+      ORIGINAL_MANIFEST_SHA: ${{ inputs.manifest_sha256 }}
+      PREPARE_SOURCE_SHA: ${{ inputs.prepare_source_sha }}
+      PREPARE_SOURCE_REF: ${{ inputs.prepare_source_ref }}
+      PREPARE_RUN: ${{ inputs.prepare_run }}
+      PREPARE_ATTEMPT: ${{ inputs.prepare_attempt }}
+      TRANSPORT_ID: ${{ inputs.transport_id }}
+      TRANSPORT_PLATFORM_SHA: ${{ inputs.transport_platform_sha256 }}
+    steps:
+      - name: Bind the authorized preparation source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test "$GITHUB_REPOSITORY" = irideas/product-agent-team-book
+          [[ "$DISPATCH_SHA" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$DISPATCH_REF" = refs/heads/* ]]
+          test "$GITHUB_SHA" = "$DISPATCH_SHA"
+          test "$GITHUB_REF" = "$DISPATCH_REF"
+          test "$GITHUB_WORKFLOW_REF" = "$GITHUB_REPOSITORY/.github/workflows/pages.yml@$DISPATCH_REF"
+          test "$GITHUB_WORKFLOW_SHA" = "$DISPATCH_SHA"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ inputs.dispatch_sha }}
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.22.1'
+          package-manager-cache: false
+      - name: Publish or restore only the actually authorized fixed original
+        id: publish
+        run: |
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          test "$(git rev-parse HEAD)" = "$DISPATCH_SHA"
+          test "$(node --version)" = v24.22.1
+          test "$(npm --version)" = 11.19.1
+          [[ "$ORIGINAL_SOURCE_SHA" =~ ^[a-f0-9]{40}$ ]]
+          git fetch --no-tags origin "$ORIGINAL_SOURCE_SHA" refs/tags/v1.0:refs/tags/v1.0 refs/heads/distribution/1.0:refs/remotes/origin/distribution/1.0
+          node scripts/pages.mjs deploy
