@@ -1,6 +1,6 @@
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { useData, useRouter } from 'vitepress'
-import { h, onMounted } from 'vue'
+import { h, nextTick, onMounted } from 'vue'
 import FigureDialog from './FigureDialog.vue'
 import './reading.css'
 
@@ -15,13 +15,18 @@ function citations() {
   return result
 }
 
-// 已清除引证后，框架按滚动值恢复位置，焦点却可能仍在远处的旧标题。
+// VitePress 在跨页时聚焦跳转链接前的占位。跳转链接本身可由读者主动选中。
+function isRoutePlaceholder(active: Element | null) {
+  return active?.matches('span[tabindex="-1"]') && active.nextElementSibling?.matches('a.VPSkipLink')
+}
+
+// 清除引证后再返回，同页焦点可能留在旧标题，跨页则可能留在页首占位。
 // 只从恢复处可见的正文续读，不保存或反推来路。
 function resumeVisibleText() {
   const active = document.activeElement
-  if (!active?.matches('main :is(h1,h2,h3,h4,h5,h6)')) return
+  if (!active || (!isRoutePlaceholder(active) && !active.matches('main :is(h1,h2,h3,h4,h5,h6)'))) return
   const rect = active.getBoundingClientRect()
-  if (rect.bottom > 0 && rect.top < innerHeight) return
+  if (rect.bottom >= 0 && rect.top < innerHeight) return
   const middle = innerHeight / 2
   for (const block of document.querySelectorAll<HTMLElement>('main :is(p,h2,h3,li)')) {
     const { top, bottom } = block.getBoundingClientRect()
@@ -72,7 +77,13 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
     const backNavigation = returning
     returning = false
     if (!source) {
-      if (backNavigation && history.state?.scrollPosition) resumeVisibleText()
+      // 路由器在 nextTick 才恢复滚动。换页时此刻占位可能还在视口顶部。
+      if (backNavigation && history.state?.scrollPosition > 0) {
+        const active = document.activeElement
+        nextTick(() => {
+          if (window.scrollY > 0 && document.activeElement === active) resumeVisibleText()
+        })
+      }
       return
     }
     if (!backNavigation && location.href === source.target) return
@@ -87,7 +98,7 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
       active?.matches('main :is(h2,h3)') && target.hash === '#' + active.id
     const atOrigin = target.pathname === location.pathname &&
       active?.matches('main :is(h2,h3)') && location.hash === '#' + active.id
-    if (!atHeading && !atOrigin && active !== document.body && !active?.nextElementSibling?.matches('a.VPSkipLink')) return
+    if (!atHeading && !atOrigin && active !== document.body && !isRoutePlaceholder(active)) return
     const matches = citations().filter(({ section, link }) =>
       section === back.section && link.href === back.target && link.innerText === back.text)
     if (matches.length !== 1) return

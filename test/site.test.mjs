@@ -267,6 +267,8 @@ function checkPages(output) {
   for (const [i, path] of routes.entries()) {
     const { title, excerpt, anchors, references = [], images = [] } = expected[i]
     const html = output.get(path)
+    // 路由换页时使用的焦点占位必须能和读者可操作的跳转链接区分。
+    assert.match(html, /<span\b[^>]*\stabindex="-1"[^>]*><\/span>\s*<a\b[^>]*\bclass="[^"]*\bVPSkipLink\b/, '缺跨页焦点占位 ' + path)
     const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]
     assert.ok(body?.match(/<h1\b[^>]*>([^<]+)/)?.[1].trim() === title && body.includes(excerpt), '错页或缺正文 ' + path)
     const ids = [...body.matchAll(/<h[1-6]\b[^>]*\sid="([^"]+)"/g)].map(m => m[1])
@@ -329,6 +331,8 @@ test('真实输出缺页、双删、混入旧稿、错页及断锚均可检出',
   assert.throws(() => checkPages(missing), /选稿范围/)
   assert.throws(() => checkPages(new Map(pages).set('chapters/refs.html', pages.get(path))), /选稿范围/)
   assert.throws(() => checkPages(new Map(pages).set(path, pages.get('index.html'))), /错页/)
+  const noPlaceholder = pages.get(path).replace(/<span\b[^>]*\stabindex="-1"[^>]*><\/span>(?=\s*<a\b[^>]*VPSkipLink)/, '')
+  assert.throws(() => checkPages(new Map(pages).set(path, noPlaceholder)), /缺跨页焦点占位/)
   const noLink = pages.get('index.html').replace(/<main\b[\s\S]*?<\/main>/, body =>
     body.replace(/href="(?!#)[^"]+"/g, ''))
   assert.throws(() => checkPages(new Map(pages).set('index.html', noLink)), /缺正文引用/)
