@@ -2,6 +2,8 @@
 
 先读 [README](README.md) 及[工程文档](docs/README.md)。从产品 Wiki 的团队工作规范入口取得已采用的公共、所属团队及环境规范，从当次有效委任核实本人职责、权限与退出条件。历史指令不延续授权。
 
+**先核登记与关系，再核派工或接续条件。** 先从已授权结果、工作分解和各项约定确定直属父子、直接整项先决及后继，分别核对原生关系两端。禁止从板上现状反填预期。已知结果可提前进入 Backlog，有未完前件仍可登记。登记通过不能开工。父项必须独立接收。
+
 **派工或接续前必须核实准入条件。** 项目成员已有工作项维护授权。发起者必须明确当次指定的工作项维护责任人及实际可操作环境，按[派工前核对](docs/standards/change.md#派工前核对)取得原 Issue、现行项目内唯一对应项、双端状态和前件的当次读回。承担者必须从本次委任取得有效指令及原件、权限边界、接收者和维护回执，亲自核对后再接手。未送达、缺项、停令有效或状态未知时，禁止启动相依工作。自动纳入、票号或工具成功都不能证明本人已接责。
 
 从本仓 [Issues](https://github.com/irideas/product-agent-team-book/issues) 取得原工作项，核对最新约定、必要输入、实际阻塞与有权接收者，按[变更规范](docs/standards/change.md)接责。已有项从固定交件和未结事项继续。入口尚未启用或权限、依据有冲突时，先核实明确授权的准备范围，停止受影响的动作。私有原件及其链接、身份映射、主机路径、凭据和工作流水不得写入公开仓。
@@ -10,3 +12,11 @@
 - 使用共享 Node.js 和 npm，按[操作说明](docs/operations/publishing.md)核对锁和兼容性。保留原生 Markdown 页面，禁止再建全文组装、整页重绘或独立工具副本。
 - 变更按[工程变更规范](docs/standards/change.md)核定差异和受影响行为。先交非作者核验，再按实际权源集成。结束时核对自有预览、临时输出及工作树的交接或退出。
 - 本轮按[产品规格](docs/specs/product.md)核正文、查阅和跨篇引证，保留未选原件。只在[站点配置](src/book/.vitepress/config.mts)编排稿件，依据当次交件独立核对路径、正文、图和节锚。开发与预览分时使用 `127.0.0.1:47117`。禁止直接部署、改写已发布内容或将未选稿件纳入站点。
+
+## 按实际任务读取项目技能
+
+- 从授权范围拆解可验结果、审查六问和预期关系，用[工作项规划](.agents/skills/work-item-planning/SKILL.md)。
+- 登记、核原生关系和状态或处理异常，用[GitHub 工作项维护](.agents/skills/github-work-issue/SKILL.md)。通用命令和分页查[官方 gh](.agents/skills/gh/SKILL.md)，取自 [cli/cli@v2.103.3](https://github.com/cli/cli/blob/63837fb778d6a39f02be0ce76ff89f2bc8d74bdc/skills/gh/SKILL.md)，保留 [MIT 许可](.agents/skills/gh/LICENSE)。
+- 接责、交接工作位、实物复验、退回或恢复，用[执行与交验接续](.agents/skills/work-execution-and-handoff/SKILL.md)。
+
+按需直接读取对应文件。技能只指导操作，权限、当前约定和业务决定仍从原处取得。
