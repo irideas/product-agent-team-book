@@ -1,62 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="878" viewBox="0 0 800 878" role="img" aria-labelledby="ct2 cd2">
-<title id="ct2">同一组目的如何指导三项研究</title>
-<desc id="cd2">工程体系与团队能力可以独立建设，在具体产品上分别选用。真实经验分别回到方法维护者与组队者。停止投入和改善使用须分别举证。</desc>
-<!-- sources/core-2.mmd sha256:c9c2b5cf7e9282a6caf1f4178cb10b9296c0f7618a09ae485a68b46a5d3c9a3b -->
-<defs>
-<marker id="c2p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#276394"/></marker>
-<marker id="c2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#207260"/></marker>
-<marker id="c2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a16416"/></marker>
-<marker id="c2v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6d5994"/></marker>
-<marker id="c2n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#74859b"/></marker>
-</defs>
-<rect width="800" height="878" fill="#fff"/>
-<g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif">
-<text x="400" y="37" text-anchor="middle" fill="#283e55" font-size="23" font-weight="650">我们希望改变什么？</text>
-<rect x="16" y="55" width="768" height="118" rx="12" fill="#fff4de" stroke="#a16416" stroke-width="1.6"/>
-<text x="112" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">价值与止损</text>
-<text x="112" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">谁真正受益？</text>
-<text x="112" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">何时值得停下？</text>
-<text x="304" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">减少托付总投入</text>
-<text x="304" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">算上等待返工，</text>
-<text x="304" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">共花多少力气？</text>
-<text x="496" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">沉淀可迁移能力</text>
-<text x="496" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">换人或换产品，</text>
-<text x="496" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">还能沿用什么？</text>
-<text x="688" y="91" text-anchor="middle" fill="#724909" font-size="19" font-weight="650">知识可独立使用</text>
-<text x="688" y="122" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">离开原有工具，</text>
-<text x="688" y="147" text-anchor="middle" fill="#724909" font-size="17" font-weight="400">仍能正确判断吗？</text>
-<path d="M400 173V234" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
-<text x="448" y="210" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">共同指导</text>
-<rect x="16" y="234" width="768" height="382" rx="12" fill="#ffffff" stroke="#a9bfd2" stroke-width="1.6"/>
-<text x="400" y="269" text-anchor="middle" fill="#283e55" font-size="21" font-weight="650">三项研究各自可以成立</text>
-<rect x="44" y="293" width="340" height="91" rx="12" fill="#e9f3fc" stroke="#276394" stroke-width="1.6"/>
-<text x="214" y="332.5" text-anchor="middle" fill="#123e63" font-size="20" font-weight="650">通用工程体系</text>
-<text x="214" y="358.5" text-anchor="middle" fill="#123e63" font-size="17" font-weight="400">提炼规范、方法与可复用资产</text>
-<rect x="416" y="293" width="340" height="91" rx="12" fill="#e5f5ef" stroke="#207260" stroke-width="1.6"/>
-<text x="586" y="332.5" text-anchor="middle" fill="#134d41" font-size="20" font-weight="650">组织与能力</text>
-<text x="586" y="358.5" text-anchor="middle" fill="#134d41" font-size="17" font-weight="400">研究组队、任用与胜任条件</text>
-<path d="M304 384V506" stroke="#276394" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2p)"/>
-<text x="222" y="461" text-anchor="middle" fill="#123e63" font-size="17" font-weight="600">按需选择采用</text>
-<path d="M496 384V506" stroke="#207260" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2g)"/>
-<text x="581" y="461" text-anchor="middle" fill="#134d41" font-size="17" font-weight="600">按需组建与赋能</text>
-<path d="M180 547H65V384" stroke="#276394" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c2p)"/>
-<text x="167" y="413" text-anchor="middle" fill="#123e63" font-size="17" font-weight="600">方法缺口反馈给维护者</text>
-<path d="M620 547H735V384" stroke="#207260" fill="none" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#c2g)"/>
-<text x="636" y="413" text-anchor="middle" fill="#134d41" font-size="17" font-weight="600">能力缺口反馈给组队者</text>
-<rect x="180" y="506" width="440" height="84" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
-<text x="400" y="542" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">具体软件产品工程实践</text>
-<text x="400" y="568" text-anchor="middle" fill="#283e55" font-size="17" font-weight="400">研究、交付和维护这一款产品</text>
-<path d="M400 590V673" stroke="#74859b" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2n)"/>
-<text x="503" y="651" text-anchor="middle" fill="#283e55" font-size="17" font-weight="600">依据实际证据取舍</text>
-<rect x="263" y="673" width="274" height="59" rx="12" fill="#fff4de" stroke="#a16416" stroke-width="1.6"/>
-<text x="400" y="709.5" text-anchor="middle" fill="#724909" font-size="20" font-weight="650">由有权者作产品决定</text>
-<path d="M305 732V754H207V796" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
-<text x="124" y="766" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">停下新投入</text>
-<path d="M495 732V754H593V796" stroke="#a16416" fill="none" stroke-width="2.1" stroke-linejoin="round" marker-end="url(#c2a)"/>
-<text x="676" y="766" text-anchor="middle" fill="#724909" font-size="17" font-weight="600">实际提供服务</text>
-<rect x="30" y="796" width="354" height="62" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
-<text x="207" y="834" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">查为何停下、还有谁要照顾</text>
-<rect x="416" y="796" width="354" height="62" rx="12" fill="#f5f7fb" stroke="#74859b" stroke-width="1.6"/>
-<text x="593" y="834" text-anchor="middle" fill="#283e55" font-size="20" font-weight="650">查谁已受益、谁仍受阻</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
+<title id="title">四项研究目的与三个独立研究方向</title><desc id="desc">四项共同目的指导工程体系、组织与能力、具体产品开发经营三个各可独立展开的研究。工程和组织分别被产品实际采用；实际使用、代价和未结责任反馈给三方面相应维护者。止损不等于停止履行已有义务。</desc>
+<!-- sources/core-2.mmd sha256:cf6743c096205588bc7ac48425be49c63094d88ffa5bf33f2e27d2de4c051690 -->
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#68839B"/></marker></defs><rect width="1200" height="1010" rx="18" fill="#F7FAFC" stroke="#D8E1EB"/><g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" fill="#25334A">
+<text x="600" y="44" font-size="29" font-weight="700" text-anchor="middle" fill="#25334A">四项研究目的与三个独立研究方向</text>
+<rect x="35" y="68" width="1130" height="177" rx="14" fill="#ECF4FD" stroke="#A6B7C6" stroke-width="1.5"/>
+<text x="52" y="96" font-size="21" font-weight="600" text-anchor="start" fill="#385675">共同研究目的（彼此关联，不机械一一对应）</text>
+<rect x="55" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="185" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">真实价值</text>
+<text x="185" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">或有据、及时止损</text>
+<rect x="330" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="460" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">可靠托付</text>
+<text x="460" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">质量相当时降低</text>
+<text x="460" y="190" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">人和团队总投入</text>
+<rect x="605" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="735" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">接任与复用</text>
+<text x="735" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">同产品可接任</text>
+<text x="735" y="190" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">跨产品可复用</text>
+<rect x="880" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="1010" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">知识发展</text>
+<text x="1010" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">独立理解、采用</text>
+<text x="1010" y="190" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">与发展</text>
+<rect x="390" y="280" width="420" height="67" rx="12" fill="#ECF4FD" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="600" y="309" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">共同目的指导三个独立研究</text>
+<polyline points="185,218 185,260 600,260 600,280" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="460,218 460,260 600,260 600,280" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="735,218 735,260 600,260 600,280" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="1010,218 1010,260 600,260 600,280" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="36" y="393" width="350" height="235" rx="14" fill="#FFFFFF" stroke="#A6B7C6" stroke-width="1.5"/>
+<text x="53" y="421" font-size="21" font-weight="600" text-anchor="start" fill="#385675">Engineering｜通用工程体系</text>
+<rect x="55" y="438" width="312" height="155" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="211" y="467" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">独立工程基础</text>
+<text x="211" y="492" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">专业知识、规范、实践</text>
+<text x="211" y="515" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">工程资产、实施机制</text>
+<text x="211" y="538" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">治理及真实改进</text>
+<rect x="425" y="393" width="350" height="235" rx="14" fill="#FFFFFF" stroke="#A6B7C6" stroke-width="1.5"/>
+<text x="442" y="421" font-size="21" font-weight="600" text-anchor="start" fill="#385675">Organization｜组织与能力</text>
+<rect x="445" y="438" width="310" height="155" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="600" y="467" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">独立组织基础</text>
+<text x="600" y="492" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">岗位、职责、任职</text>
+<text x="600" y="515" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">胜任、接替</text>
+<text x="600" y="538" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">独立专业判断</text>
+<rect x="814" y="393" width="350" height="235" rx="14" fill="#FFFFFF" stroke="#A6B7C6" stroke-width="1.5"/>
+<text x="831" y="421" font-size="21" font-weight="600" text-anchor="start" fill="#385675">Product｜具体产品开发经营</text>
+<rect x="834" y="438" width="310" height="155" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="989" y="467" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">具体产品活动</text>
+<text x="989" y="492" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">真实价值取舍与承诺</text>
+<text x="989" y="515" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">采用有效基础</text>
+<text x="989" y="538" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际专业活动</text>
+<polyline points="600,347 600,373 211,373 211,393" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="600,347 600,373 600,373 600,393" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="600,347 600,373 989,373 989,393" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="211,628 211,660 905,660 905,593" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="450" y="645" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际选择与采用工程输入</text>
+<polyline points="600,628 600,690 965,690 965,593" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="765" y="678" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">真实任职及能力条件</text>
+<rect x="815" y="730" width="345" height="105" rx="12" fill="#F4EFFA" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="987.5" y="759" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">实际使用与结果</text>
+<text x="987.5" y="784" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">用户所得、总投入、受阻</text>
+<text x="987.5" y="807" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际剩余责任</text>
+<polyline points="1065,628 1065,730" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="815" y="870" width="345" height="92" rx="12" fill="#FFF4E2" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="987.5" y="899" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">有权作出后续判断</text>
+<text x="987.5" y="924" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">继续、调整或有据停止新投入</text>
+<text x="987.5" y="947" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">保护已有义务</text>
+<polyline points="990,835 990,870" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="815,780 85,780 85,628" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="320" y="766" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实共用方法缺口→工程</text>
+<polyline points="815,808 490,808 490,628" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="625" y="793" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实岗位/胜任/接任缺口→组织</text>
+<polyline points="1160,914 1182,914 1182,500 1144,500" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="1085" y="862" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">下一次有据调整产品</text>
+<rect x="35" y="850" width="725" height="97" rx="10" fill="#F0F4F8"/>
+<text x="49" y="873" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">三项研究分别成立；工程体系和组织能力作为两项基础，</text>
+<text x="49" y="896" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">须经过具体产品的实际采用才提供有效能力。</text>
+<text x="49" y="919" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">产品实际反馈可分别改进工程、组织和产品，不虚称现实效果。</text>
+</g></svg>
