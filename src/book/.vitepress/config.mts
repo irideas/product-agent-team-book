@@ -1,6 +1,4 @@
-import { readdirSync } from 'node:fs'
-import { relative, resolve, sep } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import type { ConfigEnv } from 'vite'
 import { defineConfigWithTheme, type DefaultTheme } from 'vitepress'
 
 // 唯一选稿处。分组只定位首稿，不生成栏目页。根页始终是 index.md。
@@ -77,19 +75,26 @@ function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
   ])
 }
 
-const root = fileURLToPath(new URL('..', import.meta.url))
 const referencePages = manuscripts([lookup])
-const selected = new Set([...manuscripts(sidebar), ...referencePages])
-function excluded(directory: string): string[] {
-  return readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
-    const path = resolve(directory, entry.name)
-    if (entry.isDirectory()) return entry.name === '.vitepress' ? [] : excluded(path)
-    const source = relative(root, path).split(sep).join('/')
-    return source.endsWith('.md') && !selected.has(source) ? [source] : []
-  })
+const readingSearchPages = new Set([...manuscripts(sidebar), ...referencePages])
+const selected = new Set([...readingSearchPages, 'changelog.md'])
+type BookBuild = { at: string; label: string }
+type BookTheme = DefaultTheme.Config & { lookup: typeof lookup; bookBuild: BookBuild | null }
+
+function buildIdentity(started: Date): BookBuild {
+  const parts = new Intl.DateTimeFormat('en-GB-u-nu-latn', {
+    timeZone: 'Asia/Shanghai',
+    year: '2-digit', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  }).formatToParts(started)
+  const short = ['year', 'month', 'day', 'hour', 'minute'].map(
+    type => parts.find(part => part.type === type)?.value
+  ).join('')
+  if (!/^\d{10}$/.test(short)) throw new Error('Invalid book build time')
+  return { at: started.toISOString(), label: '2.0 build ' + short }
 }
 
-export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof lookup }>({
+const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTheme>({
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
@@ -104,7 +109,6 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
       }
     }
   },
-  srcExclude: excluded(root),
   transformPageData(page) {
     if (referencePages.includes(page.relativePath)) {
       page.frontmatter.prev = false
@@ -121,8 +125,11 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
         // 开发服务器默认对任意 .html 返回同一个外壳，亦可直接请求未选的旧稿。
         server.middlewares.use((req, res, next) => {
           const path = decodeURI((req.url ?? '').split('?')[0]).slice(1)
-          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !path.startsWith(lookup.link.slice(1))) return next()
-          const file = path.endsWith('/') ? path + 'index.md' : path.replace(/\.html$/, '.md')
+          const inReading = path.startsWith('chapters/') || path.startsWith(lookup.link.slice(1))
+          const extensionlessPage = inReading && !path.startsWith('chapters/assets/') && !path.endsWith('/') &&
+            !path.split('/').at(-1)?.includes('.')
+          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !extensionlessPage) return next()
+          const file = path.endsWith('/') ? path + 'index.md' : extensionlessPage ? path + '.md' : path.replace(/\.html$/, '.md')
           if (selected.has(file)) return next()
           res.statusCode = 404
           res.end('Not Found')
@@ -133,6 +140,37 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
   themeConfig: {
     sidebar,
     lookup,
+    bookBuild,
+    socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+          modal: {
+            displayDetails: '显示详细列表',
+            resetButtonTitle: '清空搜索',
+            backButtonTitle: '关闭搜索',
+            noResultsText: '没有匹配结果',
+            footer: {
+              selectText: '选择',
+              selectKeyAriaLabel: '回车',
+              navigateText: '导航',
+              navigateUpKeyAriaLabel: '上箭头',
+              navigateDownKeyAriaLabel: '下箭头',
+              closeText: '关闭',
+              closeKeyAriaLabel: 'Esc'
+            }
+          }
+        },
+        async _render(src, env, md) {
+          // 实际书目和唯一查阅共用源；不另维护搜索页名单。
+          if (!readingSearchPages.has(env.relativePath)) return ''
+          const html = await md.renderAsync(src, env)
+          return env.frontmatter?.search === false ? '' : html
+        }
+      }
+    },
     nav: sidebar.filter(group => group.items).map(group => ({
       text: group.text!,
       link: group.items![0].link!,
@@ -146,3 +184,9 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
     notFound: { title: '找不到这一页', quote: '请核对链接或从首页重新选择。', linkLabel: '回到首页', linkText: '回到首页' }
   }
 })
+
+export default ({ command }: ConfigEnv) => {
+  // 只在实际生产构建配置一次求值时取时；预览和旧原件不重新取时。
+  const bookBuild = command === 'build' ? buildIdentity(new Date()) : null
+  return bookConfig(bookBuild)
+}

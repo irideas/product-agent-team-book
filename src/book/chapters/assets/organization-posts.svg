@@ -1,48 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 475" width="840" height="475" role="img" aria-labelledby="title desc">
-<title id="title">五项专业职责、四个岗位、三名成员</title>
-<desc id="desc">成员任职于岗位，岗位按专业角色分担职责。丁兼任配置管理岗与发布与运行岗。发布与运行岗同时承担发布管理和可靠性工程。任职不能替代授权或独立核查。</desc>
-<defs><marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#37779D"/></marker><marker id="alt" orient="auto" markerWidth="6" markerHeight="6" refX="5.8" refY="3"><path d="M0 0L6 3 0 6Z" fill="#AE4F0F"/></marker></defs>
-<rect width="840" height="475" fill="#fff"/>
-<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
-<text x="114" y="38" font-size="22" font-weight="700" fill="#18334B">Role · 专业角色</text>
-<text x="427" y="38" font-size="22" font-weight="700" fill="#18334B">Post · 岗位</text>
-<text x="734" y="38" font-size="22" font-weight="700" fill="#18334B">Member · 成员</text>
-<rect x="8" y="64" width="212" height="53" rx="10" fill="#F4F7FA"/>
-<text x="114" y="97.5" font-size="21" font-weight="700" fill="#18334B">软件开发</text>
-<rect x="8" y="133" width="212" height="53" rx="10" fill="#F4F7FA"/>
-<text x="114" y="166.5" font-size="21" font-weight="700" fill="#18334B">软件测试</text>
-<rect x="8" y="202" width="212" height="53" rx="10" fill="#F4F7FA"/>
-<text x="114" y="235.5" font-size="21" font-weight="700" fill="#18334B">软件配置管理</text>
-<rect x="8" y="271" width="212" height="53" rx="10" fill="#F4F7FA"/>
-<text x="114" y="304.5" font-size="21" font-weight="700" fill="#18334B">发布管理</text>
-<rect x="8" y="340" width="212" height="53" rx="10" fill="#F4F7FA"/>
-<text x="114" y="373.5" font-size="21" font-weight="700" fill="#18334B">可靠性工程</text>
-<rect x="317" y="64" width="220" height="53" rx="10" fill="#EBF6FF"/>
-<text x="427" y="97.5" font-size="21" font-weight="700" fill="#145C88">开发岗</text>
-<path d="M317 90 H222" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<rect x="635" y="64" width="197" height="53" rx="10" fill="#F4F7FA"/>
-<text x="733.5" y="97.5" font-size="21" font-weight="700" fill="#18334B">乙</text>
-<path d="M635 90 H539" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<rect x="317" y="133" width="220" height="53" rx="10" fill="#EBF6FF"/>
-<text x="427" y="166.5" font-size="21" font-weight="700" fill="#145C88">测试岗</text>
-<path d="M317 159 H222" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<rect x="635" y="133" width="197" height="53" rx="10" fill="#F4F7FA"/>
-<text x="733.5" y="166.5" font-size="21" font-weight="700" fill="#18334B">丙</text>
-<path d="M635 159 H539" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<rect x="317" y="202" width="220" height="53" rx="10" fill="#EBF6FF"/>
-<text x="427" y="235.5" font-size="21" font-weight="700" fill="#145C88">配置管理岗</text>
-<path d="M317 228 H222" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<rect x="317" y="306" width="220" height="53" rx="10" fill="#EBF6FF"/>
-<text x="427" y="339.5" font-size="21" font-weight="700" fill="#145C88">发布与运行岗</text>
-<rect x="635" y="246" width="197" height="68" rx="10" fill="#FFF2E3"/>
-<text x="733.5" y="287" font-size="21" font-weight="700" fill="#93420A">丁</text>
-<path d="M635 269 H590 V228 H539" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<path d="M635 293 H590 V332 H539" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<path d="M317 332 H272 V297 H222" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<path d="M317 332 H272 V366 H222" fill="none" stroke="#37779D" stroke-width="2.6" marker-end="url(#tip)"/>
-<text x="268" y="76" font-size="18" font-weight="700" fill="#145C88">承担</text>
-<text x="585" y="76" font-size="18" font-weight="700" fill="#145C88">任职</text>
-<text x="420" y="432" font-size="20" font-weight="700" fill="#18334B">沿箭头从右向左读。丁兼任两岗，发布与运行岗承担两项职责。</text>
-<text x="420" y="461" font-size="18" font-weight="400" fill="#93420A">同一人切换岗位仍是同一人。签认权限与独立性须另行判断。</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640" role="img" aria-labelledby="title desc">
+<title id="title">组织角色与具体岗位的真实关系</title><desc id="desc">岗位类别约束具体岗位，具体岗位归实际个人或组织并采用专业角色。主体的岗位任职与组织成员身份分别成立，不由任职、成员身份或角色自动推出业务授权。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#52667C"/></marker></defs>
+<rect width="1180" height="640" rx="16" fill="#F8FAFD" stroke="#D8E1EB"/>
+<g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" fill="#24364A"><text x="590" y="42" font-size="25" font-weight="600" text-anchor="middle">稳定岗位、实际任职与专业贡献</text><rect x="40" y="80" width="300" height="100" rx="10" fill="#E9EFF9" stroke="#91A7BD" stroke-width="1.5"/><text x="190" y="110" font-size="19" font-weight="600" text-anchor="middle">PostCategory</text><text x="190" y="137" font-size="16" font-weight="400" text-anchor="middle">目的、通常职责、职权及答责</text><rect x="440" y="80" width="300" height="100" rx="10" fill="#E5F0ED" stroke="#7FA99C" stroke-width="1.5"/><text x="590" y="110" font-size="19" font-weight="600" text-anchor="middle">Post（具体岗位）</text><text x="590" y="137" font-size="16" font-weight="400" text-anchor="middle">持续责任位置，可空缺</text><rect x="840" y="80" width="300" height="100" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="990" y="110" font-size="19" font-weight="600" text-anchor="middle">Person / Organization</text><text x="990" y="137" font-size="16" font-weight="400" text-anchor="middle">真实岗位归属</text><path d="M340 132 L440 132" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="390" y="119" font-size="14" font-weight="400" text-anchor="middle">类别约束</text><path d="M740 132 L840 132" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="790" y="119" font-size="14" font-weight="400" text-anchor="middle">归属</text><rect x="40" y="245" width="300" height="115" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="190" y="275" font-size="19" font-weight="600" text-anchor="middle">Role（专业角色）</text><text x="190" y="302" font-size="16" font-weight="400" text-anchor="middle">可采用的专业职责、</text><text x="190" y="325" font-size="16" font-weight="400" text-anchor="middle">活动及成果说明</text><path d="M440 167 H390 V302 H340" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="415" y="283" font-size="14" font-weight="400" text-anchor="middle">采用</text><rect x="440" y="245" width="300" height="115" rx="10" fill="#E5F0ED" stroke="#7FA99C" stroke-width="1.5"/><text x="590" y="275" font-size="19" font-weight="600" text-anchor="middle">Membership（本书）</text><text x="590" y="302" font-size="16" font-weight="400" text-anchor="middle">具体Post的实际任职</text><text x="590" y="325" font-size="16" font-weight="400" text-anchor="middle">权源、期间、条件</text><path d="M590 245 L590 180" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><rect x="840" y="245" width="300" height="115" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="990" y="275" font-size="19" font-weight="600" text-anchor="middle">Person / Agent</text><text x="990" y="302" font-size="16" font-weight="400" text-anchor="middle">实际承担者，原身份保留</text><path d="M840 302 L740 302" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="790" y="288" font-size="14" font-weight="400" text-anchor="middle">实际任职</text><rect x="40" y="410" width="1100" height="160" rx="12" fill="#FFFFFF" stroke="#CBD8E4"/><text x="590" y="441" font-size="19" font-weight="600" text-anchor="middle">另查组织成员身份和归属</text><rect x="65" y="457" width="260" height="87" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="195" y="487" font-size="19" font-weight="600" text-anchor="middle">Person / Agent</text><text x="195" y="514" font-size="16" font-weight="400" text-anchor="middle">真实主体</text><rect x="460" y="457" width="260" height="87" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="590" y="487" font-size="19" font-weight="600" text-anchor="middle">Member</text><text x="590" y="514" font-size="16" font-weight="400" text-anchor="middle">具体组织中的参与身份</text><rect x="855" y="457" width="260" height="87" rx="10" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/><text x="985" y="487" font-size="19" font-weight="600" text-anchor="middle">Organization</text><text x="985" y="514" font-size="16" font-weight="400" text-anchor="middle">实际组织</text><path d="M325 501 L460 501" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="392" y="487" font-size="14" font-weight="400" text-anchor="middle">参与</text><path d="M720 501 L855 501" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/><text x="787" y="487" font-size="14" font-weight="400" text-anchor="middle">组织参与</text><path d="M195 544 V556 H985 V544" fill="none" stroke="#52667C" stroke-width="1.75" marker-end="url(#arrow)"/><text x="590" y="595" font-size="18" font-weight="500" text-anchor="middle">memberOf 是主体到组织的归属；参与身份、角色、任职均不直接推授权。</text></g>
 </svg>

@@ -2,7 +2,7 @@
 
 判断一项工作交出了什么，要把能取到的东西和已经发生的变化分开。读到一份列有接受条件的文稿，可以检查其中每一条是否可测。读到一份签认记录，还要查究竟发生了哪项确认，谁有资格确认，意见现在是否适用。[总纲中的工作产物与实际结果](../chapters/foundations.md#outcomes)说明了这种差别在实际交接中的影响。
 
-从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)、[开放阶段](#launch)、[运行阶段](#operate)或[迭代阶段](#iterate)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
+这里只是固定原典的专业活动与成果查阅，原始分类/原角色与本书的真实任职授权、实际 Work Item、各阶段专业活动及实际接受分开。本书的生命周期可按真实因果交叠回返；原样例某项进入/退出、加速、人数及具体证据要求，不会自动使本书或任何组织承担相同义务。卡内原典关联输入只是原卡列举的专业材料，不是本书或其它产品的硬性工作项直接先决；以实际专业活动所需输入、有效决定和真实业务关系为准。只有依法且有权真实采用，才适用其选定内容。原卡和冻结1.0对应条目保其可追的历史原义，不把旧案例、旧方案、站点旧版资源当现行权源。从[术语与主定义](./index.md#terms)核共用概念，从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)、[开放阶段](#launch)、[运行阶段](#operate)或[迭代阶段](#iterate)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
 
 ## 从实践查依据 {#practices}
 
@@ -320,7 +320,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 ### 产品说明与技术写作（P23） {#practice-23}
 
-先查读者拿到的版本。接口返回“已受理”，说明能否写成“已取消”？核对有效约定和实际行为，说明正常操作、例外与恢复办法。若承诺和实现有冲突，交有权者处理，保持示例、术语和使用入口与适用版本一致。
+先查读者拿到的版本。区分说明所陈述的结果、实际产品状态及可以支持的用户行动；技术反馈与业务结果不能互代。核对有效约定和实际行为，说明正常操作、例外与恢复办法。若承诺和实现有冲突，交有权者处理，保持示例、术语和使用入口与适用版本一致。
 
 **建设**　[自动生成的接口参考文档](#aws-l409)。
 
@@ -426,7 +426,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 ### 实践改进与责任收尾（P30） {#practice-30}
 
-复盘发现旧客户端总在回归时漏测。共用方法遗漏了旧端，还是本产品选错了适用范围？也要查环境是否可用、承担者是否实际执行。分别修正方法、采用条件或执行，说明旧约由谁接手，通知受影响者，在后续工作中观察改善。
+复盘应查真实失效：共同方法或治理定义是否缺失、已建立的机制能否达到目的、采用或执行是否遵守有效规定、真实环境与负责人是否具备条件。分别修正方法、采用条件或执行，说明旧约由谁接手，通知受影响者，在后续工作中观察改善。
 
 **建设**　[过程改进行动](#aws-l399)。
 
@@ -464,6 +464,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 即使首版很小，仍须明确往哪里发展。
 
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)。
+
 [原卡 vision statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/vision-statement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L136-L150)
 
 ### 预期结果假设（L121） {#aws-l121}
@@ -475,6 +477,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 给出可量化的结果、成功阈值和足以推翻假设的证据。若最终结果要很久才出现，选一个先能观察的信号，说明它与结果的关系。分析师据此选指标，设计师安排调查，测试人员反查接受条件，发起人据反证重估投入。早期信号改善仍须跟踪最终结果。
 
 **加速安排。** 首个可用产品就要检验这项假设，须保留。
+
+原卡另列的关联输入　[产品愿景（L120）](#aws-l120)、[机会说明（L119）](#aws-l119)。
 
 [原卡 outcome hypothesis](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/outcome-hypothesis.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L106-L120)
 
@@ -488,6 +492,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可先粗估谁会获益、能获益多少，扩大投入前重新评估。
 
+原卡另列的关联输入　[投资回报模型（L128）](#aws-l128)、[投资回报的技术成本依据（L132）](#aws-l132)、[机会规模估算（L127）](#aws-l127)、[市场分析报告（L125）](#aws-l125)、[定价基准报告（L131）](#aws-l131)、[竞争格局报告（L130）](#aws-l130)、[可行性初评（L124）](#aws-l124)。
+
 [原卡 business case](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/business-case.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L63-L77)
 
 ### 利益相关者分布（L123） {#aws-l123}
@@ -500,17 +506,21 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 由单一小组承担且没有外部依赖时可省。
 
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)、[战略契合说明（L137）](#aws-l137)。
+
 [原卡 stakeholder map](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/stakeholder-map.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L121-L135)
 
 ### 可行性初评（L124） {#aws-l124}
 
 工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[产品发起人](./roles.md#role-1)、[架构师](./roles.md#role-5)共同承担。
 
-若现有平台能运行，但目标地区不允许所需数据流出，还值得照原范围投入吗？产品负责人汇合发起人的投入意向、架构师的平台判断与成本估算，再查监管和数据风险。
+可行性不能只看技术运行，适用的地区、数据处理权限及其他真实约束也可能改变是否投入的判断。产品负责人汇合发起人的投入意向、架构师的平台判断与成本估算，再查监管和数据风险。
 
 从技术、运行、监管、商业和数据中选择三至五方面，逐项写出红黄绿判断及证据，解释阻碍和解除条件。至少比较一条替代路径，如不做、采购、合作或收小范围。先查哪项高风险或未知问题，要能改变发起人的继续、暂缓或停止选择。分析师据风险取证，架构师在定义时深化待证条件。
 
 **加速安排。** 可先列未知项和短期技术探索安排，扩大投入前补全评估。
+
+原卡另列的关联输入　[投资回报的技术成本依据（L132）](#aws-l132)、[初步监管风险提示（L133）](#aws-l133)、[数据敏感性初判（L134）](#aws-l134)。
 
 [原卡 feasibility memo](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/feasibility-memo.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L78-L92)
 
@@ -524,6 +534,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 面向团队已经服务的熟悉群体时可省。
 
+原卡另列的关联输入　[用户画像（L129）](#aws-l129)。
+
+原卡消费说明中的关联专业成果　[定价基准报告（L131）](#aws-l131)。
+
 [原卡 market analysis report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/market-analysis-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L154-L170)
 
 ### 有证据的问题陈述（L126） {#aws-l126}
@@ -535,6 +549,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 注明访谈人数、问卷样本和证据来源，分画像判断严重程度与频率，写清排除了哪些问题。产品负责人据此划首版范围，设计师选旅程与可用性研究任务，架构师可辨出哪些问题仍不宜先定解法。
 
 **加速安排。** 样例允许先访谈五位客户，团队已在该领域开展业务时可省单独陈述。原卡也提醒，单一客群少于八位往往难辨规律。达到人数仍不能保证样本有代表性。
+
+原卡另列的关联输入　[用户画像（L129）](#aws-l129)、[预期结果假设（L121）](#aws-l121)、[市场分析报告（L125）](#aws-l125)。
 
 [原卡 validated problem statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/validated-problem-statement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L205-L219)
 
@@ -548,6 +564,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 主要为获取认识且无需申请资金时可省。
 
+原卡另列的关联输入　[市场分析报告（L125）](#aws-l125)、[有证据的问题陈述（L126）](#aws-l126)、[用户画像（L129）](#aws-l129)、[定价基准报告（L131）](#aws-l131)。
+
 [原卡 opportunity sizing](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/opportunity-sizing.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L171-L187)
 
 ### 投资回报模型（L128） {#aws-l128}
@@ -559,6 +577,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 按预期、乐观和悲观情景核增量现金流，求净现值、回收期、盈亏平衡点和适用时的内部收益率。现金流多次变号时，内部收益率可能多解，不能据此单独排序。用敏感性图排列影响最大的三至五项因素，找出改变选择的临界条件。发起人说明资金需求，产品负责人权衡范围，分析师随设计校正并追踪实绩。模型提供测算，商业论证还要解释为何选择这项投入。
 
 **加速安排。** 资金决定不需要正式模型时可省。
+
+原卡另列的关联输入　[机会规模估算（L127）](#aws-l127)、[投资回报的技术成本依据（L132）](#aws-l132)、[定价基准报告（L131）](#aws-l131)。
 
 [原卡 ROI model](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-model.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L188-L204)
 
@@ -572,17 +592,21 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可先锁定一位具体用户，有真实使用数据后再扩展。
 
+原卡另列的关联输入　[有证据的问题陈述（L126）](#aws-l126)、[市场分析报告（L125）](#aws-l125)。
+
 [原卡 user personas](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/user-personas.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L223-L237)
 
 ### 竞争格局报告（L130） {#aws-l130}
 
 工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
 
-客户放弃购买后，可能继续用表格或自建工具。把这些间接替代同直接竞品一起查。用访谈、相邻产品的成交和失单记录、分析报告、评价及公开报价，深查最重要的两三个竞品。
+从实际客户的替代办法调查直接与间接竞争，不由未成交推断该人没有需要。用访谈、相邻产品的成交和失单记录、分析报告、评价及公开报价，深查最重要的两三个竞品。
 
 逐一比较产品、价格、客群、近期变化、定位和优劣，注明来源与日期。至少纳入一种间接替代，指出一项尚未满足的需求，解释优势为何能保持。发起人据此看市场空间，产品负责人选差异化方向，分析师修订市场估算与论证，销售人员据实比较。
 
 **加速安排。** 尚未围绕具体竞品定位时可省。
+
+原卡消费说明中的关联专业成果　[市场分析报告（L125）](#aws-l125)。
 
 [原卡 competitive landscape report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/competitive-landscape-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L331-L345)
 
@@ -590,11 +614,15 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
 
-两个标价相同的产品，若一个按席位、一个按用量，客户实际付出的代价会差多少？依据竞争资料、画像、问题证据、毛利底线和组合定价惯例，分清标价、折后价与真实成交价，保留来源和日期。
+比较价格前先统一计价口径，区分面向同一用户条件的实际代价、计费单位和有效范围。依据竞争资料、画像、问题证据、毛利底线和组合定价惯例，分清标价、折后价与真实成交价，保留来源和日期。
 
 比较按席位、用量、档次或结果收费的普及程度。至少提出一种随客户所得变化的计价单位，用访谈或调查说明付费意愿或分群价格敏感度，给出待验证的区间。分析师估算单位价值，产品负责人和发起人判断商业可行性，市场团队到发布时还要确定价格与套餐。
 
 **加速安排。** 产品尚未变现时可省。
+
+原卡另列的关联输入　[竞争格局报告（L130）](#aws-l130)、[用户画像（L129）](#aws-l129)、[有证据的问题陈述（L126）](#aws-l126)。
+
+原卡消费说明中的关联专业成果　[定价与套餐方案（L558）](#aws-l558)。
 
 [原卡 pricing benchmark report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/pricing-benchmark-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L346-L362)
 
@@ -608,6 +636,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 无正式回报模型时可省单独的技术成本材料。
 
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)、[可行性初评（L124）](#aws-l124)。
+
+原卡消费说明中的关联专业成果　[技术可行性结论（L183）](#aws-l183)、[更新后的投资回报模型（L271）](#aws-l271)。
+
 [原卡 ROI technical inputs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/roi-technical-inputs.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L241-L257)
 
 ### 初步监管风险提示（L133） {#aws-l133}
@@ -619,6 +651,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 分别标明确定、很可能和可能适用的制度与触发条件，特别说明个人、健康、金融和儿童数据的影响。列出行业规则、认证、变化监测要求和定义时须正式法律评审的问题。发起人据此取舍，架构师评估技术与质量约束，合规人员据此细化适用法规清单。
 
 **加速安排。** 仍须查明可能适用的要求。暂未查清的条款保留待判状态。
+
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)、[市场分析报告（L125）](#aws-l125)、[数据敏感性初判（L134）](#aws-l134)。
 
 [原卡 regulatory risk flag](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/regulatory-risk-flag.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L278-L294)
 
@@ -632,6 +666,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 初判须保留，它决定后续哪些工作不能省。
 
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)、[初步监管风险提示（L133）](#aws-l133)。
+
+原卡消费说明中的关联专业成果　[隐私影响评估（L189）](#aws-l189)。
+
 [原卡 data-sensitivity flag](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/data-sensitivity-flag.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L261-L277)
 
 ### 初始项目说明（L135） {#aws-l135}
@@ -643,6 +681,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 写明成员姓名和分工、里程碑及去留决定日期。为最重要的三至五项风险分别指定负责人，列明需发起人、客户或伙伴提供的资料与访问条件。发起人协调资源，参与者及时报障，项目经理据此拟订定义日程。这里的经费只覆盖约定的调查范围。
 
 **加速安排。** 可用一页说明目的、人员、工作和时间。
+
+原卡另列的关联输入　[机会说明（L119）](#aws-l119)、[利益相关者分布（L123）](#aws-l123)。
 
 [原卡 initial project brief](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/initial-project-brief.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L298-L312)
 
@@ -667,6 +707,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 指出对应的投入、为此放弃的选择，与相邻工作相互促进、互不影响还是冲突。写清战略或市场怎样变化时需要重评。管理层据此协调支持，架构师权衡质量要求及自研采购，项目经理据此处理扩大范围的请求。
 
 **加速安排。** 无需与其他项目竞争组合资金时可省。
+
+原卡另列的关联输入　[商业论证（L122）](#aws-l122)、[机会规模估算（L127）](#aws-l127)。
 
 [原卡 strategic alignment statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/1-discover/artifacts/strategic-alignment-statement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/discover.md#L15-L29)
 
@@ -700,17 +742,21 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 ### 可测试的接受条件（L175） {#aws-l175}
 
-**交出什么。** 工作产物（Artifact）。业务分析师（Business Analyst）主责，质量与测试人员（QA/Tester）共同承担。双方把要求写成可观察、可判定的条件。起草时可用需求、流程、非功能要求、业务规则草案和对可测性的意见。即使需求还在评议，也能先写出相反的例子，检验双方是否理解一致。
+**交出什么。** 工作产物（Artifact）。[业务分析师（Business Analyst）](./roles.md#role-3)主责，[质量与测试人员（QA / Tester）](./roles.md#role-10)共同承担。双方把要求写成可观察、可判定的条件。起草时可用需求、流程、非功能要求、业务规则草案和对可测性的意见。即使需求仍在评议，也可依真实业务条件先形成正常、拒绝与边界的独立预期，检验双方理解是否一致。
 
 **怎样判断够用。** 每项条件有自己的标识，能追到需求标识。写明使用者、数据、起始状态、触发动作和可以观察到的预期，覆盖正常、拒绝与边界情况。涉及性能，写清阈值或容差及其适用条件。分清各项覆盖的功能、质量及监管要求。可用“给定、当、那么”表达，也可采用能给出同等判断依据的形式。
 
 **谁依它继续。** 测试人员据此设计试验，开发人员检查实现，产品负责人据约接收增量，安全与合规人员追查控制是否得到检验。主张“切换后仍然方便”还不足以裁判。能据此判定一次切换，也不说明有权者已经采用这项要求。样例的加速安排仍要求有可验证的接受条件。
 
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[业务流程模型（L179）](#aws-l179)、[非功能需求文档（L184）](#aws-l184)、[业务规则目录（L270）](#aws-l270)。
+
+原卡消费说明中的关联专业成果　[控制与测试覆盖关系（L188）](#aws-l188)。
+
 [原卡 Testable acceptance criteria](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/testable-acceptance-criteria.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L226-L240)
 
 ### 获准采用的需求（L174） {#aws-l174}
 
-**发生了什么。** 实际结果（Outcome）。相关方评议并迭代了草案，有权者采用了特定版本，后续工作有了共同依据。业务分析师主责组织这项工作，解决或记明各方提出的疑问。负责整理的人能否作最后决定，须另查其职权。
+**发生了什么。** 实际结果（Outcome）。相关方评议并迭代了草案，有权者采用了特定版本，后续工作有了共同依据。[业务分析师](./roles.md#role-3)主责组织这项工作，解决或记明各方提出的疑问。负责整理的人能否作最后决定，须另查其职权。
 
 **怎样核实。** 找到批准所指的确切版本。每项功能要求至少关联一项接受条件，非功能要求可追到相应文件且已有覆盖，明确一同公布的排除范围以及此后修改要求的办法。批准旧稿的记录无法单独证明新稿已经生效。
 
@@ -720,21 +766,21 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 ### 跨专业需求确认（L199） {#aws-l199}
 
-**发生了什么。** 实际结果（Outcome）。将按这组要求实际执行的各个角色已经评议并确认，自己能在所述条件下交付所承担的部分。原卡主责栏的 All roles 指这些执行角色共同承担这项结果，不另设一个角色。先取已获准的要求，核非功能要求与监管范围，再看已经摆明的依赖和估算。若条件仍未知，就要把受影响的承诺留待查明。
+**发生了什么。** 实际结果（Outcome）。将按这组要求实际执行的各个角色已经评议并确认，自己能在所述条件下交付所承担的部分。原卡主责栏的 All roles 指这些执行角色共同承担这项结果，不另设一个角色；可从[实际专业角色和职责关系](./roles.md#definition)追各专业。先取已获准的要求，核非功能要求与监管范围，再看已经摆明的依赖和估算。若条件仍未知，就要把受影响的承诺留待查明。
 
 **怎样核实。** 从要交付的各部分反查实际执行角色。工程、测试、可靠性、安全、支持或销售，谁在这件事上承担工作，就查到谁。逐一核对具名签认、日期、所据版本和承担范围，保留每项附带条件与保留意见。评议中提出的疑问要能查到解决结果，或由适格者接受的处置。任何必需的执行角色都不能漏掉。照抄十四类角色名册，既可能多找了无关的人，也可能遗漏真正接管服务的人。
 
 **三处用例。** 查[签认与保留条件](../chapters/requirements.md#reservations)，看各方对当前版本承诺了什么、还缺哪些条件。查[是否可以转入设计](../chapters/requirements.md#design-entry)，看为什么即使全部签认，投入仍可能暂缓。查[换任后原签认的效力](../chapters/organization.md#role-signoff)，看谁当时有权确认、换人后哪部分需要重核。前任的有效意见可作依据，继任者不能借前任的署名扩大承诺。
 
-**怎样使用结论。** 有了这项共同确认，可以据此评议定义阶段的出口。即使各方全签，出口仍可暂缓。只有实际采用样例的加速安排时，才可由 PO 和技术负责人两方签认满足这一项。两人签认不能解除真实存在的法定义务或补足缺失的授权。
+**怎样使用结论。** 有了这项共同确认，可以据此评议定义阶段的出口。即使各方全签，出口仍可暂缓。只有实际采用样例的加速安排时，才可由产品负责人（Product Owner）和技术负责人两方签认满足这一项。两人签认不能解除真实存在的法定义务或补足缺失的授权。
 
-在[本书 1.0 的实践中](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)，需求澄清与基线维护（P06）据此问能否交给下游，用户评价与成果接收（P18）问接受了哪部分，委托边界与决策治理（P26）问谁有资格承诺，重要信息转达与更正（P29）问条件改变应通知谁。四种用途共用这一项事实。
+按[本书 1.0 归纳的专业实践定义及其用途映射](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)，需求澄清与基线维护（P06）据此问能否交给下游，用户评价与成果接收（P18）问接受了哪部分，委托边界与决策治理（P26）问谁有资格承诺，重要信息转达与更正（P29）问条件改变应通知谁。四种用途共用这一项事实。
 
 [原卡 Cross-role requirements sign-off](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/outcomes/cross-role-requirements-sign-off.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L582-L596)
 
 ### 定义阶段出口决定（L200） {#aws-l200}
 
-**发生了什么。** 实际结果（Outcome）。样例由产品发起人（Product Sponsor）主责，与架构师共同判断是否可以进入详细设计和规划。先查定义所需产物是否齐备、各执行角色是否已确认、投入的商业论证是否已获认可、经营模式是否已有决定。
+**发生了什么。** 实际结果（Outcome）。样例由[产品发起人（Product Sponsor）](./roles.md#role-1)主责，与[架构师](./roles.md#role-5)共同判断是否可以进入详细设计和规划。先查定义所需产物是否齐备、各执行角色是否已确认、投入的商业论证是否已获认可、经营模式是否已有决定。
 
 **怎样核实。** 记录两方参与者与决定理由，分清继续、不继续或暂缓。更新决定当时的风险与依赖，列出启动设计前须满足的条件。允许继续时，要让接手人明白获准范围、预算与约束。若暂缓，交清补什么事实、谁能据此重新判断。即使决定允许继续，尚未满足的先决条件依然约束行动。
 
@@ -764,13 +810,15 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 单一团队且没有跨组织承诺时可省去独立章程。
 
+原卡另列的关联输入　[商业论证（L122）](#aws-l122)、[战略契合说明（L137）](#aws-l137)、[利益相关者分布（L123）](#aws-l123)。
+
 [原卡 signed product charter](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/signed-product-charter.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L15-L29)
 
 ### 商业模式决定（L169） {#aws-l169}
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[产品负责人](./roles.md#role-2)、[架构师](./roles.md#role-5)共同承担。
 
-相同定价若从托管转为客户自行部署，运维、升级和支持由谁负担可能全部改变。先比较竞品和价格依据，再核部署方式、计价单位和销售渠道，说明如何改变投入测算。把三方一致的结论记到对应版本上。至此商业目标已定，实际交付能力还要另查。
+部署、运维、升级及支持责任的差异可能显著改变商业模式，即使价格名义相同，也须结合真实选择核实际成本和权限。先比较竞品和价格依据，再核部署方式、计价单位和销售渠道，说明如何改变投入测算。把三方一致的结论记到对应版本上。至此商业目标已定，实际交付能力还要另查。
 
 把按席、按用量或分级等计价假设交给定价方，架构、市场、法务据同一选择核查可交付条件及合同影响。
 
@@ -788,6 +836,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可只覆盖首版与后一至两次迭代。
 
+原卡另列的关联输入　[签署生效的产品章程（L168）](#aws-l168)、[最小可行产品范围（L172）](#aws-l172)、[关键绩效指标定义（L171）](#aws-l171)、[能力差距分析（L182）](#aws-l182)。
+
 [原卡 product roadmap](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/product-roadmap.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L108-L122)
 
 ### 关键绩效指标定义（L171） {#aws-l171}
@@ -799,6 +849,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 从预期结果、用户分群和现有数据能力反推哪些事件需要采集。产品发起人据各档阈值判断进展，开发人员据此安排采集。
 
 **加速安排。** 即使只做首版，也要明确评价它的指标。
+
+原卡另列的关联输入　[预期结果假设（L121）](#aws-l121)、[商业论证（L122）](#aws-l122)、[用户画像（L129）](#aws-l129)。
 
 [原卡 KPI definitions](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/kpi-definitions.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L78-L92)
 
@@ -812,6 +864,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 首版也必须说清本次检验的范围。
 
+原卡另列的关联输入　[签署生效的产品章程（L168）](#aws-l168)、[预期结果假设（L121）](#aws-l121)、[用户画像（L129）](#aws-l129)、[有证据的问题陈述（L126）](#aws-l126)、[产品路线图（L170）](#aws-l170)、[技术可行性结论（L183）](#aws-l183)。
+
 [原卡 MVP scope statement](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/mvp-scope-statement.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L93-L107)
 
 ### 需求文档（L173） {#aws-l173}
@@ -824,17 +878,21 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可用待办中的用户故事或接受条件表达。
 
+原卡另列的关联输入　[最小可行产品范围（L172）](#aws-l172)、[有证据的问题陈述（L126）](#aws-l126)、[用户画像（L129）](#aws-l129)、[业务流程模型（L179）](#aws-l179)。
+
 [原卡 requirements document](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/requirements-document.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L192-L208)
 
 ### 数据清单与分级（L176） {#aws-l176}
 
 工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[架构师](./roles.md#role-5)共同承担。
 
-要决定一笔数据能存在哪、能留多久，先查来源、用途、责任人和上下游，按组织规则逐项分级，标出个人、健康、支付及其他敏感要素，核合法依据和用途限制、保留期、驻留与跨境要求，写清未决理由。架构师可据此比较方案，正式确认还要查 [确认数据分类](#aws-l190)。
+要决定一笔数据能存在哪、能留多久，先查来源、用途、责任人和上下游，按组织规则逐项分级，标出个人、健康、支付及其他敏感要素，核合法依据和用途限制、保留期、驻留与跨境要求，写清未决理由。架构师可据此比较方案，正式确认还要查 [确认数据分类](#aws-l190)。 这里查实际需要的数据；可测接受条件的草案请另查[可测的接受条件（L175）](#aws-l175)。
 
 结合业务步骤、适用法规和实际系统流向说明判断理由。开发据此设定脱敏、日志和到期处理条件。
 
 **加速安排。** 可先列首版触及的个人与敏感数据，扩大使用时再补全清单。
+
+原卡另列的关联输入　[数据敏感性初判（L134）](#aws-l134)、[初步监管风险提示（L133）](#aws-l133)、[适用法规清单（L186）](#aws-l186)、[业务流程模型（L179）](#aws-l179)、[系统与流程映射（L180）](#aws-l180)。
 
 [原卡 data inventory & classification](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/data-inventory-classification.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L158-L174)
 
@@ -848,6 +906,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 待办工具已有完整追溯关系时可省独立矩阵。
 
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[可测试的接受条件（L175）](#aws-l175)、[非功能需求文档（L184）](#aws-l184)、[适用法规清单（L186）](#aws-l186)、[测试与需求覆盖关系（L192）](#aws-l192)、[控制与测试覆盖关系（L188）](#aws-l188)。
+
 [原卡 traceability matrix](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/traceability-matrix.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L243-L259)
 
 ### 解决方案建议（L178） {#aws-l178}
@@ -859,6 +919,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 比较的起点是能力缺口、可行性、质量目标、商业模式和成本依据。架构师深化可行选项，项目经理排依赖，财务核算预算与折旧。
 
 **加速安排。** 可用一段写清选什么、为什么。
+
+原卡另列的关联输入　[能力差距分析（L182）](#aws-l182)、[技术可行性结论（L183）](#aws-l183)、[非功能需求文档（L184）](#aws-l184)、[投资回报的技术成本依据（L132）](#aws-l132)、[商业模式决定（L169）](#aws-l169)。
+
+原卡消费说明中的关联专业成果　[自研、采购、合作或复用决定（L242）](#aws-l242)。
 
 [原卡 solution recommendation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/solution-recommendation.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L209-L225)
 
@@ -872,6 +936,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 不改变现有业务流程时可省。
 
+原卡另列的关联输入　[有证据的问题陈述（L126）](#aws-l126)、[用户画像（L129）](#aws-l129)。
+
 [原卡 process models](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/process-models.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L175-L191)
 
 ### 系统与流程映射（L180） {#aws-l180}
@@ -883,6 +949,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 用应用目录、数据清单和服务约定逐步核实。架构师据此设计集成，开发人员估工作量，安全与合规专业定位权威记录。
 
 **加速安排。** 无流程变化需要映射时可省。
+
+原卡另列的关联输入　[业务流程模型（L179）](#aws-l179)、[能力差距分析（L182）](#aws-l182)、[依赖清单（L185）](#aws-l185)、[数据清单与分级（L176）](#aws-l176)。
 
 [原卡 system-to-process map](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/system-to-process-map.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L310-L326)
 
@@ -896,6 +964,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 首版不影响下游系统时可省。
 
+原卡另列的关联输入　[业务流程模型（L179）](#aws-l179)、[系统与流程映射（L180）](#aws-l180)、[利益相关者分布（L123）](#aws-l123)、[受影响群体清单（L194）](#aws-l194)、[支持流程模型（L193）](#aws-l193)。
+
 [原卡 change impact assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/change-impact-assessment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L143-L157)
 
 ### 能力差距分析（L182） {#aws-l182}
@@ -907,6 +977,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 对照系统映射与技术可行性结论，核实声称能复用的能力是否确实可用。产品发起人据此辨认投入边界。
 
 **加速安排。** 现有能力足够时可省。
+
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[非功能需求文档（L184）](#aws-l184)、[系统与流程映射（L180）](#aws-l180)、[技术可行性结论（L183）](#aws-l183)。
 
 [原卡 capability gap report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/capability-gap-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L126-L142)
 
@@ -920,6 +992,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可只说明风险最高的假设及首版如何检验。
 
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[非功能需求文档（L184）](#aws-l184)、[系统与流程映射（L180）](#aws-l180)、[能力差距分析（L182）](#aws-l182)。
+
 [原卡 technical feasibility findings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/technical-feasibility-findings.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L327-L343)
 
 ### 非功能需求文档（L184） {#aws-l184}
@@ -931,6 +1005,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 从业务指标、现有服务表现、数据分级及法规推导。架构师安排接口和存储，开发人员设计观测，测试选择性能、韧性和安全检验。
 
 **加速安排。** 可聚焦首版实际流量与数据敏感性涉及的要求。
+
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[适用法规清单（L186）](#aws-l186)、[数据清单与分级（L176）](#aws-l176)、[关键绩效指标定义（L171）](#aws-l171)。
 
 [原卡 NFR document](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/nfr-document.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L293-L309)
 
@@ -944,6 +1020,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 仍须把可能卡住交付的依赖列明。
 
+原卡另列的关联输入　[系统与流程映射（L180）](#aws-l180)、[能力差距分析（L182）](#aws-l182)、[适用法规清单（L186）](#aws-l186)。
+
 [原卡 dependency list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/dependency-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L278-L292)
 
 ### 适用法规清单（L186） {#aws-l186}
@@ -955,6 +1033,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 对照数据清单、敏感性判断和早期监管线索，疑义交法律专业人员。架构师据此决定地域、加密和日志，业务分析师记录要求的来源。
 
 **加速安排。** 首版也须查清适用范围。缩短交期不改变适用的义务。
+
+原卡另列的关联输入　[初步监管风险提示（L133）](#aws-l133)、[数据敏感性初判（L134）](#aws-l134)、[数据清单与分级（L176）](#aws-l176)。
 
 [原卡 applicable-regulations list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/applicable-regulations-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L347-L363)
 
@@ -968,6 +1048,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 触及敏感数据时必需，否则样例允许简化到平台标准控制。
 
+原卡另列的关联输入　[适用法规清单（L186）](#aws-l186)、[数据清单与分级（L176）](#aws-l176)、[非功能需求文档（L184）](#aws-l184)、[隐私影响评估（L189）](#aws-l189)。
+
+原卡消费说明中的关联专业成果　[获准采用的安全模式（L256）](#aws-l256)。
+
 [原卡 security control requirements](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/security-control-requirements.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L398-L414)
 
 ### 控制与测试覆盖关系（L188） {#aws-l188}
@@ -980,6 +1064,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 仅使用平台默认控制时可省独立映射。
 
+原卡另列的关联输入　[安全控制要求（L187）](#aws-l187)。
+
+原卡消费说明中的关联专业成果　[合规证据采集计划（L342）](#aws-l342)。
+
 [原卡 control-to-test coverage map](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/control-to-test-coverage-map.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L364-L380)
 
 ### 隐私影响评估（L189） {#aws-l189}
@@ -991,6 +1079,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 先取数据清单、适用法规、处理流程和控制要求。核对重新识别、画像及无法访问等风险，记录法律或数据保护咨询。产品负责人据此缩减收集范围，架构师落实保护措施。
 
 **加速安排。** 首版处理个人数据时必需。
+
+原卡另列的关联输入　[数据清单与分级（L176）](#aws-l176)、[适用法规清单（L186）](#aws-l186)、[业务流程模型（L179）](#aws-l179)、[系统与流程映射（L180）](#aws-l180)、[安全控制要求（L187）](#aws-l187)。
 
 [原卡 privacy impact assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/privacy-impact-assessment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L381-L397)
 
@@ -1016,6 +1106,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 首版事项可先按大、中、小估相对规模。
 
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[非功能需求文档（L184）](#aws-l184)、[技术可行性结论（L183）](#aws-l183)、[能力差距分析（L182）](#aws-l182)。
+
 [原卡 effort estimates](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/effort-estimates.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L502-L516)
 
 ### 测试与需求覆盖关系（L192） {#aws-l192}
@@ -1027,6 +1119,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 结合测试策略、自动化能力和安全控制覆盖，写清豁免理由及数据限制。开发人员在合入前查遗漏，发布经理关注关键路径，业务分析师更新追溯关系。
 
 **加速安排。** 测试本身已完整表达接受判据时可省独立映射。
+
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[可测试的接受条件（L175）](#aws-l175)、[非功能需求文档（L184）](#aws-l184)、[控制与测试覆盖关系（L188）](#aws-l188)。
+
+原卡消费说明中的关联专业成果　[与设计对应的测试设计（L272）](#aws-l272)。
 
 [原卡 test-to-requirement coverage map](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/test-to-requirement-coverage-map.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L520-L536)
 
@@ -1040,6 +1136,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 首版没有对外支持工作时可省。
 
+原卡另列的关联输入　[用户画像（L129）](#aws-l129)、[业务流程模型（L179）](#aws-l179)、[关键绩效指标定义（L171）](#aws-l171)。
+
+原卡消费说明中的关联专业成果　[正式运行的客户支持流程（L565）](#aws-l565)。
+
 [原卡 support process model](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/support-process-model.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L560-L576)
 
 ### 受影响群体清单（L194） {#aws-l194}
@@ -1051,6 +1151,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 从变更影响、目标流程、相关方与以往发布经验查起。项目经理据此组织告知，支持和市场人员准备培训，业务分析师核实变更成本。
 
 **加速安排。** 首版仅面向已明确的共创伙伴群体时可省。
+
+原卡另列的关联输入　[变更影响分析（L181）](#aws-l181)、[利益相关者分布（L123）](#aws-l123)、[业务流程模型（L179）](#aws-l179)。
+
+原卡消费说明中的关联专业成果　[相关方沟通计划（L347）](#aws-l347)。
 
 [原卡 affected-audiences list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/affected-audiences-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L433-L449)
 
@@ -1064,6 +1168,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 产品章程可省时草案也可省。
 
+原卡另列的关联输入　[商业论证（L122）](#aws-l122)、[战略契合说明（L137）](#aws-l137)、[最小可行产品范围（L172）](#aws-l172)、[产品路线图（L170）](#aws-l170)、[利益相关者分布（L123）](#aws-l123)。
+
 [原卡 charter draft](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/charter-draft.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L450-L464)
 
 ### 相关方研讨结果（L196） {#aws-l196}
@@ -1075,6 +1181,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 对照预读材料、在议的需求、章程和既往决定，列明待调查问题。项目经理跟进行动，业务分析师和架构师核实修订，相关方可据此纠正误传。
 
 **加速安排。** 日常工作会已经形成共识时可省专门研讨。
+
+原卡另列的关联输入　[利益相关者分布（L123）](#aws-l123)。
+
+原卡消费说明中的关联专业成果　[跨专业需求确认（L199）](#aws-l199)。
 
 [原卡 stakeholder workshop outcomes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/stakeholder-workshop-outcomes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L482-L498)
 
@@ -1088,6 +1198,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可先排随后两次迭代的顺序。
 
+原卡另列的关联输入　[工作量估算（L191）](#aws-l191)、[能力差距分析（L182）](#aws-l182)、[依赖清单（L185）](#aws-l185)。
+
+原卡消费说明中的关联专业成果　[迭代计划（L334）](#aws-l334)、[进度与预算基线承诺（L321）](#aws-l321)。
+
 [原卡 draft project schedule](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/draft-project-schedule.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L465-L481)
 
 ### 市场进入计划草案（L198） {#aws-l198}
@@ -1099,6 +1213,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 对照路线图与可用推广资源。产品负责人据此安排产品组合，产品发起人评估商业可行性，市场人员进一步核定价格与推广材料。
 
 **加速安排。** 封闭测试或内部发布时可省。
+
+原卡另列的关联输入　[定价基准报告（L131）](#aws-l131)、[竞争格局报告（L130）](#aws-l130)、[用户画像（L129）](#aws-l129)、[市场分析报告（L125）](#aws-l125)、[最小可行产品范围（L172）](#aws-l172)、[产品路线图（L170）](#aws-l170)。
+
+原卡消费说明中的关联专业成果　[市场推广材料（L556）](#aws-l556)、[定价与套餐方案（L558）](#aws-l558)。
 
 [原卡 draft GTM plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/2-define/artifacts/draft-gtm-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/define.md#L540-L556)
 
@@ -1133,6 +1251,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 组合负责人和其他产品发起人重新配置投入，产品负责人和业务分析师调整范围与收益计划，项目经理更新后续计划基准。
 
 **加速安排。** 小组在工作讨论中已确认一致时可省单独成果。
+
+原卡另列的关联输入　[获批的投入理由（L167）](#aws-l167)、[更新后的投资回报模型（L271）](#aws-l271)、[更新后的需求追溯矩阵（L268）](#aws-l268)、[范围与预算确认或变更请求（L245）](#aws-l245)、[技术选项评估（L249）](#aws-l249)。
 
 [原卡 validated business-value alignment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/validated-business-value-alignment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L15-L29)
 
@@ -1184,7 +1304,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
 
-供应商演示通过并收到入围通知，团队能否据此承诺上线后的支持时限？要查双方实际约定的服务水平和适用条件。
+评估、入围、正式履约承诺的效力不同；支持时限要查双方实际约定的服务水平与适用条件。
 
 自研或采购等方向已定，供应商风险评估及法务审查已完成，落实双方的商务和履约条件。列明价格、服务水平协议、退出和数据条款，写明供应商安全与合规承诺，指定双方集成及支持联系人。协议已签署或有正式承诺，不能只凭口头意向。
 
@@ -1220,6 +1340,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可在一份架构决定记录中比较入围选项。
 
+原卡另列的关联输入　[解决方案建议（L178）](#aws-l178)、[非功能需求文档（L184）](#aws-l184)、[技术可行性结论（L183）](#aws-l183)。
+
+原卡消费说明中的关联专业成果　[自研、采购、合作或复用决定（L242）](#aws-l242)、[架构决策日志（L251）](#aws-l251)、[安全控制要求（L187）](#aws-l187)。
+
 [原卡 technical options assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/technical-options-assessment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L425-L441)
 
 ### 架构文档（L250） {#aws-l250}
@@ -1233,6 +1357,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 开发据此实现和评议，安全人员建立威胁模型，可靠性人员规划容量、观测与部署，架构师根据实施发现持续修订。
 
 **加速安排。** 可采用一页概览配架构决定记录。
+
+原卡另列的关联输入　[技术选项评估（L249）](#aws-l249)、[系统集成关系图（L252）](#aws-l252)、[非功能需求文档（L184）](#aws-l184)、[安全控制要求（L187）](#aws-l187)、[数据模型（L253）](#aws-l253)、[接口规格（L254）](#aws-l254)。
+
+原卡消费说明中的关联专业成果　[已更新的架构决定记录（L421）](#aws-l421)。
 
 [原卡 architecture document](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/architecture-document.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L376-L392)
 
@@ -1262,19 +1390,23 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可只画出首轮产品实际交互的系统。
 
+原卡另列的关联输入　[系统与流程映射（L180）](#aws-l180)、[依赖清单（L185）](#aws-l185)、[数据清单与分级（L176）](#aws-l176)。
+
 [原卡 integration map](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/integration-map.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L408-L424)
 
 ### 数据模型（L253） {#aws-l253}
 
 工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
 
-同一字段存放在三处，修改时以哪一处为准？清除期限到了，归档副本也要有明确的处理办法。
+同时存在多个数据副本时，明确权威记录、修改权及相关复制和实际清除义务。
 
 依据数据清单与分级、隐私影响、需求和流程，结合规模、延迟、数据驻留要求、企业标准和主数据决定，设计数据结构。定义属性类型，说明持久化选择依据、索引、分区与驻留方式。逐实体说明键、关系基数、约束、权威记录系统和归属。按属性标注个人及受保护健康信息，按实体说明保存、归档和清除政策，写明迁移与版本演进办法。
 
 开发实现数据结构、迁移和访问，安全人员核查分级存取，架构师跟踪变更，可靠性人员估算存储、备份和灾难恢复资源。
 
 **加速安排。** 可先定义首轮实际创建和读取的数据结构，随规模扩大完善。
+
+原卡另列的关联输入　[数据清单与分级（L176）](#aws-l176)、[隐私影响评估（L189）](#aws-l189)、[需求文档（L173）](#aws-l173)、[业务流程模型（L179）](#aws-l179)、[非功能需求文档（L184）](#aws-l184)。
 
 [原卡 data model](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/data-model.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L393-L407)
 
@@ -1290,6 +1422,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可只用 OpenAPI 等描述首轮端点，完整注册目录后置。
 
+原卡另列的关联输入　[数据模型（L253）](#aws-l253)、[系统集成关系图（L252）](#aws-l252)、[非功能需求文档（L184）](#aws-l184)、[安全控制要求（L187）](#aws-l187)。
+
+原卡消费说明中的关联专业成果　[自动生成的接口参考文档（L409）](#aws-l409)。
+
 [原卡 API specification](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/api-specification.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L359-L375)
 
 ### 威胁模型（L255） {#aws-l255}
@@ -1303,6 +1439,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 架构师修改设计，开发落实并说明措施，安全人员选择模式和评议方案，测试人员据威胁设计用例。
 
 **加速安排。** 对外开放或处理敏感数据时必需，其余可按平台默认做法精简。
+
+原卡另列的关联输入　[架构文档（L250）](#aws-l250)、[数据模型（L253）](#aws-l253)、[系统集成关系图（L252）](#aws-l252)、[接口规格（L254）](#aws-l254)、[安全控制要求（L187）](#aws-l187)、[隐私影响评估（L189）](#aws-l189)。
+
+原卡消费说明中的关联专业成果　[获准采用的安全模式（L256）](#aws-l256)、[设计安全与合规批准（L257）](#aws-l257)。
 
 [原卡 threat model](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/threat-model.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L460-L476)
 
@@ -1338,13 +1478,17 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[界面与用户体验设计师](./roles.md#role-4)主责。
 
-用户看到“已受理”后还要等谁办理？把用户能看见的接触点，与后台接手、支持和异常处理按同一步骤对齐。
+将使用者能看到的接触点、后续实际处理、支持和异常处置按真正的用户任务对齐，分别说明反馈的含义与真实结果。
 
 依据主要用户画像、已核实的问题、业务和支持流程，结合发现阶段的可用性研究及相近产品已有分析与支持数据还原使用过程。标出主要困难、左右体验的关键时刻和各环节需要的支持流程。开头标明主要画像及情境，逐阶段展示用户目标和情绪、跨渠道接触点、前台服务与后台动作，并为每一阶段给出成功指标。
 
 产品负责人识别缺口并安排首轮顺序，业务分析师检查覆盖，支持人员对齐服务安排，设计人员据此细化信息架构和交互。
 
 **加速安排。** 仅有单一顺利路径的首轮产品可省。
+
+原卡另列的关联输入　[用户画像（L129）](#aws-l129)、[有证据的问题陈述（L126）](#aws-l126)、[业务流程模型（L179）](#aws-l179)、[支持流程模型（L193）](#aws-l193)。
+
+原卡消费说明中的关联专业成果　[交互与界面设计规格（L260）](#aws-l260)。
 
 [原卡 journey map / service blueprint](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/journey-map-service-blueprint.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L292-L308)
 
@@ -1360,6 +1504,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 导航极少时可省。
 
+原卡另列的关联输入　[用户旅程图与服务蓝图（L258）](#aws-l258)、[用户画像（L129）](#aws-l129)。
+
 [原卡 IA spec](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/ia-spec.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L258-L274)
 
 ### 交互与界面设计规格（L260） {#aws-l260}
@@ -1374,19 +1520,25 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可只为首轮界面编制组件级规格。
 
+原卡另列的关联输入　[信息架构规格（L259）](#aws-l259)、[视觉设计稿（L261）](#aws-l261)、[需求文档（L173）](#aws-l173)、[可测试的接受条件（L175）](#aws-l175)。
+
+原卡消费说明中的关联专业成果　[供实施使用的设计资料（L266）](#aws-l266)。
+
 [原卡 design specification](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-specification.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L241-L257)
 
 ### 视觉设计稿（L261） {#aws-l261}
 
 工作产物（Artifact）。[界面与用户体验设计师](./roles.md#role-4)主责。
 
-同一页面换成长标题，原本能看见的操作还在吗？视觉稿应与交互规格指向相同的状态和内容。
+视觉稿应说明真实内容变化、窗口和辅助操作条件下的关键行为能否继续辨认。视觉稿应与交互规格指向相同的状态和内容。
 
 结合设计及信息架构规格，按品牌和设计系统要求吸收原型试用发现与无障碍意见，呈现实际使用界面。用标注区分交互意图和纯视觉装饰。主界面和关键变体齐备，颜色、字体与间距取自统一设计参数，图像、图标和内容贴近实际。适用时包含浅色、深色及不同窗口宽度的版本，能看到版本标识与修改历史。
 
 开发结合规格实现，产品负责人和业务分析师确认意图，市场人员准备预览材料，测试人员对照检查视觉回归。
 
 **加速安排。** 首轮可采用中等保真度。
+
+原卡另列的关联输入　[交互与界面设计规格（L260）](#aws-l260)、[信息架构规格（L259）](#aws-l259)、[交互原型（L262）](#aws-l262)、[无障碍设计报告（L264）](#aws-l264)。
 
 [原卡 visual design mockups](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/visual-design-mockups.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L326-L340)
 
@@ -1402,6 +1554,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 工程人员能更快用代码搭出试用界面时，可省独立原型。
 
+原卡另列的关联输入　[交互与界面设计规格（L260）](#aws-l260)、[视觉设计稿（L261）](#aws-l261)、[用户旅程图与服务蓝图（L258）](#aws-l258)。
+
 [原卡 interactive prototype](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/interactive-prototype.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L275-L291)
 
 ### 可用性研究发现（L263） {#aws-l263}
@@ -1416,6 +1570,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 首轮产品的真实使用本身承担可用性试验时，可省独立实验室研究。
 
+原卡另列的关联输入　[交互原型（L262）](#aws-l262)、[用户画像（L129）](#aws-l129)、[用户旅程图与服务蓝图（L258）](#aws-l258)。
+
+原卡消费说明中的关联专业成果　[交互与界面设计规格（L260）](#aws-l260)、[视觉设计稿（L261）](#aws-l261)。
+
 [原卡 usability findings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/usability-findings.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L309-L325)
 
 ### 无障碍设计报告（L264） {#aws-l264}
@@ -1429,6 +1587,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 开发落实标注，测试人员设计无障碍验证，产品负责人处理剩余差距，安全与合规人员将适用义务纳入评估。
 
 **加速安排。** 公开可访问时必需，其他情形可在验证阶段处理。
+
+原卡另列的关联输入　[交互与界面设计规格（L260）](#aws-l260)、[视觉设计稿（L261）](#aws-l261)、[可用性研究发现（L263）](#aws-l263)。
 
 [原卡 accessibility design report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/accessibility-design-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L207-L223)
 
@@ -1458,6 +1618,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可共用一个文件夹，收录界面、接口规格与架构决定记录。
 
+原卡另列的关联输入　[可测试的接受条件（L175）](#aws-l175)、[无障碍设计报告（L264）](#aws-l264)。
+
+原卡消费说明中的关联专业成果　[获准的体验设计成果（L265）](#aws-l265)。
+
 [原卡 build-ready package](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/build-ready-package.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L224-L240)
 
 ### 设计对需求的覆盖核对（L267） {#aws-l267}
@@ -1471,6 +1635,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 产品负责人确认设计范围，业务分析师更新追踪，安全人员核实控制覆盖，项目经理将未结问题落实为开工前要兑现的条件。
 
 **加速安排。** 现有接受条件足以完成这项核对时可省单独成果。
+
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[非功能需求文档（L184）](#aws-l184)、[适用法规清单（L186）](#aws-l186)、[安全控制要求（L187）](#aws-l187)、[架构文档（L250）](#aws-l250)、[交互与界面设计规格（L260）](#aws-l260)、[接口规格（L254）](#aws-l254)、[威胁模型（L255）](#aws-l255)。
 
 [原卡 design-requirements validation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-requirements-validation.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L138-L154)
 
@@ -1486,13 +1652,15 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 追溯矩阵本身可省时可省此更新。
 
+原卡另列的关联输入　[需求追溯矩阵（L177）](#aws-l177)、[架构文档（L250）](#aws-l250)、[交互与界面设计规格（L260）](#aws-l260)、[接口规格（L254）](#aws-l254)、[设计对需求的覆盖核对（L267）](#aws-l267)、[与设计对应的测试设计（L272）](#aws-l272)。
+
 [原卡 updated traceability matrix](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-traceability-matrix.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L172-L186)
 
 ### 供应商评估表（L269） {#aws-l269}
 
 工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[架构师](./roles.md#role-5)共同承担。
 
-供应商演示完成了任务，换成本方的约束和数据还能做到吗？评分要让接手人看清演示与实际试验各支持什么判断。
+演示与本方实际条件下的可行性检验须区分。评分要让接手人看清演示与实际试验各支持什么判断。
 
 综合技术选项、非功能要求、安全控制与风险评估进展、客户和分析师意见及采购对条款的预期，比较候选方。逐家注明风险和退出成本。交代候选入围来源，评分前确定功能、非功能、安全、合规、商务、支持和持续经营能力的权重。每个分值引演示、客户反馈或自有数据试验等证据。计算含退出成本的三至五年总拥有成本，推荐时说明条件和次优选择。
 
@@ -1500,19 +1668,25 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 没有供应商参与时可省。
 
+原卡另列的关联输入　[技术选项评估（L249）](#aws-l249)、[非功能需求文档（L184）](#aws-l184)、[安全控制要求（L187）](#aws-l187)、[供应商风险评估（L273）](#aws-l273)。
+
+原卡消费说明中的关联专业成果　[自研、采购、合作或复用决定（L242）](#aws-l242)。
+
 [原卡 vendor evaluation scorecard](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-evaluation-scorecard.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L187-L203)
 
 ### 业务规则目录（L270） {#aws-l270}
 
 工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
 
-要解释一笔旧交易，先找到当时生效的规则、适用条件及其依据，再判断实现是否正确。
+解释历史实际结果，先找到当时生效的规则、适用条件及其依据，再判断实现是否正确。
 
 从需求和流程中识别规则生效位置，查阅适用法规，与法务、财务或运营等实际制定者核实规则。用表格、公式或决策逻辑表达规则，标明依赖的数据项和其他规则。每条有唯一编号、通俗说明和精确表达，列明法律、合同、政策或定价依据、负责人及变更批准途径。保存生效日期和版本历史，配正向、反向和边界测试。
 
 开发采用便于维护的实现，适用时将规则作为数据配置。测试人员设计反例与边界，业务分析师在运行中维护规则，客户支持解释结果。
 
 **加速安排。** 规则已直接体现在测试和代码中时可省独立目录。
+
+原卡另列的关联输入　[需求文档（L173）](#aws-l173)、[业务流程模型（L179）](#aws-l179)、[适用法规清单（L186）](#aws-l186)。
 
 [原卡 business-rules catalog](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/business-rules-catalog.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L123-L137)
 
@@ -1528,6 +1702,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 原回报模型本身可省时可省此更新。
 
+原卡另列的关联输入　[投资回报模型（L128）](#aws-l128)、[获批的投入理由（L167）](#aws-l167)、[架构文档（L250）](#aws-l250)、[供应商评估表（L269）](#aws-l269)、[工作量估算（L191）](#aws-l191)、[可用性研究发现（L263）](#aws-l263)。
+
 [原卡 updated ROI model](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/updated-roi-model.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L155-L171)
 
 ### 与设计对应的测试设计（L272） {#aws-l272}
@@ -1542,19 +1718,25 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 可直接把可测试的接受条件作为测试。
 
+原卡另列的关联输入　[交互与界面设计规格（L260）](#aws-l260)、[接口规格（L254）](#aws-l254)、[数据模型（L253）](#aws-l253)、[可测试的接受条件（L175）](#aws-l175)、[非功能需求文档（L184）](#aws-l184)、[控制与测试覆盖关系（L188）](#aws-l188)。
+
 [原卡 design-aligned test designs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-aligned-test-designs.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L577-L591)
 
 ### 供应商风险评估（L273） {#aws-l273}
 
 工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
 
-一家供应商获得认证，能否覆盖实际使用的处理地点和转委托方？对未覆盖的风险要提出建议，再查有权者的处置决定。
+供应商认证范围与本次真实处理地点、参与方及转委托关系须分别核对。对未覆盖的风险要提出建议，再查有权者的处置决定。
 
 依据供应商评估表、数据分级、适用法规、供应商问卷与证明和项目安全控制要求，审视外部处理环节。核实对方声明的控制措施及其证据、过往事件和泄露通知安排。逐家列出认证及最近审计日期，说明处理的数据类别和驻留地点，列出转委托处理链及各方证明。明确数据处理协议、义务传递、审计权、服务水平和退出条款，写出剩余风险与接受建议。
 
 采购和法务落实条款，架构师更新信任边界，产品发起人据此核准合作协议，安全与合规人员在运行中持续关注。
 
 **加速安排。** 有供应商参与时必需，否则可省。
+
+原卡另列的关联输入　[供应商评估表（L269）](#aws-l269)、[数据清单与分级（L176）](#aws-l176)、[适用法规清单（L186）](#aws-l186)、[安全控制要求（L187）](#aws-l187)。
+
+原卡消费说明中的关联专业成果　[威胁模型（L255）](#aws-l255)、[供应商合作协议（L247）](#aws-l247)。
 
 [原卡 vendor risk assessment](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-risk-assessment.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L477-L493)
 
@@ -1570,6 +1752,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **加速安排。** 设计与实现安排在同一迭代时可省独立计划。
 
+原卡另列的关联输入　[项目日程草案（L197）](#aws-l197)、[依赖清单（L185）](#aws-l185)、[利益相关者分布（L123）](#aws-l123)。
+
 [原卡 design-phase plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/design-phase-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L527-L541)
 
 ### 供应商选型过程记录（L275） {#aws-l275}
@@ -1583,6 +1767,10 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 产品发起人核准合作，采购与法务谈判存档，开支达到政策阈值时内部审计查阅，项目经理在实施中据此跟踪交付。
 
 **加速安排。** 没有供应商参与时可省。
+
+原卡另列的关联输入　[供应商评估表（L269）](#aws-l269)、[供应商风险评估（L273）](#aws-l273)、[技术选项评估（L249）](#aws-l249)。
+
+原卡消费说明中的关联专业成果　[供应商合作协议（L247）](#aws-l247)。
 
 [原卡 vendor selection process outputs](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/3-design/artifacts/vendor-selection-process-outputs.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/design.md#L542-L558)
 
@@ -1624,7 +1812,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
 
-如果两项工作同日都要同一位专家主导，团队的总人数即使足够，关键路径也可能无法兑现。先找出工作在哪一天需要何种判断，再查能独立作出判断的人届时是否有空。
+关键专业能力同时被不同工作需要时，人员总量足够并不能排除实际争用。先找出工作在哪一天需要何种判断，再查能独立作出判断的人届时是否有空。
 
 按获准的架构及决策、里程碑顺序、性能与安全可靠性目标，对照现有人员技能和外部承诺，推导各组件需要的专长。逐项列出对应组件、人数、熟练程度（主导或参与）和到位时间。为缺口提出招聘、外包、培养或合作方案，标明跨团队争用和关键路径仅一人胜任的风险。
 
@@ -1638,7 +1826,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[架构师](./roles.md#role-5)共同承担。
 
-两个团队各有一个获准的方案，共用平台只能先支持一个。要查的是谁决定让哪项工作先做、另一方须调整哪些承诺。单有一份冲突清单还不能排出次序。
+共享资源实际受限时，已获准的各自方案不自动具备共同执行条件；查谁有权确定优先次序、受影响方如何调整承诺。单有一份冲突清单还不能排出次序。
 
 依赖和共享平台需求已经识别，架构师指出多个项目间的争用。由有权者权衡资源与次序。逐项写明冲突、选定方案、对每项相关工作的影响和重新讨论的触发条件，记录产品发起人的决定与日期。
 
@@ -1652,7 +1840,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[项目经理](./roles.md#role-8)共同承担。
 
-若本周预测的完成日推迟了十天，比较对象仍是原来获准的日期。只有约定的变更程序生效，才可以换用新的比较基准。[提出变更请求](#aws-l245)本身不会改动基线。
+实际预测改变时，比较对象仍是原来获准的基线。只有约定的变更程序生效，才可以换用新的比较基准。[提出变更请求](#aws-l245)本身不会改动基线。
 
 进度草案已完成、估算可信且资源已确认。把关键路径和预算落实为共同采用的计划基准。记录关键路径进度基线、含支出计划的预算基线、启动变更控制的阈值及处理办法，留存产品发起人与项目经理对该版本的签认。
 
@@ -1736,7 +1924,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[架构师](./roles.md#role-5)主责，[开发人员](./roles.md#role-9)共同承担。
 
-两项功能都要等待同一段公共接口。把这段工作单列后，才能看清先投入多少、会让哪些功能提前具备实施条件。
+若多个实际工作依赖同一可独立交验的公共成果，应按真实因果明确支撑工作及其实际投入、必要前件和消费关系。
 
 按架构及决策、集成图、数据模型和非功能要求，对照技术债与开发受阻处，找出须先形成的能力。逐项说明问题、目标能力和验收依据，可用开发效率或非功能指标。列明供应商、平台或其他支撑依赖及规模估算，说明先做能释放哪些功能，标出拖延会累积成本的事项。
 
@@ -1750,7 +1938,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
 
-若指标看的是“查证后继续阅读”，只采集进入查阅页的次数会漏掉最关键的一步。采集前先说清哪几次事件可以关联、允许保留多久，以及能支持什么推断。
+指标若要求真实任务完成，单独记录入口访问不能证明其后续结果。确定实际合法采集的事件、可关联范围、保存条件及能支持的判断；不得由外部原卡新增本书数据采集功能。
 
 根据上线后要回答的产品问题、关键指标和服务目标，结合数据模型、隐私评估、跨服务集成及日志安全要求规划采集。事件目录列名称、属性、含义和看板、告警、计费等用途。逐流说明采样、留存、个人信息处理，写清链路追踪和关联标识、采集传送与存储结构、成本及增长估计。
 
@@ -1806,7 +1994,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[产品负责人](./roles.md#role-2)共同承担。
 
-若用户要等到更正可以查到才能继续，服务指标就要量到可查那一刻。只量提交请求的响应时间，达标也可能掩盖等待。
+服务指标应按真实适用承诺定义观察终点；请求响应、实际正确结果可取及用户随后完成任务并不是同一测量。
 
 依据关键用户旅程与业务指标、性能和可用性要求、遥测方案、对客承诺及已有运行数据确定服务目标。为每条关键旅程定义服务水平指标，逐项给出目标、时间窗和事件来源。写清错误预算及消耗政策、对外协议承诺与内部目标间的余量、报告和复查周期。
 
@@ -1834,7 +2022,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-若本轮最后一天才拿到对接数据，就不能同时把依赖这批数据的完整验证也承诺在当天结束。核排期时应连同交接后的实际工作一起计算。
+依赖到位并不等于取用后续结果的实际工作已经完成；核排期时应连同交接后的必要处理、验证与真实资源时间一起计算。
 
 结合进度基线、技术里程碑、已排序且就绪的待办事项、实际资源与入组情况、依赖和估算，确定各轮投入与交付。列明迭代日期、时长和例会，按角色或技能给出容量，标出功能、支撑事项和里程碑、演示对象与评议节奏、外部交接或集成日期及假期和容量风险。
 
@@ -1862,7 +2050,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-一个功能的九项工作已经完成八项，最后一项却在等外部接入。判断功能何时能交付，关键在这项依赖的可信到位日期。
+交付能否成立由必要独立成果与真实直接依赖确定，不能从已完成的工作数量比例推出。
 
 从迭代计划、分派及每日状态、待办事项、风险与依赖记录汇总进度，对照进度基线和技术里程碑。逐项列负责人、目标迭代或里程碑，解释红黄绿状态，比较预测完成日与基线。说明首要风险和缓解办法、阻断依赖的负责人及预期到位时间、上期以来范围变化。
 
@@ -1876,7 +2064,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-同一位专家在两项计划里都列为全时投入，合起来就排出了不存在的工时。先合并占用，再核对关键时段的可用能力。
+共享人员的真实占用应合并核对，不能重复计算同一段可用工时；还须核关键时段的实际专业能力。
 
 对照资源承诺、技能需求、实际入组情况、迭代与进度基线，纳入休假记录及供应商和合作方约定。矩阵列明每人每轮投入，合并共享专家在其他项目的预订与假期。注明新人与合同人员投入增减过程、技能缺口弥补办法和外部资源兑现日期。
 
@@ -2030,7 +2218,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-计划规定每周通知，实际漏掉一个接收方。这里既要查得到已发送的材料，也要看漏发何时发现、怎样补救，以及接收方提出了什么意见。
+按适用沟通约定分别查实际材料、发出对象、真正送达与接收方意见；发现遗漏则保真实时点、影响及补救，不能只查已发送的对象。
 
 依据沟通计划和治理日程，汇集功能进展、周报、需披露的风险与依赖变化及产品负责人、产品发起人和业务分析师的材料。每次记录日期、对象、渠道、主题、材料链接和对应计划项。纪要留决定与跟进，集中保存演示稿和邮件快照，标出漏项、补救措施及相关反馈。
 
@@ -2044,7 +2232,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-“外部数据周五会到”可能只是内部估计，也可能已有对方承诺。到期未交又是一个已经发生的问题。三种情况分别需要验证、跟踪和处置。
+内部日期预测、外部方真实承诺与未按期交付造成的实际问题分别是验证假设、跟踪依赖和实际处置，不得混同。
 
 结合风险登记、依赖清单、相关方研讨、站会、跨团队同步及变更材料，区分潜在风险、待验证假设、已发生问题和依赖。风险摘要回指登记册，假设列验证状态和负责人，问题列处置办法和预计解决时间，依赖列方向、对方、承诺日期与可信程度。每项保留变更历史，并关联决定、会议或成果。
 
@@ -2058,7 +2246,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
 
-评议定在周三，是否赶得上周四的开放窗口？还要核实能作决定的人是否参加，必要材料何时齐备，若须修订是否留有时间。
+安排专业评议与开放准备时核真实决定者、材料到位、所需修订与实际执行时间是否相称。
 
 按计划基线、迭代、相关方沟通、升级与变更程序，协调企业安全和架构评议节奏及发布窗口。每类会议写明频率、时长、参加者、主持和决策权限、固定议程、预读材料及输入输出，显式标出准入和批准节点，说明日历同步与时区处理。
 
@@ -2072,7 +2260,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
 
-从一次紧急变更查起。事先少做了哪一步、谁有权同意、事后由谁在何时补评？这里规定评议的办法，某次变更是否实际遵守还要回查该次记录。
+紧急变更适用的例外、决定权、影响和补评责任需要明确；这里是评议办法，某次是否遵守要回查实际记录。
 
 结合流水线和安全控制、部署手册、发布频率和窗口、适用的组织变更政策及开关风险，规定不同变更怎样评议。明确分类与分派规则，各类评议时限和最少评议人数、合入标准及自动约束、变更记录格式与自动采集办法、紧急处理及事后复查步骤，跟踪评议耗时和漏失率。
 
@@ -2104,7 +2292,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[项目经理](./roles.md#role-8)共同承担。
 
-排期表上删掉了等待时间，工程人员拿到缺的条件了吗？从最新的依赖清单和已生效的升级规则找出卡住哪项工作、哪一方能解除限制。
+更改排期不能代替实际依赖解除。从最新的依赖清单和已生效的升级规则找出卡住哪项工作、哪一方能解除限制。
 
 逐项核实实际解除者、决定人、日期和对方后续承诺。检查受阻时间有无超过升级时限，并让接手方确认能继续。已发出求助而条件仍不可用时，依赖仍在。架构上的技术障碍另见[技术阻碍得到解决](#aws-l417)。
 
@@ -2116,7 +2304,7 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[产品负责人](./roles.md#role-2)共同承担。
 
-有人提出把一项功能移到下期。先按规划时约定的变更程序取回[变更影响报告](#aws-l413)，核实取舍权限，再查这次请求究竟获准、被拒还是仍待决定。
+拟调整功能的交付次序或范围时，先查实际取舍条件。先按规划时约定的变更程序取回[变更影响报告](#aws-l413)，核实取舍权限，再查这次请求究竟获准、被拒还是仍待决定。
 
 由产品发起人与产品负责人逐项权衡增删或改动的理由。将请求、影响分析、决定和有效范围连起来，保留向各受影响方通报的记录。只有已生效的部分才能改变团队据以实现的范围。[变更决策材料](#aws-l423)本身不能授权改动。
 
@@ -2274,7 +2462,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 工作产物（Artifact）。[开发人员](./roles.md#role-9)主责。
 
-上次有十七处偏差，这次仍有十七处，是否新增了违规？按文件、规则编号、严重度和具体位置比对两次发现，区分消失、延续和新增。
+两次偏差总数相同，不能说明未新增违规。按文件、规则编号、严重度和具体位置比对两次发现，区分消失、延续和新增。
 
 核对本地与流水线的风格、格式、类型、架构和接口规则，列版本、项目调整、自动修复能力及逐项抑制理由。结合警告密度与趋势，开发人员修复新增问题，评议人核合入条件，技术负责人判断规则是否要调整。
 
@@ -2568,7 +2756,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[发布经理](./roles.md#role-11)共同承担。
 
-综合评估支持推进，生产就绪评议正在进行或已经完成。各方都说“周五上线”，若时区不同，值守团队可能早已交班。
+综合评估支持推进，生产就绪评议正在进行或已经完成。明确日期、时区、实际生效窗口和相应保障条件，不从公告计划推断实际开放或值守就绪。
 
 产品发起人与发布经理就日期、时区和生效窗口作出承诺，明确哪些条件允许延期、谁有权决定。销售、支持和运行团队用同一窗口安排收尾。到了约定时刻仍要查[开放是否实际发生](../chapters/acceptance.md#exposure)。
 
@@ -2760,7 +2948,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 工作产物（Artifact）。[技术写作者](./roles.md#role-12)主责，[质量与测试人员](./roles.md#role-10)共同承担。
 
-[自动生成的接口参考文档](#aws-l409)写着“已受理”，用户指南却写“已取消”。技术写作者和质量与测试人员带着功能说明、指南、接口参考和发布说明草稿，在预发布环境依文档走通正常与出错流程。核对屏幕提示、报错、设计用语和实际业务结果。
+[自动生成的接口参考文档](#aws-l409)与用户指南必须依据实物和适用承诺核对术语、状态和实际行为；代码生成参考并不证明文档准确。技术写作者和质量与测试人员带着功能说明、指南、接口参考和发布说明草稿，在预发布环境依文档走通正常与出错流程。核对屏幕提示、报错、设计用语和实际业务结果。
 
 逐份标明核对状态，附操作步骤、截图与观察。将错误文字、走不通的操作和过期引用交给对应责任人，记下整改办法和适用语言的本地化进度。开发人员可以重新生成接口说明，修改后的指南仍要对着这一版实物复查。
 
@@ -3020,7 +3208,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 验证结束后，项目经理从[开放准备进展材料](#aws-l499)和实际候选出发，列出未结事项及负责人，把每项风险与缓解措施、回退办法配对。支持、运行和沟通各方分别说明准备到了哪一步。
 
-这里要确认的是证据已足以让决定人取舍。仍有风险可以提交评议，只要决定人看得清影响和处置责任。材料备齐后，仍须另查[是否获准开放](#aws-l547)。
+原卡列为 Outcome，此实际结果是所需材料与风险处置依据已经足供有权者取舍；交出的材料本身仍为 Artifact。仍有风险可以提交评议，只要决定人看得清影响和处置责任。材料备齐后，仍须另查[是否获准开放](#aws-l547)。
 
 **加速安排。** 产品负责人和技术负责人能直接沟通作出判断时，可省独立材料，仍须明确决定。
 
@@ -3080,7 +3268,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 依据[放行决定](#aws-l547)、变更批准和[回退安全性确认](#aws-l542)，按部署手册执行发布，将流水线制品清单与生产实物逐项核对。记录版本、服务、镜像和迁移，逐环境、逐批次记下部署时刻、开关实值和已执行迁移的可逆性。
 
-留下部署后的冒烟测试、健康检查结果及发布经理、站点可靠性工程师和值班工程师的签认，供排障和[生产环境验证](#aws-l552)取用。这份记录只能说明当时的运行组合。制品已经运行而某批客户的开关仍关闭，两件事可以同时成立。
+留下部署后的冒烟测试、健康检查结果及发布经理、站点可靠性工程师和值班工程师的签认，供排障和[生产环境验证](#aws-l552)取用。这份记录是可取的 Artifact，只能支持记录覆盖的实际部署与运行组合，不能代有权开放或实际效果。实际制品部署与目标人群启用及用户真实取用分别取证；只有运行实物关系不能证明所有适用人群已获服务。
 
 **加速安排。** 必须实际部署。
 
@@ -3494,7 +3682,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 把启用和后续使用、工单量及情绪、净推荐值、账款、客户反馈和管理层参与情况放在一起。写清评分构成与权重，给范围内每个账户列出当期分数和变化方向，标出未来两个季度到期的续约。
 
-风险账户要能查到客户成功经理、挽留行动的负责人、进展和下一步。同样的低分，使用受阻与账单争议需要不同的人接手。
+风险账户要能查到客户成功经理、挽留行动的负责人、进展和下一步。评分相同的不同真实问题可能需要不同专业承担者，应从风险实质追处置责任。
 
 **加速安排。** 客户少到能逐一掌握时可省。
 
@@ -3554,7 +3742,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 保留客户对问题的原话，沿工单、版本、已知问题与工程答复写清查过什么、发现什么、实际提供了什么办法。临时办法注明适用条件和限制。分别核算首次响应时间和总解决用时，记录客户确认、满意度及知识库和产品反馈标签。
 
-系统能受理新请求时，再查原申请能否继续、原受理日和期限怎样处理。需要替代安排、补偿或申诉时，交有权者决定，再核实当事人实际能否使用。客户尚未确认就保留未知，写明[未决事项由谁跟进](../chapters/service.md#remedy)。
+技术系统恢复或新的任务能完成时，仍需核原受影响的用户工作能否继续、原有服务条件及尚未履行的责任。需要相应补救或变更承诺时交有权者决定，并核实际结果。客户尚未确认就保留未知，写明[未决事项由谁跟进](../chapters/service.md#remedy)。
 
 **加速安排。** 能直接帮助用户解决时可直接答复。
 
@@ -3752,7 +3940,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 从[获批收益计划](#aws-l346)逐项查回发布前的基线和[持续跟踪](#aws-l633)的实绩。对每项承诺写明已兑现、部分兑现或仍有缺口，标明证据、归因方法和判断把握。
 
-例如求助次数下降，既可能是操作变容易，也可能是用户放弃了办理。对照完成率和反馈，说明促成或掩盖变化的因素、改善能否持续，未达项交[缺口分析](#aws-l709)。
+求助量减少不是独立完成或收益增加的充分证据；须区分能力改善、渠道变化、放弃与其他实际因素。对照完成率和反馈，说明促成或掩盖变化的因素、改善能否持续，未达项交[缺口分析](#aws-l709)。
 
 **加速安排。** 可简为回答产品是否带动指标变化，允许明确写出证据尚不清楚。
 
@@ -3968,7 +4156,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 从[缺陷报告](#aws-l705)确认受影响版本和触发条件。对照[优先清单](#aws-l701)和已知问题，按问题编号列出本版修复、小幅改进及依赖升级，保留回归与集成测试的覆盖证据。发布带版本号的说明和变更记录，附回退方案及实际部署记录。
 
-旧用户仍然办不成事时，先查修复是否真的送到并在该用户的环境生效。仍用旧版就追查开放范围和更新路径。已用新版仍能复现，就带着现场数据重新调查。即使[生产验证](#aws-l552)通过，新请求可办，原来那笔申请也可能仍然受阻。客服应核实原业务能否继续，在[客户问题解决记录](#aws-l627)中写明客户确认及未了责任。安全与合规专业另核[依赖项修补](#aws-l616)，可靠性工程师核实运行影响。
+旧用户仍然办不成事时，先查修复是否真的送到并在该用户的环境生效。仍用旧版就追查开放范围和更新路径。已用新版仍能复现，就带着现场数据重新调查。即使[生产验证](#aws-l552)通过，当前某项使用已恢复，也不自动解除此前受影响的实际事项及未履行的责任。客服应核实原业务能否继续，在[客户问题解决记录](#aws-l627)中写明客户确认及未了责任。安全与合规专业另核[依赖项修补](#aws-l616)，可靠性工程师核实运行影响。
 
 **加速安排。** 发布补丁时必须具备。
 
@@ -4028,7 +4216,7 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 
 对[兑现报告](#aws-l686)中的未达项逐一量化差额。沿指标、采用、反馈与架构表现追问，判断是发现时看错问题、执行有偏差，还是市场或技术条件改变，指出失效的原假设。
 
-例如采用不足，还要分清入口难找、第一次使用失败和重复使用无益。比较弥补差距的可选办法和代价，明确建议继续、转向或退出，交产品发起人决定。
+分析采用不足时，应区分实际可发现性、首次任务完成和持续使用所得价值等真实原因。比较弥补差距的可选办法和代价，明确建议继续、转向或退出，交产品发起人决定。
 
 **加速安排。** 兑现报告已列清缺口时可省独立报告。
 

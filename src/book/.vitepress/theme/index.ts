@@ -114,6 +114,52 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
   }
 }
 
+// 原生搜索先聚焦输入再启用焦点陷阱；Esc卸载该输入后有时仅余BODY。
+function resumeSearchTrigger() {
+  const buttonSelector = 'button.VPNavBarSearchButton'
+  const modalSelector = '.VPLocalSearchBox'
+  let trigger: HTMLElement | undefined
+  const visible = (node?: HTMLElement | null): node is HTMLElement => {
+    if (!node?.isConnected || node === document.body || node.matches(':disabled') ||
+      node.closest('[inert]') || getComputedStyle(node).visibility === 'hidden') return false
+    const rect = node.getBoundingClientRect()
+    return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < innerHeight &&
+      rect.right > 0 && rect.left < innerWidth
+  }
+
+  // 按钮和原生快捷键的真实使用者都可能有不同的来路。
+  document.addEventListener('click', event => {
+    if (!event.isTrusted || document.querySelector(modalSelector)) return
+    const button = event.target instanceof Element ?
+      event.target.closest<HTMLButtonElement>(buttonSelector) : null
+    if (button) trigger = button
+  }, { capture: true })
+  window.addEventListener('keydown', event => {
+    if (!event.isTrusted || event.isComposing) return
+    const modal = document.querySelector(modalSelector)
+    if (!modal) {
+      const target = event.target instanceof HTMLElement ? event.target : undefined
+      const editing = target && (target.isContentEditable || /^(INPUT|SELECT|TEXTAREA)$/.test(target.tagName))
+      if ((event.key === 'k' && (event.ctrlKey || event.metaKey)) || (event.key === '/' && !editing)) {
+        trigger = visible(target) ? target : undefined
+      }
+      return
+    }
+    if (event.key !== 'Escape' || event.repeat || !(event.target instanceof Node) ||
+        !modal.contains(event.target)) return
+    const origin = location.href
+    const source = trigger
+    trigger = undefined
+    // 让原生Esc及Vue卸载先完成，只弥补本次确实丢失的焦点，不接管搜索结果跳转。
+    nextTick(() => requestAnimationFrame(() => {
+      if (location.href !== origin || document.querySelector(modalSelector) ||
+        document.activeElement !== document.body) return
+      const target = visible(source) ? source : document.querySelector<HTMLButtonElement>(buttonSelector)
+      if (visible(target)) target.focus({ preventScroll: true })
+    }))
+  }, { capture: true })
+}
+
 export default {
   extends: DefaultTheme,
   Layout() {
@@ -121,11 +167,21 @@ export default {
     const { text, link } = theme.value.lookup
     return h(DefaultTheme.Layout, null, {
       'layout-bottom': () => h(FigureDialog),
-      'sidebar-nav-after': () => h('a', {
-        class: 'lookup-link',
-        href: link,
-        'aria-current': ('/' + page.value.relativePath).startsWith(link) ? 'location' : undefined
-      }, text)
+      'sidebar-nav-after': () => {
+        const bookBuild = theme.value.bookBuild
+        return h('div', { class: 'book-sidebar-footer' }, [
+          h('a', {
+            class: 'lookup-link',
+            href: link,
+            'aria-current': ('/' + page.value.relativePath).startsWith(link) ? 'location' : undefined
+          }, text),
+          h('a', {
+            class: 'build-link',
+            href: '/changelog.html',
+            'aria-current': page.value.relativePath === 'changelog.md' ? 'page' : undefined
+          }, bookBuild ? h('time', { datetime: bookBuild.at }, bookBuild.label) : '2.0 build 未构建')
+        ])
+      }
     })
   },
   setup() {
@@ -133,6 +189,7 @@ export default {
     // 直接进入或刷新节链接时保留原生滚动。用户已操作则不抢回焦点。
     onMounted(() => {
       resumeCitation(router)
+      resumeSearchTrigger()
       if (!location.hash) return
       const entry = location.href
       const pending = new AbortController()
