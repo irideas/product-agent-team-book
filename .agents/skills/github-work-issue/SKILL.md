@@ -40,7 +40,7 @@ query Verify($owner: String!, $repo: String!, $number: Int!, $after: String) {
 
 下列写操作只用于当次已授权且核明缺口的对象。GraphQL 操作通过 `gh api graphql -f query=<单一操作文本> -f 变量名=<节点ID>` 逐个传变量。节点 ID 取自原生对象，勿混用 Issue 编号和项目字段值。每次都查错误及目标实际结果。
 
-1. **登记**。按[六问](../../../.github/ISSUE_TEMPLATE/work-item.yml)核已定契约和公开边界。“前件与影响”开头连续写完整两句，如 `直属父工作项：无。直接整项先决：#12。`（示例）。确无填 `无`，多个先决用顿号分隔，括注和理由都放在第二个句号后。确需新建才用 `gh issue create -R <所有者/仓库> --title <标题> --body-file -` 从标准输入送入已核正文。有真实父项、前件才分别加 `--parent <父号>`、`--blocked-by <先决编号列表>`。查 Auto-add 原生事件、唯一项目项和 Backlog。状态空或项目缺挂时先查传播和权限，勿重复添加。
+1. **登记**。按[六问](../../../.github/ISSUE_TEMPLATE/work-item.yml)核已定契约和公开边界。“前件与影响”开头连续写完整两句，如 `直属父工作项：无。直接整项先决：#12。`（示例）。确无填 `无`，多个先决用顿号分隔，第二个句号后再写理由。关系未明可先登记 Backlog 身份并说明待核点，禁止填 `无` 或 `none` 代替未知。补明前不能声称登记核验通过或开工。确需新建才用 `gh issue create -R <所有者/仓库> --title <标题> --body-file -` 从标准输入送入已核正文。有真实父项、前件才分别加 `--parent <父号>`、`--blocked-by <先决编号列表>`。查 Auto-add 原生事件、唯一项目项和 Backlog。状态空或项目缺挂时先查传播和权限，勿重复添加。
 2. **组成**。先查子项旧父和父项原有子项。已有正确父则不再写。有冲突先核变更决定。确认无父且获准补录，可用 GraphQL `mutation($parent:ID!,$child:ID!){addSubIssue(input:{issueId:$parent,subIssueId:$child,replaceParent:false}){issue{id} subIssue{id}}}`，使用双方的节点 ID。核父列子、子指父。不要用可替换旧父的快捷操作盲补。
 3. **直接整项先决**。在后项用 `gh issue edit <后项号> -R <所有者/仓库> --add-blocked-by <先决编号列表>`。核后项 blockedBy 和前项 blocking 都有同一条边。已完成前件仍保留关系。修正错误关系时只对确证的差额用相应移除操作，再核两端及受影响项。
 4. **关联**。共同候选或局部接口确需关联时用 `mutation($a:ID!,$b:ID!){addRelatesTo(input:{issueId:$a,relatedIssueId:$b}){issue{id} relatedIssue{id}}}`，从两方 `relatesTo` 读回。它无方向，也不证明实际交位。历史补关系前后比较原状态、关闭原因、关闭时间及项目读数，只写指定关系。
@@ -64,7 +64,7 @@ gh issue list -R <所有者/仓库> --state all --label "<标签名>" --mileston
 
 按[只读检查](../../../docs/standards/change.md#维护者的只读检查)从可信主干取匹配的 `scripts/admission.mjs` 和调用约定。传原址、项目节点、期望状态、核准修订时间，再依次传直接整项先决、直属父、直属子、直接后继。列表用英文逗号，确无传 `none`。保留当次返回和退出码，切换修订后重取。脚本不校验标签、里程碑、非阻塞关联、授权范围覆盖或实际接收，须另核。
 
-- Backlog 核登记，允许未完前件。`registrationOnly` 为真不能开工。Todo 表示已选入安排。派工前另按 Todo 核平台执行条件，再核真实前件、受任和资源。已在办时禁止重派。其他状态按原生实况核对，不为通过检查回改状态。
+- Backlog 核登记，允许未完前件。`registrationOnly` 为真不能开工。Todo 仅表示选入安排。实际派工前按 Todo 核直接先决全部完成等平台执行条件，再核真实前件、受任和资源。已在办时禁止重派。其他状态按原生实况核对，不为通过检查回改状态。
 - 只由维护者根据[具名实接或交件](../work-execution-and-handoff/SKILL.md)从原 Issue 写状态。按真实意图调用 `mutation($issue:ID!,$status:ID!){updateIssue(input:{id:$issue,statusId:$status}){issue{id updatedAt state stateReason status{name}}}}`，核返回的 Issue 及项目自动同步。首步后 In progress 再核当次准入。交可评候选后 In review，退回原项须重新接责。同步延迟先复读同一对象和事件，禁止从项目再写一遍。
 - **状态可能同时关闭或重开 Issue。** 只有整体接受和退出证据齐备才转 Done 并确认 CLOSED / COMPLETED / Done。终止或重复按真实原因办理，Duplicate 另取原项 ID，按原生 `stateInput` 提供重复目标。停靠保留真实状态和恢复条件。不能借变更状态修复关系或让合并自动关单。
 

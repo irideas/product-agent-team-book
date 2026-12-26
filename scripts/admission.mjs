@@ -81,8 +81,25 @@ function collect(issue, key, fetchPage) {
   }
 }
 
+function sections(body) {
+  return body.replaceAll('\r\n', '\n').replace(/<!--[\s\S]*?-->/g, '').split(/^### /m)
+}
+
+// 解析失败只提供复核线索，不能由正文里的普通引用推导关系。
+function mentionsRelation(body, number) {
+  for (const part of sections(body).slice(1)) {
+    const [heading, ...lines] = part.split('\n')
+    if (heading.trim() !== '前件与影响') continue
+    const fields = lines.join('\n').matchAll(/(?:^|。)[ \t]*(?:直属父工作项|直接整项先决)[：:]([^。\n]*)/gm)
+    for (const [, value] of fields) {
+      if (value.match(/#\d+/g)?.includes('#' + number)) return true
+    }
+  }
+  return false
+}
+
 function contract(body) {
-  const [before, ...parts] = body.replaceAll('\r\n', '\n').replace(/<!--[\s\S]*?-->/g, '').split(/^### /m)
+  const [before, ...parts] = sections(body)
   const valid = !before.trim() && parts.length === labels.length && parts.every((part, i) => {
     const [heading, ...lines] = part.split('\n')
     const answer = lines.join('\n').trim()
@@ -90,7 +107,7 @@ function contract(body) {
   })
   if (!valid) return
   const answer = parts[3].split('\n').slice(1).join('\n').trim()
-  const match = /^直属父工作项：(无|#[1-9]\d*)。直接整项先决：(无|#[1-9]\d*(?:、#[1-9]\d*)*)(?:。|，(?!\s*[#\d]))([\s\S]+)$/.exec(answer)
+  const match = /^直属父工作项：(无|#[1-9]\d*)。直接整项先决：(无|#[1-9]\d*(?:、#[1-9]\d*)*)。([\s\S]+)$/.exec(answer)
   if (!match || !match[3].trim() || /直属父工作项|直接整项先决[：:]/.test(match[3])) return
   const ids = value => value === '无' ? [] : value.split('、').map(s => Number(s.slice(1)))
   return { parent: ids(match[1]), blockedBy: ids(match[2]) }
@@ -130,10 +147,13 @@ function same(a, b) {
     new Set(b).size === b.length && a.every(value => b.includes(value))
 }
 
+const closedReasons = { Done: 'COMPLETED', 'Not planned': 'NOT_PLANNED', Duplicate: 'DUPLICATE' }
+
 function aligned(row, field) {
   const { content, fieldValueByName: value } = row
   return row.isArchived === false && Number.isSafeInteger(content.number) && content.number > 0 &&
-    (states.slice(0, 4).includes(value?.name) ? content.state === 'OPEN' : content.state === 'CLOSED') &&
+    (states.slice(0, 4).includes(value?.name) ? content.state === 'OPEN' :
+      content.state === 'CLOSED' && content.stateReason === closedReasons[value?.name]) &&
     content.url === prefix + content.number && value?.field.id === field.id &&
     value.name === content.status?.name && field.options.some(o => o.name === value.name && o.id === value.optionId)
 }
@@ -176,8 +196,9 @@ function checkRelations(rows, issue, field, expected, fetchPage) {
   for (const { content } of rows) {
     const declared = contract(content.body)
     if (!declared) {
-      if ((expected.subIssues.includes(content.number) || expected.blocking.includes(content.number)) &&
-          /直属父工作项[：:]|直接整项先决[：:]/.test(content.body)) return blocked('对端关系声明不完整')
+      const expectedPeer = expected.subIssues.includes(content.number) || expected.blocking.includes(content.number)
+      if ((expectedPeer && /直属父工作项[：:]|直接整项先决[：:]/.test(content.body)) ||
+          mentionsRelation(content.body, current.number)) return blocked('对端关系声明不完整')
       continue
     }
     if (declared.parent.includes(current.number) !== expected.subIssues.includes(content.number) ||

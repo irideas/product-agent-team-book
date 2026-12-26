@@ -16,7 +16,7 @@
 ## 按实际任务读取项目技能
 
 - 从授权范围拆解可验结果、审查六问和预期关系，用[工作项规划](.agents/skills/work-item-planning/SKILL.md)。
-- 登记、核原生关系和状态或处理异常，用[GitHub 工作项维护](.agents/skills/github-work-issue/SKILL.md)。通用命令和分页查[官方 gh](.agents/skills/gh/SKILL.md)。
+- 登记、核原生关系和状态或处理异常，用[GitHub 工作项维护](.agents/skills/github-work-issue/SKILL.md)。通用命令和分页查[官方 gh](.agents/skills/gh/SKILL.md)，取自 [cli/cli@v2.103.3](https://github.com/cli/cli/blob/63837fb778d6a39f02be0ce76ff89f2bc8d74bdc/skills/gh/SKILL.md)，保留 [MIT 许可](.agents/skills/gh/LICENSE)。
 - 接责、交接工作位、实物复验、退回或恢复，用[执行与交验接续](.agents/skills/work-execution-and-handoff/SKILL.md)。
 
 按需直接读取对应文件。技能只指导操作，权限、当前约定和业务决定仍从原处取得。

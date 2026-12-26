@@ -184,6 +184,8 @@ test('多个先决按集合比较，读齐第二页并核修订，合法共享�
   self.blockedBy.pageInfo = { hasNextPage: true, endCursor: 'more' }
   const more = { id: self.id, updatedAt: self.updatedAt, blockedBy: tail }
   const check = () => inspect(input, ({ after }) => after === 'more' ? { node: more } : data)
+  assert.equal(check().code, 2)
+  self.body = data.repository.issue.body = self.body.replace('#5，', '#5。')
   assert.equal(check().code, 0)
   more.updatedAt = 'changed'
   assert.equal(check().code, 3)
@@ -219,6 +221,50 @@ test('同时漏建两端且传入空子项或后继时，仍能从对端合同�
     other.content.body = data.repository.issue.body.replace(empty, heading)
     data.node.items = list(...data.node.items.nodes, other)
     assert.equal(inspect(args, () => data).code, 2)
+  }
+})
+
+test('两端都漏建时仅凭前件段内有具体指向的异常声明拦截', () => {
+  const data = fixture()
+  const other = row(7, 'Backlog')
+  data.node.items = list(...data.node.items.nodes, other)
+  const check = text => {
+    other.content.body = data.repository.issue.body.replace(empty, text)
+    return inspect(args, () => data).code
+  }
+  assert.equal(check('直属父工作项：无。直接整项先决：#123456（待核）。'), 2)
+  assert.equal(check('直属父工作项：#123456（待核）。直接整项先决：无。'), 2)
+  assert.equal(check('直属父工作项：无。直接整项先决：#2、#123456，待确认。'), 2)
+  assert.equal(check('直属父工作项：无。直接整项先决：#2（待核）、#123456。'), 2)
+  assert.equal(check('直属父工作项：无。直接整项先决：#1234567（待核）。'), 0)
+  assert.equal(check('直属父工作项：待核。直接整项先决：无。局部交接见 #123456。'), 0)
+  assert.equal(check('旧项查阅 #123456，另有交件。'), 0)
+  other.content.body = '### 依据与适用版本\n直接整项先决：#123456（引用示例）。'
+  assert.equal(inspect(args, () => data).code, 0)
+})
+
+test('无先决也要以句号结束声明，并在其后说明影响', () => {
+  const data = fixture()
+  const body = data.repository.issue.body
+  for (const [text, code] of [['无，确无其他要求。', 2], ['无。', 2], ['无。确无其他要求。', 0]]) {
+    data.node.items.nodes[0].content.body = data.repository.issue.body =
+      body.replace('无。可并行核对。', text)
+    assert.equal(inspect(args, () => data).code, code)
+  }
+})
+
+test('关联子项关闭原因与终态一致，开放项可重新打开', () => {
+  const { child, rows, check } = related()
+  child.stateReason = 'REOPENED'
+  assert.equal(check().code, 0)
+  child.state = 'CLOSED'
+  for (const [name, reason] of [['Done', 'COMPLETED'], ['Not planned', 'NOT_PLANNED'], ['Duplicate', 'DUPLICATE']]) {
+    child.status.name = name
+    rows[3].fieldValueByName = row(3, name).fieldValueByName
+    child.stateReason = name === 'Done' ? 'NOT_PLANNED' : 'COMPLETED'
+    assert.equal(check().code, 2)
+    child.stateReason = reason
+    assert.equal(check().code, 0)
   }
 })
 
