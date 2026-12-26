@@ -2,11 +2,11 @@
 
 判断一项工作交出了什么，要把能取到的东西和已经发生的变化分开。读到一份列有接受条件的文稿，可以检查其中每一条是否可测。读到一份签认记录，还要查究竟发生了哪项确认，谁有资格确认，意见现在是否适用。[总纲中的工作产物与实际结果](../chapters/foundations.md#outcomes)说明了这种差别在实际交接中的影响。
 
-从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)或[开放阶段](#launch)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
+从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)、[开放阶段](#launch)或[运行阶段](#operate)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
 
 ## 从实践查依据 {#practices}
 
-P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证、开放七个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
+P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证、开放、运行八个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
 
 ### 持续发现与问题验证（P01） {#practice-01}
 
@@ -15,6 +15,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **发现**　[机会说明](#aws-l119)、[利益相关者分布](#aws-l123)、[有证据的问题陈述](#aws-l126)、[用户画像](#aws-l129)。
 
 **建设**　[设计合作方承诺](#aws-l396)。
+
+**运行**　[客户支持与反馈趋势](#aws-l634)、[带分类标签的工单数据集](#aws-l635)。
 
 ### 范围与演进取舍（P02） {#practice-02}
 
@@ -42,6 +44,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **建设**　[商业论证复核或重估](#aws-l395)、[预算消耗报告](#aws-l426)。
 
+**运行**　[收入报告](#aws-l606)、[毛利、获客成本与客户终身价值](#aws-l607)、[成交与失单分析](#aws-l625)。
+
 ### 效果假设与度量（P04） {#practice-04}
 
 两个团队报出不同的采用率，先核分母、分群和允许的数据延迟。
@@ -59,6 +63,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **验证**　[收益衡量就绪报告](#aws-l494)、[经验证的关键指标遥测](#aws-l495)。
 
 **开放**　[发布前指标基线](#aws-l549)、[发布关键指标实时看板](#aws-l562)、[关键指标数据管道](#aws-l563)。
+
+**运行**　[业务表现报告](#aws-l631)、[持续收益跟踪](#aws-l633)。
 
 ### 领域与业务规则建模（P05） {#practice-05}
 
@@ -114,6 +120,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[架构验证报告](#aws-l496)、[架构风险报告](#aws-l497)。
 
+**运行**　[架构健康报告](#aws-l636)、[扩展准备评估](#aws-l637)、[架构调整记录](#aws-l638)。
+
 ### 接口、数据与版本兼容性核验（P10） {#practice-10}
 
 接口另一端何时提供可用版本？先定位承诺窗口和失约时的替代办法。兼容性仍须用相应版本实测。
@@ -144,6 +152,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **验证**　[安全测试报告](#aws-l478)。
 
+**运行**　[依赖项补丁落实情况](#aws-l616)、[安全监控告警](#aws-l617)、[安全事件复盘](#aws-l618)、[访问权限复核结果](#aws-l620)。
+
 ### 隐私与合规评价（P12） {#practice-12}
 
 增加一个字段，先查用途和地域，再核适用条款、个人所受影响和分级确认。
@@ -159,6 +169,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **验证**　[合规放行或暂缓决定](#aws-l483)。
 
 **开放**　[法律许可](#aws-l548)。
+
+**运行**　[审计证据](#aws-l615)、[审计报告或鉴证意见](#aws-l619)。
 
 ### 外部依赖与供方评价（P13） {#practice-13}
 
@@ -202,6 +214,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[生产部署记录](#aws-l551)。
 
+**运行**　[依赖项补丁落实情况](#aws-l616)。
+
 ### 基于风险的验证与回归防护（P17） {#practice-17}
 
 回归测试全过，哪项高风险要求还可能缺证？
@@ -240,6 +254,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[发布当天的实时状态](#aws-l538)、[继续或回退决定](#aws-l539)、[回退安全性确认](#aws-l542)、[发布期间的架构信号](#aws-l543)、[发布现场执行安排](#aws-l544)、[开放决策材料](#aws-l546)、[是否开放的决定](#aws-l547)、[生产部署记录](#aws-l551)、[生产环境验证](#aws-l552)、[发布窗口趋于稳定](#aws-l553)。
 
+**运行**　[常态运行交接](#aws-l639)。
+
 ### 运行观测与可靠性保障（P20） {#practice-20}
 
 监测值越界，要先找出阈值适用的对象、环境和测量办法。
@@ -254,6 +270,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[发布期间的架构信号](#aws-l543)、[发布前指标基线](#aws-l549)、[生产环境验证](#aws-l552)、[发布窗口趋于稳定](#aws-l553)、[发布关键指标实时看板](#aws-l562)、[关键指标数据管道](#aws-l563)。
 
+**运行**　[运行表现评审](#aws-l604)、[监控看板与告警](#aws-l608)、[灾难恢复测试结果](#aws-l612)、[成本与容量报告](#aws-l613)、[扩展准备评估](#aws-l637)、[常态运行交接](#aws-l639)。
+
 ### 异常响应与复发预防（P21） {#practice-21}
 
 安全事件发生后，先查值守、通知、控制影响和证据保全的安排。判断能否恢复以及改进是否有效，还需要现场证据。
@@ -262,6 +280,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[继续或回退决定](#aws-l539)、[发布窗口趋于稳定](#aws-l553)。
 
+**运行**　[事件通报的批准与送达](#aws-l605)、[事件调查报告](#aws-l609)、[根因分析报告](#aws-l610)、[事件复盘](#aws-l611)、[灾难恢复测试结果](#aws-l612)、[生产问题优先清单](#aws-l614)、[安全事件复盘](#aws-l618)、[升级处理工单](#aws-l629)。
+
 ### 用户支持与知识维护（P22） {#practice-22}
 
 工单转交工程后，谁继续向客户答复，按什么时限？
@@ -269,6 +289,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[支持流程模型](#aws-l193)。
 
 **开放**　[销售及支持人员的培训结果](#aws-l559)、[正式运行的客户支持流程](#aws-l565)。
+
+**运行**　[已分诊的工单队列](#aws-l626)、[客户问题解决记录](#aws-l627)、[已知问题清单](#aws-l628)、[升级处理工单](#aws-l629)、[客户自助知识库](#aws-l630)、[客户支持与反馈趋势](#aws-l634)、[带分类标签的工单数据集](#aws-l635)。
 
 ### 产品说明与技术写作（P23） {#practice-23}
 
@@ -280,6 +302,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[版本说明](#aws-l550)、[功能说明](#aws-l554)、[用户指南](#aws-l555)、[演示环境与样例](#aws-l561)。
 
+**运行**　[客户自助知识库](#aws-l630)。
+
 ### 发布沟通与采用支持（P24） {#practice-24}
 
 首批市场对象与工作受到改变的人是否一致？逐群核对沟通和支持。
@@ -290,6 +314,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[董事会与投资人发布说明](#aws-l536)、[内部发布通告](#aws-l537)、[分析师意见与媒体报道](#aws-l540)、[发布沟通执行记录](#aws-l545)、[市场推广材料](#aws-l556)、[对外发布公告](#aws-l557)、[销售及支持人员的培训结果](#aws-l559)、[发布邮件与通知](#aws-l560)、[演示环境与样例](#aws-l561)、[业务流程切换](#aws-l564)、[正式运行的客户支持流程](#aws-l565)。
 
+**运行**　[客户启用记录](#aws-l621)、[客户健康评分与风险名单](#aws-l622)。
+
 ### 定价、销售与客户关系维护（P25） {#practice-25}
 
 客户要求自建部署，原定价格与渠道覆盖这种方式吗？
@@ -299,6 +325,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **定义**　[商业模式决定](#aws-l169)。
 
 **开放**　[定价与套餐方案](#aws-l558)、[正式运行的销售流程](#aws-l566)。
+
+**运行**　[收入报告](#aws-l606)、[续约与增购商机](#aws-l623)、[续约与增购签约结果](#aws-l624)、[成交与失单分析](#aws-l625)。
 
 ### 委托边界与决策治理（P26） {#practice-26}
 
@@ -318,11 +346,15 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[继续或回退决定](#aws-l539)、[是否开放的决定](#aws-l547)、[法律许可](#aws-l548)。
 
+**运行**　[业务评审决定](#aws-l632)。
+
 ### 岗位能力与接续（P27） {#practice-27}
 
 先查工作要求谁在何时具备什么能力，再查实际接任者是否有权限、环境和独立完成工作的证据。
 
 **规划**　[技术技能需求](#aws-l319)、[成员完成入组准备](#aws-l333)。
+
+**运行**　[常态运行交接](#aws-l639)。
 
 ### 交付依赖与偏差干预（P28） {#practice-28}
 
@@ -342,6 +374,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[发布当天的实时状态](#aws-l538)、[发布现场执行安排](#aws-l544)。
 
+**运行**　[生产问题优先清单](#aws-l614)、[运行评审例会](#aws-l640)。
+
 ### 重要信息转达与更正（P29） {#practice-29}
 
 研讨结论被更正，找谁重核先前据此作出的承诺？
@@ -356,6 +390,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **开放**　[董事会与投资人发布说明](#aws-l536)、[内部发布通告](#aws-l537)、[发布沟通执行记录](#aws-l545)、[是否开放的决定](#aws-l547)、[发布邮件与通知](#aws-l560)。
 
+**运行**　[事件通报的批准与送达](#aws-l605)。
+
 ### 实践改进与责任收尾（P30） {#practice-30}
 
 复盘发现旧客户端总在回归时漏测。共用方法遗漏了旧端，还是本产品选错了适用范围？也要查环境是否可用、承担者是否实际执行。分别修正方法、采用条件或执行，说明旧约由谁接手，通知受影响者，在后续工作中观察改善。
@@ -363,6 +399,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[过程改进行动](#aws-l399)。
 
 **开放**　[团队贡献与有效做法](#aws-l541)。
+
+**运行**　[事件复盘](#aws-l611)、[常态运行交接](#aws-l639)。
 
 ## 发现 {#discovery}
 
@@ -3193,3 +3231,453 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 **加速安排。** 没有销售业务时可省。
 
 [原卡 live sales processes](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/7-launch/artifacts/live-sales-processes.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/launch.md#L404-L416)
+
+## 运行 {#operate}
+
+服务已恢复，前一笔申请还能继续吗？从[事件调查](#aws-l609)查清当时发生了什么，沿[通报记录](#aws-l605)确认谁收到了消息，再从[解决记录](#aws-l627)查当事人能否接着办。若同类困难持续出现，沿[反馈趋势](#aws-l634)追到[业务评审决定](#aws-l632)，看谁实际决定了下一步。
+
+以下三十四件工作产物和三项实际结果按 [AWS 固定流程表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L604-L640) 定位。运行中多项工作并行或反复发生。加速安排说明样例在首轮怎样简化工作，采用时仍须履行适用的法律义务、服务约定和既有承诺。
+
+### 运行表现评审（L604） {#aws-l604}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责。
+
+一项服务达到了月度目标，为什么还需要调整投入？逐服务对照目标、实测值和错误预算余量。把[监控与告警](#aws-l608)中的事件数量、严重度分布和平均恢复时间趋势放在一起看，辨认少数严重事件的影响。
+
+对照计划审视成本和容量，结合复盘、架构健康、外部供应商和伙伴表现，列明主要可靠性风险、补救进展和仍需发起人裁决的取舍。将裁决带回[业务评审](#aws-l632)，让负责产品路线和服务保障的人知道哪些工作要调整。
+
+**加速安排。** 小组例行评审已覆盖这些判断时，可合并进行。
+
+[原卡 operational performance review](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/operational-performance-review.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L28-L40)
+
+### 事件通报的批准与送达（L605） {#aws-l605}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+开始响应事件后，按当时查明的范围说明谁受影响、原因已知到哪一步、正在采取什么措施、客户可以怎么办。保留草稿和核准稿。一级严重事件对外通报须先取得产品发起人批准，能查到批准人、时刻和对应版本。
+
+**获准、发出和送达要分别取证。** 核对[通报发出后的送达情况](../chapters/service.md#notice)。对照核准稿核实实际发给谁、何时发、发了什么。按服务级别协议（SLA）的起算点和时限逐一查送达记录，确认受影响客户及时收到了准确通报。只有发送记录的对象仍待核实，不能计作已送达。另列触发的监管或法律通知及办理状态。
+
+**加速安排。** 影响客户的事件必须处理通报，未发生这类事件时可省。
+
+[原卡 approved incident comms](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/approved-incident-comms.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L54-L68)
+
+### 收入报告（L606） {#aws-l606}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责，[销售与市场专业](./roles.md#role-13)共同承担。
+
+从合同与客户管理记录追到账单和财务确认，按客群与套餐分别列年度和月度经常性收入、签约额、确认收入，解释账单与收入的差异。已签未履行的金额怎样处理，见[一笔钱要算几次](../chapters/operation.md#economics)。
+
+跟踪期初同一批客户，分开收缩、流失和[增购](#aws-l624)，展示原有收入留存及叠加增购后的净留存。另列新客贡献。用商机覆盖、成交率、平均合同额和实际折扣解释偏差，分别对照最初商业论证和当前计划。
+
+**加速安排。** 产品尚未变现时可省。
+
+[原卡 revenue report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/revenue-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L41-L53)
+
+### 毛利、获客成本与客户终身价值（L607） {#aws-l607}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责，[业务分析师](./roles.md#role-3)、[架构师](./roles.md#role-5)共同承担。
+
+把收入和服务成本放回同一期间、套餐与客群。将基础设施、支持、许可、支付处理分别计入相应成本，说明共享费用如何分摊。按渠道查获客成本及趋势，用续用和增购实绩估计客户终身价值，算出[靠毛利收回获客投入要多久](../chapters/operation.md#payback)。
+
+回查商业论证中的留存和单位成本假设。分清折扣、支持负荷和扩容对毛利的影响，对照[容量预测](#aws-l637)列出主要改进办法，每一项指明负责人。
+
+**加速安排。** 尚未变现时可省。
+
+[原卡 margin & CAC/LTV report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/margin-cac-ltv-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L15-L27)
+
+### 监控看板与告警（L608） {#aws-l608}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+从服务承诺选观测点。逐服务展示延迟、可用性、资源饱和度和结果正确性。以相同窗口的服务水平目标计算错误预算消耗速率，让值班人员看出按当前速度还能支撑多久。核对架构里的外部服务和合作方是否也有健康信号。
+
+每条告警注明严重程度、通知去向和处置手册，写清静默时段、去重与升级规则。用户报告和看板不一致时，先查[哪些人没有进入统计](../chapters/service.md#coverage)。
+
+**加速安排。** 必须能监测服务是否正常。
+
+[原卡 monitoring dashboards & alerts](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/monitoring-dashboards-alerts.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L304-L316)
+
+### 事件调查报告（L609） {#aws-l609}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+从最早的告警、用户报告或监测异常起，按协调世界时（UTC）列出每次操作、执行人和观察到的效果，包括没有奏效的缓解尝试。对照部署、配置、处置对话、工单和伙伴状态，量出哪些客户的哪些任务受影响、持续多久。
+
+写清调查结束时已经恢复到哪一步，列出仍受阻的请求和待追查的事项，供[根因分析](#aws-l610)与[客户跟进](#aws-l627)使用。服务重新响应时，原请求可能仍在处理中，须另查[业务恢复范围](../chapters/service.md#recovery)。
+
+**加速安排。** 发生事件时必需。
+
+[原卡 incident investigation report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/incident-investigation-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L278-L290)
+
+### 根因分析报告（L610） {#aws-l610}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[架构师](./roles.md#role-5)、[开发人员](./roles.md#role-9)共同承担。
+
+沿调查时间线向前追，查明配置、发布、迁移、架构和组织分工怎样共同造成了故障条件。用事发窗口的遥测、历史同类事件和威胁模型解释为何当时才发现、为何误报掩盖了信号、哪一步拖慢了缓解。
+
+标明事件类别和复发情况。把技术、流程、组织上的促成因素分别连到有负责人和期限的改进行动。仅写最后一次操作，无法判断换一个人是否还会复发。
+
+**加速安排。** 一级严重事件复盘必需，其他情形可省独立报告。
+
+[原卡 root cause analysis report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/root-cause-analysis-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L330-L342)
+
+### 事件复盘（L611） {#aws-l611}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+面向未参加处置的工程人员，从[调查记录](#aws-l609)、[根因分析](#aws-l610)和当时的[客户通报](#aws-l605)还原影响与持续时间。用当事人当时能取得的信息解释检测与响应，说明哪些做法减小了损失、哪些条件妨碍了行动，避免归咎个人。
+
+随文链接调查与根因原件。给每项改进指定负责人、到期日和当前状态，让下一次评审能查到落实情况。
+
+**加速安排。** 达到团队约定的复盘门槛时必需。
+
+[原卡 incident postmortem](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/incident-postmortem.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L291-L303)
+
+### 灾难恢复测试结果（L612） {#aws-l612}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+按预案实做恢复，标明服务、区域和数据集，逐步记下观察和偏离手册之处。测量从中断到恢复可用的耗时，对照恢复时间目标（RTO）。再查恢复到哪个数据时点，用可能损失的数据时间窗口对照恢复点目标（RPO）。
+
+恢复后验证数据完整性，列明缺陷整改办法和下次演练日期。演练合格只说明受测条件下具备相应能力，某次中断中客户提交的事项是否保留，仍须核实原记录。
+
+**加速安排。** 首轮数据损失风险可接受且无其他强制要求时可省。
+
+[原卡 DR test results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/dr-test-results.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L265-L277)
+
+### 成本与容量报告（L613） {#aws-l613}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责，[架构师](./roles.md#role-5)共同承担。
+
+将供应商账单、预留和续期约定与使用监控核对，按服务、环境拆出计算、存储、出网、许可等开支。至少选一个能反映业务的分母，如每笔成功交易，观察单位成本的走势。
+
+结合容量测试说明当前和预期增长下各有多少余量。用数据区分价格变化、业务量增长和资源浪费，为每项优化估算节省额并指定负责人，供[毛利复核](#aws-l607)使用。
+
+**加速安排。** 小规模试用可先每周核看云账单。
+
+[原卡 cost & capacity report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/cost-capacity-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L252-L264)
+
+### 生产问题优先清单（L614） {#aws-l614}
+
+工作产物（Artifact）。[站点可靠性工程师](./roles.md#role-7)主责。
+
+汇合告警和错误预算消耗、事件、根因、客服升级、架构偏差与扫描结果。逐项说明症状、严重程度、客户影响、来源和已有变通办法，再决定先处理什么。
+
+关联相应事件与复盘，提出负责人和目标版本。标记待办、处理中、已完成或暂缓，暂缓时留下理由。产品负责人可据此权衡修复与新需求。
+
+**加速安排。** 可共用一块缺陷看板。
+
+[原卡 prioritized prod issue log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/prioritized-prod-issue-log.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L317-L329)
+
+### 审计证据（L615） {#aws-l615}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+从适用框架和控制要求反查审计期间的执行记录，每份证据指向至少一项控制及所属框架。沿权限复核、变更批准、依赖修补、备份恢复测试、漏洞扫描与整改，核实记录覆盖了哪些对象和时段。
+
+列明安全培训及意识教育完成率，关联范围内每起事件的响应材料。把缺证的控制单列，交审计人员判断其影响，收齐文件本身不能给出[鉴证意见](#aws-l619)。
+
+**加速安排。** 有适用审计要求时必需。
+
+[原卡 audit evidence](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/audit-evidence.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L184-L196)
+
+### 依赖项补丁落实情况（L616） {#aws-l616}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责，[站点可靠性工程师](./roles.md#role-7)、[开发人员](./roles.md#role-9)共同承担。
+
+以软件物料清单、组件和容器扫描、告警及漏洞通报核对生产实物。逐个漏洞列明通用漏洞编号（CVE）、严重度、受影响组件、修补状态、上线版本及部署日期。开发分支已更新，生产仍可能运行旧组件。
+
+按实际经过时间核算修复时限达标情况。例外说明理由与补偿控制，未结项写明责任人和期限，供运行人员安排修补、审计人员查证。
+
+**加速安排。** 已知漏洞必须处理。
+
+[原卡 patched dependencies](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/patched-dependencies.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L210-L222)
+
+### 安全监控告警（L617） {#aws-l617}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责，[站点可靠性工程师](./roles.md#role-7)共同承担。
+
+沿威胁模型检查检测覆盖，标明安全信息与事件管理、终端检测与响应、身份系统和应用防火墙的接入状态。逐类配处置手册，为每条规则指定严重程度和接收方。
+
+逐条跟踪误报率和调校历史，记录当前告警分诊到哪一步。将复盘与权限复核发现的遗漏带回规则，辨认告警变少究竟源于风险下降还是观测缺失。
+
+**加速安排。** 涉及敏感数据时必需，其余可先用平台默认设置。
+
+[原卡 security monitoring alerts](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/security-monitoring-alerts.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L236-L248)
+
+### 安全事件复盘（L618） {#aws-l618}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+依响应手册和证据保全记录，在允许的披露范围内核告警、日志与调查结论。记录事件分类、受影响的数据及数据主体，按时间列出发现、遏制、清除与恢复的关键节点。
+
+查明涉及哪些监管方、分别承担哪些通知义务以及履行状态。普通[客户通报](#aws-l605)不能代替法定披露。列出缺失或失效的控制，指定整改负责人和期限。
+
+**加速安排。** 发生安全事件时必须开展。
+
+[原卡 security incident postmortems](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/security-incident-postmortems.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L223-L235)
+
+### 审计报告或鉴证意见（L619） {#aws-l619}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+先读意见适用的系统、服务、地点和期间，再看审计人员据[哪些材料](#aws-l615)、用什么方法测试了哪些控制。逐项核对例外、管理层回应和带日期的整改承诺。
+
+列明审计师意见，与上期鉴证对照。向客户答复尽调问题时，先确认其所用服务和期间是否落在意见范围内。
+
+**加速安排。** 没有正式审计要求时可省。
+
+[原卡 audit report / attestation](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/audit-report-attestation.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L197-L209)
+
+### 访问权限复核结果（L620） {#aws-l620}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+逐系统列出现有访问名单和复核频率，对照入职、调岗、离职记录及上次复核。每个账户由主管确认保留、变更或撤销，列出无主账号和异常权限及处置情况。
+
+汇总期间内的特权使用、复核完成率和例外理由。调查事发时谁能操作，要把当时的生效权限与后来的复核结论分开。
+
+**加速安排。** 简化时可按季度复核一次。
+
+[原卡 access review results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/access-review-results.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L171-L183)
+
+### 客户启用记录（L621） {#aws-l621}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+客户开通账号以后做成了什么？按用户类型或套餐定义[第一次取得有用结果](../chapters/operation.md#adoption)的标志，结合激活事件、用户旅程与支持记录，按批次比较从开始到取得价值用了多久。
+
+逐个账户记录实际提供的引导，列出卡住的客户和原因，说明客户成功团队怎样接手、产品方怎样收到反馈。原卡称 activated customers，这里可查的是启用记录。仅有登录记录还不能判断用户是否受益。
+
+**加速安排。** 可先列出确已登录并使用产品的人。
+
+[原卡 activated customers](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/activated-customers.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L409-L421)
+
+### 客户健康评分与风险名单（L622） {#aws-l622}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+把启用和后续使用、工单量及情绪、净推荐值、账款、客户反馈和管理层参与情况放在一起。写清评分构成与权重，给范围内每个账户列出当期分数和变化方向，标出未来两个季度到期的续约。
+
+风险账户要能查到客户成功经理、挽留行动的负责人、进展和下一步。同样的低分，使用受阻与账单争议需要不同的人接手。
+
+**加速安排。** 客户少到能逐一掌握时可省。
+
+[原卡 health scores & at-risk list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/health-scores-at-risk-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L448-L460)
+
+### 续约与增购商机（L623） {#aws-l623}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+结合合同和[风险名单](#aws-l622)，逐户核对续约日期与金额、实际使用、反馈、双方高层支持人以及业务回顾周期和下次日期。每个增购机会估算年度经常性收入，标出把握程度及相应权重。
+
+把成交障碍、产品诉求和一名负责人落到每个机会。预测时保留未加权金额和权重，签约后才有依据查[预期与实签的差距](#aws-l624)。
+
+**加速安排。** 无商业销售活动时可省。
+
+[原卡 renewal & expansion pipeline](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/renewal-expansion-pipeline.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L487-L499)
+
+### 续约与增购签约结果（L624） {#aws-l624}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责，[销售与市场专业](./roles.md#role-13)共同承担。
+
+从原商机追到报价、合同和账单。续约列实签金额与期限，升级和增购列实际新增年度经常性收入。给出折扣理由，未续约的客户按原因编码，保留在原客群中。
+
+分客户成功经理和客群比较预测与实际。这份签约记录用来重估留存和后续收入，确认多少收入还须查[收入报告](#aws-l606)。
+
+**加速安排。** 无商业销售活动时可省。
+
+[原卡 renewal & expansion bookings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/renewal-expansion-bookings.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L474-L486)
+
+### 成交与失单分析（L625） {#aws-l625}
+
+工作产物（Artifact）。[销售与市场专业](./roles.md#role-13)主责。
+
+从已结束的商机中按客群与交易规模比较成交、失单趋势。用客户原话、内部访谈和报价记录核实销售周期与价格影响，分别给成交和失单原因排序，附上支持判断的证据。
+
+逐个竞争对手列出现次数和同场胜率，统计失单中提到的产品缺口及频次。产品负责人据此选取值得追查的机会，销售人员据此调整答复。
+
+**加速安排。** 没有销售活动时可省。
+
+[原卡 win-loss insights](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/win-loss-insights.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L393-L405)
+
+### 已分诊的工单队列（L626） {#aws-l626}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+按[现行支持流程](#aws-l565)给每张工单确定严重程度、处理优先级、适用服务时限及起算时间，用统一标签分类，指派给具体层级或人员。核对版本、客户处境和已有知识，关联匹配的已知问题与已用的变通办法。
+
+队列显示等待时长、剩余时间和升级标记，让当班人员在违约前发现谁仍没得到帮助。转交前先说清[谁继续向客户答复](../chapters/service.md#support)。
+
+**加速安排。** 早期可用共享沟通渠道集中处理。
+
+[原卡 triaged ticket queue](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/triaged-ticket-queue.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L513-L525)
+
+### 客户问题解决记录（L627） {#aws-l627}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+保留客户对问题的原话，沿工单、版本、已知问题与工程答复写清查过什么、发现什么、实际提供了什么办法。临时办法注明适用条件和限制。分别核算首次响应时间和总解决用时，记录客户确认、满意度及知识库和产品反馈标签。
+
+系统能受理新请求时，再查原申请能否继续、原受理日和期限怎样处理。需要替代安排、补偿或申诉时，交有权者决定，再核实当事人实际能否使用。客户尚未确认就保留未知，写明[未决事项由谁跟进](../chapters/service.md#remedy)。
+
+**加速安排。** 能直接帮助用户解决时可直接答复。
+
+[原卡 customer resolution](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/customer-resolution.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L422-L434)
+
+### 已知问题清单（L628） {#aws-l628}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+从工单、调查和版本说明中提炼客户能辨认的症状。逐项列明受影响的版本、套餐或地区，可用的变通办法和限制，给出有依据的预计修复时间，未定时明确说明。
+
+关联工单或变更请求，注明调查进展、首次发现与最近更新时间。确认修复后从现行清单移出。曾受影响的客户是否都能继续办理，仍回到各自的[解决记录](#aws-l627)核对。
+
+**加速安排。** 可在简短的共享文档中维护。
+
+[原卡 known-issues list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/known-issues-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L461-L473)
+
+### 升级处理工单（L629） {#aws-l629}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+一线无法继续处理时，随原单交代客户及账户背景、影响范围、可能的收入损失、环境和产品版本。把复现步骤、预期与实况并列，逐项列出支持人员试过的办法和结果。
+
+依据升级规则建议严重程度和接收团队。让开发、安全或可靠性人员知道从哪一步接着查，支持人员能继续向客户交代进度。
+
+**加速安排。** 小组沟通渠道能完成升级时可省独立工单。
+
+[原卡 escalated issue ticket](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/escalated-issue-ticket.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L435-L447)
+
+### 客户自助知识库（L630） {#aws-l630}
+
+工作产物（Artifact）。[技术写作者](./roles.md#role-12)主责。
+
+按用户类型或套餐选择常见任务。用当前功能说明、用户指南、工单和已知问题校验每一步，按观察结果给出排障分支，说明仍不能解决时到哪里求助。
+
+按统一的主题或用户分类组织问答，让搜索词、目录和产品内帮助入口相互对应。逐篇记录浏览量、有用评价和减少求助的情况。还要结合[客户反馈](#aws-l634)检查读者是否放弃了尝试。
+
+**加速安排。** 用户很少且可逐一直接帮助时可省。
+
+[原卡 customer-facing knowledge base](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/customer-facing-knowledge-base.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L377-L389)
+
+### 业务表现报告（L631） {#aws-l631}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+把获批商业论证中的目标同指标看板、收入、续约增购、实际采用和支持趋势对齐。逐项列实绩与目标，至少对照一个此前期间，再分客群或批次看差异。
+
+标出异常、可能原因和数据质量限制。把证据尚不能回答、需要管理层取舍的问题交给[业务评审](#aws-l632)，避免总体改善掩盖某一批客户持续受损。
+
+**加速安排。** 现有看板已能回答这些问题时可省独立报告。
+
+[原卡 business performance report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/business-performance-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L87-L99)
+
+### 业务评审决定（L632） {#aws-l632}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+把[业务表现](#aws-l631)与[运行风险](#aws-l604)放到同一次评审，结合业务分析师的解释，核实谁有权决定投入、价格、扩展或方向。对每个事项写明哪次评审、何日作了什么决定，哪些明确延期、哪些已上报。
+
+将责任人、后续行动及由此调整的预测或计划与决定放在一起。下次据此核查落实情况。决定已经作出，仍须另查[收益兑现情况](#aws-l633)。
+
+**加速安排。** 小组内部已有相应决定权时可省专门安排。
+
+[原卡 business review decisions](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/business-review-decisions.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L69-L83)
+
+### 持续收益跟踪（L633） {#aws-l633}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+逐项回看获批的收益计划、商业论证和[发布前基线](#aws-l549)，将基线、目标、实绩、差距与趋势列在同一口径下。核对同期流程改动、客户结构和反馈，写明归因方法及已知干扰因素。
+
+哪些假设还成立，哪些风险会影响兑现？注明下次评审时间。若只看见指标改善，却无法分离其他变化的影响，就区分[观察到的变化和产品贡献](../chapters/operation.md#decision)。
+
+**加速安排。** 可直接在指标看板上跟踪。
+
+[原卡 ongoing benefits tracking](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/ongoing-benefits-tracking.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L100-L112)
+
+### 客户支持与反馈趋势（L634） {#aws-l634}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+按问题类别与发布版本追踪工单量，用数字指出新增主要来自哪里，列出严重程度分布、升级比例、自助分流率和知识库效果。结合[分类工单](#aws-l635)、解决记录和客户风险名单解释变化。
+
+将客户原话按主题归纳，对照净推荐值和版本变化。把证据指向的改进建议分别交给产品、技术写作或支持负责人，说明下一步由谁处理。
+
+**加速安排。** 反馈少到能逐条阅读时可省专门分析。
+
+[原卡 support/VoC trend analysis](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/support-voc-trend-analysis.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L113-L125)
+
+### 带分类标签的工单数据集（L635） {#aws-l635}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责。
+
+以分诊和解决记录为底稿，统一产品区域、功能、用户类型和根因标签的含义。逐单保留版本、套餐、客群、严重度、客户情绪或满意度，关联账户，供需要时按收入衡量影响。
+
+抽取相同工单让不同人员标注，核对标签是否准确、彼此是否一致。分类办法变更时，在解释[反馈趋势](#aws-l634)前先核差异是否来自口径变化。
+
+**加速安排。** 工单量低时可省独立数据集。
+
+[原卡 tagged support-ticket dataset](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/tagged-support-ticket-dataset.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L500-L512)
+
+### 架构健康报告（L636） {#aws-l636}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+把延迟、可用性、吞吐量和成本实测值同非功能目标对照。逐服务检查耦合程度、一次请求向外调用的范围和依赖健康。沿监测、事件根因和近期架构决定定位实际实现偏离原设计的地方。
+
+用遥测说明热点和技术债在何处积累。给每项改进建议附上粗略工作量，让决策人能与其他投入比较。
+
+**加速安排。** 小组自行承担架构工作时可省独立报告。
+
+[原卡 architectural health report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/architectural-health-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L129-L141)
+
+### 扩展准备评估（L637） {#aws-l637}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+依据业务预测估计客户数、每秒请求数和数据量的增长，结合[成本容量](#aws-l613)、架构健康、性能与韧性测试，逐层列出现在和预计的饱和度。把供应商及云资源限制计入瓶颈上限，估算何时触及。
+
+逐个方案比较收益、费用和不行动的风险，给出投资次序。先处理最早可能影响服务承诺的限制，说明增长慢于预期时哪些投入可以推迟。
+
+**加速安排。** 短期远未接近规模上限时可省。
+
+[原卡 scale-readiness report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/scale-readiness-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L155-L167)
+
+### 架构调整记录（L638） {#aws-l638}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+从事件、根因、健康评估或扩展预测说明为什么要改。每项调整新增一份架构决定记录或用新记录取代旧决定，链接促成变更的依据，同步修订架构说明和实现约定。
+
+把修订后的非功能目标写成可测阈值，列明停用旧模式和替换组件的迁移次序。让开发和运行人员能找出当前适用的决定，再按实际部署核哪些变化已经生效。
+
+**加速安排。** 可随新发现直接更新架构决定记录。
+
+[原卡 architecture updates](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/architecture-updates.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L142-L154)
+
+### 常态运行交接（L639） {#aws-l639}
+
+实际结果（Outcome）。[项目经理](./roles.md#role-8)主责。
+
+发布稳定后，逐个运行领域查明由谁持续负责。用已开展的评审、已出具的报告和实际可用的升级安排，核对接任者能否按约定节奏工作。只有一份[例会日历](#aws-l640)，还不能据此判断交接完成。
+
+把仍须履行的责任交给明确的接任者，再归档项目期的风险、假设、问题、依赖、变更控制和治理资料，保留项目经理的结项签认。项目可以结束，持续服务和对客户的承诺仍由接任者履行。
+
+**加速安排。** 同一小组始终承担产品运行时可省独立交接。
+
+[原卡 steady-state operating handoff](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/outcomes/steady-state-operating-handoff.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L359-L373)
+
+### 运行评审例会（L640） {#aws-l640}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+根据常态分工和已有治理日历安排评审。逐次说明目的、频率、参与人、标准议程及必需输入，链接相应的运行表现、业务、毛利、架构和安全报告。
+
+备好决定记录格式和归档位置，跨次跟踪行动及负责人。两次会议之间若出现不能等的事，写清何时向谁升级。会议安排供人查阅，实际作出的[业务决定](#aws-l632)另查。
+
+**加速安排。** 小组例行会议已覆盖时可合并。
+
+[原卡 operating review meetings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/operating-review-meetings.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L346-L358)

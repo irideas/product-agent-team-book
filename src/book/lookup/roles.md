@@ -2,13 +2,13 @@
 
 同一份需求，谁负责把它说清，谁能批准，谁要兑现？先按下面的专业分工找到工作依据，再查[实际任职及授权](../chapters/appointments.md#appointment)。例如，业务分析师负责组织需求评议，执行方确认各自的承接条件，有权人据自己的授权作决定。三者可以由同一个人参与，却要分别说明依据。
 
-## 发现、定义、设计、规划、建设、验证与开放的专业分工 {#definition}
+## 发现、定义、设计、规划、建设、验证、开放与运行的专业分工 {#definition}
 
-角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。下列链接按发现、定义、设计、规划、建设、验证、开放的顺序排列。**主责**按成果原卡的 Primary owner 归属，与样例角色表的 A 栏对读。建设阶段的最小可行产品（L402）在开发人员和产品负责人的角色表中均未单列，主责取自原卡。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
+角色名链接到 [AWS 固定样例](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/tree/55797ac5ec31797af12d50e199377c4d7e00d060/roles)中对应的角色说明。下列链接按发现、定义、设计、规划、建设、验证、开放、运行的顺序排列。**主责**按成果原卡的 Primary owner 归属，与样例角色表的 A 栏对读。建设阶段的最小可行产品（L402）在开发人员和产品负责人的角色表中均未单列，主责取自原卡。**共同承担**按 R 栏列出。阅读材料、提出意见或在下游使用某项成果，本身不产生这两种责任。
 
 [从实践查所需依据](./results.md#practices)，可按具体任务核对下游怎样使用这些成果。
 
-发现阶段由八类专业角色分任二十一项主责，定义阶段有十类专业角色分任三十三项主责。定义阶段另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。设计阶段由七类角色分任三十五项主责，其中十三项还有其他角色共同承担。规划阶段由九类角色分任三十四项主责，其中十项另有共同承担者。建设阶段由九类角色分任三十七项主责，其中九项另有共同承担者。验证阶段由十二类角色分任二十九项主责，其中十七项另有共同承担者。开放阶段由十三类角色分任三十一项主责，其中十项另有共同承担者。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
+发现阶段由八类专业角色分任二十一项主责，定义阶段有十类专业角色分任三十三项主责。定义阶段另有一项[跨专业需求确认](./results.md#aws-l199)，由实际承担相应工作的各方分别确认。原卡中的 All roles 指这些执行方。样例未单列主责或共同承担的专业，仍可能是其中必需的一方。设计阶段由七类角色分任三十五项主责，其中十三项还有其他角色共同承担。规划阶段由九类角色分任三十四项主责，其中十项另有共同承担者。建设阶段由九类角色分任三十七项主责，其中九项另有共同承担者。验证阶段由十二类角色分任二十九项主责，其中十七项另有共同承担者。开放阶段由十三类角色分任三十一项主责，其中十项另有共同承担者。运行阶段由九类角色分任三十七项主责，其中八项另有共同承担者。谁可以代表团队确认、换任后哪些承诺仍有效，见[谁能确认承担范围](../chapters/organization.md#role-signoff)。
 
 ### 产品发起人 {#role-1}
 
@@ -27,6 +27,8 @@
 **主责**　验证阶段的[面向开放的综合就绪评估](./results.md#aws-l472)、[首批开放人群获批](./results.md#aws-l473)、[开放日期承诺](./results.md#aws-l474)、[已知问题与风险接受决定](./results.md#aws-l475)、[面向市场和分析师的预先说明](./results.md#aws-l476)。
 
 **主责**　开放阶段的[董事会与投资人发布说明](./results.md#aws-l536)、[内部发布通告](./results.md#aws-l537)、[发布当天的实时状态](./results.md#aws-l538)、[继续或回退决定](./results.md#aws-l539)、[分析师意见与媒体报道](./results.md#aws-l540)、[团队贡献与有效做法](./results.md#aws-l541)。
+
+**主责**　运行阶段的[运行表现评审](./results.md#aws-l604)、[事件通报的批准与送达](./results.md#aws-l605)、[收入报告](./results.md#aws-l606)、[毛利、获客成本与客户终身价值](./results.md#aws-l607)、[业务评审决定](./results.md#aws-l632)。
 
 **共同承担**　发现阶段的[商业论证](./results.md#aws-l122)、[利益相关者分布](./results.md#aws-l123)、[可行性初评](./results.md#aws-l124)。
 
@@ -62,6 +64,8 @@
 
 **共同承担**　开放阶段的[法律许可](./results.md#aws-l548)、[发布前指标基线](./results.md#aws-l549)、[定价与套餐方案](./results.md#aws-l558)。
 
+**共同承担**　运行阶段的[业务评审决定](./results.md#aws-l632)。
+
 ### 业务分析师 {#role-3}
 
 [Business Analyst](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/business-analyst.md)　把用户的工作、流程和业务规则转成可核对的要求。遇到监管限制或质量目标，查清哪条要求受影响，并把对应判据和变更依据交给设计与测试。负责组织需求获准，并不因此获得批准权。
@@ -80,6 +84,8 @@
 
 **主责**　开放阶段的[发布前指标基线](./results.md#aws-l549)、[发布关键指标实时看板](./results.md#aws-l562)、[业务流程切换](./results.md#aws-l564)。
 
+**主责**　运行阶段的[业务表现报告](./results.md#aws-l631)、[持续收益跟踪](./results.md#aws-l633)、[客户支持与反馈趋势](./results.md#aws-l634)。
+
 **共同承担**　发现阶段的[用户画像](./results.md#aws-l129)。
 
 **共同承担**　定义阶段的[非功能需求文档](./results.md#aws-l184)、[适用法规清单](./results.md#aws-l186)。
@@ -89,6 +95,8 @@
 **共同承担**　规划阶段的[可承接的交付工作项](./results.md#aws-l326)。
 
 **共同承担**　建设阶段的[商业论证复核或重估](./results.md#aws-l395)。
+
+**共同承担**　运行阶段的[毛利、获客成本与客户终身价值](./results.md#aws-l607)。
 
 ### 界面与用户体验设计师 {#role-4}
 
@@ -122,6 +130,8 @@
 
 **主责**　开放阶段的[回退安全性确认](./results.md#aws-l542)、[发布期间的架构信号](./results.md#aws-l543)。
 
+**主责**　运行阶段的[架构健康报告](./results.md#aws-l636)、[扩展准备评估](./results.md#aws-l637)、[架构调整记录](./results.md#aws-l638)。
+
 **共同承担**　发现阶段的[可行性初评](./results.md#aws-l124)、[战略契合说明](./results.md#aws-l137)。
 
 **共同承担**　定义阶段的[商业模式决定](./results.md#aws-l169)、[数据清单与分级](./results.md#aws-l176)、[解决方案建议](./results.md#aws-l178)、[变更影响分析](./results.md#aws-l181)、[能力差距分析](./results.md#aws-l182)、[定义阶段出口决定](./results.md#aws-l200)。
@@ -131,6 +141,8 @@
 **共同承担**　规划阶段的[项目组合优先次序决定](./results.md#aws-l320)。
 
 **共同承担**　验证阶段的[生产就绪评议签认](./results.md#aws-l481)、[性能测试报告](./results.md#aws-l485)。
+
+**共同承担**　运行阶段的[毛利、获客成本与客户终身价值](./results.md#aws-l607)、[根因分析报告](./results.md#aws-l610)、[成本与容量报告](./results.md#aws-l613)。
 
 ### 安全与合规专业 {#role-6}
 
@@ -150,6 +162,8 @@
 
 **主责**　开放阶段的[法律许可](./results.md#aws-l548)。
 
+**主责**　运行阶段的[审计证据](./results.md#aws-l615)、[依赖项补丁落实情况](./results.md#aws-l616)、[安全监控告警](./results.md#aws-l617)、[安全事件复盘](./results.md#aws-l618)、[审计报告或鉴证意见](./results.md#aws-l619)、[访问权限复核结果](./results.md#aws-l620)。
+
 **共同承担**　设计阶段的[风险处置决定获核准](./results.md#aws-l246)、[设计对需求的覆盖核对](./results.md#aws-l267)。
 
 **共同承担**　建设阶段的[已评议代码](./results.md#aws-l405)。
@@ -168,6 +182,8 @@
 
 **主责**　开放阶段的[关键指标数据管道](./results.md#aws-l563)。
 
+**主责**　运行阶段的[监控看板与告警](./results.md#aws-l608)、[事件调查报告](./results.md#aws-l609)、[根因分析报告](./results.md#aws-l610)、[事件复盘](./results.md#aws-l611)、[灾难恢复测试结果](./results.md#aws-l612)、[成本与容量报告](./results.md#aws-l613)、[生产问题优先清单](./results.md#aws-l614)。
+
 **共同承担**　设计阶段的[设计安全与合规批准](./results.md#aws-l257)。
 
 **共同承担**　规划阶段的[部署操作手册](./results.md#aws-l344)。
@@ -175,6 +191,8 @@
 **共同承担**　验证阶段的[迁移手册演练结果](./results.md#aws-l480)、[性能测试报告](./results.md#aws-l485)。
 
 **共同承担**　开放阶段的[发布窗口趋于稳定](./results.md#aws-l553)。
+
+**共同承担**　运行阶段的[依赖项补丁落实情况](./results.md#aws-l616)、[安全监控告警](./results.md#aws-l617)。
 
 ### 项目经理 {#role-8}
 
@@ -193,6 +211,8 @@
 **主责**　验证阶段的[验证执行计划](./results.md#aws-l498)、[开放准备进展材料](./results.md#aws-l499)、[缺陷状态与分类处置安排](./results.md#aws-l500)。
 
 **主责**　开放阶段的[发布现场执行安排](./results.md#aws-l544)、[发布沟通执行记录](./results.md#aws-l545)、[开放决策材料](./results.md#aws-l546)。
+
+**主责**　运行阶段的[常态运行交接](./results.md#aws-l639)、[运行评审例会](./results.md#aws-l640)。
 
 **共同承担**　定义阶段的[依赖清单](./results.md#aws-l185)、[工作量估算](./results.md#aws-l191)。
 
@@ -223,6 +243,8 @@
 **共同承担**　验证阶段的[已分类处置的用户验收缺陷](./results.md#aws-l493)、[经验证的关键指标遥测](./results.md#aws-l495)。
 
 **共同承担**　开放阶段的[关键指标数据管道](./results.md#aws-l563)。
+
+**共同承担**　运行阶段的[根因分析报告](./results.md#aws-l610)、[依赖项补丁落实情况](./results.md#aws-l616)。
 
 ### 质量与测试人员 {#role-10}
 
@@ -270,6 +292,8 @@
 
 **主责**　开放阶段的[功能说明](./results.md#aws-l554)、[用户指南](./results.md#aws-l555)。
 
+**主责**　运行阶段的[客户自助知识库](./results.md#aws-l630)。
+
 ### 销售与市场专业 {#role-13}
 
 [Sales & Marketing](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/sales-marketing.md)　提出先面向哪些客户、通过什么渠道传达怎样的价值。草案中的定价假设需要验证，向客户承诺条件还要核定价和签约权限。
@@ -280,11 +304,15 @@
 
 **主责**　开放阶段的[市场推广材料](./results.md#aws-l556)、[对外发布公告](./results.md#aws-l557)、[定价与套餐方案](./results.md#aws-l558)、[销售及支持人员的培训结果](./results.md#aws-l559)、[发布邮件与通知](./results.md#aws-l560)、[正式运行的销售流程](./results.md#aws-l566)。
 
+**主责**　运行阶段的[成交与失单分析](./results.md#aws-l625)。
+
 **共同承担**　建设阶段的[设计合作方承诺](./results.md#aws-l396)。
 
 **共同承担**　验证阶段的[面向市场和分析师的预先说明](./results.md#aws-l476)、[已招募的用户验收群体](./results.md#aws-l492)。
 
 **共同承担**　开放阶段的[分析师意见与媒体报道](./results.md#aws-l540)。
+
+**共同承担**　运行阶段的[收入报告](./results.md#aws-l606)、[续约与增购签约结果](./results.md#aws-l624)。
 
 ### 客户支持与客户成功专业 {#role-14}
 
@@ -295,5 +323,7 @@
 **主责**　验证阶段的[已招募的用户验收群体](./results.md#aws-l492)。
 
 **主责**　开放阶段的[正式运行的客户支持流程](./results.md#aws-l565)。
+
+**主责**　运行阶段的[客户启用记录](./results.md#aws-l621)、[客户健康评分与风险名单](./results.md#aws-l622)、[续约与增购商机](./results.md#aws-l623)、[续约与增购签约结果](./results.md#aws-l624)、[已分诊的工单队列](./results.md#aws-l626)、[客户问题解决记录](./results.md#aws-l627)、[已知问题清单](./results.md#aws-l628)、[升级处理工单](./results.md#aws-l629)、[带分类标签的工单数据集](./results.md#aws-l635)。
 
 **共同承担**　开放阶段的[销售及支持人员的培训结果](./results.md#aws-l559)。
