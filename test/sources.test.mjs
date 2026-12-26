@@ -53,7 +53,7 @@ test('选稿符合独立交验依据，源和导航一起丢失仍会报错', ()
   check(current, links)
   const missing = approved.at(-1)
   assert.throws(() => check(current.filter(path => path !== missing), links.slice(0, -1)), assert.AssertionError)
-  for (const name of ['work', 'methods', 'behavior', 'formal', 'investment', 'solution', 'implementation', 'acceptance']) {
+  for (const name of ['work', 'methods', 'behavior', 'formal', 'investment', 'solution', 'implementation', 'acceptance', 'service', 'operation']) {
     const omit = paths => paths.filter(path => path !== 'chapters/' + name + '.md')
     assert.throws(() => check(omit(current), omit(links)), assert.AssertionError)
   }

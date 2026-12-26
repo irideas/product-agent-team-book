@@ -49,7 +49,9 @@ const sidebar: DefaultTheme.SidebarItem[] = [
         { text: '体验', link: '/chapters/experience' },
         { text: '方案', link: '/chapters/solution' },
         { text: '实现', link: '/chapters/implementation' },
-        { text: '交验', link: '/chapters/acceptance' }
+        { text: '交验', link: '/chapters/acceptance' },
+        { text: '服务', link: '/chapters/service' },
+        { text: '经营', link: '/chapters/operation' }
       ]
     }]
   }
