@@ -137,6 +137,35 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
     sidebar,
     lookup,
     socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+          modal: {
+            displayDetails: '显示详细列表',
+            resetButtonTitle: '清空搜索',
+            backButtonTitle: '关闭搜索',
+            noResultsText: '没有匹配结果',
+            footer: {
+              selectText: '选择',
+              selectKeyAriaLabel: '回车',
+              navigateText: '导航',
+              navigateUpKeyAriaLabel: '上箭头',
+              navigateDownKeyAriaLabel: '下箭头',
+              closeText: '关闭',
+              closeKeyAriaLabel: 'Esc'
+            }
+          }
+        },
+        async _render(src, env, md) {
+          // 实际书目和唯一查阅共用源；不另维护搜索页名单。
+          if (!selected.has(env.relativePath)) return ''
+          const html = await md.renderAsync(src, env)
+          return env.frontmatter?.search === false ? '' : html
+        }
+      }
+    },
     nav: sidebar.filter(group => group.items).map(group => ({
       text: group.text!,
       link: group.items![0].link!,
