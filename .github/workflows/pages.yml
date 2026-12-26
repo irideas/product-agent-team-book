@@ -8,6 +8,12 @@ on:
         options: [prepare, publish, restore]
         default: prepare
         required: true
+      source_policy:
+        description: Current exact formal source, explicitly authorized mechanism-only continuity, or separately authorized old original preparation
+        type: choice
+        options: [current-exact, mechanism-only, restore-original]
+        default: current-exact
+        required: true
       dispatch_sha:
         description: Exact authorized commit of this preparation workflow
         type: string
@@ -75,6 +81,10 @@ on:
         description: Exact prior Pages transport artifact ID
         type: string
         required: false
+      transport_tar_sha256:
+        description: Independently recorded inner Pages transport tar SHA-256
+        type: string
+        required: false
       transport_platform_sha256:
         description: Independently recorded prior transport native ZIP SHA-256
         type: string
@@ -91,6 +101,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       PURPOSE: ${{ inputs.purpose }}
+      SOURCE_POLICY: ${{ inputs.source_policy }}
       DISPATCH_SHA: ${{ inputs.dispatch_sha }}
       DISPATCH_REF: ${{ inputs.dispatch_ref }}
       ORIGINAL_KIND: ${{ inputs.kind }}
@@ -118,7 +129,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: ${{ inputs.dispatch_sha }}
-          fetch-depth: 1
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
@@ -166,6 +177,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       PURPOSE: ${{ inputs.purpose }}
+      SOURCE_POLICY: ${{ inputs.source_policy }}
       DISPATCH_SHA: ${{ inputs.dispatch_sha }}
       DISPATCH_REF: ${{ inputs.dispatch_ref }}
       ORIGINAL_KIND: ${{ inputs.kind }}
@@ -183,6 +195,7 @@ jobs:
       PREPARE_ATTEMPT: ${{ inputs.prepare_attempt }}
       TRANSPORT_ID: ${{ inputs.transport_id }}
       TRANSPORT_PLATFORM_SHA: ${{ inputs.transport_platform_sha256 }}
+      TRANSPORT_TAR_SHA: ${{ inputs.transport_tar_sha256 }}
     steps:
       - name: Bind the authorized preparation source
         shell: bash
@@ -199,7 +212,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           ref: ${{ inputs.dispatch_sha }}
-          fetch-depth: 1
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:

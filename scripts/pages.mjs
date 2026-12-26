@@ -4,8 +4,8 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { inflateRawSync } from 'node:zlib'
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from 'node:fs'
-import { resolve, join } from 'node:path'
+import { mkdirSync, writeFileSync, readFileSync, existsSync, rmSync, chmodSync } from 'node:fs'
+import { resolve, join, dirname } from 'node:path'
 
 const repo = 'irideas/product-agent-team-book'
 const wf = '.github/workflows/pages.yml'
@@ -140,7 +140,7 @@ function pathOf(raw,dir){
 }
 // Historic GNU ustar permits actual directory entries and ./ prefixes;
 // normalize only these, reject duplicate normalized paths and file/directory conflicts.
-function tarFiles(bytes){
+function tarFiles(bytes,strictTransport=false){
   const files=new Map(),dirs=new Set()
   let p=0
   for(;p+512<=bytes.length;){
@@ -152,18 +152,34 @@ function tarFiles(bytes){
     assert(dir||type===48||type===0,'nonregular tar member')
     assert(zero(h.subarray(157,257)),'tar linkname not empty')
     const pref=field(h.subarray(345,500)), short=field(h.subarray(0,100))
-    const name=pathOf(pref?pref+'/'+short:short,dir)
+    const raw=pref?pref+'/'+short:short
+    if(strictTransport){
+      assert(raw.startsWith('./'),'Pages transport member requires raw ./ prefix')
+      assert(!raw.includes('..'),'Pages transport member must not contain ..')
+      eq(oct(h.subarray(100,108)),dir?0o755:0o644,'wrong transport member mode')
+      if(dir)assert(raw.endsWith('/'),'transport directory lacks trailing slash')
+    }
+    const name=pathOf(raw,dir)
     assert(!files.has(name)&&!dirs.has(name),'duplicate normalized tar path')
     const size=oct(h.subarray(124,136)), start=p+512
     assert(Number.isSafeInteger(size)&&size>=0&&start+size<=bytes.length)
     if(dir){eq(size,0);dirs.add(name)}else files.set(name,bytes.subarray(start,start+size))
     p=start+Math.ceil(size/512)*512
+    if(strictTransport)assert(p<=bytes.length&&zero(bytes.subarray(start+size,p)),'nonzero or missing transport padding')
   }
   assert(p+1024<=bytes.length&&zero(bytes.subarray(p)),'tar trailing members or absent end')
   assert(files.has('index.html'),'no actual root entry')
   for(const name of [...files.keys(),...dirs]){
     const parts=name.split('/')
     for(let i=1;i<parts.length;i++)assert(!files.has(parts.slice(0,i).join('/')),'tar file/directory conflict')
+  }
+  if(strictTransport){
+    const expectedDirs=new Set([''])
+    for(const name of files.keys()){
+      const parts=name.split('/')
+      for(let i=1;i<parts.length;i++)expectedDirs.add(parts.slice(0,i).join('/'))
+    }
+    assert.deepEqual([...dirs].sort(),[...expectedDirs].sort(),'transport root/parent directory set differs')
   }
   return files
 }
@@ -234,44 +250,113 @@ function verifyOriginal(e,dir){
   assert(listing(files).equals(members.get('SHA256SUMS')))
   return {tar,build:receipt.build,count:files.size}
 }
+const mechanismPaths=new Set(['.github/workflows/pages.yml','scripts/pages.mjs','docs/design/publishing.md','docs/operations/publishing.md'])
+function sourcePolicy(){
+  const policy=env.SOURCE_POLICY||'current-exact'
+  assert(['current-exact','mechanism-only','restore-original'].includes(policy),'invalid source policy')
+  return policy
+}
+function continuity(e,mechanism,ref,policy,purpose){
+  // This verifies the engineering constraint, not the actual business decision.
+  assert(commit.test(mechanism))
+  if(purpose==='restore')return // prior actually accepted root original has separate recovery rules
+  if(e.kind==='legacy-r26'){
+    eq(policy,'current-exact','legacy original does not use source continuity')
+    eq(purpose,'prepare','legacy original is not a new publication')
+    return
+  }
+  if(e.ref!=='refs/heads/main'){
+    eq(purpose,'prepare','branch capability original is not a production original')
+    eq(policy,'current-exact','branch capability cannot use formal mechanism-only continuity')
+    return // authorized non-production original, verified by the existing exact #55 checks
+  }
+  eq(ref,'refs/heads/main','formal source needs actual main preparation')
+  if(policy==='restore-original'){
+    eq(purpose,'prepare','restore-original policy is forbidden for publish')
+    eq(utf8(git('cat-file','-t',e.source)).trim(),'commit')
+    return // the actual accepted historical original and current recovery authorization are distinct business evidence
+  }
+  if(policy==='current-exact'){
+    eq(e.source,mechanism,'current exact formal original must match mechanism source')
+    return
+  }
+  eq(policy,'mechanism-only')
+  assert(e.source!==mechanism,'mechanism-only requires an actual different descendant; use current-exact for equal source')
+  eq(utf8(git('cat-file','-t',e.source)).trim(),'commit')
+  eq(utf8(git('cat-file','-t',mechanism)).trim(),'commit')
+  try{git('merge-base','--is-ancestor',e.source,mechanism)}catch{
+    throw Error('Original formal source is not an actual ancestor of the mechanism commit')
+  }
+  const delta=utf8(git('diff','--no-renames','--name-only','-z',e.source,mechanism,'--')).split('\0').filter(Boolean)
+  assert(delta.length>0,'mechanism-only requires an actual mechanism delta')
+  assert(delta.every(p=>mechanismPaths.has(p)),'mechanism-only continuity has changed non-mechanism paths')
+}
+function sameFiles(a,b){
+  eq(a.size,b.size,'transport regular file count differs from original')
+  for(const [path,bytes] of a)assert(b.has(path)&&bytes.equals(b.get(path)),'transport bytes differ: '+path)
+}
+function buildTransport(v,dir,e){
+  const original=tarFiles(v.tar)
+  eq(sha(listing(original)),e.manifest)
+  const expanded=join(dir,'expanded'),dest=join(dir,'transport')
+  mkdirSync(expanded,{mode:0o755});chmodSync(expanded,0o755)
+  mkdirSync(dest)
+  const dirs=new Set([expanded])
+  for(const [path,bytes] of original){
+    // tarFiles already normalized and rejected absolute/dot/traversal/links/duplicates.
+    const file=join(expanded,...path.split('/')),parent=dirname(file)
+    mkdirSync(parent,{recursive:true,mode:0o755})
+    let p=parent
+    while(!dirs.has(p)){chmodSync(p,0o755);dirs.add(p);p=dirname(p)}
+    writeFileSync(file,bytes,{flag:'wx',mode:0o644});chmodSync(file,0o644)
+  }
+  const artifact=join(dest,'artifact.tar')
+  // Existing GNU tar, exact historically successful Pages layout.
+  execFileSync('tar',['--format=ustar','--owner=0','--group=0','--numeric-owner','-cf',artifact,'-C',expanded,'.'],{stdio:['ignore','pipe','pipe'],maxBuffer:maxBytes})
+  const tar=readFileSync(artifact),files=tarFiles(tar,true)
+  sameFiles(original,files);eq(sha(listing(files)),e.manifest)
+  return sha(tar)
+}
 function prepare(){
   eq(env.PURPOSE,'prepare')
-  const dir=dispatch(), e=expected()
+  const dir=dispatch(), e=expected(),policy=sourcePolicy()
+  continuity(e,env.DISPATCH_SHA,env.DISPATCH_REF,policy,'prepare')
   assert(!existsSync(dir),'stale preparation directory')
   mkdirSync(dir)
   const v=verifyOriginal(e,dir)
-  const record={purpose:'preparation without deployment',original:e,originalTarSha256:sha(v.tar),
+  const record={purpose:'preparation without deployment',sourcePolicy:policy,original:e,originalTarSha256:sha(v.tar),
     expandedManifestSha256:e.manifest,build:v.build,fileCount:v.count,
     dispatch:{source:env.DISPATCH_SHA,ref:env.DISPATCH_REF,run:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT}}
   if(v.comparison)record.frozenComparison=v.comparison
   if(e.kind==='manufacture'){
-    const dest=join(dir,'transport');mkdirSync(dest)
-    writeFileSync(join(dest,'artifact.tar'),v.tar,{flag:'wx'})
-    eq(sha(readFileSync(join(dest,'artifact.tar'))),e.tar)
+    record.transportTarSha256=buildTransport(v,dir,e)
   }
   writeFileSync(join(dir,'prepared.json'),JSON.stringify(record),{flag:'wx'})
   console.log(JSON.stringify(record,null,2))
 }
-function transportBytes(transport,expectedTar,manifest){
+function transportBytes(transport,manifest){
   const a=api(base+'artifacts/'+transport.id)
   eq(String(a.id),transport.id);eq(a.name,'github-pages');eq(a.expired,false)
   eq(String(a.workflow_run.id),transport.run);eq(a.workflow_run.head_sha,transport.source)
   eq(a.workflow_run.head_branch,transport.ref.slice('refs/heads/'.length))
   eq(a.digest,'sha256:'+transport.platform)
   const tar=unzip(nativeArchive(transport.id,transport.platform),['artifact.tar']).get('artifact.tar')
-  eq(sha(tar),expectedTar,'transport tar must be byte-identical to original')
-  eq(sha(listing(tarFiles(tar))),manifest,'transport expanded manifest differs')
+  eq(sha(tar),transport.tarSha,'transport inner tar identity differs')
+  const files=tarFiles(tar,true)
+  eq(sha(listing(files)),manifest,'transport expanded manifest differs')
+  return files
 }
 function record(){
   eq(env.PURPOSE,'prepare')
   const dir=dispatch(),e=expected()
   const prepared=JSON.parse(readFileSync(join(dir,'prepared.json'),'utf8'))
   assert.deepEqual(prepared.original,e)
+  eq(prepared.sourcePolicy,sourcePolicy())
   if(e.kind==='manufacture'){
     const transport={source:env.DISPATCH_SHA,ref:env.DISPATCH_REF,run:env.GITHUB_RUN_ID,
-      attempt:env.GITHUB_RUN_ATTEMPT,id:env.TRANSPORT_ID,platform:(env.TRANSPORT_PLATFORM_SHA||'').replace(/^sha256:/,'')}
-    assert(id.test(transport.id)&&hash.test(transport.platform))
-    eq(sha(readFileSync(join(dir,'transport','artifact.tar'))),prepared.originalTarSha256)
+      attempt:env.GITHUB_RUN_ATTEMPT,id:env.TRANSPORT_ID,platform:(env.TRANSPORT_PLATFORM_SHA||'').replace(/^sha256:/,''),tarSha:prepared.transportTarSha256}
+    assert(id.test(transport.id)&&hash.test(transport.platform)&&hash.test(transport.tarSha))
+    eq(sha(readFileSync(join(dir,'transport','artifact.tar'))),transport.tarSha)
     prepared.transport=transport
     prepared.transportNote='native upload action returned ID/digest; independent check-transport must retrieve actual archive after successful run'
   }else {
@@ -280,7 +365,7 @@ function record(){
   }
   writeFileSync(env.GITHUB_STEP_SUMMARY,'\n```json\n'+JSON.stringify(prepared,null,2)+'\n```\n',{flag:'a'})
   console.log(JSON.stringify(prepared,null,2))
-  if(e.kind==='manufacture') console.log('PAGES_PREPARATION_IDENTITY '+JSON.stringify({original:prepared.original,transport:prepared.transport,dispatch:prepared.dispatch,originalTarSha256:prepared.originalTarSha256,expandedManifestSha256:prepared.expandedManifestSha256,build:prepared.build}))
+  if(e.kind==='manufacture') console.log('PAGES_PREPARATION_IDENTITY '+JSON.stringify({sourcePolicy:prepared.sourcePolicy,original:prepared.original,transport:prepared.transport,dispatch:prepared.dispatch,originalTarSha256:prepared.originalTarSha256,expandedManifestSha256:prepared.expandedManifestSha256,build:prepared.build}))
   rmSync(dir,{recursive:true,force:false}) // only this runner's unique actual preparation directory
 }
 function checkLegacy(){
@@ -296,9 +381,9 @@ function checkLegacy(){
 }
 function transportExpected(){
   const t={source:env.PREPARE_SOURCE_SHA,ref:env.PREPARE_SOURCE_REF,run:env.PREPARE_RUN,
-    attempt:env.PREPARE_ATTEMPT,id:env.TRANSPORT_ID,platform:env.TRANSPORT_PLATFORM_SHA}
+    attempt:env.PREPARE_ATTEMPT,id:env.TRANSPORT_ID,platform:env.TRANSPORT_PLATFORM_SHA,tarSha:env.TRANSPORT_TAR_SHA}
   assert(commit.test(t.source)&&/^refs\/heads\/[A-Za-z0-9._/-]+$/.test(t.ref))
-  assert([t.run,t.attempt,t.id].every(x=>id.test(x))&&hash.test(t.platform))
+  assert([t.run,t.attempt,t.id].every(x=>id.test(x))&&hash.test(t.platform)&&hash.test(t.tarSha))
   return t
 }
 function validateTransport(e,transport,dir){
@@ -310,8 +395,11 @@ function validateTransport(e,transport,dir){
   for(const n of ['Bind the authorized preparation source','Retrieve and validate the exact original without building','Upload only the verified Pages transport tar','Verify and record actual preparation identity']){
     const s=j[0].steps.filter(x=>x.name===n);eq(s.length,1);eq(s[0].conclusion,'success')
   }
+  const transported=transportBytes(transport,e.manifest) // reject actual old bare transport before retrieving original
+  const policy=sourcePolicy()
+  continuity(e,transport.source,transport.ref,policy,'prepare')
   const v=verifyOriginal(e,dir)
-  transportBytes(transport,sha(v.tar),e.manifest)
+  sameFiles(tarFiles(v.tar),transported)
   const jobId=String(j[0].id);assert(id.test(jobId),'missing actual successful preparation job ID')
   // gh api's terminal-control protection rejects this actual raw job log.
   // Use the official structured job log view, capture bytes without displaying the log.
@@ -326,7 +414,7 @@ function validateTransport(e,transport,dir){
   eq(rows.length,1,'missing or repeated actual preparation identity marker')
   const match=rows[0].match(marker);assert(match,'invalid actual preparation job/step identity marker')
   try{
-    assert.deepEqual(JSON.parse(match[1]),{original:e,transport,dispatch:{source:transport.source,ref:transport.ref,run:transport.run,attempt:transport.attempt},originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,build:v.build})
+    assert.deepEqual(JSON.parse(match[1]),{sourcePolicy:policy,original:e,transport,dispatch:{source:transport.source,ref:transport.ref,run:transport.run,attempt:transport.attempt},originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,build:v.build})
   }catch{
     throw Error('Actual successful preparation did not bind this original and transport')
   }
@@ -348,13 +436,13 @@ async function deploy(){
   // specific release/restore decision and approved object, not merely input selection.
   const purpose=env.PURPOSE
   assert(['publish','restore'].includes(purpose))
-  const dir=dispatch(),e=expected()
+  const dir=dispatch(),e=expected(),policy=sourcePolicy()
   eq(env.DISPATCH_REF,'refs/heads/main','production requires existing main environment')
   eq(env.GITHUB_RUN_ATTEMPT,'1','do not rerun a possibly submitted deployment')
   eq(e.ref,'refs/heads/main','branch capability originals are not production originals')
   if(purpose==='publish'){
     eq(e.kind,'manufacture','legacy original is restore-only')
-    eq(e.source,env.DISPATCH_SHA,'new original must match this reviewed main')
+    continuity(e,env.DISPATCH_SHA,env.DISPATCH_REF,policy,'publish')
   }
   const main=()=>eq(api('repos/'+repo+'/git/ref/heads/main').object.sha,env.DISPATCH_SHA,'actual main moved after decision')
   main()
@@ -370,11 +458,12 @@ async function deploy(){
       artifactId=transport.id
     }else{
       eq(purpose,'restore')
-      assert(!env.TRANSPORT_ID&&!env.TRANSPORT_PLATFORM_SHA&&!env.PREPARE_RUN&&!env.PREPARE_ATTEMPT&&!env.PREPARE_SOURCE_SHA&&!env.PREPARE_SOURCE_REF,'legacy direct original requires no replacement')
+      eq(policy,'current-exact','legacy original does not use source continuity')
+      assert(!env.TRANSPORT_ID&&!env.TRANSPORT_PLATFORM_SHA&&!env.PREPARE_RUN&&!env.PREPARE_ATTEMPT&&!env.PREPARE_SOURCE_SHA&&!env.PREPARE_SOURCE_REF&&!env.TRANSPORT_TAR_SHA,'legacy direct original requires no replacement')
       v=verifyOriginal(e,dir)
       artifactId=e.id
     }
-    const details={purpose,original:e,transport,artifactId,build:v.build,originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,
+    const details={purpose,sourcePolicy:policy,original:e,transport,artifactId,build:v.build,originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,
       dispatch:{source:env.DISPATCH_SHA,ref:env.DISPATCH_REF,run:env.GITHUB_RUN_ID,attempt:env.GITHUB_RUN_ATTEMPT}}
     // Log the exact intended request identity before the one possible POST.
     writeFileSync(env.GITHUB_STEP_SUMMARY,'\nDeployment intent (technical identity; not business authority):\n```json\n'+JSON.stringify(details,null,2)+'\n```\n',{flag:'a'})
