@@ -1,15 +1,15 @@
 // 仅供当版确定工程性质与明确原典关系的校验；不由站点配置反向生成，不参与构建。
 // 原流程表中阶段之间另有材料清单，重复出现的原件不另编卡号。
 export const stages = [
-  { id: 'discovery', title: '发现', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
-  { id: 'definition', title: '定义', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) },
-  { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) },
-  { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) },
-  { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) },
-  { id: 'verify', title: '验证', phase: 6, lines: Array.from({ length: 29 }, (_, i) => 472 + i) },
-  { id: 'launch', title: '开放', phase: 7, lines: Array.from({ length: 31 }, (_, i) => 536 + i) },
-  { id: 'operate', title: '运行', phase: 8, lines: Array.from({ length: 37 }, (_, i) => 604 + i) },
-  { id: 'iterate', title: '迭代', phase: 9, lines: Array.from({ length: 28 }, (_, i) => 684 + i) }
+  { id: 'discovery', title: '发现', phase: 1 },
+  { id: 'definition', title: '定义', phase: 2 },
+  { id: 'design', title: '设计', phase: 3 },
+  { id: 'plan', title: '规划', phase: 4 },
+  { id: 'build', title: '建设', phase: 5 },
+  { id: 'verify', title: '验证', phase: 6 },
+  { id: 'launch', title: '开放', phase: 7 },
+  { id: 'operate', title: '运行', phase: 8 },
+  { id: 'iterate', title: '迭代', phase: 9 }
 ]
 
 // 当版路径清单：从被接受的专业范围和独立读者预期固定，不从站点配置生成。
