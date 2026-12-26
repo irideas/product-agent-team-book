@@ -4,7 +4,7 @@
 
 - **谁贡献。** 从[角色和贡献](./roles.md)查主责、共同承担以及谁有资格作决定。
 - **如何使用。** 从[实践所需的依据](./results.md#practices)按手头问题找能支持判断的成果。
-- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)或[建设阶段的成果](./results.md#build)核对形成条件、适用范围和后续用途。
+- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)、[建设](./results.md#build)或[验证阶段的成果](./results.md#verify)核对形成条件、适用范围和后续用途。
 
 若还在判断值不值得继续，先查[获批预算与投入承诺](./results.md#aws-l138)覆盖什么，再看[发现阶段的去留决定](./results.md#aws-l139)是否允许投入详细定义。暂缓也是一种有效决定。即便决定继续，能否投入设计与规划仍要另查定义阶段的出口。
 

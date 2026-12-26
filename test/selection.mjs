@@ -5,7 +5,8 @@ export const stages = [
   { id: 'definition', title: '定义', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) },
   { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) },
   { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) },
-  { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) }
+  { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) },
+  { id: 'verify', title: '验证', phase: 6, lines: Array.from({ length: 29 }, (_, i) => 472 + i) }
 ]
 
 export const expected = [
@@ -207,11 +208,30 @@ export const expected = [
     images: ['risk17-1.svg', 'risk17-2.svg', 'launch19-1.svg']
   },
   {
+    source: 'chapters/service.md', label: '服务',
+    title: '服务恢复后还欠用户什么', excerpt: '昨天窗口凭旧件拒绝了我',
+    anchors: ['takeover', 'objective', 'coverage', 'unknown', 'incident', 'inflight', 'recovery', 'notice', 'support', 'remedy'],
+    references: ['./acceptance.html#backlog', '../lookup/results.html#practice-20', '../lookup/results.html#practice-29',
+      '../lookup/results.html#practice-22', '../lookup/results.html#practice-21', './operation.html#adoption'],
+    images: ['operateT-1.svg', 'support-1.svg']
+  },
+  {
+    source: 'chapters/operation.md', label: '经营',
+    title: '怎样据实决定继续、改变或退出', excerpt: '值得把这套办法推广到所有窗口吗',
+    anchors: ['adoption', 'denominators', 'pricing', 'promise', 'retention', 'economics', 'payback', 'decision',
+      'cause', 'authority', 'exit', 'transition'],
+    references: ['./investment.html#opportunity', '../lookup/results.html#practice-23', '../lookup/results.html#practice-04',
+      '../lookup/results.html#practice-01', '../lookup/results.html#practice-24', './investment.html#market',
+      '../lookup/results.html#practice-25', '../lookup/results.html#practice-03', './investment.html#decision',
+      '../lookup/results.html#practice-02', './service.html#inflight', '../lookup/results.html#practice-30', './service.html#remedy'],
+    images: ['oper.png']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
-      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#aws-l245',
+      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#verify', './results.html#aws-l245',
       '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
@@ -224,7 +244,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', 'verify', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]
