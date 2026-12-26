@@ -54,6 +54,10 @@ const sidebar: DefaultTheme.SidebarItem[] = [
         { text: '经营', link: '/chapters/operation' }
       ]
     }]
+  },
+  {
+    text: '案例与回望',
+    items: [{ text: '实录', link: '/chapters/case' }]
   }
 ]
 

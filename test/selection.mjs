@@ -228,6 +228,16 @@ export const expected = [
     images: ['oper.png']
   },
   {
+    source: 'chapters/case.md', label: '实录',
+    title: '本书实录 - 从零开发这本电子书', excerpt: '离部署成功还不到二十分钟',
+    anchors: ['case-origin', 'reader-obstacle', 'rebuilds', 'case-handover', 'what-changed'],
+    references: ['./organization.html#post-categories', './introduction.html#inheritance',
+      './environment.html#first-action', './work.html#book-handoff', '/#overview', './introduction.html#intro-next',
+      './foundations.html#map', './foundations.html#outcomes', './requirements.html#reservations',
+      './organization.html#role-signoff', './acceptance.html#case-reading'],
+    images: ['book-release-evidence.svg']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
