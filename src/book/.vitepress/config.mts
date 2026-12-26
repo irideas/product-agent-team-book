@@ -116,7 +116,6 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
     }
   },
   vite: {
-    publicDir: false,
     server: { strictPort: true },
     plugins: [{
       name: 'selected-book-pages',
@@ -171,11 +170,11 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
         }
       }
     },
-    nav: sidebar.filter(group => group.items).map(group => ({
+    nav: [...sidebar.filter(group => group.items).map(group => ({
       text: group.text!,
       link: group.items![0].link!,
       activeMatch: '^(' + manuscripts(group.items!).map(file => '/' + file.slice(0, -3)).join('|') + ')(?:\\.html)?$'
-    })),
+    })), { text: '宣讲 PDF', link: '/presentation.pdf', target: '_blank', rel: 'noopener noreferrer' }],
     sidebarMenuLabel: '书目',
     returnToTopLabel: '回到顶部',
     skipToContentLabel: '跳到正文',
