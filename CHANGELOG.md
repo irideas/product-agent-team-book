@@ -4,6 +4,7 @@
 
 ## 2026 年 12 月 26 日
 
+- 08:22:40 · [f24a6f9](https://github.com/irideas/product-agent-team-book/commit/f24a6f9e379da65ff124a0ef30504f8fb2167660) 接入投入与方案两篇及规划阶段 34 项成果，累计可查 124 项。跨篇查证后再次后退，键盘可从已恢复的正文位置继续阅读。
 - 07:05:21 · [00f4514](https://github.com/irideas/product-agent-team-book/commit/00f4514bbaae9365992fdbf6a8996506d0d30af1) 接入方法、行为和形式三篇及设计阶段 35 项成果，累计可查 90 项。支持图示放大、键盘操作和退出返焦，改进同址引证的后退续读与切换屏宽后的锚点定位。
 - 04:43:19 · [ebdc2ec](https://github.com/irideas/product-agent-team-book/commit/ebdc2ec6234753fc73a49a665d117fc282cc7d59) 加入工程体系、协作规则、工作环境与工作管理四篇和七幅图。新增发现阶段 21 项成果，与定义阶段共 55 项，可按职责、实践或阶段查阅。
 - 03:21:30 · [6ae7add](https://github.com/irideas/product-agent-team-book/commit/6ae7addb18250f17b44db0742e1f2e73c52f6028) 补入代表、任职与自主工作三篇，串联 14 个专业角色、20 项实践与定义阶段的 34 项成果。

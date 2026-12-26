@@ -4,7 +4,8 @@ export const stages = [
   { id: 'discovery', title: '发现', phase: 1, lines: Array.from({ length: 21 }, (_, i) => 119 + i) },
   { id: 'definition', title: '定义', phase: 2, lines: Array.from({ length: 34 }, (_, i) => 167 + i) },
   { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) },
-  { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) }
+  { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) },
+  { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) }
 ]
 
 export const expected = [
@@ -184,11 +185,33 @@ export const expected = [
     images: ['arch-1.svg', 'init-1.svg', 'contract-1.svg', 'security-1.svg', 'privacy-1.svg', 'vendor-1.svg']
   },
   {
+    source: 'chapters/implementation.md', label: '实现',
+    title: '怎样从获选方案交出可检查的增量', excerpt: '两次查到的是同一张卡',
+    anchors: ['planning', 'ready', 'deviation', 'combination', 'trace', 'compatibility', 'integration',
+      'retry', 'cooperate', 'review', 'peer', 'revision', 'increment', 'reproduce', 'evidence'],
+    references: ['./requirements.html#reservations', './requirements.html#design-entry', './solution.html#handoff',
+      './product.html#plan', './work.html#work-set', '../lookup/results.html#aws-l321', '../lookup/results.html#aws-l326',
+      '../lookup/results.html#practice-28', './behavior.html#obligation', './product.html#build',
+      '../lookup/results.html#practice-14', '../lookup/results.html#practice-15', './behavior.html#lint',
+      '../lookup/results.html#practice-16', './acceptance.html#risk'],
+    images: ['config16-1.svg', 'config16-2.svg']
+  },
+  {
+    source: 'chapters/acceptance.md', label: '交验',
+    title: '谁能证明产品可以交付和开放', excerpt: '重试又产生了一笔有效请求',
+    anchors: ['risk', 'expectation', 'case-reading', 'evidence', 'coverage', 'limits', 'diagnosis', 'trial',
+      'task', 'decision', 'readiness', 'fallback', 'authority', 'opening', 'exposure', 'rollback', 'backlog'],
+    references: ['./implementation.html#retry', '../lookup/results.html#practice-17', './implementation.html#reproduce',
+      './requirements.html#reservations', '../lookup/roles.html#role-8', '../lookup/results.html#practice-18',
+      './product.html#verify', '../lookup/results.html#practice-19', './product.html#launch', './product.html#operate'],
+    images: ['risk17-1.svg', 'risk17-2.svg', 'launch19-1.svg']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
-      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#aws-l245',
+      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#aws-l245',
       '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
@@ -201,7 +224,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]

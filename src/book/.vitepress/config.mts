@@ -47,7 +47,9 @@ const sidebar: DefaultTheme.SidebarItem[] = [
         { text: '投入', link: '/chapters/investment' },
         { text: '需求', link: '/chapters/requirements' },
         { text: '体验', link: '/chapters/experience' },
-        { text: '方案', link: '/chapters/solution' }
+        { text: '方案', link: '/chapters/solution' },
+        { text: '实现', link: '/chapters/implementation' },
+        { text: '交验', link: '/chapters/acceptance' }
       ]
     }]
   }
