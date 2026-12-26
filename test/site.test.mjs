@@ -83,7 +83,41 @@ const names = new Map([
   [273, '供应商风险评估'],
   [274, '设计阶段计划'],
   [275, '供应商选型过程记录'],
-  [276, '设计评议决策日志']
+  [276, '设计评议决策日志'],
+  [318, '资源承诺获批'],
+  [319, '技术技能需求'],
+  [320, '项目组合优先次序决定'],
+  [321, '进度与预算基线承诺'],
+  [322, '技术里程碑计划'],
+  [323, '升级处理规则'],
+  [324, '内部启动公告'],
+  [325, '已排序待办事项'],
+  [326, '可承接的交付工作项'],
+  [327, '技术支撑待办事项'],
+  [328, '遥测计划'],
+  [329, '功能开关计划'],
+  [330, '已配置可用的环境'],
+  [331, '可运行的持续集成与交付流水线'],
+  [332, '服务水平目标'],
+  [333, '成员完成入组准备'],
+  [334, '迭代计划'],
+  [335, '工作项分派与每日状态'],
+  [336, '功能与大型需求进度报告'],
+  [337, '资源投入时间表'],
+  [338, '风险登记册'],
+  [339, '测试计划'],
+  [340, '安全测试计划'],
+  [341, '流水线安全控制'],
+  [342, '合规证据采集计划'],
+  [343, '安全事件响应计划与手册'],
+  [344, '部署操作手册'],
+  [345, '收益实现计划'],
+  [346, '收益计划获批'],
+  [347, '相关方沟通计划'],
+  [348, '按计划开展的沟通记录'],
+  [349, '风险、假设、问题与依赖日志'],
+  [350, '治理日程'],
+  [351, '变更记录评议办法']
 ])
 const stageOf = new Map(stages.flatMap(({ id, lines }) => lines.map(n => [n, id])))
 
@@ -123,7 +157,7 @@ function checkAssignments(results, roles) {
     for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
       const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
       if (!numbers.length) continue
-      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计)/)?.[1]
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划)/)?.[1]
       const phase = stages.find(stage => stage.title === label)
       assert.ok(phase, '缺阶段标识')
       for (const n of numbers) assert.equal(stageOf.get(n), phase.id, '引用错阶段 L' + n)
@@ -137,7 +171,10 @@ function checkAssignments(results, roles) {
   checkScope(stages[0].lines, [18, 3], [4, 7, 6], [10, 26, 21])
   checkScope(stages[1].lines, [28, 6], [6, 16, 15], [20, 54, 34])
   checkScope(stages[2].lines, [24, 11], [7, 17, 13], [17, 48, 35])
-  checkScope([...stageOf.keys()], [70, 20], [10, 40, 34], [23, 128, 90])
+  checkScope(stages[3].lines, [28, 6], [8, 10, 10], [18, 46, 34])
+  checkScope([...stageOf.keys()], [98, 26], [10, 50, 44], [28, 174, 124])
+  assert.deepEqual(selectedRows.filter(r => r[0] === 4 && r[1] === 'Outcome').map(r => r[7]).sort(),
+    [318, 320, 321, 323, 324, 346])
   assert.deepEqual(selectedRows.filter(r => r[0] === 1 && r[1] === 'Outcome').map(r => r[7]).sort(), [136, 138, 139])
   assert.equal(selectedRows.find(r => r[7] === 199)[3], 'All roles')
   const expectedPractices = Object.entries(practices).filter(([, list]) => inPhase(list).length)
@@ -230,6 +267,8 @@ function checkPages(output) {
   for (const [i, path] of routes.entries()) {
     const { title, excerpt, anchors, references = [], images = [] } = expected[i]
     const html = output.get(path)
+    // 路由换页时使用的焦点占位必须能和读者可操作的跳转链接区分。
+    assert.match(html, /<span\b[^>]*\stabindex="-1"[^>]*><\/span>\s*<a\b[^>]*\bclass="[^"]*\bVPSkipLink\b/, '缺跨页焦点占位 ' + path)
     const body = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]
     assert.ok(body?.match(/<h1\b[^>]*>([^<]+)/)?.[1].trim() === title && body.includes(excerpt), '错页或缺正文 ' + path)
     const ids = [...body.matchAll(/<h[1-6]\b[^>]*\sid="([^"]+)"/g)].map(m => m[1])
@@ -292,6 +331,8 @@ test('真实输出缺页、双删、混入旧稿、错页及断锚均可检出',
   assert.throws(() => checkPages(missing), /选稿范围/)
   assert.throws(() => checkPages(new Map(pages).set('chapters/refs.html', pages.get(path))), /选稿范围/)
   assert.throws(() => checkPages(new Map(pages).set(path, pages.get('index.html'))), /错页/)
+  const noPlaceholder = pages.get(path).replace(/<span\b[^>]*\stabindex="-1"[^>]*><\/span>(?=\s*<a\b[^>]*VPSkipLink)/, '')
+  assert.throws(() => checkPages(new Map(pages).set(path, noPlaceholder)), /缺跨页焦点占位/)
   const noLink = pages.get('index.html').replace(/<main\b[\s\S]*?<\/main>/, body =>
     body.replace(/href="(?!#)[^"]+"/g, ''))
   assert.throws(() => checkPages(new Map(pages).set('index.html', noLink)), /缺正文引用/)
@@ -331,6 +372,8 @@ test('同名同址引证少一处、错指相邻卡、重复卡、错用例和�
   change('chapters/formal.html', 'class="figure-open"', 'class="no-trigger"', /图示缺键盘入口/)
   change('chapters/formal.html', '/model/VersionedReadingRace.cfg"', '/model/VersionedReading.cfg"', /缺正文引用/)
   change(resultPath, 'id="practice-07"', 'id="practice-01"', /重复节锚/)
+  change(resultPath, 'id="aws-l318"', 'id="aws-l317"', /断锚/)
+  change('chapters/solution.html', 'results.html#aws-l266', 'results.html#aws-l265', /缺正文引用/)
   change(req, citation, '', /引证缺失/)
   change(req, /(<h3 id="reservations"[\s\S]*?)(<a href="[^"]*results.html#aws-l199">跨专业需求确认<\/a>)([\s\S]*?<h2 id="design-entry"[^>]*>.*?<\/h2>)/,
     '$1$3$2', /不在原节/)
@@ -349,7 +392,7 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   }
 })
 
-test('发现、定义与设计原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+test('发现、定义、设计与规划原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
   const results = pages.get(resultPath)
   const roles = pages.get('lookup/roles.html')
   checkAssignments(results, roles)
@@ -358,6 +401,10 @@ test('发现、定义与设计原典、主责、共同承担和实践逐项对�
     assert.notEqual(changed, page)
     assert.throws(() => page === results ? checkAssignments(changed, roles) : checkAssignments(results, changed), reason)
   }
+  reject(results, 'href="#aws-l331">可运行的持续集成与交付流水线', 'href="#aws-l330">已配置可用的环境', /实践错配 P14/)
+  reject(results, 'href="./roles.html#role-1">产品发起人</a>主责，<a href="./roles.html#role-8">项目经理</a>共同承担',
+    'href="./roles.html#role-8">项目经理</a>主责，<a href="./roles.html#role-1">产品发起人</a>共同承担', /卡片职责 L321/)
+  reject(results, 'approved-benefits-plan.md', 'benefits-plan.md', /原典错配 L346/)
   reject(results, 'href="#aws-l245">范围与预算确认或变更请求', 'href="#aws-l244">管理层对架构的批准', /实践错配/)
   reject(results, '<strong>设计</strong>', '<strong>定义</strong>', /引用错阶段/)
   reject(roles, /<a href="\.\/results.html#aws-l245">范围与预算确认或变更请求<\/a>(?=。<\/p>)/, '', /共同承担错配/)
