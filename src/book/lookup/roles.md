@@ -200,7 +200,7 @@
 
 [Technical Writer](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/technical-writer.md)　从真实操作与求助路径辨认用户需要哪些说明。若说明所需的限制或例外尚不明确，应请承担要求的一方澄清，避免把内部意向写成用户承诺。
 
-这四个阶段的原表未单列主责或共同承担项。
+上述阶段的原表未单列主责或共同承担项。
 
 ### 销售与市场专业 {#role-13}
 
