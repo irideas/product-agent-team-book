@@ -1,135 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="title desc">
-<title id="title">从通用基础到本次工作</title><desc id="desc">已采用的方法、实际团队和可用环境共同支撑专业工作。授权范围另据产品决定。结果反馈给产品、团队和共用方法的责任方。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="922" viewBox="0 0 920 922" role="img" aria-labelledby="ct5 cd5">
+<title id="ct5">下一次托付的条件怎样改变</title>
+<desc id="cd5">通用工程体系与组织能力分别经选择和任用进入具体产品。有效授权与可用环境共同约束实际工作。由交付追到真实使用，区分实际结果与未尽义务，查明原因后反馈给相应责任人。</desc>
+<!-- sources/core-5.mmd sha256:4f3e2138576ba8494d6400266da8cb9f843ad199633a75ebab4dd5fb8c94890c -->
 <defs>
-<marker id="tip335e9c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#335e9c"/></marker>
-<marker id="tip126b66" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#126b66"/></marker>
-<marker id="tip93500e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#93500e"/></marker>
-<marker id="tip72578c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72578c"/></marker>
+<marker id="arrow5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#186a5c"/></marker>
+<marker id="arrow5v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#68508e"/></marker>
+<marker id="arrow5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#925610"/></marker>
+<marker id="arrow5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#225985"/></marker>
+<marker id="arrow5n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#374c63"/></marker>
 </defs>
-<rect width="800" height="1000" fill="white" rx="14"/>
-<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#213749">
-<text x="400.0" y="41.7" font-size="22" font-weight="700" fill="#213749">从通用基础到本次工作</text>
-<path d="M24 59H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<g id="n-E">
-<rect x="62.5" y="121" width="205" height="70" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="165" y="161.95" font-size="17" font-weight="650" fill="#126b66">通用工程体系</text>
-</g>
-<g id="n-L">
-<rect x="62.5" y="261" width="205" height="84" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="165" y="297.45" font-size="17" font-weight="650" fill="#126b66">本产品采用的规范、</text>
-<text x="165" y="320.45" font-size="17" font-weight="650" fill="#126b66">方法与工程基线</text>
-</g>
-<g id="edge-E-L">
-<path d="M165 191V261" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)"/>
-</g>
-<g id="edge-L-A">
-<path d="M165 345V412L360 455" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)"/>
-</g>
-<g id="n-O">
-<rect x="297.5" y="121" width="205" height="70" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
-<text x="400" y="161.95" font-size="17" font-weight="650" fill="#72578c">岗位要求与胜任依据</text>
-</g>
-<g id="n-T">
-<rect x="297.5" y="261" width="205" height="84" rx="14" fill="#f5effb" stroke="#72578c" stroke-width="1.6"/>
-<text x="400" y="297.45" font-size="17" font-weight="650" fill="#72578c">实际产品智能体团队</text>
-<text x="400" y="320.45" font-size="17" font-weight="650" fill="#72578c">本次任职与承担者</text>
-</g>
-<g id="edge-O-T">
-<path d="M400 191V261" stroke="#72578c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip72578c)"/>
-</g>
-<g id="edge-T-A">
-<path d="M400 345V412L499 455" stroke="#72578c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip72578c)"/>
-</g>
-<g id="n-R">
-<rect x="532.5" y="121" width="205" height="70" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="635" y="161.95" font-size="17" font-weight="650" fill="#335e9c">身份、资料、工具和容量</text>
-</g>
-<g id="n-W">
-<rect x="532.5" y="261" width="205" height="84" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="635" y="308.95" font-size="17" font-weight="650" fill="#335e9c">实际工作环境</text>
-</g>
-<g id="edge-R-W">
-<path d="M635 191V261" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-W-A">
-<path d="M635 345V412L638 455" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-A">
-<rect x="335.5" y="455" width="347" height="92" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="509" y="495.45" font-size="17" font-weight="650" fill="#335e9c">具体产品 PDLC 中的专业活动</text>
-<text x="509" y="518.45" font-size="17" font-weight="650" fill="#335e9c">需要时按项目组织</text>
-</g>
-<g id="n-B">
-<rect x="62" y="455" width="196" height="92" rx="14" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
-<text x="160" y="483.95" font-size="17" font-weight="650" fill="#93500e">产品负责方</text>
-<text x="160" y="506.95" font-size="17" font-weight="650" fill="#93500e">目标、有效委托</text>
-<text x="160" y="529.95" font-size="17" font-weight="650" fill="#93500e">与保留权</text>
-</g>
-<g id="edge-B-A">
-<path d="M258 501H335" stroke="#93500e" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip93500e)"/>
-</g>
-<g id="n-X">
-<rect x="337" y="598" width="346" height="78" rx="14" fill="#e5f6f1" stroke="#126b66" stroke-width="1.6"/>
-<text x="510" y="631.45" font-size="17" font-weight="650" fill="#126b66">工作产物 Artifact</text>
-<text x="510" y="654.45" font-size="17" font-weight="650" fill="#126b66">与过程结果 Outcome</text>
-</g>
-<g id="edge-A-X">
-<path d="M510 547V598" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-S">
-<rect x="367.5" y="729" width="285" height="66" rx="14" fill="#edf4ff" stroke="#335e9c" stroke-width="1.6"/>
-<text x="510" y="767.95" font-size="17" font-weight="650" fill="#335e9c">产品及服务</text>
-</g>
-<g id="edge-X-S">
-<path d="M510 676V729" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="n-U">
-<rect x="316" y="849" width="388" height="76" rx="14" fill="#fff3df" stroke="#93500e" stroke-width="1.6"/>
-<text x="510" y="892.95" font-size="17" font-weight="650" fill="#93500e">使用效果、受阻与尚欠的补救</text>
-</g>
-<g id="edge-S-U">
-<path d="M510 795V849" stroke="#335e9c" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip335e9c)"/>
-</g>
-<g id="edge-U-B">
-<path d="M316 887H160V547" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-U-E">
-<path d="M395 925V936H23V156H62" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<g id="edge-U-O">
-<path d="M704 887H774V89H400V121" stroke="#126b66" stroke-linejoin="round" fill="none" stroke-width="2.1" marker-end="url(#tip126b66)" stroke-dasharray="7 5"/>
-</g>
-<rect x="97" y="203" width="136" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="165" y="219.75" font-size="15" font-weight="550" fill="#126b66">选用、裁剪并明确</text>
-<text x="165" y="240.75" font-size="15" font-weight="550" fill="#126b66">生效依据</text>
-<rect x="97" y="368" width="136" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="165" y="385.25" font-size="15" font-weight="550" fill="#126b66">做法、判据与例外</text>
-<rect x="347.5" y="203" width="105" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="400" y="219.75" font-size="15" font-weight="550" fill="#72578c">组建、任职、</text>
-<text x="400" y="240.75" font-size="15" font-weight="550" fill="#72578c">补足能力</text>
-<rect x="340" y="368" width="120" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="400" y="385.25" font-size="15" font-weight="550" fill="#72578c">专业判断与责任</text>
-<rect x="575" y="203" width="120" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="635" y="219.75" font-size="15" font-weight="550" fill="#335e9c">按本次操作落实</text>
-<text x="635" y="240.75" font-size="15" font-weight="550" fill="#335e9c">可用条件</text>
-<rect x="582.5" y="368" width="105" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="635" y="385.25" font-size="15" font-weight="550" fill="#335e9c">支持获准操作</text>
-<rect x="265" y="479" width="58" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="294" y="495.75" font-size="15" font-weight="550" fill="#93500e">限定可</text>
-<text x="294" y="516.75" font-size="15" font-weight="550" fill="#93500e">做之事</text>
-<rect x="465" y="561" width="90" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="510" y="578.25" font-size="15" font-weight="550" fill="#335e9c">形成或查明</text>
-<rect x="434" y="691" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="510" y="708.25" font-size="15" font-weight="550" fill="#335e9c">按约采用并实际提供</text>
-<rect x="457.5" y="810" width="105" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="510" y="827.25" font-size="15" font-weight="550" fill="#335e9c">向使用者查明</text>
-<rect x="92" y="701" width="136" height="44" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="160" y="717.75" font-size="15" font-weight="550" fill="#126b66">复估承诺</text>
-<text x="160" y="738.75" font-size="15" font-weight="550" fill="#126b66">纠正本产品的做法</text>
-<rect x="79" y="924" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="155" y="941.25" font-size="15" font-weight="550" fill="#126b66">反馈查实的共用缺陷</text>
-<rect x="516" y="77" width="152" height="24" rx="5" fill="white" stroke="none" stroke-width="1.6"/>
-<text x="592" y="94.25" font-size="15" font-weight="550" fill="#126b66">反馈选人或接替条件</text>
-<path d="M24 948H776" stroke="#dce4ef" stroke-linejoin="round" fill="none" stroke-width="1"/>
-<text x="400.0" y="978.25" font-size="15" font-weight="500" fill="#435775">方法、实际团队与环境共同支撑获准的工作　·　环境是条件　·　虚线表示反馈</text>
-</g><metadata>sha256:774129739f20d2adc4a29c29d9105c251254fc05a59b5ce2819141723dfe960f</metadata></svg>
+<rect width="920" height="922" fill="white"/>
+<g font-family="system-ui, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<text x="209" y="54" fill="#374c63" font-size="23" font-weight="700">两项基础分别进入产品</text>
+<text x="209" y="88" fill="#374c63" font-size="18" font-weight="500">方法可以复用，任职须按本次落实</text>
+<rect x="408" y="16" width="347" height="100" rx="12" stroke="#925610" fill="#fff6e6" stroke-width="1.7"/>
+<text x="581.5" y="44" fill="#925610" font-size="21" font-weight="700">产品负责方</text>
+<text x="581.5" y="73" fill="#374c63" font-size="18" font-weight="500">目标、约束与保留决定</text>
+<text x="581.5" y="100" fill="#374c63" font-size="18" font-weight="500">本人直接决定或由代理人在授权内决定</text>
+<rect x="18" y="179" width="174" height="96" rx="12" stroke="#186a5c" fill="#edf8f4" stroke-width="1.7"/>
+<text x="105" y="219" fill="#186a5c" font-size="21" font-weight="700">通用工程体系</text>
+<text x="105" y="248" fill="#374c63" font-size="18" font-weight="500">方法、规范、资产</text>
+<rect x="254" y="179" width="163" height="96" rx="12" stroke="#186a5c" fill="#edf8f4" stroke-width="1.7"/>
+<text x="335.5" y="219" fill="#186a5c" font-size="21" font-weight="700">工程基线</text>
+<text x="335.5" y="248" fill="#374c63" font-size="18" font-weight="500">本版依据与验法</text>
+<rect x="18" y="344" width="174" height="96" rx="12" stroke="#68508e" fill="#f5f0fc" stroke-width="1.7"/>
+<text x="105" y="384" fill="#68508e" font-size="21" font-weight="700">组织与能力</text>
+<text x="105" y="413" fill="#374c63" font-size="18" font-weight="500">岗位、胜任、接替</text>
+<rect x="254" y="344" width="163" height="96" rx="12" stroke="#68508e" fill="#f5f0fc" stroke-width="1.7"/>
+<text x="335.5" y="384" fill="#68508e" font-size="21" font-weight="700">实际团队</text>
+<text x="335.5" y="413" fill="#374c63" font-size="18" font-weight="500">任职者与分工</text>
+<path d="M192 227H253" fill="none" stroke="#186a5c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5g)"/>
+<text x="222" y="215" fill="#186a5c" font-size="18" font-weight="500">选用</text>
+<text x="222" y="254" fill="#186a5c" font-size="18" font-weight="500">调整</text>
+<path d="M192 392H253" fill="none" stroke="#68508e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5v)"/>
+<text x="222" y="380" fill="#68508e" font-size="18" font-weight="500">组建</text>
+<text x="222" y="419" fill="#68508e" font-size="18" font-weight="500">赋能</text>
+<rect x="474" y="207" width="178" height="205" rx="12" stroke="#225985" fill="#eef5fc" stroke-width="1.7"/>
+<text x="563" y="287.5" fill="#225985" font-size="21" font-weight="700">具体软件产品</text>
+<text x="563" y="316.5" fill="#374c63" font-size="18" font-weight="500">PDLC 专业活动</text>
+<text x="563" y="343.5" fill="#374c63" font-size="18" font-weight="500">需要时按项目组织</text>
+<path d="M417 227H473" fill="none" stroke="#186a5c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5g)"/>
+<text x="445" y="211" fill="#186a5c" font-size="18" font-weight="500">依据</text>
+<path d="M417 392H473" fill="none" stroke="#68508e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5v)"/>
+<text x="445" y="378" fill="#68508e" font-size="18" font-weight="500">承担</text>
+<path d="M563 116V206" fill="none" stroke="#925610" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5a)"/>
+<text x="612" y="161" fill="#925610" font-size="18" font-weight="500">限定范围</text>
+<rect x="285" y="486" width="365" height="92" rx="12" stroke="#925610" fill="#fff6e6" stroke-width="1.7"/>
+<text x="467.5" y="524" fill="#925610" font-size="21" font-weight="700">行动条件</text>
+<text x="467.5" y="553" fill="#374c63" font-size="18" font-weight="500">操作获准且工作环境可用</text>
+<path d="M563 486V413" fill="none" stroke="#925610" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5a)"/>
+<text x="489" y="461" fill="#925610" font-size="18" font-weight="500">两者都要核实</text>
+<rect x="699" y="165" width="205" height="93" rx="12" stroke="#225985" fill="#eef5fc" stroke-width="1.7"/>
+<text x="801.5" y="203.5" fill="#225985" font-size="21" font-weight="700">工作产物 Artifact</text>
+<text x="801.5" y="232.5" fill="#374c63" font-size="18" font-weight="500">规格、代码、制品</text>
+<path d="M652 235H698" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5b)"/>
+<text x="675" y="207" fill="#225985" font-size="18" font-weight="500">形成</text>
+<text x="675" y="224" fill="#225985" font-size="16" font-weight="500">改变</text>
+<rect x="699" y="320" width="205" height="86" rx="12" stroke="#225985" fill="#eef5fc" stroke-width="1.7"/>
+<text x="801.5" y="355" fill="#225985" font-size="21" font-weight="700">产品与服务</text>
+<text x="801.5" y="384" fill="#374c63" font-size="18" font-weight="500">实际交给了谁</text>
+<path d="M801 258V319" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5b)"/>
+<text x="755" y="296" fill="#225985" font-size="18" font-weight="500">按约采用</text>
+<rect x="681" y="476" width="223" height="102" rx="12" stroke="#225985" fill="#eef5fc" stroke-width="1.7"/>
+<text x="792.5" y="519" fill="#225985" font-size="21" font-weight="700">实际结果 Outcome</text>
+<text x="792.5" y="548" fill="#374c63" font-size="18" font-weight="500">可能部分达到或未达</text>
+<path d="M801 406V475" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5b)"/>
+<text x="739" y="447" fill="#225985" font-size="18" font-weight="500">向用户核实</text>
+<rect x="119" y="619" width="682" height="83" rx="12" stroke="#374c63" fill="#f4f7fb" stroke-width="1.7"/>
+<text x="460" y="652.5" fill="#374c63" font-size="21" font-weight="700">查清原因与未尽义务</text>
+<text x="460" y="681.5" fill="#374c63" font-size="18" font-weight="500">未观察的效果仍待证，未尽事项交人接续</text>
+<path d="M801 578V599H650V618" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5b)"/>
+<text x="558" y="605" fill="#225985" font-size="18" font-weight="500">对照原承诺</text>
+<rect x="18" y="777" width="278" height="89" rx="12" stroke="#225985" fill="#eef5fc" stroke-width="1.7"/>
+<text x="157" y="813.5" fill="#225985" font-size="21" font-weight="700">产品责任人</text>
+<text x="157" y="842.5" fill="#374c63" font-size="18" font-weight="500">纠偏、补救、重议承诺</text>
+<path d="M157 702V776" fill="none" stroke="#225985" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5b)" stroke-dasharray="7 5"/>
+<rect x="74" y="721" width="166" height="33" fill="white"/>
+<text x="157" y="746" fill="#225985" font-size="18" font-weight="600">本产品的偏差</text>
+<rect x="321" y="777" width="278" height="89" rx="12" stroke="#186a5c" fill="#edf8f4" stroke-width="1.7"/>
+<text x="460" y="813.5" fill="#186a5c" font-size="21" font-weight="700">工程体系维护者</text>
+<text x="460" y="842.5" fill="#374c63" font-size="18" font-weight="500">修订方法与适用条件</text>
+<path d="M460 702V776" fill="none" stroke="#186a5c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5g)" stroke-dasharray="7 5"/>
+<rect x="377" y="721" width="166" height="33" fill="white"/>
+<text x="460" y="746" fill="#186a5c" font-size="18" font-weight="600">共用方法缺口</text>
+<rect x="624" y="777" width="278" height="89" rx="12" stroke="#68508e" fill="#f5f0fc" stroke-width="1.7"/>
+<text x="763" y="813.5" fill="#68508e" font-size="21" font-weight="700">组织与能力维护者</text>
+<text x="763" y="842.5" fill="#374c63" font-size="18" font-weight="500">调整任用与接替条件</text>
+<path d="M763 702V776" fill="none" stroke="#68508e" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow5v)" stroke-dasharray="7 5"/>
+<rect x="680" y="721" width="166" height="33" fill="white"/>
+<text x="763" y="746" fill="#68508e" font-size="18" font-weight="600">任职或能力缺口</text>
+<text x="460" y="902" fill="#374c63" font-size="18" font-weight="500">实线表示采用与履行的关系　　虚线表示查明原因后的反馈去向</text>
+</g></svg>

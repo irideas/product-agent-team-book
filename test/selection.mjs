@@ -239,6 +239,16 @@ export const expected = [
     images: ['book-release-evidence.svg']
   },
   {
+    source: 'chapters/conclusion.md', label: '结语',
+    title: '结语 - 下一次托付，哪些条件已经改变', excerpt: '谁会先发现我根本没见过它',
+    anchors: ['waiting', 'adoption', 'evidence', 'feedback', 'next'],
+    references: ['./introduction.html#intro-foundation', './case.html#rebuilds', './foundations.html#studies',
+      '/#overview', './organization.html#post-categories', './product.html#handback', './foundations.html#outcomes',
+      './introduction.html#intro-next', './operation.html#exit', './foundations.html#map', './work.html#book-handoff',
+      './service.html#remedy', '../lookup/results.html#practice-30', './autonomy.html#coverage'],
+    images: ['core-5.svg']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
