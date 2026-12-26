@@ -8,7 +8,7 @@
 <text x="625" y="127" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">真实价值或有据止损｜可靠托付，质量相当时降低人和团队总投入</text>
 <text x="625" y="150" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">可接任及跨产品复用｜知识可独立理解、采用和发展</text>
 <polyline points="625,176 625,208" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<text x="625" y="198" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">共同指导三项研究</text>
+<text x="755" y="198" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">共同指导三项研究</text>
 <rect x="45" y="219" width="660" height="412" rx="14" fill="#FFFFFF" stroke="#A6B7C6" stroke-width="1.5"/>
 <text x="62" y="247" font-size="21" font-weight="600" text-anchor="start" fill="#385675">真实产品侧：本人直接负责或实际协作</text>
 <rect x="70" y="260" width="270" height="82" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
@@ -20,23 +20,23 @@
 <rect x="70" y="385" width="270" height="98" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="205" y="414" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">本人直接履责</text>
 <text x="205" y="439" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">或仅请助手协助</text>
-<text x="205" y="462" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际产品工作</text>
+<text x="205" y="462" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际产品工作；有权时委托</text>
 <rect x="370" y="369" width="305" height="239" rx="14" fill="#ECF4FD" stroke="#A6B7C6" stroke-width="1.5"/>
 <text x="387" y="397" font-size="21" font-weight="600" text-anchor="start" fill="#385675">存在真实产品侧协作安排时</text>
 <rect x="390" y="415" width="265" height="70" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="522.5" y="444" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">Product Owner Team</text>
-<text x="522.5" y="469" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">本人实责及实际协作承担</text>
-<rect x="390" y="518" width="265" height="75" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
+<text x="522.5" y="469" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">本人实责；有委托权才委托</text>
+<rect x="390" y="518" width="265" height="85" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="522.5" y="547" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">实际受任 Delegate</text>
 <text x="522.5" y="572" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">研究、协调、受托责任</text>
-<text x="522.5" y="595" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">代表决定另核权限</text>
+<text x="522.5" y="590" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">代表决定另核权限</text>
 <polyline points="205,342 205,385" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="153" y="370" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">亲自负责</text>
 <polyline points="390,300 355,300 355,400 340,400" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-<text x="463" y="365" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">提供依据（非代表）</text>
+<text x="280" y="374" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">提供依据（非代表）</text>
 <polyline points="340,320 370,320 370,452 390,452" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<polyline points="532,342 532,415" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-<text x="590" y="385" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际专业辅助</text>
+<polyline points="635,342 662,342 662,402 630,402 630,415" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="600" y="359" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际专业辅助</text>
 <polyline points="532,485 532,518" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
 <text x="595" y="503" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">真实任职/委任</text>
 <rect x="805" y="219" width="400" height="412" rx="14" fill="#FFFFFF" stroke="#A6B7C6" stroke-width="1.5"/>
@@ -52,15 +52,20 @@
 <text x="900" y="425" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">组织实际专业活动</text>
 <polyline points="1125,457 1190,457 1190,337 1170,337" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
 <text x="1125" y="438" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">成果与异议</text>
-<polyline points="340,437 352,437 352,351 750,351 750,335 840,335" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<text x="550" y="347" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">有效委托专业工作</text>
-<polyline points="655,557 775,557 775,355 840,355" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<text x="744" y="579" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">按实际委托权与职责</text>
-<polyline points="840,310 760,310 760,495 675,495" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-<text x="760" y="481" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">交件与限制</text>
+<polyline points="340,457 355,457 355,617 735,617 735,335" fill="none" stroke="#68839B" stroke-width="2.2"/>
+<polyline points="735,335 840,335" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
+<polyline points="655,444 735,444" fill="none" stroke="#68839B" stroke-width="2.2"/>
+<circle cx="735" cy="444" r="4" fill="#68839B"/>
+<text x="785" y="323" font-size="14" font-weight="500" text-anchor="middle" fill="#385675">有效委托</text>
+<polyline points="655,557 735,557" fill="none" stroke="#68839B" stroke-width="2.2"/>
+<circle cx="735" cy="557" r="4" fill="#68839B"/>
+<text x="696" y="545" font-size="14" font-weight="500" text-anchor="middle" fill="#385675">按授权委托</text>
+<polyline points="840,310 790,310 790,495 675,495" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="1005" y="578" font-size="16" font-weight="500" text-anchor="middle" fill="#385675">向实际委托方交专业判断、真实交件与限制</text>
 <rect x="72" y="547" width="278" height="74" rx="10" fill="#F0F4F8"/>
-<text x="86" y="570" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">直接负责不是必须组建产品侧团队；</text>
-<text x="86" y="593" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">Personal Agent 适任受命时才可任 Delegate。</text>
+<text x="86" y="567" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">直接负责不必组建团队。</text>
+<text x="86" y="588" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">Personal Agent 适任、受命</text>
+<text x="86" y="609" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">才可实际任 Delegate。</text>
 <rect x="72" y="673" width="325" height="92" rx="12" fill="#ECF4FD" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="234.5" y="702" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">独立通用工程体系</text>
 <text x="234.5" y="727" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">专业方法与适用工程条件</text>

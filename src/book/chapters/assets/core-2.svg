@@ -51,7 +51,7 @@
 <polyline points="600,347 600,373 600,373 600,393" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <polyline points="600,347 600,373 989,373 989,393" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <polyline points="211,628 211,660 905,660 905,593" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<text x="450" y="645" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际选择与采用工程输入</text>
+<text x="640" y="648" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际选择与采用工程输入</text>
 <polyline points="600,628 600,690 965,690 965,593" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="765" y="678" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">真实任职及能力条件</text>
 <rect x="815" y="730" width="345" height="105" rx="12" fill="#F4EFFA" stroke="#91A7BD" stroke-width="1.5"/>
@@ -64,10 +64,10 @@
 <text x="987.5" y="924" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">继续、调整或有据停止新投入</text>
 <text x="987.5" y="947" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">保护已有义务</text>
 <polyline points="990,835 990,870" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<polyline points="815,780 85,780 85,628" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-<text x="320" y="766" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实共用方法缺口→工程</text>
-<polyline points="815,808 490,808 490,628" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
-<text x="625" y="793" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实岗位/胜任/接任缺口→组织</text>
+<polyline points="815,755 85,755 85,628" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="320" y="747" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实共用方法缺口→工程</text>
+<polyline points="815,815 405,815 405,560 445,560" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="600" y="805" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">证实岗位/胜任/接任缺口→组织</text>
 <polyline points="1160,914 1182,914 1182,500 1144,500" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
 <text x="1085" y="862" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">下一次有据调整产品</text>
 <rect x="35" y="850" width="725" height="97" rx="10" fill="#F0F4F8"/>

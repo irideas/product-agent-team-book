@@ -56,12 +56,12 @@
 <text x="315" y="1063" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">退回或拒绝则查受影响工作</text>
 <rect x="650" y="986" width="530" height="105" rx="12" fill="#FFF4E2" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="915" y="1015" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">独立放行与同版实际部署</text>
-<text x="915" y="1040" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">仅适用需开放的真实范围</text>
+<text x="915" y="1040" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">仅实际已接受且需要开放的范围</text>
 <text x="915" y="1063" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">有权开放决定和实际部署分别核</text>
 <polyline points="440,925 440,955 315,955 315,986" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="352" y="946" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">合法接续或实际回返</text>
 <polyline points="790,925 790,955 915,955 915,986" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
-<text x="860" y="946" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">另核实际开放范围</text>
+<text x="1000" y="946" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">仅已接受且需要开放的范围</text>
 <rect x="650" y="1135" width="530" height="94" rx="12" fill="#F4EFFA" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="915" y="1164" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">实际产品服务与用户所得</text>
 <text x="915" y="1189" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际提供、真实使用、受阻、总代价及余责</text>
@@ -69,7 +69,7 @@
 <text x="1010" y="1121" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际开放和提供</text>
 <polyline points="50,1035 18,1035 18,545 270,545" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
 <text x="135" y="531" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">实际回返及复用</text>
-<polyline points="1150,705 1205,705 1205,300 235,300 235,330" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<polyline points="1150,705 1205,705 1205,278 235,278 235,330" fill="none" stroke="#68839B" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
 <rect x="50" y="1124" width="560" height="74" rx="10" fill="#F0F4F8"/>
 <text x="64" y="1147" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">实际专业结果也可直接影响产品；真实用户反馈分别</text>
 <text x="64" y="1170" font-size="16" font-weight="400" text-anchor="start" fill="#25334A">纠正产品目标、共用方法、组织任职/能力，并保未完义务。</text>
