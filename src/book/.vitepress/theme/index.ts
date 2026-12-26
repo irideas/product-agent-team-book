@@ -121,11 +121,21 @@ export default {
     const { text, link } = theme.value.lookup
     return h(DefaultTheme.Layout, null, {
       'layout-bottom': () => h(FigureDialog),
-      'sidebar-nav-after': () => h('a', {
-        class: 'lookup-link',
-        href: link,
-        'aria-current': ('/' + page.value.relativePath).startsWith(link) ? 'location' : undefined
-      }, text)
+      'sidebar-nav-after': () => {
+        const bookBuild = theme.value.bookBuild
+        return h('div', { class: 'book-sidebar-footer' }, [
+          h('a', {
+            class: 'lookup-link',
+            href: link,
+            'aria-current': ('/' + page.value.relativePath).startsWith(link) ? 'location' : undefined
+          }, text),
+          h('a', {
+            class: 'build-link',
+            href: '/changelog.html',
+            'aria-current': page.value.relativePath === 'changelog.md' ? 'page' : undefined
+          }, bookBuild ? h('time', { datetime: bookBuild.at }, bookBuild.label) : '2.0 build 未构建')
+        ])
+      }
     })
   },
   setup() {

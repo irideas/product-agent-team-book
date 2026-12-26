@@ -1,6 +1,7 @@
 import { readdirSync } from 'node:fs'
 import { relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import type { ConfigEnv } from 'vite'
 import { defineConfigWithTheme, type DefaultTheme } from 'vitepress'
 
 // 唯一选稿处。分组只定位首稿，不生成栏目页。根页始终是 index.md。
@@ -79,7 +80,8 @@ function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const referencePages = manuscripts([lookup])
-const selected = new Set([...manuscripts(sidebar), ...referencePages])
+const readingSearchPages = new Set([...manuscripts(sidebar), ...referencePages])
+const selected = new Set([...readingSearchPages, 'changelog.md'])
 function excluded(directory: string): string[] {
   return readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
     const path = resolve(directory, entry.name)
@@ -89,7 +91,23 @@ function excluded(directory: string): string[] {
   })
 }
 
-export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof lookup }>({
+type BookBuild = { at: string; label: string }
+type BookTheme = DefaultTheme.Config & { lookup: typeof lookup; bookBuild: BookBuild | null }
+
+function buildIdentity(started: Date): BookBuild {
+  const parts = new Intl.DateTimeFormat('en-GB-u-nu-latn', {
+    timeZone: 'Asia/Shanghai',
+    year: '2-digit', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  }).formatToParts(started)
+  const short = ['year', 'month', 'day', 'hour', 'minute'].map(
+    type => parts.find(part => part.type === type)?.value
+  ).join('')
+  if (!/^\d{10}$/.test(short)) throw new Error('Invalid book build time')
+  return { at: started.toISOString(), label: '2.0 build ' + short }
+}
+
+const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTheme>({
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
@@ -136,6 +154,7 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
   themeConfig: {
     sidebar,
     lookup,
+    bookBuild,
     socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],
     search: {
       provider: 'local',
@@ -160,7 +179,7 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
         },
         async _render(src, env, md) {
           // 实际书目和唯一查阅共用源；不另维护搜索页名单。
-          if (!selected.has(env.relativePath)) return ''
+          if (!readingSearchPages.has(env.relativePath)) return ''
           const html = await md.renderAsync(src, env)
           return env.frontmatter?.search === false ? '' : html
         }
@@ -179,3 +198,9 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
     notFound: { title: '找不到这一页', quote: '请核对链接或从首页重新选择。', linkLabel: '回到首页', linkText: '回到首页' }
   }
 })
+
+export default ({ command }: ConfigEnv) => {
+  // 只在实际生产构建配置一次求值时取时；预览和旧原件不重新取时。
+  const bookBuild = command === 'build' ? buildIdentity(new Date()) : null
+  return bookConfig(bookBuild)
+}
