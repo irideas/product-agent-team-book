@@ -1,6 +1,3 @@
-import { readdirSync } from 'node:fs'
-import { relative, resolve, sep } from 'node:path'
-import { fileURLToPath } from 'node:url'
 import type { ConfigEnv } from 'vite'
 import { defineConfigWithTheme, type DefaultTheme } from 'vitepress'
 
@@ -78,19 +75,9 @@ function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
   ])
 }
 
-const root = fileURLToPath(new URL('..', import.meta.url))
 const referencePages = manuscripts([lookup])
 const readingSearchPages = new Set([...manuscripts(sidebar), ...referencePages])
 const selected = new Set([...readingSearchPages, 'changelog.md'])
-function excluded(directory: string): string[] {
-  return readdirSync(directory, { withFileTypes: true }).flatMap(entry => {
-    const path = resolve(directory, entry.name)
-    if (entry.isDirectory()) return entry.name === '.vitepress' ? [] : excluded(path)
-    const source = relative(root, path).split(sep).join('/')
-    return source.endsWith('.md') && !selected.has(source) ? [source] : []
-  })
-}
-
 type BookBuild = { at: string; label: string }
 type BookTheme = DefaultTheme.Config & { lookup: typeof lookup; bookBuild: BookBuild | null }
 
@@ -122,7 +109,6 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
       }
     }
   },
-  srcExclude: excluded(root),
   transformPageData(page) {
     if (referencePages.includes(page.relativePath)) {
       page.frontmatter.prev = false
