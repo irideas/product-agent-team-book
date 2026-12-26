@@ -90,9 +90,21 @@ function mentionsRelation(body, number) {
   for (const part of sections(body).slice(1)) {
     const [heading, ...lines] = part.split('\n')
     if (heading.trim() !== '前件与影响') continue
-    const fields = lines.join('\n').matchAll(/(?:^|。)[ \t]*(?:直属父工作项|直接整项先决)[：:]([^。\n]*)/gm)
-    for (const [, value] of fields) {
-      if (value.match(/#\d+/g)?.includes('#' + number)) return true
+    let continuation = false
+    for (const line of lines) {
+      for (const sentence of line.split('。')) {
+        const text = sentence.trim()
+        const label = text.replace(/^(?:[-+*]|\d+[.)])\s+/, '')
+          .replace(/^(\*\*|__)(直属父工作项|直接整项先决)([：:]?)\1/, '$2$3')
+        const field = /^(?:直属父工作项|直接整项先决)[：:](.*)$/.exec(label)
+        // 空行、句号或普通说明都结束续行；只接紧邻且以编号开头的值。
+        const follows = continuation && /^#\d/.test(text)
+        continuation = false
+        if (!field && !follows) continue
+        const value = field ? field[1].trim() : text
+        if (value.match(/#\d+/g)?.includes('#' + number)) return true
+        continuation = value === '' || /[、，,]$/.test(value)
+      }
     }
   }
   return false

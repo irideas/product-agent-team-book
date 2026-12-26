@@ -243,6 +243,39 @@ test('两端都漏建时仅凭前件段内有具体指向的异常声明拦截',
   assert.equal(inspect(args, () => data).code, 0)
 })
 
+test('异常对端只在前件段内追读显式关系字段和紧邻的编号续行', () => {
+  const data = fixture()
+  const other = row(7, 'Backlog')
+  data.node.items = list(...data.node.items.nodes, other)
+  function check(answer, code) {
+    other.content.body = data.repository.issue.body.replace(empty, answer + '\n')
+    assert.equal(inspect(args, () => data).code, code, answer)
+  }
+  for (const answer of [
+    '直属父工作项：无。直接整项先决：\n  #123456。',
+    '直属父工作项：\r\n#123456。直接整项先决：无。',
+    '- 直接整项先决：#123456。',
+    '**直属父工作项**：#123456。',
+    '说明。**直接整项先决：** #123456。',
+    '* **直接整项先决**：\n#123456。',
+    '1. __直属父工作项：__ #123456。',
+    '直接整项先决：#2、\n#123456。'
+  ]) check(answer, 2)
+  for (const answer of [
+    '直接整项先决：\n#1234567。',
+    '直接整项先决：#2。\n#123456 仅作交接参考。',
+    '直属父工作项：\n局部交接见 #123456。',
+    '直接整项先决：\n\n#123456。',
+    '直接整项先决：#2\n#123456。',
+    '直属父工作项：待核。局部交接引用 #123456。',
+    '例如 **直接整项先决：** #123456。',
+    '旧说明中提及直接整项先决：#123456。',
+    '直属父工作项：无。<!-- 直接整项先决：#123456。 -->',
+    '**直属父工作项：#123456。',
+    '### 前件与影响示例\n- 直接整项先决：#123456。'
+  ]) check(answer, 0)
+})
+
 test('无先决也要以句号结束声明，并在其后说明影响', () => {
   const data = fixture()
   const body = data.repository.issue.body
