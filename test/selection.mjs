@@ -7,7 +7,8 @@ export const stages = [
   { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) },
   { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) },
   { id: 'verify', title: '验证', phase: 6, lines: Array.from({ length: 29 }, (_, i) => 472 + i) },
-  { id: 'launch', title: '开放', phase: 7, lines: Array.from({ length: 31 }, (_, i) => 536 + i) }
+  { id: 'launch', title: '开放', phase: 7, lines: Array.from({ length: 31 }, (_, i) => 536 + i) },
+  { id: 'operate', title: '运行', phase: 8, lines: Array.from({ length: 37 }, (_, i) => 604 + i) }
 ]
 
 export const expected = [
@@ -228,11 +229,22 @@ export const expected = [
     images: ['oper.png']
   },
   {
+    source: 'chapters/case.md', label: '实录',
+    title: '本书实录 - 从零开发这本电子书', excerpt: '离部署成功还不到二十分钟',
+    anchors: ['case-origin', 'reader-obstacle', 'rebuilds', 'case-handover', 'what-changed'],
+    references: ['./organization.html#post-categories', './introduction.html#inheritance',
+      './environment.html#first-action', './work.html#book-handoff', '/#overview', './introduction.html#intro-next',
+      './foundations.html#map', './foundations.html#outcomes', './requirements.html#reservations',
+      './organization.html#role-signoff', './acceptance.html#case-reading'],
+    images: ['book-release-evidence.svg']
+  },
+  {
     source: 'lookup/index.md', label: '查阅',
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
       './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#verify', './results.html#launch',
+      './results.html#operate', './results.html#aws-l609', './results.html#aws-l605', './results.html#aws-l627',
       './results.html#aws-l546', './results.html#aws-l547', './results.html#aws-l551', './results.html#aws-l245',
       '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
@@ -246,8 +258,9 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', 'verify', 'launch', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
-    references: ['../chapters/foundations.html#outcomes']
+    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', 'verify', 'launch', 'operate', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    references: ['../chapters/foundations.html#outcomes', '../chapters/service.html#notice',
+      '../chapters/service.html#recovery', '../chapters/service.html#remedy', '../chapters/operation.html#decision']
   }
 ]
 

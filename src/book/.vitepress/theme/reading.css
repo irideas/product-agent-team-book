@@ -101,3 +101,10 @@ body :focus-visible {
   padding-block-end: 1.25rem;
   border-radius: 0 0 .5rem .5rem;
 }
+
+/* 独立实录整篇共用案例底色，书目、本文目录和翻页区保留原样。 */
+.vp-doc:has(h2#case-origin) {
+  background-color: #f4efff;
+  border-radius: .5rem;
+  padding: clamp(.875rem, 3vw, 1.5rem);
+}
