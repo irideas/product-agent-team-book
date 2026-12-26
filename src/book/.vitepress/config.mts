@@ -121,8 +121,11 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
         // 开发服务器默认对任意 .html 返回同一个外壳，亦可直接请求未选的旧稿。
         server.middlewares.use((req, res, next) => {
           const path = decodeURI((req.url ?? '').split('?')[0]).slice(1)
-          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !path.startsWith(lookup.link.slice(1))) return next()
-          const file = path.endsWith('/') ? path + 'index.md' : path.replace(/\.html$/, '.md')
+          const inReading = path.startsWith('chapters/') || path.startsWith(lookup.link.slice(1))
+          const extensionlessPage = inReading && !path.startsWith('chapters/assets/') && !path.endsWith('/') &&
+            !path.split('/').at(-1)?.includes('.')
+          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !extensionlessPage) return next()
+          const file = path.endsWith('/') ? path + 'index.md' : extensionlessPage ? path + '.md' : path.replace(/\.html$/, '.md')
           if (selected.has(file)) return next()
           res.statusCode = 404
           res.end('Not Found')
@@ -133,6 +136,7 @@ export default defineConfigWithTheme<DefaultTheme.Config & { lookup: typeof look
   themeConfig: {
     sidebar,
     lookup,
+    socialLinks: [{ icon: 'github', link: 'https://github.com/irideas/product-agent-team-book' }],
     nav: sidebar.filter(group => group.items).map(group => ({
       text: group.text!,
       link: group.items![0].link!,
