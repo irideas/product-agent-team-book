@@ -3,26 +3,72 @@ on:
   workflow_dispatch:
     inputs:
       reviewed_sha:
-        description: Exact main commit approved for engineering verification
+        description: Exact commit approved for the selected operation
         required: true
         type: string
+      reviewed_ref:
+        description: Full reviewed branch ref (refs/heads/...)
+        required: true
+        default: refs/heads/main
+        type: string
+      purpose:
+        description: Verify main, or manufacture a reviewed-source original without deployment
+        required: true
+        default: verify
+        type: choice
+        options:
+          - verify
+          - manufacture
 permissions:
   contents: read
 jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      purpose: ${{ steps.bind.outputs.purpose }}
+    steps:
+      - name: Bind the reviewed dispatch (wrong source fails)
+        id: bind
+        env:
+          REVIEWED_SHA: ${{ inputs.reviewed_sha }}
+          REVIEWED_REF: ${{ inputs.reviewed_ref }}
+          PURPOSE: ${{ inputs.purpose }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test "$GITHUB_REPOSITORY" = irideas/product-agent-team-book
+          [[ "$REVIEWED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$REVIEWED_REF" == refs/heads/* ]]
+          test "$GITHUB_REF" = "$REVIEWED_REF"
+          test "$GITHUB_SHA" = "$REVIEWED_SHA"
+          test "$GITHUB_WORKFLOW_SHA" = "$REVIEWED_SHA"
+          test "$GITHUB_WORKFLOW_REF" = "$GITHUB_REPOSITORY/.github/workflows/build.yml@$REVIEWED_REF"
+          case "$PURPOSE" in
+            verify) test "$GITHUB_REF" = refs/heads/main ;;
+            manufacture) ;;
+            *) exit 1 ;;
+          esac
+          printf 'purpose=%s\n' "$PURPOSE" >> "$GITHUB_OUTPUT"
   check:
-    if: github.ref == 'refs/heads/main' && github.sha == inputs.reviewed_sha
+    needs: source
+    if: needs.source.outputs.purpose == 'verify'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24.22.1'
           package-manager-cache: false
       - name: Verify the reviewed source and the frozen inputs
+        shell: bash
         run: |
+          set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(node --version)" = v24.22.1
           test "$(npm --version)" = 11.19.1
@@ -30,3 +76,65 @@ jobs:
           npm ci --engine-strict --ignore-scripts --no-fund --no-audit
           npm run check
           git diff --exit-code HEAD
+  manufacture:
+    needs: source
+    if: needs.source.outputs.purpose == 'manufacture'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      REVIEWED_SHA: ${{ inputs.reviewed_sha }}
+      REVIEWED_REF: ${{ inputs.reviewed_ref }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.22.1'
+          package-manager-cache: false
+      - name: Lock actual manufacture inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$REVIEWED_SHA"
+          test "$(node --version)" = v24.22.1
+          test "$(npm --version)" = 11.19.1
+          test -z "$(git status --porcelain --untracked-files=all)"
+          git fetch --depth=1 --no-tags origin refs/tags/v1.0:refs/tags/v1.0 refs/heads/distribution/1.0:refs/remotes/origin/distribution/1.0
+          npm ci --engine-strict --ignore-scripts --no-fund --no-audit
+      - name: Make one fresh original from the approved source
+        id: original
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e src/book/.vitepress/dist
+          test ! -L src/book/.vitepress/dist
+          test -z "$(git status --porcelain --untracked-files=all)"
+          npm run build
+          test -z "$(git status --porcelain --untracked-files=all)"
+          out="$RUNNER_TEMP/book-manufacture-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          node scripts/manufacture.mjs create "$out" "$REVIEWED_SHA" "$REVIEWED_REF"
+          printf 'directory=%s\n' "$out" >> "$GITHUB_OUTPUT"
+          printf '### Original manufactured receipt (not a deployment)\n\n' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat "$out/manufacture.json" >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' '~~~' >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the original package and receipt
+        id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: book-manufacture-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ steps.original.outputs.directory }}
+          if-no-files-found: error
+          overwrite: false
+      - name: Record the platform envelope identity
+        env:
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact-id }}
+          ARTIFACT_DIGEST: ${{ steps.upload.outputs.artifact-digest }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          [[ "$ARTIFACT_DIGEST" =~ ^(sha256:)?[0-9a-f]{64}$ ]]
+          printf 'run=%s attempt=%s artifact_id=%s platform_archive_sha256=%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$ARTIFACT_ID" "$ARTIFACT_DIGEST" | tee -a "$GITHUB_STEP_SUMMARY"
