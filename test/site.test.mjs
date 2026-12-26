@@ -235,9 +235,16 @@ function checkPages(output) {
     assert.deepEqual(pager, lookup || aux ? [] : [addresses[i - 1], addresses[i + 1]].filter(Boolean),
       '顺读不得混入查阅或虚假返回 ' + path)
 
-    for (const [, href] of links(html)) {
+    const presentation = links(html).filter(([, href]) => href === '/presentation.pdf')
+    assert.equal(presentation.filter(([tag]) => /\bVPNavBarMenuLink\b/.test(tag)).length, 1, '顶栏唯一宣讲 PDF ' + path)
+    for (const [tag, href] of links(html)) {
       const url = new URL(href, base)
       if (url.origin !== origin) continue
+      if (url.pathname === '/presentation.pdf' && !url.search && !url.hash) {
+        assert.match(tag, /\b(?:VPNavBarMenuLink|VPNavScreenMenuLink)\b/, '宣讲须从顶栏独立取用 ' + path)
+        assert.match(tag, /\btarget="_blank"/, '宣讲不替换当前阅读位置 ' + path)
+        continue
+      }
       const target = decodeURIComponent(url.pathname.slice(1)) + (url.pathname.endsWith('/') ? 'index.html' : '')
       assert.ok(routes.includes(target), '非本轮页面 ' + href)
       if (url.hash) assert.ok(headings.get(target).has(decodeURIComponent(url.hash.slice(1))),
@@ -248,8 +255,11 @@ function checkPages(output) {
 
 test('当轮独立页、完整书目、当前篇、文章与节链接逐一可取', () => checkPages(pages))
 
-test('新站输出不含离线包、未选宣讲、私有原件和开发稿', () => {
-  assert.deepEqual(files.filter(file => /\.(zip|pptx?|pdf|mmd|md|bak)$/i.test(file)), [])
+test('新站仅输出正式宣讲 PDF，不含其他离线包、私有原件和开发稿', () => {
+  assert.deepEqual(files.filter(file => /\.(zip|pptx?|pdf|mmd|md|bak)$/i.test(file)), ['presentation.pdf'])
+  const pdf = readFileSync('src/book/public/presentation.pdf')
+  assert.ok(pdf.subarray(0, 5).equals(Buffer.from('%PDF-')), '真实 PDF 文件头')
+  assert.ok(readFileSync(root + 'presentation.pdf').equals(pdf), '宣讲 PDF 与原件不一致')
   for (const [path, html] of pages) {
     assert.doesNotMatch(html, /library-file:|chatgpt\.com\/space|Sentinel_|page_[a-f0-9]{32}/i, path)
   }
