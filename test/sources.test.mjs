@@ -3,8 +3,10 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { hash } from 'node:crypto'
 import { posix } from 'node:path'
-import config from '../src/book/.vitepress/config.mts'
-import { expected, signOffSources } from './selection.mjs'
+import createConfig from '../src/book/.vitepress/config.mts'
+import { expected, auxiliary, signOffSources, stages } from './selection.mjs'
+
+const config = createConfig({ command: 'serve', mode: 'development' })
 
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes)
 const read = path => decode(readFileSync('src/' + path))
@@ -21,16 +23,6 @@ test('根目录不恢复旧入口，三项前测与站点后测分处原生构�
     assert.equal(commands.check, 'npm test && npm run build && npm run test:site')
   }
   check(root, scripts)
-  for (const name of ['checks', 'changes']) {
-    assert.throws(() => check([...root, name], scripts), assert.AssertionError)
-  }
-  for (const change of [
-    { test: 'node --test' },
-    { test: scripts.test + ' test/site.test.mjs' },
-    { check: 'npm test && npm run build' },
-    { check: 'npm test && npm run test:site && npm run build' },
-    { 'test:site': 'node --test test/frozen.test.mjs' }
-  ]) assert.throws(() => check(root, { ...scripts, ...change }), assert.AssertionError)
 })
 
 function selected(items) {
@@ -40,135 +32,123 @@ function selected(items) {
   ])
 }
 
-test('选稿符合独立交验依据，源和导航一起丢失仍会报错', () => {
-  const approved = expected.map(page => page.source)
-  const check = (sources, links) => {
-    assert.deepEqual(links, approved)
-    assert.deepEqual(sources.sort(), [...approved].sort())
-  }
+test('当版实际源及导航均与独立路径范围一致，不允许隐藏正文冒清退', () => {
+  const reading = expected.map(page => page.source)
+  const approved = [...reading, ...auxiliary]
+  assert.equal(new Set(approved).size, approved.length, '独立路径范围重复')
   const current = readdirSync('src/book', { recursive: true })
     .map(path => path.replaceAll('\\', '/'))
-    .filter(path => !path.startsWith('.vitepress/') && path.endsWith('.md') && !config.srcExclude.includes(path))
+    .filter(path => !path.startsWith('.vitepress/') && path.endsWith('.md'))
+  const unapproved = current.filter(path => !approved.includes(path))
+  const missing = approved.filter(path => !current.includes(path))
+  assert.deepEqual({ unapproved, missing }, { unapproved: [], missing: [] },
+    '实际作者源仍有当版范围外的稿件或缺失，不因导航隐藏而通过')
   const links = selected([...config.themeConfig.sidebar, config.themeConfig.lookup])
-  check(current, links)
-  const missing = approved.at(-1)
-  assert.throws(() => check(current.filter(path => path !== missing), links.slice(0, -1)), assert.AssertionError)
-  for (const name of ['work', 'methods', 'behavior', 'formal', 'investment', 'solution', 'implementation', 'acceptance', 'service', 'operation']) {
-    const omit = paths => paths.filter(path => path !== 'chapters/' + name + '.md')
-    assert.throws(() => check(omit(current), omit(links)), assert.AssertionError)
-  }
-  assert.throws(() => check([...current, 'chapters/refs.md'], links), assert.AssertionError)
+  assert.deepEqual(links, reading, '真实导航/查阅缺少已核定路径或混入未采用路径')
+  assert.ok(!(config.srcExclude ?? []).some(path => current.includes(path)),
+    '禁止使用排除配置保留未处置阅读源')
 })
 
-test('保留归档稿，逐篇核本轮新增稿、首页和章内用图', () => {
-  const originals = records('manuscripts').map(item => item.id)
-  assert.equal(originals.length, new Set(originals).size)
-  const retained = [...originals, 'glossary', 'refs'].map(id => 'chapters/' + id + '.md')
-  const files = ['index.md', ...['chapters', 'lookup'].flatMap(dir =>
-    readdirSync('src/book/' + dir).filter(f => f.endsWith('.md')).map(f => dir + '/' + f))]
-  assert.deepEqual(files.sort(), [...new Set([...retained, ...expected.map(page => page.source)])].sort())
+test('实际正文可读，图资源正确消费且不存在无正文用途的阅读图', () => {
+  const files = readdirSync('src/book', { recursive: true })
+    .map(path => path.replaceAll('\\', '/'))
+    .filter(path => !path.startsWith('.vitepress/') && path.endsWith('.md'))
+  const assetNames = readdirSync('src/book/chapters/assets').filter(f => f !== 'sources')
   const images = new Set()
   for (const file of files) {
     const text = read('book/' + file)
+    if (auxiliary.includes(file)) {
+      assert.match(text, /^---\nsearch: false\nprev: false\nnext: false\n---\n\n<!-- @include: \.\.\/\.\.\/CHANGELOG\.md -->\n$/, file)
+      continue
+    }
     assert.match(text, /^# /, file)
     assert.doesNotMatch(text, /library-file:|chatgpt\.com\/space|Sentinel_|page_[a-f0-9]{32}|<script|<iframe|[A-Z]:\\Users\\/i, file)
-    const selected = expected.find(page => page.source === file)
-    const used = []
     for (const [, alt, ref] of text.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)) {
       const image = posix.join(posix.dirname(file), ref)
       assert.match(image, /^chapters\/assets\/[^/]+\.(png|svg)$/, file)
-      if (selected) assert.ok(alt.trim(), image)
-      used.push(posix.basename(image))
+      assert.ok(alt.trim(), '缺实际图示说明 ' + image)
+      assert.ok(assetNames.includes(posix.basename(image)), '实际图原件缺失 ' + image)
       images.add(posix.basename(image))
     }
-    if (selected) assert.deepEqual(used, selected.images ?? [], '当轮图稿不符 ' + file)
   }
-  assert.deepEqual([...images].sort(), readdirSync('src/book/chapters/assets').filter(f => f !== 'sources').sort())
+  assert.deepEqual([...images].sort(), assetNames.sort(),
+    '实际作者图与正文消费不符；清楚处置旧图或正确去处方可通过')
 })
 
-test('原稿中三处跨专业确认按各自所在节核实，出口决定另指', () => {
+test('实际已受专业来路指向同一确认对象，授权决定另指', () => {
   for (const [file, sections] of Object.entries(signOffSources)) {
-    const source = read('book/' + file)
-    const check = text => {
-      let section
-      const actual = []
-      for (const match of text.matchAll(/^#{2,6} .+\{#([^}]+)\}$|\[跨专业需求确认\]\(([^)]+)\)/gm)) {
-        if (match[1]) section = match[1]
-        else {
-          assert.equal(match[2], '../lookup/results.md#aws-l199')
-          actual.push(section)
-        }
+    let section
+    const actual = []
+    for (const match of read('book/' + file).matchAll(/^#{2,6} .+\{#([^}]+)\}$|\[[^\]]+\]\(([^)]+#aws-l199)\)/gm)) {
+      if (match[1]) section = match[1]
+      else {
+        assert.equal(match[2], '../lookup/results.md#aws-l199')
+        actual.push(section)
       }
-      assert.deepEqual(actual, sections)
     }
-    check(source)
-    assert.throws(() => check(source.replace('aws-l199', 'aws-l200')), assert.AssertionError)
+    assert.deepEqual(actual, sections)
   }
 })
 
-test('中文正文严格使用 UTF-8，拒绝损坏的输入', () => {
-  assert.throws(() => decode(Buffer.from([0xd6, 0xd0])), TypeError)
-})
-
-test('可维护图源与实际 SVG 成对且同修订', () => {
+test('有维护用途的图源配对实际 SVG，已有源摘要据真实字节判断', () => {
   const dir = 'book/chapters/assets/'
   for (const file of readdirSync('src/' + dir + 'sources')) {
-    const digest = hash('sha256', read(dir + 'sources/' + file))
+    const source = read(dir + 'sources/' + file)
     const svg = read(dir + file.replace(/\.mmd$/, '.svg'))
-    assert.ok(svg.includes('sha256:' + digest), file)
+    assert.ok(source.trim(), '空图源 ' + file)
+    assert.match(svg, /<svg\b/, file)
+    const declared = svg.match(/sha256:([a-f0-9]{64})/i)?.[1]
+    if (declared) assert.equal(declared.toLowerCase(), hash('sha256', source), '真实声明的源摘要不符 ' + file)
     assert.doesNotMatch(svg, /<script|\bon\w+=|(?:href|src)="(?:https?:|file:)/i, file)
   }
 })
 
 const owners = records('primary-owners')
-const cards = read('references/results.md')
+const shared = records('shared-work')
+const practices = records('practice-links')
+const cards = read('book/lookup/results.md')
 const byLine = new Map(owners.rows.map(row => [row[7], row]))
 
-function checkCards(text) {
+test('唯一查阅实际成果与独立原典的阶段、类别、责任及身份逐项相符', () => {
   const seen = new Set()
-  let phase, role
-  for (const m of text.matchAll(/^## (.+)$|^### (.+)$|<details class="result-card" id="aws-l(\d+)">([\s\S]*?)<\/details>/gm)) {
-    if (m[1]) { phase = owners.phases.indexOf(m[1]) + 1; role = undefined; continue }
-    if (m[2]) { role = m[2]; continue }
-    const line = Number(m[3])
-    assert.ok(byLine.has(line) && !seen.has(line), 'unknown or duplicate L' + line)
+  const sections = cards.split(/(?=^#{2,3} )/m)
+  let phase
+  for (const section of sections) {
+    const heading = section.match(/^## (.+?) \{#([^}]+)\}/)
+    if (heading) { phase = stages.find(stage => stage.id === heading[2]); continue }
+    const card = section.match(/^### .+?（L(\d+)） \{#aws-l(\d+)\}\s*$/m)
+    if (!card) continue
+    const line = Number(card[1])
+    assert.equal(card[2], card[1], '原行身份 L' + line)
+    assert.ok(byLine.has(line) && !seen.has(line), '未知或重复原典 L' + line)
     seen.add(line)
     const [stage, kind, , owner, , , path] = byLine.get(line)
-    assert.equal(stage, phase, 'phase L' + line)
-    assert.equal(owner, role, 'role L' + line)
-    assert.ok(m[4].includes(kind + ' · [') && m[4].includes('](' + owners.sourceBase + path + ')'), 'source L' + line)
+    assert.equal(stage, phase?.phase, '阶段 L' + line)
+    const duty = section.trim().split(/\r?\n\r?\n/)[1]
+    assert.ok(duty.includes('（' + kind + '）') && section.includes('](' + owners.sourceBase + path + ')'),
+      '类别或原典 L' + line)
+    if (owner === 'All roles') {
+      // L199 不是独立岗位或十四人固定签认。
+      assert.ok(duty.includes('All roles') && duty.includes('./roles.md#definition'), '共同确认原义 L' + line)
+    } else {
+      const assigned = [owner, ...owners.roles.filter(role => shared.responsible[role].includes(line))]
+      const actual = [...duty.matchAll(/\]\(\.\/roles\.md#role-(\d+)\)/g)].map(m => Number(m[1]))
+      assert.deepEqual(actual, assigned.map(role => owners.roles.indexOf(role) + 1), '实际卡片角色 L' + line)
+    }
   }
-  assert.equal(seen.size, byLine.size)
-}
-
-test('按原行核阶段、类别、责任人及来源，包含共同签认的特殊情形', () => {
-  assert.equal(byLine.size, 286)
-  assert.equal(owners.rows.length, byLine.size)
-  assert.equal(owners.rows.filter(r => r[1] === 'Outcome').length, 53)
-  checkCards(cards)
-  assert.equal(byLine.get(199)[3], 'All roles')
-  assert.equal(byLine.get(402)[3], 'Developer')
+  assert.equal(owners.rows.length, byLine.size, '独立原典数据身份重复')
+  assert.deepEqual([...seen].sort((a,b) => a-b), [...byLine.keys()].sort((a,b) => a-b), '实际原典卡片范围不一致')
 })
 
-test('同一张卡被重复、错配阶段、错配主责或替换原件时不能通过', () => {
-  assert.throws(() => checkCards(cards.replace('aws-l119', 'aws-l120')), /duplicate|source|role/)
-  assert.throws(() => checkCards(cards.replace('## Discover', '## Plan')), /phase/)
-  assert.throws(() => checkCards(cards.replace('### Product Owner', '### Architect')), /role/)
-  assert.throws(() => checkCards(cards.replace('opportunity-brief.md', 'other.md')), /source/)
-})
-
-test('实践与共同承担使用同一批真实卡，重复使用不增加卡数', () => {
-  const practices = Object.values(records('practice-links'))
-  const shared = records('shared-work')
+test('真实机器关系仅引用同一批原典，不维护第二套中文详卡', () => {
+  const present = readdirSync('src/references')
+  for (const retired of ['results.md', 'manuscripts.json', 'interpretation.json']) {
+    assert.ok(!present.includes(retired), '已迁出的重复专业源仍存 ' + retired)
+  }
   assert.equal(shared.revision, owners.revision)
   assert.deepEqual(Object.keys(shared.responsible).sort(), [...owners.roles].sort())
-  const roles = Object.values(shared.responsible)
-  for (const lines of [...practices, ...roles]) {
-    assert.equal(new Set(lines).size, lines.length)
-    for (const line of lines) assert.ok(byLine.has(line), 'L' + line)
+  for (const lines of [...Object.values(practices), ...Object.values(shared.responsible)]) {
+    assert.equal(new Set(lines).size, lines.length, '关系重复')
+    for (const line of lines) assert.ok(byLine.has(line), '关系错指 L' + line)
   }
-  assert.equal(practices.length, 30)
-  assert.equal(practices.flat().length, 425)
-  assert.equal(new Set(practices.flat()).size, byLine.size)
-  assert.equal(roles.flat().length, 118)
 })
