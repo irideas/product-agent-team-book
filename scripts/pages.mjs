@@ -313,12 +313,23 @@ function validateTransport(e,transport,dir){
   const v=verifyOriginal(e,dir)
   transportBytes(transport,sha(v.tar),e.manifest)
   const jobId=String(j[0].id);assert(id.test(jobId),'missing actual successful preparation job ID')
-  const logs=utf8(api(base+'jobs/'+jobId+'/logs',true))
-  const marker=/^(?:\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z )?PAGES_PREPARATION_IDENTITY (\{[^\r\n]*\})$/
+  // gh api's terminal-control protection rejects this actual raw job log.
+  // Use the official structured job log view, capture bytes without displaying the log.
+  let logs
+  try{
+    logs=utf8(execFileSync('gh',['run','view',transport.run,'--repo',repo,'--job',jobId,'--attempt',transport.attempt,'--log'],{maxBuffer:maxBytes,stdio:['ignore','pipe','pipe']}))
+  }catch{
+    throw Error('Could not read the actual successful preparation job via gh run view')
+  }
+  const marker=/^prepare\tVerify and record actual preparation identity\t\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z PAGES_PREPARATION_IDENTITY (\{[^\r\n]*\})$/
   const rows=logs.split(/\r?\n/).filter(line=>line.includes('PAGES_PREPARATION_IDENTITY '))
   eq(rows.length,1,'missing or repeated actual preparation identity marker')
-  const match=rows[0].match(marker);assert(match,'invalid actual preparation identity marker')
-  assert.deepEqual(JSON.parse(match[1]),{original:e,transport,dispatch:{source:transport.source,ref:transport.ref,run:transport.run,attempt:transport.attempt},originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,build:v.build},'actual successful preparation did not bind this original and transport')
+  const match=rows[0].match(marker);assert(match,'invalid actual preparation job/step identity marker')
+  try{
+    assert.deepEqual(JSON.parse(match[1]),{original:e,transport,dispatch:{source:transport.source,ref:transport.ref,run:transport.run,attempt:transport.attempt},originalTarSha256:sha(v.tar),expandedManifestSha256:e.manifest,build:v.build})
+  }catch{
+    throw Error('Actual successful preparation did not bind this original and transport')
+  }
   return v
 }
 function checkTransport(){
