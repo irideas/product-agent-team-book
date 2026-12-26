@@ -4,7 +4,7 @@
 
 - **谁贡献。** 从[角色和贡献](./roles.md)查主责、共同承担以及谁有资格作决定。
 - **如何使用。** 从[实践所需的依据](./results.md#practices)按手头问题找能支持判断的成果。
-- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)、[建设](./results.md#build)、[验证](./results.md#verify)、[开放](./results.md#launch)或[运行阶段的成果](./results.md#operate)核对形成条件、适用范围和后续用途。
+- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)、[建设](./results.md#build)、[验证](./results.md#verify)、[开放](./results.md#launch)、[运行](./results.md#operate)或[迭代阶段的成果](./results.md#iterate)核对形成条件、适用范围和后续用途。
 
 若还在判断值不值得继续，先查[获批预算与投入承诺](./results.md#aws-l138)覆盖什么，再看[发现阶段的去留决定](./results.md#aws-l139)是否允许投入详细定义。暂缓也是一种有效决定。即便决定继续，能否投入设计与规划仍要另查定义阶段的出口。
 
@@ -22,5 +22,7 @@
 有了[开放决策材料](./results.md#aws-l546)，还要查[是否开放的决定](./results.md#aws-l547)允许谁在什么条件下使用。即使[生产部署记录](./results.md#aws-l551)列出了这一版，也要查面向该人群的开关、权限和实际取用。
 
 运行中出现故障，先从[事件调查报告](./results.md#aws-l609)看影响到了谁，查[事件通报的批准与送达](./results.md#aws-l605)，再看[客户问题解决记录](./results.md#aws-l627)能否证明原来的事还办得成。
+
+补丁已发布，为什么老用户还在求助？从[已发布的应用补丁版本](./results.md#aws-l704)核对修复范围和实际抵达情况。若反馈还会改变后续投入，可沿[收益缺口分析](./results.md#aws-l709)追到[产品组合投资决定](./results.md#aws-l684)。
 
 表中四问只是定义阶段的一部分。编号用于追溯出处，不能据编号大小推断先后。要看四者如何配合，可读[需求如何交接](../chapters/requirements.md#commitments)。要判断换人之后谁的话有效，可从[组织责任](../chapters/organization.md#responsibility)查起。
