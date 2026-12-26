@@ -185,7 +185,21 @@ const names = new Map([
   [634, '客户支持与反馈趋势'], [635, '带分类标签的工单数据集'],
   [636, '架构健康报告'], [637, '扩展准备评估'],
   [638, '架构调整记录'], [639, '常态运行交接'],
-  [640, '运行评审例会']
+  [640, '运行评审例会'],
+  [684, '产品组合投资决定'], [685, '与商业论证对照的盈利评估'],
+  [686, '收益兑现报告'], [687, '修订后的产品路线图'],
+  [688, '修订后的架构路线图'], [689, '技术更新与迁移计划'],
+  [690, '安全状况报告'], [691, '法规变化影响分析'],
+  [692, '经验教训库'], [693, '项目结束与归档'],
+  [694, '收益评审安排'], [695, '关键指标表现报告'],
+  [696, '功能采用指标'], [697, '实验结果'],
+  [698, '反馈分析报告'], [699, '持续用户研究记录'],
+  [700, '下周期机会清单'], [701, '缺陷优先清单'],
+  [702, '技术债优先清单'], [703, '弃用与退出计划'],
+  [704, '已发布的应用补丁版本'], [705, '缺陷报告'],
+  [706, '用户反馈记录'], [707, '净推荐值与客户健康评分'],
+  [708, '迭代复盘报告'], [709, '收益缺口分析'],
+  [710, '修订后的商业论证'], [711, '重估预测的决定']
 ])
 const stageOf = new Map(stages.flatMap(({ id, lines }) => lines.map(n => [n, id])))
 
@@ -225,7 +239,7 @@ function checkAssignments(results, roles) {
     for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
       const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
       if (!numbers.length) continue
-      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证|开放|运行)/)?.[1]
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证|开放|运行|迭代)/)?.[1]
       const phase = stages.find(stage => stage.title === label)
       assert.ok(phase, '缺阶段标识')
       for (const n of numbers) assert.equal(stageOf.get(n), phase.id, '引用错阶段 L' + n)
@@ -247,7 +261,16 @@ function checkAssignments(results, roles) {
   checkScope(stages[6].lines, [22, 9], [7, 12, 10], [16, 55, 31])
   checkScope(stages.slice(0, 7).flatMap(s => s.lines), [173, 48], [13, 91, 80], [30, 332, 221])
   checkScope(stages[7].lines, [34, 3], [6, 11, 8], [19, 53, 37])
-  checkScope([...stageOf.keys()], [207, 51], [13, 102, 88], [30, 385, 258])
+  checkScope(stages.slice(0, 8).flatMap(s => s.lines), [207, 51], [13, 102, 88], [30, 385, 258])
+  checkScope(stages[8].lines, [26, 2], [7, 16, 15], [17, 40, 28])
+  checkScope([...stageOf.keys()], [233, 53], [13, 118, 103], [30, 425, 286])
+  const iterate = selectedRows.filter(r => r[0] === 9)
+  assert.equal(new Set(iterate.map(r => r[3])).size, 9)
+  assert.deepEqual(iterate.filter(r => r[1] === 'Outcome').map(r => [r[7], r[3]]).sort(),
+    [[684, 'Product Sponsor'], [711, 'Product Sponsor']])
+  assert.equal(iterate.find(r => r[7] === 704)[3], 'Developer')
+  assert.ok(Object.values(shared).every(ns => !ns.includes(704)))
+  assert.deepEqual(Object.keys(practices).filter(k => practices[k].includes(704)).sort(), ['14', '16', '19'])
   const operate = selectedRows.filter(r => r[0] === 8)
   assert.equal(new Set(operate.map(r => r[3])).size, 9)
   assert.deepEqual(operate.filter(r => r[1] === 'Outcome').map(r => r[7]).sort(), [605, 632, 639])
@@ -496,7 +519,7 @@ test('新站输出不含离线包、未选宣讲、私有原件和开发稿', ()
   }
 })
 
-test('发现至运行原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
+test('发现至迭代原典、主责、共同承担和实践逐项对照，拒绝存在的错误近邻', () => {
   const results = pages.get(resultPath)
   const roles = pages.get('lookup/roles.html')
   checkAssignments(results, roles)
@@ -505,6 +528,11 @@ test('发现至运行原典、主责、共同承担和实践逐项对照，拒�
     assert.notEqual(changed, page)
     assert.throws(() => page === results ? checkAssignments(changed, roles) : checkAssignments(results, changed), reason)
   }
+  reject(results, 'href="#aws-l704">已发布的应用补丁版本', 'href="#aws-l705">缺陷报告', /实践错配 P14/)
+  reject(results, /(<h3 id="aws-l704".*?主责)。/s,
+    '$1，<a href="./roles.html#role-14">客户支持与客户成功专业</a>共同承担。', /卡片职责 L704/)
+  reject(results, /(<h3 id="aws-l711"[^>]*>.*?<\/h3>\s*<p>)实际结果（Outcome）/s,
+    '$1工作产物（Artifact）', /类别或原典错配 L711/)
   reject(results, 'outcomes/approved-incident-comms.md', 'artifacts/incident-investigation-report.md', /原典错配 L605/)
   reject(results, /(<h3 id="aws-l605"[^>]*>.*?<\/h3>\s*<p>)实际结果（Outcome）/s,
     '$1工作产物（Artifact）', /类别或原典错配 L605/)

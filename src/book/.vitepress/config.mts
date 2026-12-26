@@ -57,7 +57,10 @@ const sidebar: DefaultTheme.SidebarItem[] = [
   },
   {
     text: '案例与回望',
-    items: [{ text: '实录', link: '/chapters/case' }]
+    items: [
+      { text: '实录', link: '/chapters/case' },
+      { text: '结语', link: '/chapters/conclusion' }
+    ]
   }
 ]
 

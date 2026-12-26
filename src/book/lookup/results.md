@@ -2,11 +2,11 @@
 
 判断一项工作交出了什么，要把能取到的东西和已经发生的变化分开。读到一份列有接受条件的文稿，可以检查其中每一条是否可测。读到一份签认记录，还要查究竟发生了哪项确认，谁有资格确认，意见现在是否适用。[总纲中的工作产物与实际结果](../chapters/foundations.md#outcomes)说明了这种差别在实际交接中的影响。
 
-从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)、[开放阶段](#launch)或[运行阶段](#operate)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
+从[角色和贡献](./roles.md#definition)查谁主责或共同承担。从[发现阶段](#discovery)、[定义阶段](#definition)、[设计阶段](#design)、[规划阶段](#plan)、[建设阶段](#build)、[验证阶段](#verify)、[开放阶段](#launch)、[运行阶段](#operate)或[迭代阶段](#iterate)查具体成果。下列实践按问题指向同一批条目，方便从不同任务追到同一份证据。
 
 ## 从实践查依据 {#practices}
 
-P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证、开放、运行八个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
+P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/development/practices.md)。以下三十项实践分别注明在发现、定义、设计、规划、建设、验证、开放、运行、迭代九个阶段可用的依据。对应关系由本书按用途整理。同一项成果可以给多个判断提供证据，例如追踪变更和核对回归都要知道哪些要求受到影响。
 
 ### 持续发现与问题验证（P01） {#practice-01}
 
@@ -17,6 +17,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[设计合作方承诺](#aws-l396)。
 
 **运行**　[客户支持与反馈趋势](#aws-l634)、[带分类标签的工单数据集](#aws-l635)。
+
+**迭代**　[实验结果](#aws-l697)、[反馈分析报告](#aws-l698)、[持续用户研究记录](#aws-l699)、[下周期机会清单](#aws-l700)、[用户反馈记录](#aws-l706)、[净推荐值与客户健康评分](#aws-l707)。
 
 ### 范围与演进取舍（P02） {#practice-02}
 
@@ -32,6 +34,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **建设**　[范围变更决定](#aws-l394)。
 
+**迭代**　[修订后的产品路线图](#aws-l687)、[弃用与退出计划](#aws-l703)。
+
 ### 投入与商业可行性评估（P03） {#practice-03}
 
 交付方式改了，原来批准投入时算的成本还适用吗？
@@ -45,6 +49,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **建设**　[商业论证复核或重估](#aws-l395)、[预算消耗报告](#aws-l426)。
 
 **运行**　[收入报告](#aws-l606)、[毛利、获客成本与客户终身价值](#aws-l607)、[成交与失单分析](#aws-l625)。
+
+**迭代**　[产品组合投资决定](#aws-l684)、[与商业论证对照的盈利评估](#aws-l685)、[修订后的商业论证](#aws-l710)、[重估预测的决定](#aws-l711)。
 
 ### 效果假设与度量（P04） {#practice-04}
 
@@ -65,6 +71,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **开放**　[发布前指标基线](#aws-l549)、[发布关键指标实时看板](#aws-l562)、[关键指标数据管道](#aws-l563)。
 
 **运行**　[业务表现报告](#aws-l631)、[持续收益跟踪](#aws-l633)。
+
+**迭代**　[收益兑现报告](#aws-l686)、[收益评审安排](#aws-l694)、[关键指标表现报告](#aws-l695)、[功能采用指标](#aws-l696)、[实验结果](#aws-l697)、[收益缺口分析](#aws-l709)。
 
 ### 领域与业务规则建模（P05） {#practice-05}
 
@@ -122,6 +130,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[架构健康报告](#aws-l636)、[扩展准备评估](#aws-l637)、[架构调整记录](#aws-l638)。
 
+**迭代**　[修订后的架构路线图](#aws-l688)、[技术更新与迁移计划](#aws-l689)、[技术债优先清单](#aws-l702)。
+
 ### 接口、数据与版本兼容性核验（P10） {#practice-10}
 
 接口另一端何时提供可用版本？先定位承诺窗口和失约时的替代办法。兼容性仍须用相应版本实测。
@@ -154,6 +164,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[依赖项补丁落实情况](#aws-l616)、[安全监控告警](#aws-l617)、[安全事件复盘](#aws-l618)、[访问权限复核结果](#aws-l620)。
 
+**迭代**　[安全状况报告](#aws-l690)。
+
 ### 隐私与合规评价（P12） {#practice-12}
 
 增加一个字段，先查用途和地域，再核适用条款、个人所受影响和分级确认。
@@ -172,6 +184,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[审计证据](#aws-l615)、[审计报告或鉴证意见](#aws-l619)。
 
+**迭代**　[法规变化影响分析](#aws-l691)。
+
 ### 外部依赖与供方评价（P13） {#practice-13}
 
 供方延迟，哪一步会停，谁能接洽，是否有退路？
@@ -189,6 +203,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **规划**　[可运行的持续集成与交付流水线](#aws-l331)。
 
 **建设**　[最小可行产品](#aws-l402)、[已实现工作项](#aws-l403)、[功能代码](#aws-l404)、[已合入主干的代码](#aws-l406)、[已接入观测的代码](#aws-l408)、[集成测试结果](#aws-l411)、[技术阻碍得到解决](#aws-l417)。
+
+**迭代**　[已发布的应用补丁版本](#aws-l704)。
 
 ### 同行评审与实现质量控制（P15） {#practice-15}
 
@@ -216,6 +232,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[依赖项补丁落实情况](#aws-l616)。
 
+**迭代**　[已发布的应用补丁版本](#aws-l704)。
+
 ### 基于风险的验证与回归防护（P17） {#practice-17}
 
 回归测试全过，哪项高风险要求还可能缺证？
@@ -231,6 +249,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **验证**　[界面视觉质量报告](#aws-l477)、[韧性测试结果](#aws-l479)、[性能测试报告](#aws-l485)、[无障碍审查报告](#aws-l486)、[回归测试结果](#aws-l487)、[已分类处置的用户验收缺陷](#aws-l493)、[验证执行计划](#aws-l498)、[缺陷状态与分类处置安排](#aws-l500)。
 
 **开放**　[生产环境验证](#aws-l552)。
+
+**迭代**　[缺陷优先清单](#aws-l701)、[缺陷报告](#aws-l705)。
 
 ### 用户评价与成果接收（P18） {#practice-18}
 
@@ -255,6 +275,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **开放**　[发布当天的实时状态](#aws-l538)、[继续或回退决定](#aws-l539)、[回退安全性确认](#aws-l542)、[发布期间的架构信号](#aws-l543)、[发布现场执行安排](#aws-l544)、[开放决策材料](#aws-l546)、[是否开放的决定](#aws-l547)、[生产部署记录](#aws-l551)、[生产环境验证](#aws-l552)、[发布窗口趋于稳定](#aws-l553)。
 
 **运行**　[常态运行交接](#aws-l639)。
+
+**迭代**　[弃用与退出计划](#aws-l703)、[已发布的应用补丁版本](#aws-l704)。
 
 ### 运行观测与可靠性保障（P20） {#practice-20}
 
@@ -282,6 +304,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[事件通报的批准与送达](#aws-l605)、[事件调查报告](#aws-l609)、[根因分析报告](#aws-l610)、[事件复盘](#aws-l611)、[灾难恢复测试结果](#aws-l612)、[生产问题优先清单](#aws-l614)、[安全事件复盘](#aws-l618)、[升级处理工单](#aws-l629)。
 
+**迭代**　[缺陷优先清单](#aws-l701)、[缺陷报告](#aws-l705)。
+
 ### 用户支持与知识维护（P22） {#practice-22}
 
 工单转交工程后，谁继续向客户答复，按什么时限？
@@ -291,6 +315,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **开放**　[销售及支持人员的培训结果](#aws-l559)、[正式运行的客户支持流程](#aws-l565)。
 
 **运行**　[已分诊的工单队列](#aws-l626)、[客户问题解决记录](#aws-l627)、[已知问题清单](#aws-l628)、[升级处理工单](#aws-l629)、[客户自助知识库](#aws-l630)、[客户支持与反馈趋势](#aws-l634)、[带分类标签的工单数据集](#aws-l635)。
+
+**迭代**　[用户反馈记录](#aws-l706)。
 
 ### 产品说明与技术写作（P23） {#practice-23}
 
@@ -315,6 +341,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **开放**　[董事会与投资人发布说明](#aws-l536)、[内部发布通告](#aws-l537)、[分析师意见与媒体报道](#aws-l540)、[发布沟通执行记录](#aws-l545)、[市场推广材料](#aws-l556)、[对外发布公告](#aws-l557)、[销售及支持人员的培训结果](#aws-l559)、[发布邮件与通知](#aws-l560)、[演示环境与样例](#aws-l561)、[业务流程切换](#aws-l564)、[正式运行的客户支持流程](#aws-l565)。
 
 **运行**　[客户启用记录](#aws-l621)、[客户健康评分与风险名单](#aws-l622)。
+
+**迭代**　[功能采用指标](#aws-l696)、[净推荐值与客户健康评分](#aws-l707)。
 
 ### 定价、销售与客户关系维护（P25） {#practice-25}
 
@@ -348,6 +376,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 
 **运行**　[业务评审决定](#aws-l632)。
 
+**迭代**　[产品组合投资决定](#aws-l684)、[重估预测的决定](#aws-l711)。
+
 ### 岗位能力与接续（P27） {#practice-27}
 
 先查工作要求谁在何时具备什么能力，再查实际接任者是否有权限、环境和独立完成工作的证据。
@@ -355,6 +385,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **规划**　[技术技能需求](#aws-l319)、[成员完成入组准备](#aws-l333)。
 
 **运行**　[常态运行交接](#aws-l639)。
+
+**迭代**　[项目结束与归档](#aws-l693)。
 
 ### 交付依赖与偏差干预（P28） {#practice-28}
 
@@ -401,6 +433,8 @@ P 编号沿用[本书 1.0 的专业实践](https://github.com/irideas/product-ag
 **开放**　[团队贡献与有效做法](#aws-l541)。
 
 **运行**　[事件复盘](#aws-l611)、[常态运行交接](#aws-l639)。
+
+**迭代**　[经验教训库](#aws-l692)、[项目结束与归档](#aws-l693)、[迭代复盘报告](#aws-l708)。
 
 ## 发现 {#discovery}
 
@@ -3681,3 +3715,345 @@ AWS 样例要求提交信息可由工具识别，保留分支保护所要求的�
 **加速安排。** 小组例行会议已覆盖时可合并。
 
 [原卡 operating review meetings](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/8-operate/artifacts/operating-review-meetings.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/operate.md#L346-L358)
+
+## 迭代 {#iterate}
+
+遇到同一条反馈，先分清原来承诺的事是否办成。旧问题还在，沿[复现条件](#aws-l705)、[补丁版本](#aws-l704)和[客户实际结果](#aws-l627)查下去。原约定已经兑现却少有人用，再问[用户在哪一步离开](#aws-l696)。若收益仍有缺口，从[原因与代价](#aws-l709)查到[谁决定后续投入](#aws-l684)。
+
+以下二十六件工作产物和两项实际结果按 [AWS 固定流程表](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L684-L711) 定位。评估新方向时，原有服务和未结义务仍有人负责。加速安排说明样例允许怎样裁剪。
+
+### 产品组合投资决定（L684） {#aws-l684}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+有人建议加大投入时，先问原来打算为谁改变什么。对照获批商业论证，看[盈利评估](#aws-l685)、[收益兑现报告](#aws-l686)和拟调整的路线，写明哪些事实支持继续、转向、加投或停止，放弃了什么选择。
+
+以产品发起人作出的决定为准，明确资金安排、路线变化和向受影响团队与客户说明的办法。继续时把实际委托带到下一轮发现。停止时还要按[退出计划](#aws-l703)履行原有义务，不能据决定日期认定用户已迁移。
+
+**加速安排。** 必须决定继续迭代、调整方向、加大投入还是退出。
+
+[原卡 portfolio investment decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/outcomes/portfolio-investment-decision.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L41-L55)
+
+### 与商业论证对照的盈利评估（L685） {#aws-l685}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责，[业务分析师](./roles.md#role-3)、[架构师](./roles.md#role-5)共同承担。
+
+按原预测的客群、套餐与采用爬坡期，对照[收入](#aws-l606)和[毛利、获客成本及客户终身价值](#aws-l607)。分解销售成本，计入相应的人力、支持与基础设施开销，核对目标毛利和回收期。
+
+把成交得失、使用量和容量成本放回定价、套餐与渠道假设中。保留每次预测的版本，以不同情景说明什么变化会改变投资建议，供发起人和财务复估。
+
+**加速安排。** 产品尚未变现时可省。
+
+[原卡 profitability assessment vs. business case](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/profitability-assessment-vs-business-case.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L28-L40)
+
+### 收益兑现报告（L686） {#aws-l686}
+
+工作产物（Artifact）。[产品发起人](./roles.md#role-1)主责，[业务分析师](./roles.md#role-3)共同承担。
+
+从[获批收益计划](#aws-l346)逐项查回发布前的基线和[持续跟踪](#aws-l633)的实绩。对每项承诺写明已兑现、部分兑现或仍有缺口，标明证据、归因方法和判断把握。
+
+例如求助次数下降，既可能是操作变容易，也可能是用户放弃了办理。对照完成率和反馈，说明促成或掩盖变化的因素、改善能否持续，未达项交[缺口分析](#aws-l709)。
+
+**加速安排。** 可简为回答产品是否带动指标变化，允许明确写出证据尚不清楚。
+
+[原卡 benefits-realization report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/benefits-realization-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L15-L27)
+
+### 修订后的产品路线图（L687） {#aws-l687}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[产品发起人](./roles.md#role-1)共同承担。
+
+对照[指标](#aws-l695)、[采用](#aws-l696)、反馈和收益，为未来一至三个周期写明要改变的结果。在每季可用预算内按依赖排序，说明哪些工作取消或暂缓、证据是什么。
+
+把架构调整与迁移占用的能力计入选择。先给发起人比较方案，再按[投资决定](#aws-l684)校准安排，明确向谁说明、何时复看。远期主题仍需落实条件才能成为交付承诺。
+
+**加速安排。** 必须规划后续演进。
+
+[原卡 updated roadmap](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/updated-roadmap.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L139-L151)
+
+### 修订后的架构路线图（L688） {#aws-l688}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+从架构健康、容量、运行调整与[产品路线](#aws-l687)找出扩展、整合或更新的需要。量化维持原状的成本与风险，按带来的业务价值和先后依赖排序。
+
+明确要淘汰的模式、平台和服务，并把对应的[迁移工作](#aws-l689)交给开发和运行人员核对。让投资者看得出延后哪一步会影响哪项业务。
+
+**加速安排。** 可用覆盖下一步工作的架构决定记录代替单独路线图。
+
+[原卡 updated architecture roadmap](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/updated-architecture-roadmap.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L249-L261)
+
+### 技术更新与迁移计划（L689） {#aws-l689}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责。
+
+核对供应商停服日期、组件清单、补丁及容量，逐项写明替代目标、迁移办法、所需成本和受影响业务。分步列出依赖和风险，给产品路线预留切换时间。
+
+开发人员与可靠性工程师约定如何判定迁移成功、何时切换以及如何确认旧系统可以退出。新服务上线后若仍有用户走旧路径，两套服务的维护成本仍须计算。
+
+**加速安排。** 新领域的全新代码项目可省。
+
+[原卡 modernization plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/modernization-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L223-L235)
+
+### 安全状况报告（L690） {#aws-l690}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+按选定框架评估控制成熟度，用审计发现、监控告警、[补丁落实情况](#aws-l616)和访问复核说明事件与漏洞趋势，标出剩余风险分布及最重要的暴露。
+
+对照威胁模型和法规变化，指出哪些问题反复出现、上次整改做到了哪里。把本次投入要求落实到可能受损的业务，交有权者决定投入或承担风险。
+
+**加速安排。** 可简化为回顾威胁模型。
+
+[原卡 security posture report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/security-posture-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L278-L290)
+
+### 法规变化影响分析（L691） {#aws-l691}
+
+工作产物（Artifact）。[安全与合规专业](./roles.md#role-6)主责。
+
+写明法规或指引、适用地区和生效日期。会同法律和隐私专业，沿产品实际收集、传递和保存数据的路径，核对适用范围与原有控制。
+
+逐项说明哪些功能、数据流、合同和控制须变，估算工作量，比较可选做法并提出建议。跟踪改动到合规依据可查，单有分析文稿不能证明整改完成。
+
+**加速安排。** 受监管时必需，否则原卡允许跳过。
+
+[原卡 regulatory change impact](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/regulatory-change-impact.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L265-L277)
+
+### 经验教训库（L692） {#aws-l692}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+从[迭代复盘](#aws-l708)、事件调查和根因分析中提取一条可供后来者判断的经验。写清当时的条件、尝试、实际后果、下一次建议及不适用情形，链接原件。
+
+标上阶段、角色和主题，便于在类似决定前找到。记录建议仍待处理还是已经进入规范、模板或实践，并查后来的团队在什么条件下采用。
+
+**加速安排。** 每次迭代保留一份复盘材料即可。
+
+[原卡 lessons-learned repository](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/lessons-learned-repository.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L307-L319)
+
+### 项目结束与归档（L693） {#aws-l693}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+对清最终预算与进度、合同及剩余问题。依据[常态运行交接](#aws-l639)，为每项未结义务指明接任人，列明材料和仓库的归档位置与保留期限。
+
+保存产品发起人和项目管理办公室的结项签认及最后一次状态通报。项目结项后，客户仍可依有效约定请求服务，接任者须能找到原承诺及未了事项。
+
+**加速安排。** 工作持续开展且未按项目结项时可省。
+
+[原卡 closed project & archive](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/closed-project-archive.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L294-L306)
+
+### 收益评审安排（L694） {#aws-l694}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责。
+
+把获批收益的观察期与下次投入决定对齐。为每次评审列出日期、持续负责人、参加者、决定权限及必需的指标、遥测和业务分析。
+
+事先明确低于目标向谁升级、何时可结束跟踪。若收益要等项目解散后才显现，由接任人继续组织，并将实际判断带入[兑现报告](#aws-l686)。
+
+**加速安排。** 例行指标评审已包含收益回顾时可省单独安排。
+
+[原卡 scheduled benefits reviews](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/scheduled-benefits-reviews.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L333-L345)
+
+### 关键指标表现报告（L695） {#aws-l695}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[业务分析师](./roles.md#role-3)共同承担。
+
+沿[指标定义](#aws-l171)把实际表现与定义阶段目标逐项对齐。分客群和同期进入的人群看趋势与拐点，核对事件采集、分母和过滤口径有没有变化。
+
+结合版本开放、推广、市场与实验解释可能的驱动及干扰。指出哪一群人的结果偏离预期、建议怎样调整路线，保留原目标供下一次核查。
+
+**加速安排。** 必须保留，作为首轮产品实践的重要认识来源。
+
+[原卡 KPI performance report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/kpi-performance-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L100-L112)
+
+### 功能采用指标（L696） {#aws-l696}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+逐功能核对有机会使用的人、实际发现入口的人、首次使用和重复使用的人。给出活跃人数及趋势，按进入时间分群追踪留存，和原采用目标对照。
+
+登录量上升时，仍要核实用户是否用该功能办成事。为每处低采用提出可验证的原因，交产品负责人和设计师判断应改入口、补支持还是重新调查需要。
+
+**加速安排。** 必须了解用户实际采用情况。
+
+[原卡 adoption metrics](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/adoption-metrics.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L155-L167)
+
+### 实验结果（L697） {#aws-l697}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[开发人员](./roles.md#role-9)共同承担。
+
+记下假设、成功指标、分组设计、样本量和观察期，链接功能开关与实际发布变化。报告效应大小、置信程度和各客群差异，让读者能查出谁实际接触了改变。
+
+说明据此推广、停止还是继续试验以及理由。若样本太少或过早停止，把不确定性留给后续判断，不能把短期上升直接算作产品收益。
+
+**加速安排。** 可简述上线了什么以及观察到哪些变化。
+
+[原卡 experiment results](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/experiment-results.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L87-L99)
+
+### 反馈分析报告（L698） {#aws-l698}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[产品负责人](./roles.md#role-2)共同承担。
+
+把[反馈原话](#aws-l706)、分类工单、成交得失和采用数据按主题汇合。说明每个主题的频度、严重度和客群权重，保留代表性原话，同满意度、净推荐值和上期表现对照。
+
+把建议对应到具体的路线选择。若声量最大的渠道主要来自一个客群，说明哪些群体没有被听见，避免按留言数替全体用户作决定。
+
+**加速安排。** 可先将用户反馈分类整理。
+
+[原卡 feedback insights report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/feedback-insights-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L181-L193)
+
+### 持续用户研究记录（L699） {#aws-l699}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[界面与用户体验设计师](./roles.md#role-4)共同承担。
+
+每次访谈或观察都留下情境、用户行为、原话与摘要，标明主题和用户画像。对照实际使用与原先预期，单列意外发现、由此提出的假设及支持证据。
+
+为待证假设安排后续访谈或试验，让设计和产品人员能从[机会清单](#aws-l700)查回当时看到什么、为什么值得再问。
+
+**加速安排。** 可用共享渠道或文档持续记录。
+
+[原卡 ongoing insights feed](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/ongoing-insights-feed.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L194-L206)
+
+### 下周期机会清单（L700） {#aws-l700}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[业务分析师](./roles.md#role-3)共同承担。
+
+从反馈、采用、实验和收益差距中提出可调查的问题。每项写明谁处于什么情境、预计价值、证据、对解决办法是否合适的把握，附上既有实验或研究。
+
+建议调查、加速或暂缓并说明相互依赖。下一轮据此形成[机会说明](#aws-l119)。若只是原有承诺还没兑现，先落实补救责任，不能让旧问题排队等待重新立项。
+
+**加速安排。** 必须把本轮所得带入下一轮。
+
+[原卡 next-cycle opportunity backlog](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/next-cycle-opportunity-backlog.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L113-L125)
+
+### 缺陷优先清单（L701） {#aws-l701}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责。
+
+合并重复的[缺陷报告](#aws-l705)，保留描述和复现入口。把严重程度和波及范围合起来衡量客户影响，核对高风险账户、出现多久、约定时限及现有绕行办法。
+
+给出建议优先级和目标版本，供开发人员排修、发布经理协调版本、客服说明当前安排。排进某一版后仍须查[真正交付的补丁](#aws-l704)。
+
+**加速安排。** 首轮遗留缺陷必须列明并排序。
+
+[原卡 prioritized bug list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/prioritized-bug-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L126-L138)
+
+### 技术债优先清单（L702） {#aws-l702}
+
+工作产物（Artifact）。[架构师](./roles.md#role-5)主责，[开发人员](./roles.md#role-9)共同承担。
+
+定位债务所在的组件或边界，用交付变慢、重复事件、安全风险或运行费用说明代价。估计修复工作量、改动风险和对其他路线事项的依赖。
+
+逐项提出顺序和承担者，供产品负责人协调投入。若要大幅增加投入，把维持现状的代价和[替换方案](#aws-l689)一并交有权者判断。
+
+**加速安排。** 可在待办工具中维护短清单。
+
+[原卡 prioritized tech-debt list](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/prioritized-tech-debt-list.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L236-L248)
+
+### 弃用与退出计划（L703） {#aws-l703}
+
+工作产物（Artifact）。[产品负责人](./roles.md#role-2)主责，[产品发起人](./roles.md#role-1)共同承担。
+
+界定受影响的能力、版本、客户及在途业务。用采用、服务成本、毛利或战略证据解释为什么退出，分别列出公告、逐步停用和终止支持的日期。
+
+写明替代路径、迁移工具及支持方式。逐项处理法律、合规、合同影响和例外安排。公告已经发出时仍要查旧用户能否迁移、哪些原约定继续有效。
+
+**加速安排。** 尚无弃用事项时可省。
+
+[原卡 deprecation plan](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/deprecation-plan.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L74-L86)
+
+### 已发布的应用补丁版本（L704） {#aws-l704}
+
+工作产物（Artifact）。[开发人员](./roles.md#role-9)主责。
+
+从[缺陷报告](#aws-l705)确认受影响版本和触发条件。对照[优先清单](#aws-l701)和已知问题，按问题编号列出本版修复、小幅改进及依赖升级，保留回归与集成测试的覆盖证据。发布带版本号的说明和变更记录，附回退方案及实际部署记录。
+
+旧用户仍然办不成事时，先查修复是否真的送到并在该用户的环境生效。仍用旧版就追查开放范围和更新路径。已用新版仍能复现，就带着现场数据重新调查。即使[生产验证](#aws-l552)通过，新请求可办，原来那笔申请也可能仍然受阻。客服应核实原业务能否继续，在[客户问题解决记录](#aws-l627)中写明客户确认及未了责任。安全与合规专业另核[依赖项修补](#aws-l616)，可靠性工程师核实运行影响。
+
+**加速安排。** 发布补丁时必须具备。
+
+[原卡 patched application release](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/patched-application-release.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L349-L361)
+
+### 缺陷报告（L705） {#aws-l705}
+
+工作产物（Artifact）。[质量与测试人员](./roles.md#role-10)主责。
+
+用标题和摘要说明发生了什么，并列预期和实见行为。写出能复现的步骤、测试数据、环境、受影响版本和设备配置，关联日志、录屏与工单。
+
+对照[已知问题](#aws-l628)排重，给出严重度和建议优先级。开发人员据此复现，客服据此辨别两次投诉是否同一原因。保留无法复现时仍缺的条件。
+
+**加速安排。** 可直接在工具中登记缺陷并写明复现步骤。
+
+[原卡 bug reports](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/bug-reports.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L365-L377)
+
+### 用户反馈记录（L706） {#aws-l706}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责，[销售与市场专业](./roles.md#role-13)共同承担。
+
+保留当事人的话、当时要做的事和信息来源。记下客户账户及客群、情绪和强度，区分请求、投诉和观察，按主题或功能归类。
+
+标明已经解决、转交升级还是继续观察，让接任者知道接下来应向谁答复。对照[分类工单](#aws-l635)分析同类问题时，留意一个客户经多个渠道反复反映的情形。
+
+**加速安排。** 共享文档或沟通渠道即可。
+
+[原卡 user feedback log](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/user-feedback-log.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L394-L406)
+
+### 净推荐值与客户健康评分（L707） {#aws-l707}
+
+工作产物（Artifact）。[客户支持与客户成功专业](./roles.md#role-14)主责，[销售与市场专业](./roles.md#role-13)共同承担。
+
+分客群报告净推荐值、得分分布及相对上期的变化，保留推荐者和贬损者的原话。结合使用、工单、续约和客户参与情况，为每个账户给出健康分和分级。
+
+列出需要挽留和适合邀请分享经验的客户。若只有活跃客户愿意回答，先说明缺失了谁，再决定是否据此调整支持或推广。
+
+**加速安排。** 群体太小、净推荐值难以提供有效信号时可省。
+
+[原卡 NPS & health scores](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/nps-health-scores.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L381-L393)
+
+### 迭代复盘报告（L708） {#aws-l708}
+
+工作产物（Artifact）。[项目经理](./roles.md#role-8)主责，[产品发起人](./roles.md#role-1)共同承担。
+
+把本轮预期和实绩、预算进度、事件根因及上轮行动放在一起，由项目经理组织各专业说明什么有效、什么失效及其原因，保留意外发现和仍然不清楚的地方。
+
+为改进明确责任人和完成日期，把可复用的判断送入[经验教训库](#aws-l692)。下次复盘从行动是否改变了结果查起。
+
+**加速安排。** 每次迭代都要复盘。
+
+[原卡 retrospective report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/retrospective-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L320-L332)
+
+### 收益缺口分析（L709） {#aws-l709}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责，[架构师](./roles.md#role-5)共同承担。
+
+对[兑现报告](#aws-l686)中的未达项逐一量化差额。沿指标、采用、反馈与架构表现追问，判断是发现时看错问题、执行有偏差，还是市场或技术条件改变，指出失效的原假设。
+
+例如采用不足，还要分清入口难找、第一次使用失败和重复使用无益。比较弥补差距的可选办法和代价，明确建议继续、转向或退出，交产品发起人决定。
+
+**加速安排。** 兑现报告已列清缺口时可省独立报告。
+
+[原卡 benefits-shortfall report](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/benefits-shortfall-report.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L168-L180)
+
+### 修订后的商业论证（L710） {#aws-l710}
+
+工作产物（Artifact）。[业务分析师](./roles.md#role-3)主责。
+
+从原获批版本出发，以实绩修订收入、毛利、获客成本、客户终身价值及回收期。把架构更新和迁移代价纳入成本、资源和收益计划，保持各项预测口径一致。
+
+比较情景与关键参数的敏感性，逐项说明相对前版变了什么及原因。把修订稿与[缺口分析](#aws-l709)一起交发起人，保留原基线直到新决定生效。
+
+**加速安排。** 先前已在简化路径中省去商业论证时可省。
+
+[原卡 updated business case](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/artifacts/updated-business-case.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L207-L219)
+
+### 重估预测的决定（L711） {#aws-l711}
+
+实际结果（Outcome）。[产品发起人](./roles.md#role-1)主责。
+
+拿到收益缺口分析和[商业论证修订稿](#aws-l710)后，查产品发起人实际决定接受新预测、调整范围还是终止。接受重估时明确新基线，记录随之发生的范围与投入变化。
+
+让团队和财务能分辨哪些安排继续按原计划、哪些已经改变。[产品组合投资决定](#aws-l684)回答后续资源往哪里投。更新一份预测表本身不能批准追加投入，也不能解除原服务义务。
+
+**加速安排。** 此前没有正式预测时可省。
+
+[原卡 reforecast decision](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/phases/9-iterate/outcomes/reforecast-decision.md)，另见[本书 1.0 对应条目](https://github.com/irideas/product-agent-team-book/blob/5b8d1737e5f9052a2c7f3b3ad3d4a8894ec19a19/src/book/topics/roles/iterate.md#L56-L70)
