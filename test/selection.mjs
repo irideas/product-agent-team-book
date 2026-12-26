@@ -6,7 +6,8 @@ export const stages = [
   { id: 'design', title: '设计', phase: 3, lines: Array.from({ length: 35 }, (_, i) => 242 + i) },
   { id: 'plan', title: '规划', phase: 4, lines: Array.from({ length: 34 }, (_, i) => 318 + i) },
   { id: 'build', title: '建设', phase: 5, lines: Array.from({ length: 37 }, (_, i) => 392 + i) },
-  { id: 'verify', title: '验证', phase: 6, lines: Array.from({ length: 29 }, (_, i) => 472 + i) }
+  { id: 'verify', title: '验证', phase: 6, lines: Array.from({ length: 29 }, (_, i) => 472 + i) },
+  { id: 'launch', title: '开放', phase: 7, lines: Array.from({ length: 31 }, (_, i) => 536 + i) }
 ]
 
 export const expected = [
@@ -231,7 +232,8 @@ export const expected = [
     title: '查阅', excerpt: '先看自己准备依据这句话做什么',
     anchors: ['decide'],
     references: ['./roles.html', './results.html#discovery', './results.html#aws-l138', './results.html#aws-l139', './results.html#practices', './results.html#aws-l175', './results.html#aws-l174', './results.html#aws-l199',
-      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#verify', './results.html#aws-l245',
+      './results.html#aws-l200', './results.html#definition', './results.html#design', './results.html#plan', './results.html#build', './results.html#verify', './results.html#launch',
+      './results.html#aws-l546', './results.html#aws-l547', './results.html#aws-l551', './results.html#aws-l245',
       '../chapters/requirements.html#commitments',
       '../chapters/organization.html#responsibility']
   },
@@ -244,7 +246,7 @@ export const expected = [
   {
     source: 'lookup/results.md', label: '成果',
     title: '实践和阶段成果', excerpt: '即使各方全签，出口仍可暂缓',
-    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', 'verify', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
+    anchors: ['practices', 'discovery', 'definition', 'design', 'plan', 'build', 'verify', 'launch', ...stages.flatMap(stage => stage.lines.map(n => 'aws-l' + n))],
     references: ['../chapters/foundations.html#outcomes']
   }
 ]
