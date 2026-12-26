@@ -22,9 +22,10 @@ function isRoutePlaceholder(active: Element | null) {
 
 // 清除引证后再返回，同页焦点可能留在旧标题，跨页则可能留在页首占位。
 // 只从恢复处可见的正文续读，不保存或反推来路。
-function resumeVisibleText() {
+function resumeVisibleText(restoredLink?: HTMLAnchorElement) {
   const active = document.activeElement
-  if (!active || (!isRoutePlaceholder(active) && !active.matches('main :is(h1,h2,h3,h4,h5,h6)'))) return
+  if (!active || (active !== restoredLink && !isRoutePlaceholder(active) &&
+    !active.matches('main :is(h1,h2,h3,h4,h5,h6)'))) return
   const rect = active.getBoundingClientRect()
   if (rect.bottom >= 0 && rect.top < innerHeight) return
   const middle = innerHeight / 2
@@ -44,6 +45,8 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
   let source: { origin: string, section: string, text: string, target: string } | undefined
   // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
   let returning = false
+  // 仅跟踪仍由本次自动返焦持有的链接。读者移开再选回，就不再接管。
+  let restoredLink: HTMLAnchorElement | undefined
   router.onBeforeRouteChange = href => {
     returning = false
     source = undefined
@@ -81,7 +84,7 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
       if (backNavigation && history.state?.scrollPosition > 0) {
         const active = document.activeElement
         nextTick(() => {
-          if (window.scrollY > 0 && document.activeElement === active) resumeVisibleText()
+          if (window.scrollY > 0 && document.activeElement === active) resumeVisibleText(restoredLink)
         })
       }
       return
@@ -104,6 +107,10 @@ function resumeCitation(router: ReturnType<typeof useRouter>) {
     if (matches.length !== 1) return
     const { link } = matches[0]
     link.focus({ preventScroll: true })
+    if (document.activeElement === link) {
+      restoredLink = link
+      link.addEventListener('blur', () => { restoredLink = undefined }, { once: true })
+    }
   }
 }
 
