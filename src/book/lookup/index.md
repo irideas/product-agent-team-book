@@ -164,7 +164,7 @@ Evidence 是针对确切对象、时点、范围和主张实际可核的事实�
 Work Environment 是真实承担者开展具体工作所需的可用条件组合，包括资料、实际身份、权限、工具、设施、资源及依赖；Workspace 是具体设施中组织资料、协作或执行的位置，如资料空间、目录或工作树。环境可跨多个工作区及设施；同一共享目录、登录成功或工具可启动不等于具备实际所需条件、业务许可或独立验证能力。最小必要技术访问按实际主体、具体资源、动作、条件与期限配置，移交撤权的实际生效和在途工作另核；技术许可与业务授权不互推。[主定义](../chapters/environment.md#work-environment)、[环境条件交付](../chapters/environment.md#environment-delivery)。
 
 #### 智能体工作支撑设施、两类Harness（Agent Harness、Personal Agent Harness、Agent Team Harness） {#term-harness}
-Agent Harness 围绕智能体实际工作提供上下文与知识取得、工具行动条件、执行观察和必要接续等运行及工作支撑。[主定义](../chapters/environment.md#agent-harness)。Personal Agent Harness 直接面向个人与其个人智能体的普通协助、特定承接及持续协作；[面向个人的主定义](../chapters/environment.md#personal-agent-harness)。Agent Team Harness 面向多个实际共同承担者、真实专业工作和协作条件；[共同专业工作的主定义](../chapters/environment.md#agent-team-harness)。两类可共用设施，均不是智能体本身、全部工作环境或组织，不生成业务权力、团队成立或实际成果；使用设施与获得实际优势须另证。
+Agent Harness 围绕智能体实际工作提供上下文与知识取得、工具行动条件、执行观察和必要接续等运行及工作支撑。[主定义](../chapters/environment.md#agent-harness)。Personal Agent Harness 直接面向个人与其个人智能体的普通协助、特定承接及持续协作；[面向个人的主定义](../chapters/environment.md#personal-agent-harness)。Agent Team Harness 为至少有一个智能体实际作为专业共同承担者的团队工作提供运行与工作支撑，团队可包含适任人类成员；[共同专业工作的主定义](../chapters/environment.md#agent-team-harness)。普通智能体辅助不等于实际共同专业承担，纯人团队也不因此成为智能体团队。两类可共用设施，同一设施也可服务纯人协作，不据此推定已经用于智能体团队。设施均不是智能体本身、全部工作环境或组织，不生成业务权力、团队成立或实际成果；使用设施与获得实际优势须另证。持续或共同工作中的信息、实际权源和行动条件见[共享信息怎样成为可用依据](../chapters/environment.md#harness-information)。
 
 #### 配置项、修订、配置管理、运行配置（Configuration Item、Revision、Configuration Management、Runtime Configuration） {#term-configuration}
 配置项是基于实际用途选定需单独辨认和控制变更的对象；Revision 指其确定版本；Configuration Management 维护身份、实际组成、变更及适用状态，基线是正式选定比较参照；Runtime Configuration 指实际程序和请求真正使用的配置、依赖及观察条件。保存、传播、加载和真实使用不相同。[主定义](../chapters/implementation.md#trace)。
