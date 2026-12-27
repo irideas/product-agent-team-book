@@ -19,9 +19,9 @@
 <text x="1020" y="325" font-size="16" text-anchor="middle">交职责、胜任或接续缺失</text>
 <rect x="397" y="575" width="435" height="76" rx="10" fill="#E5F0ED" stroke="#91A7BD" stroke-width="1.5"/><text x="614.5" y="608" font-size="18" font-weight="600" text-anchor="middle">采用方在有效权源范围</text><text x="614.5" y="632" font-size="16" font-weight="400" text-anchor="middle">选择、落实并检验</text>
 <path d="M310 460 V535 H505 V575" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="300" y="513" font-size="16" text-anchor="middle">可独立采用的方法及限制</text>
+<text x="445" y="513" font-size="16" text-anchor="middle">可独立采用的方法及限制</text>
 <path d="M885 460 V535 H725 V575" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="930" y="513" font-size="16" text-anchor="middle">适任安排、能力与接替条件</text>
+<text x="1025" y="513" font-size="16" text-anchor="middle">适任安排、能力与接替条件</text>
 <path d="M832 613 H1158 V161 H1055" fill="none" stroke="#52667C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <text x="1000" y="603" font-size="16" text-anchor="middle">有界实际采用反馈</text>
 <text x="600" y="674" font-size="17" text-anchor="middle">两项基础分别成立；具体采用与用户所得须分别证实。</text>
