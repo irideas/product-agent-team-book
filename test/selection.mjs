@@ -7,7 +7,7 @@ export const stages = [
   { id: 'plan', title: '规划', phase: 4 },
   { id: 'build', title: '建设', phase: 5 },
   { id: 'verify', title: '验证', phase: 6 },
-  { id: 'launch', title: '开放', phase: 7 },
+  { id: 'launch', title: '发布', heading: '发布（Launch）', phase: 7 },
   { id: 'operate', title: '运行', phase: 8 },
   { id: 'iterate', title: '迭代', phase: 9 }
 ]

@@ -45,16 +45,27 @@ function cardRefs(section, path) {
 function checkAssignments(results, roles) {
   const items = relations(results)
   const contributions = relations(roles)
-  for (const section of [...contributions.values(), ...[...items].filter(([id]) => id.startsWith('practice-')).map(([, s]) => s)]) {
-    for (const [, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
+  const explanatory = new Map()
+  for (const [id, section] of [...contributions, ...[...items].filter(([id]) => id.startsWith('practice-'))]) {
+    for (const [fullParagraph, paragraph] of section.matchAll(/<p>(.*?)<\/p>/gs)) {
       const numbers = [...paragraph.matchAll(/href="[^"]*#aws-l(\d+)"/g)].map(m => Number(m[1]))
       if (!numbers.length) continue
-      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证|开放|运行|迭代)/)?.[1]
+      const label = paragraph.match(/^(?:<strong>(?:主责|共同承担)<\/strong>　|<strong>)(发现|定义|设计|规划|建设|验证|发布|运行|迭代)/)?.[1]
       const phase = stages.find(stage => stage.title === label)
-      assert.ok(phase, '缺阶段标识')
+      if (!phase) {
+        assert.equal(id, 'role-8', '缺阶段标识')
+        assert.doesNotMatch(paragraph, /^<strong>(?:主责|共同承担)<\/strong>/, '赋责段缺阶段标识')
+        assert.equal(explanatory.has(id), false, '重复专业说明段')
+        assert.deepEqual(numbers, [547, 546], '项目经理专业说明引用范围')
+        assert.deepEqual(cardRefs(fullParagraph, './results.html'), [547, 546], '项目经理说明引用身份')
+        for (const n of numbers) assert.equal(stageOf.get(n), 'launch', '项目经理说明原典阶段 L' + n)
+        explanatory.set(id, fullParagraph)
+        continue
+      }
       for (const n of numbers) assert.equal(stageOf.get(n), phase.id, '引用错阶段 L' + n)
     }
   }
+  assert.ok(explanatory.has('role-8'), '缺项目经理专业说明引用')
   const inPhase = list => list.filter(n => stageOf.has(n)).sort((a, b) => a - b)
   assert.equal(new Set(selectedRows.map(row => row[7])).size, selectedRows.length, '独立原典身份重复')
   assert.ok([...stageOf.values()].every(Boolean), '原典阶段未知')
@@ -77,7 +88,10 @@ function checkAssignments(results, roles) {
     const primary = selectedRows.filter(row => row[3] === role).map(row => row[7]).sort((a, b) => a - b)
     assert.deepEqual(get('主责'), primary, '主责错配 ' + role)
     assert.deepEqual(get('共同承担'), inPhase(shared[role]), '共同承担错配 ' + role)
-    assert.deepEqual(cardRefs(section, './results.html'), [...primary, ...inPhase(shared[role])], '多余分派 ' + role)
+    const explanation = explanatory.get('role-' + (i + 1))
+    if (explanation) assert.equal(section.split(explanation).length, 2, '专业说明段应唯一')
+    const assignmentsOnly = explanation ? section.replace(explanation, '') : section
+    assert.deepEqual(cardRefs(assignmentsOnly, './results.html'), [...primary, ...inPhase(shared[role])], '多余分派 ' + role)
   }
   for (const [, kind, , owner, , , path, n] of selectedRows) {
     const card = items.get('aws-l' + n)
@@ -105,7 +119,7 @@ function checkLookup(body, path, source) {
       stage = id
       const selected = stages.find(item => item.id === stage)
       if (path === resultPath && selected) {
-        assert.equal(section.match(/^<h2[^>]*>([^<]+)/)?.[1].trim(), selected.title, '阶段标题')
+        assert.equal(section.match(/^<h2[^>]*>([^<]+)/)?.[1].trim(), selected.heading ?? selected.title, '阶段标题')
       }
     }
     if (path === resultPath && id?.startsWith('practice-')) assert.equal(stage, 'practices')

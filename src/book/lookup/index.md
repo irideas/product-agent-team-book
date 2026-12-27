@@ -5,7 +5,7 @@
 - **词义、相邻概念与权源。** 从[术语与工作模型](#terms)取得简义、适用边界及正文唯一主定义；从[专业原典与适用范围](#sources)查直接来源与本书选用条件。
 - **谁贡献。** 从[角色和贡献](./roles.md)查主责、共同承担以及谁有资格作决定。
 - **如何使用。** 从[实践所需的依据](./results.md#practices)按手头问题找能支持判断的成果。
-- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)、[建设](./results.md#build)、[验证](./results.md#verify)、[开放](./results.md#launch)、[运行](./results.md#operate)或[迭代阶段的成果](./results.md#iterate)核对形成条件、适用范围和后续用途。
+- **阶段交出什么。** 从[发现](./results.md#discovery)、[定义](./results.md#definition)、[设计](./results.md#design)、[规划](./results.md#plan)、[建设](./results.md#build)、[验证](./results.md#verify)、[发布](./results.md#launch)、[运行](./results.md#operate)或[迭代阶段的成果](./results.md#iterate)核对形成条件、适用范围和后续用途。
 
 若还在判断值不值得继续，先查[获批预算与投入承诺](./results.md#aws-l138)覆盖什么，再看[发现阶段的去留决定](./results.md#aws-l139)是否允许投入详细定义。暂缓也是一种有效决定。按这套 AWS 固定原典查用时，即便决定继续，也还需辨认定义阶段出口决定具体允许什么。本书各有界工作能否进行，应按实际授权、真正必要的专业输入及工作项依赖判断，不把某个全局阶段出口当每项局部工作的统一前件。
 
@@ -26,7 +26,7 @@
 
 补丁已发布，为什么老用户还在求助？从[已发布的应用补丁版本](./results.md#aws-l704)核对修复范围和实际抵达情况。若反馈还会改变后续投入，可沿[收益缺口分析](./results.md#aws-l709)追到[产品组合投资决定](./results.md#aws-l684)。
 
-表中四问只是定义阶段的一部分。编号用于追溯出处，不能据编号大小推断先后。要看四者如何配合，可读[需求如何交接](../chapters/requirements.md#commitments)。要判断换人之后谁的话有效，可从[组织责任](../chapters/organization.md#responsibility)查起。
+表中四问只是定义阶段的一部分。[需求文档 L173](./results.md#aws-l173)、[可测接受条件 L175](./results.md#aws-l175)及[签署生效的产品章程 L168](./results.md#aws-l168)是原典所列工作产物（Artifact）；[获准采用的需求 L174](./results.md#aws-l174)是特定版本获准的实际结果（Outcome），不是文稿本身。组织评议的业务分析师不因主责整理而取得批准权；L199是实际执行方对自己承担部分的专业确认，L200是另行有权判定定义阶段出口的结果。查明真实角色和授权，不能凭一项成功自动取得下一项许可。编号用于追溯出处，不能据编号大小推断先后，[原流程的汇总栏目](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/AI-PDLC-linear-flow.md#L202)也不改变具体卡的专业分类。要看四者如何配合，可读[需求如何交接](../chapters/requirements.md#commitments)。要判断换人之后谁的话有效，可从[组织责任](../chapters/organization.md#responsibility)查起。
 
 ## 术语与工作模型 {#terms}
 
@@ -35,22 +35,22 @@
 ### 个人、组织、任职与权限 {#terms-organization}
 
 #### 个人、智能体与个人智能体（Person、Agent、Personal Agent） {#term-person-agent}
-Person 是实际参与、表达意图或作决定的自然人；Agent 是能够在条件范围内利用信息作判断并行动的智能体。Personal Agent（个人智能体）持续帮助一位个人理解问题、组织与接续实际工作；不能仅因理解本人意图、是熟悉的 Bot 或能够操作工具便获得该人的代表权。Bot 是平台上的自动化协作身份或入口，不必等同持续主体、会话、任职或真实业务许可。[主定义：个人托付](../chapters/delegation.md#arrangements)。
+Person 是实际参与、表达意图或作决定的自然人；本书 AI 技术语境的 Agent 是能够在条件范围内利用信息作判断并行动的智能体，区别于 Person；W3C 组织本体中的 foaf:Agent 是广义主体，包括自然人与组织，不能把外部类型约束机械套入本书（[相应原义](../chapters/organization.md#team-model)）。Personal Agent（个人智能体）是以个人为服务对象、在适用条件与授权范围内协作、工作和积累经验及成果的智能体主体，不是抽象能力或岗位。普通协助、一次明确委托与持续委任并不相同；理解个人意图、熟悉的 Bot 或操作工具的能力都不自行授予代表权。Bot 是平台上的自动化协作身份或入口，不必等同持续主体、会话、任职或真实业务许可。[主定义](../chapters/introduction.md#intro-benefits)、[协作安排](../chapters/delegation.md#arrangements)。
 
 #### 人类负责人、产品负责团队与产品智能体团队（Human Owner、Product Owner Team、Product Agent Team） {#term-teams}
-Human Owner（人类负责人）承担实际产品责任，可亲自履责或按实际委任由代理人协助和代表，并保留其未授予的决定权。Product Owner Team（产品负责团队）是本书研究的产品侧组织形态，按实际分工组织发现、定义和各阶段产品专业审查、实际有权接收；Product Agent Team（产品智能体团队）承接产品专业工作，由实际任职者按职责独立判断、设计、组织实现、交验和持续履责。两队按实际责任与必要输入协作，不以阶段或人数硬划团队。实际个人应按各自的有效任职与授权辨认，不因同时参加两队便可自签相应独立验收。[主定义](../chapters/organization.md#two-teams)。
+Human Owner（人类负责人）承担实际产品责任，可亲自履责或按实际委任由代理人协助和代表，并保留其未授予的决定权。Product Owner Team（产品负责团队）在本书当前安排中由 Human Owner 与真实受任的 Delegate 小组构成，主动贯穿九阶段推进产品责任：发现、定义（Discover、Define）由产品负责团队主导组织研究与产品判断。适任 Product Agent Team（产品智能体团队）从早期提供专业反证；设计、规划、建设（Design、Plan、Build）由其承担专业主责，产品侧对适用工作项保持独立产品评价；从验证（Verify）起，本项目现行 Delegate 小组主责组织产品质量评价与实际接收，接续发布的放行评价、运行的主动使用与反馈及迭代的产品判断。技术验证、实际工程交付与运行仍由适任 Product Agent Team 承担。具体决定须核真实有效授权；阶段和人数不是硬性团队边界，不因人员兼任而可自签相应独立验收。[主定义](../chapters/organization.md#two-teams)。
 
 #### 产品负责人、产品发起人（Product Owner、Product Sponsor） {#term-product-owner}
-一般产品责任应首先查实际承担者和范围。AWS 样例的 Product Owner 与 Product Sponsor 是其专业角色：前者组织产品方向、价值与实际增量选择，后者判断战略与投入价值等有权决定，均须核实际组织权源。旧本书译作“产品赞助人”仅为早期同一 AWS 角色译名，当前统一为产品发起人。外部专业角色不等于本书 Human Owner 或两队成员实际岗位。[产品负责人](./roles.md#role-2)；[产品发起人](./roles.md#role-1)。
+一般 Product Owner 是对具体产品及范围承担目标、价值、有效承诺、取舍与持续履责并组织独立评价和反馈的产品责任承担者；实际可由个人、受任负责人或有明确职责的协作安排履行，承担产品责任不自然取得全部批准权。本书当前 Human Owner 与受任 Delegate 小组是这一职能的具体组织实现。Scrum Guide 中一人承担的 Product Owner 是其特定框架角色；AWS 样例的 Product Owner 与 Product Sponsor 是其专业角色，分别关注价值/增量选择与战略/投入，均须核实际制度和授权。旧本书译作“产品赞助人”仅为早期同一 AWS 角色译名，当前统一为产品发起人。[通用产品责任主定义](../chapters/organization.md#product-owner)、[AWS产品负责人](./roles.md#role-2)、[AWS产品发起人](./roles.md#role-1)。
 
 #### 组织、团队、成员（Organization、Team、Agent Team、Member） {#term-member}
-Organization 是按共同规则形成持续责任和协作关系的组织；Team 围绕共同工作及结果实际组织；Agent Team 指有真正分工和相互配合责任的智能体团队，可包括人。Member 是主体相对于一个真实组织的成员身份，不等任职或专业分工。memberOf 指组织归属，不能推出具体岗位或代表权。人数、会话和平台账号不足以证明已形成真实责任。[主定义](../chapters/organization.md#post-and-role)。
+Organization 是按共同目标、规则和权责形成成员参与及协作关系的组织；Team 是围绕共同工作目标和可判断整体结果组织起来的承担者及协作关系，可以跨组织或短期组成。一支团队可承接多个产品、项目或独立维护对象，一项产品亦可由多队分别履责；每一承担关系按实际对象、范围、结果、期间及接续分别判断。Agent Team 是有智能体实际参与专业工作和责任分工的 Team，也可有人类成员；多个模型调用、会话或岗位名不能证明团队真正成立。Member 表示主体在具体组织中的真实成员身份，memberOf 表示实际组织归属关系。组织成员身份、组织归属、Team 实际参与、具体工作承担、岗位任职及代表权分别查证，筹建、成立与受约束的专业工作开始也不能混同。[通用组织与团队主定义](../chapters/organization.md#team-model)、[岗位与成员关系](../chapters/organization.md#post-and-role)。
 
 #### 岗位类别、岗位、专业角色（PostCategory、Post、Role） {#term-post-role}
 PostCategory 定义同类岗位稳定目的、通常职责、通常职权与答责对象；具体 Post 采用类别并细化实际范围。Post 是由有权个人或实际组织保留的持续责任位置，可能暂缺成员；组织岗位归实际组织，个人保留的岗位不必虚设组织。Role 是可独立于具体成员或岗位采用的专业贡献定义，其活动、能力和产物可供多个岗位采用，角色名不自行产生某一组织的决定权。[主定义](../chapters/organization.md#post-and-role)、[岗位职责](../chapters/organization.md#post-categories)。
 
 #### Delegate、Chief、Worker 与小组负责人 {#term-post-categories}
-Delegate 是产品负责侧代理人岗位类别，稳定承担受任范围内产品责任的研究、协调与持续履责；实际具有约束力的代表决定另核真实授权。Chief 是专业团队对已承诺整体结果进行统筹、分派、协调和交验组织的岗位，向真实委托责任方答责；Worker 向实际团队及 Chief 交有据的专业结果，保留独立异议。本书探索一个 Chief 统筹岗位与按需多个 Worker 岗位，实际人和 Agent 可以兼任适当岗位，非普遍人数制。Leader（小组负责人）可为实际组内协调分工，不据此设新岗位类别或取得外部代表权。[主定义](../chapters/organization.md#post-categories)。
+Delegate 是产品负责侧代理人岗位类别，稳定承担受任范围内产品责任的研究、协调与持续履责，本项目现行分工下由 Delegate 小组从 Verify 起主责组织独立产品评价直到迭代，并非每一成员或岗位天然取得全部决定权；实际具有约束力的代表决定及有权接收另核真实授权。Chief 是专业团队对已承诺整体结果进行统筹、分派、协调和交验组织的岗位，向真实委托责任方答责；Worker 向实际团队及 Chief 交有据的专业结果，保留独立异议。本书探索一个 Chief 统筹岗位与按需多个 Worker 岗位，实际人和 Agent 可以兼任适当岗位，非普遍人数制。Leader（小组负责人）可为实际组内协调分工，不据此设新岗位类别或取得外部代表权。[主定义](../chapters/organization.md#post-categories)。
 
 #### 岗位任职关系（Membership）与 ORG 的相关术语 {#term-membership}
 本书局部用 Membership 指实际主体与具体 Post 的任职关系，查真实任命依据、适用期间、职责与有效权限条件；当前成员的身份和既有任职效力各自成立。[主定义](../chapters/appointments.md#term)与[组织关系](../chapters/organization.md#post-and-role)。[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)中 org:Membership 是 Agent–Organization–Role 的组织参与关系，可选 memberDuring；该期间不等本书具体 Post 任职期或任命授权。holds 从主体指向 Post，heldBy 是反向；当真实 Post 所属组织与相应 Role 等关系具备时可按外部模型推知组织参与，不反推具体 Post 或代表权。postIn 是岗位所属实际组织，memberOf 是组织归属。本书个人保留 Post 不强造组织或新设 PostHolding 概念。禁止用外部同名术语替换真实任职证据。
@@ -59,7 +59,7 @@ Delegate 是产品负责侧代理人岗位类别，稳定承担受任范围内�
 职责说明主体应承担哪些任务、结果与后果；工作主责针对具体真实工作、适用范围、实际生效与结束条件。Accountability 表示向真实有权责任方说明依据、实际履责及影响，接受相应专业审查和纠正义务。专业主责、共同贡献、组织权力、产品结果接收不相同。[主定义](../chapters/organization.md#responsibility)。
 
 #### 委任、承接、委授（Mandate、Assignment、Delegation） {#term-mandate}
-Mandate 是由有权方确定实际持续责任和适用范围的委任，可授具体主体，或涉及具体岗位及任职条件。Assignment 是真实承担某项特定工作的关系和当次承接，不一定通过一个新的任职或具有约束力的实际代表行为发生。Delegation 为有权者在其可委授范围明确转授职责或具体权限的安排，保留原有决定与答责条件。[持续委任](../chapters/representation.md#mandate)、[实际工作承接](../chapters/work.md#assignment)。
+Mandate 是有权方确定的持续责任委任及适用范围，可授具体主体，或涉及具体岗位及任职条件。Assignment 是某项特定工作的实际承接，不一定经由新任职、持续 Mandate 或具有约束力的代表行为。Delegation 是有权者在可委授范围明确转授职责或具体权限的安排，保留原有决定与答责条件；委授不自动解除原责任或扩大权力；有持续职责并不自动有权代表本人作决定，普通协助也不以持续委任为必要前件。[主定义：持续委任与承接](../chapters/representation.md#mandate)、[协作安排](../chapters/delegation.md#arrangements)、[实际工作承接](../chapters/work.md#assignment)。
 
 #### 授权、业务权限和决策权（Authorization、Authority、Decision Rights） {#term-authorization}
 Authorization 是有权者在对象、行动、范围、条件及生效界限内给予实际许可；Authority 指依据组织制度、实际任职或有效授权取得的业务职权。Decision Rights 说明对特定选择谁可作有约束力的决定、谁保留权力、必要参与者与停止条件。意图与授权各自有依据，推断一个人期望什么并不能产生代表权。读取或编辑工具的权限与业务权限不同；撤销、换任或适用条件变化须查当前实际权源，不从前任有效签名推出现在一定许可。[实际决定权](../chapters/representation.md#authority)、[授权撤回](../chapters/representation.md#withdrawal)。
@@ -68,7 +68,7 @@ Authorization 是有权者在对象、行动、范围、条件及生效界限内
 Action 是实际采取或可能获准的具体动作，而非业务结果本身；Actor 是识别实际行动的主体，通常追到真实 Person 或 Agent，而非只写机构、平台账号或职位。[W3C PROV-DM](https://www.w3.org/TR/prov-dm/#term-delegation)的 actedOnBehalfOf 描述实际代理者代表另一个主体活动的来源关系，不从某项出处记录生成有效授权。代表行为、普通专业工作与后继责任承接分别核实。[主定义](../chapters/representation.md#decisions)。
 
 #### 角色说明、角色族与技能要求（Role Profile、Role Family、Skills Profile） {#term-role-profile}
-Role Profile 组织角色的目的、责任、活动、实际结果、依赖和适用前提；Role Family 是按相关专业工作组织知识和发展范围的分组，不表示组织汇报或额外权限；Skills Profile 是为承担具体专业职责所需的技能组合、熟练程度与适用条件。不能用名录或标签确定现实任职与能力。[主定义](../chapters/appointments.md#profiles)。
+Role Profile 组织角色的目的、责任、活动、实际结果、依赖和适用前提；Role Family 是按相关专业工作组织知识和发展范围的分组，不表示组织汇报或额外权限；Skills Profile 是为承担具体专业职责所需的技能组合、熟练程度与适用条件。不能用名录或标签确定现实任职与能力。[主定义](../chapters/appointments.md#role-fit)。
 
 #### 知识、技能、能力、胜任（Knowledge、Skill、Capability、Competence） {#term-competence}
 知识包含经适当组织的专业原理、事实与规则；Skill 是运用知识及方法进行专业工作的本领，区别于承载可复用方法、规则及辅助资源的 Skill package（技能包）。Capability 指主体在给定条件取得所需结果的实际能力；Competence 指在具体职责、工作条件和质量要求下可靠履责的能力，应有适用实际证据而非凭名义或访问工具判定。[主定义](../chapters/appointments.md#profiles)、[工程能力](../chapters/engineering.md#capability)。
@@ -88,22 +88,25 @@ Product 是面向实际使用者持续提供价值及能力的产品或服务对
 Solution 是在限定情境满足需要的方式，可以比较现状、其它路径及不建。Initiative 是围绕问题或预期改变而提出并可综合评议的工作举措；不必总是产品项目。Product Change 是相对于实际确定参照状态拟发生或已发生的范围内变化；文稿修订不自动证明实际行为已变。提案、批准和实施分别查证。[主定义](../chapters/solution.md#alternatives)、[产品范围取舍](../chapters/product.md#define)。
 
 #### 业务领域与五类专业模型（Domain、Business Domain Model、Product Model、Requirements Model、Design Model、Data Model） {#term-domain-model}
-Domain 是产品服务的现实业务、对象和规则。区分业务领域模型（业务事实及适用规则）、产品模型（用户价值、产品能力及承诺）、需求模型（必须满足或拟研究的条件及效力）、设计模型（团队所选实现办法及约束）、数据模型（为实现与维护所需的数据语义、身份、关系和时效）。一个模型可有若干真实视图；不能由表现图的数量或旧名称证明模型完整，不要求数据库实现全部概念，也不机械强制五图。[主定义](../chapters/foundations.md#models)。Concept Model 强调概念和语义结构，Domain Model 关注现实领域事实与变化，两者可以相互参照。
+Domain 是产品服务的现实业务、对象和规则。区分业务领域模型（业务事实及适用规则）、产品模型（用户价值、产品能力及承诺）、需求模型（必须满足或拟研究的条件及效力）、设计模型（团队所选实现办法及约束）、数据模型（为实现与维护所需的数据语义、身份、关系和时效）。一个模型可有若干真实视图；不能由表现图的数量或旧名称证明模型完整，不要求数据库实现全部概念，也不机械强制五图。[主定义](../chapters/foundations.md#models)。Concept Model 强调概念和语义结构，Domain Model 关注现实领域事实与变化，两者可以相互参照。本书五类模型选择同一电子书作为具体产品对象：真实读者所需的专业知识、阅读路径和内容结构等；内部工作管理的对象只说明工程体系的实际采用与反馈，不是电子书的最终产品模型。
 
 #### 业务事实、规则、过程与事件（Business Fact、Business Rule、Business Process、Domain Event） {#term-business-model}
 事实是在明确对象、条件与时点有依据成立的情况；规则规定事实判断及适用时的允许、必须或禁止条件；过程是由实际事件触发协同活动取得业务结果的组织；事件则是实际已经发生的变化或动作。消息产生、送达、实际生效和被某方察知的时刻不一定相同，需确认实际效果及权源。[主定义](../chapters/requirements.md#context)。
 
 #### 愿景、战略、产品范围、路线图（Product Vision、Product Strategy、Product Scope、Product Roadmap） {#term-product-direction}
-愿景说明长期为谁改善什么及价值方向；战略是选择目标使用者、问题、实现优势与不做范围；范围说明对象、能力、实际条件、程度、质量和排除；路线图表示依据现有认识拟追求结果、优先关系、依赖与可能变化。研究和拟议路线不等已批准投入或正式履约义务。[主定义](../chapters/investment.md#strategy)。
+愿景说明长期为谁改善什么及价值方向；战略是选择目标使用者、问题、实现优势与不做范围；范围说明对象、能力、实际条件、程度、质量和排除；路线图表示依据现有认识拟追求结果、优先关系、依赖与可能变化。研究和拟议路线不等已批准投入或正式履约义务。[主定义：方向与路线图](../chapters/investment.md#strategy)、[产品范围](../chapters/product.md#continuing-duty)。
+
+#### 市场范围（TAM、SAM、SOM） {#term-market}
+TAM 是在明确产品类别、适用人群及计量口径下的总体潜在市场；SAM 是受实际服务边界与条件限制、可以覆盖的其中一部分；SOM 是依竞争、渠道、获取及履约能力等真实证据合理可争取的范围，不等于已经触达、签约或实际采用的人群。实际市场数据、时间及估计假设须分别核查，不将本书的理论市场范围当已测量结果。[主定义](../chapters/investment.md#market)。
 
 #### 价值假设、经济收益与投入论证（Value Hypothesis、Benefit、Business Case） {#term-value}
-价值假设是关于通过什么机制、在何条件下给目标使用者带来真实可反驳改善的解释；Benefit 是相对确定比较参照实际获得的有用改变，区别预测与已制造产物；Business Case 比较价值、总成本、风险、替代、关键假设及投入机会，供有权者判断继续、调整、暂缓或停止。历史投入不自动证明下一笔值得，也不免既有义务。[主定义](../chapters/investment.md#hypothesis)、[实际投入判断](../chapters/operation.md#decision)。
+价值假设是关于通过什么机制、在何条件下给目标使用者带来真实可反驳改善的解释；Benefit 是相对确定比较参照实际获得的有用改变，区别预测及已制造产物。达标对照既定目标，改善比较实际相称对象及条件的变化；影响与归因需有依据的反事实、可比条件及其它因素判断，不能由前后变化推出因果；不能分离时可据真实机制链判断贡献与未知。收益实现要查真实受益者、结果、持续时间和增量代价；释放时间、成本避免、实际支出减少非同一事实。Business Case 比较价值、总成本、风险、替代、关键假设及投入机会，供有权者判断继续、调整、暂缓或停止。历史投入不自动证明下一笔值得，也不免既有义务。[实际价值评价主定义](../chapters/operation.md#value-evaluation)、[价值假设](../chapters/investment.md#hypothesis)、[经济性与可负担性](../chapters/investment.md#affordability)：比较预期价值与成本、风险及机会成本不等能按期提供所需资源，既有义务和现金或资源约束另判；已计入相对收益的机会成本不重复扣除，无实际回报数据不宣收益。[实际投入判断](../chapters/operation.md#decision)。
 
 #### 承诺、产品章程与项目章程（Commitment、Product Charter、Project Charter） {#term-commitment}
 承诺是有权者有效作出并应履行的约定；提出草案、建议或技术可行性并非承诺。AWS 样例 Product Charter 组织产品范围、经营及决定权等；PMI 的 Project Charter 是有权签发并使项目获得组织资源授权的材料，是否实际能够开工仍查前件。其他产品按有效制度确定相应安排，不能把参照的名称或模板当许可。[相关成果：产品章程](./results.md#aws-l168)、[范围与签认](../chapters/requirements.md#commitments)。
 
 #### 产品能力、业务能力、特性与产品增量（Product Capability、Business Capability、Feature、Increment） {#term-product-capability}
-产品能力说明在约定条件下产品能够让谁真正完成什么；业务能力可由组织、多个产品、制度和人的实际活动共同支持；Feature 是相关方能够辨认及评价的一组产品行为、品质或其它相关特征。产品结果与组织或工程自身能力有所不同，必要时分别选择、采用及验证。Increment（产品增量）是在已具备的能力（若有）上形成可一并使用的改变；首个独立且实际可用的产品结果也可以是一个增量。不能仅由产物、代码增量或已接工作推产品可用。[主定义](../chapters/foundations.md#product)、[持续产品责任](../chapters/product.md#continuing-duty)。
+Product Capability（产品能力）说明特定产品在约定条件下能够帮助实际使用者取得什么结果；Business Capability（业务能力）属于组织在业务条件下持续取得业务结果的能力，可以由人、组织制度及多个产品共同支持，组织能办成事并不证明某一产品具有相应能力。Feature（特性）是相关方可辨识的有价值产品特征，由密切相关的要求支持。Increment（产品增量）是在确定范围内可独立取得和使用的成型产品结果，既包括首个独立可用的产品结果，也包括在已有成果基础上新增或改变的可用结果；不能以局部代码、产物或已接工作冒可用产品增量。[主定义](../chapters/product.md#continuing-duty)。
 
 #### 原型与最小可行产品（Prototype、MVP、MVP Scope） {#term-mvp}
 Prototype 用于比较方案和消除专业不确定性，可能只有模拟条件或局部实物。MVP 是面向选定用户的最小而连贯可用的实际产品结果、能够支持价值或学习判断；MVP Scope 确定本次必要范围、质量及排除项。独立内部样品或部件不自动构成公开可用产品。[原型与真实使用](../chapters/experience.md#decision)、[真增量](../chapters/implementation.md#evidence)、[AWS L402](./results.md#aws-l402)。
@@ -111,25 +114,28 @@ Prototype 用于比较方案和消除专业不确定性，可能只有模拟条�
 #### 需求、需求表达与规格（Requirement、Requirement Expression、Specification） {#term-requirement}
 Requirement 为需要或目标形成的可使用表达，包括所需行为、质量、条件与约束；并非每个拟议要求均获采用。按业务、相关方、解决方案和过渡用途区分相关需求；实现与研究对象的规格可以描述现有事实，不自行成为新增义务。Requirement Expression 是需求在特定规格、条款或可追对应中的实际表达，不必为表达方式重复制造需求实体。Requirements Specification 是针对明确对象、范围和用途组织的一组需求表达，给后续共同专业判断使用；具体要求是否生效另查有权决定。[主定义](../chapters/requirements.md#specification)。
 
+#### 需求架构（Requirements Architecture） {#term-requirement-architecture}
+需求架构组织全部实际需求之间，以及需求与设计、业务对象和产品目标之间的关系，明确共同业务语义、跨方契约、联合要求和各专业自身规格的作用，不由文章目录或工具内的父子层级代替。实际分解及关联基于用途、影响、责任、变化与验证，须能追到相应原义及有效要求。[主定义](../chapters/requirements.md#requirements-architecture)。
+
 #### 用户故事、用例与场景（User Story、Use Case、Scenario） {#term-user-story}
-用户故事从受益角色表达所需行为与用途；用例表达参与者完成任务的可观察互动及结果；场景指一段有明确条件与先后的实际或拟评估行为。它们是表达和研究方式，不因不同写法而变成独立要求或自动具有承诺效力。书中真实案例只采用本书真实发生的事实，其它案例须事前获 Human Owner 确认；专业判据选择仍可分析正常、拒绝、异常及边界条件。[主定义](../chapters/experience.md#journey)。
+用户故事从受益角色表达所需行为和用途；用例表达参与者实现目标时的可观察交互及结果；场景给出一段有明确条件与先后的实际或拟评估行为。同一 Need 可导出多个 Requirement，一个具体 Requirement 也可由 Feature、User Story、Use Case、Scenario 等不同视角协同表达；Use Case 可涵盖多项要求。依据真实责任、变化、用途、适用边界及可追关系判断需否独立维护，不默认四套文件、对象或模板。书中真实案例只采用本书真实发生的事实，其它案例须事前获 Human Owner 确认；专业判据仍可分析正常、拒绝及异常边界。[主定义：需求表达](../chapters/requirements.md#requirement-expressions)、[产品特性](../chapters/product.md#continuing-duty)。
 
 #### 需求修订、配置、基线、现行规格（Requirement Revision、Requirements Configuration、Requirements Baseline、Current Specification） {#term-requirement-baseline}
-需求修订辨认一项要求在某个准确版本的表达；配置是适用的相关要求及版本组合；需求基线是为明确用途经有权采用的确定范围、版本及条件，可用于比较并按真实变更控制演进。现行规格指具体当前对象、用途和时间真正适用的所有要求，可能由多个已授权基线、例外及调整形成，不等最新文件。Baseline（基线）的共同含义是为特定用途确立的固定参照；协作基线是工作参与方在真实合法范围内共同明确目的、适用要求、实际职责与规则的描述，是否正式采用及其效力要另查有权决定，不新设业务对象或审批层。数据或工程版本何时可继续使用须核实际关系。[主定义](../chapters/requirements.md#baseline)。
+需求修订辨认一项要求在某个准确版本的表达；配置是在明确目的下选定的一组需求修订及实际定义、关系和约束，每项要求须选明具体适用修订；不同用途可以并存，候选冲突或待决定范围及影响应明确标出，不冒已采用一致基线；需求基线是为明确用途经有权采用的固定配置及适用条件，可用于比较并按真实变更控制演进。现行规格指具体当前对象、用途和时间真正适用的所有要求，可能由多个已授权基线、例外及调整形成，不等最新文件。Baseline（基线）的共同含义是为特定用途确立的固定参照；协作基线是工作参与方在真实合法范围内共同明确目的、适用要求、实际职责与规则的描述，是否正式采用及其效力要另查有权决定，不新设业务对象或审批层。数据或工程版本何时可继续使用须核实际关系。[主定义](../chapters/requirements.md#requirements-configuration)。
 
 #### 变更提案、差异规格、可追溯性（Change Proposal、Delta Specification、Traceability） {#term-change}
 变更提案说明动机、对象、备选、影响与需有权决定的问题；差异规格表达相对于确定依据拟改变哪些具体条件。Traceability 使相关需要、决策、采用版本、设计、检验、实际结果及反馈可相互追查，不凭一个文档名或引用判断生效。记录的采用、实际实现以及影响范围应区分。[主定义](../chapters/requirements.md#baseline)、[变更控制](../chapters/implementation.md#revision)。
 
 #### 产品开发生命周期与阶段（Product Development Life Cycle、PDLC、Phase） {#term-pdlc}
-PDLC 是本书研究具体产品从问题机会、定义与选择、设计规划、建设验证到正式开放、运行与迭代的九阶段专业完整视角。Phase 是围绕共同目的的多项真实专业活动与结果；不同阶段根据真实因果可以并行、交叠、反复与回返，无需从头开始或九次统一审批。Plan 是其中专业规划活动所处阶段，不是另造 Goal-Plan-Tasks 三层业务对象。[主定义](../chapters/product.md#handback)。
+PDLC 是本书研究具体产品从问题机会、定义与选择、设计规划、建设验证到发布（Launch）、运行与迭代的九阶段专业完整视角。Phase 是围绕共同目的的多项真实专业活动与结果；不同阶段根据真实因果可以并行、交叠、反复与回返，无需从头开始或九次统一审批。Plan 是其中专业规划活动所处阶段，不是另造 Goal-Plan-Tasks 三层业务对象。[主定义](../chapters/product.md#handback)。
 
 ### 工作、专业活动与事实依据 {#terms-work}
 
-#### 工作项、待办及执行（Work Item、Backlog、Task） {#term-work-item}
-Work Item 是持久的业务工作对象，围绕明确或待研究的结果、实际权源、承接边界、责任、因果与验收管理。候选 Backlog 可登记已知范围而未承诺开始，已选择、批准、具名承接、第一真实动作、交件及有权接受各自成立。Task 是执行层的具体任务或指令，可以有多次实际尝试（Attempt）；具体运行、会话（Session）、Task 和持久业务 Work Item 的身份及状态须分别辨认。旧称 Work Issue 是本书早期用法，当前采用 Work Item。父子真实组成、直接整项依赖和局部交位/非阻塞关联依实际业务，非一套固定阶段或树。项目采用 Issues+Projects 作为真实唯一工作项源只属本书的已验证实践。[主定义](../chapters/work.md#work-set)、[依赖](../chapters/work.md#dependencies)、[具体执行](../chapters/work.md#execution)。
+#### 工作、工作管理、工作项、待办及实际执行（Work、Work Management、Work Item、Backlog） {#term-work-item}
+Work 是为实现或改变实际结果开展的有目的活动；Work Management 组织、维护和改进工作范围、责任、成果、约束、依赖、资源、状态、验证和接续，是可独立建设、交付和采用的通用工程能力，在适用的工程、组织及具体产品工作中共同使用。Work Item 是持久业务工作对象，记载具体约定及责任，实际承接（Assignment）与实际开展的活动（Activity）、执行尝试（Attempt）、会话（Session）、运行（Run）分开确认；普通执行任务不是额外通用业务实体。Backlog 可登记已知范围而未承诺开始，选择、批准、具名承接、第一真实动作、交件及有权接受各自成立。旧称 Work Issue 是本书早期用法，当前采用 Work Item。真实组成、直接整项依赖及局部非阻塞关联按业务确定；Issues+Projects 是本项目实际采用，不是通用定义。[三域共同工作关系](../chapters/foundations.md#work-domains)、[工作集](../chapters/work.md#work-set)、[依赖](../chapters/work.md#dependencies)、[具体执行](../chapters/work.md#execution)、[实际承接](../chapters/work.md#assignment)。
 
 #### 活动、动作与执行记录（Activity、Action、Execution Record、Workflow、Run） {#term-activity}
-Activity 的专业定义说明某类活动的目的、输入、方法、真实条件及预期结果；一次实际 Activity 由真实参与者在具体条件下开展并产生实际影响。Action 是具体动作。Workflow 组织执行之间的条件、依赖和分支；Run 是实际一次运行。Execution Record 是原生定位的一次执行经过；专业活动和运行可以多对多，成功重跑不消除先前真实影响，不由运行工具名制造业务对象。[主定义](../chapters/foundations.md#outcomes)、[执行接续](../chapters/work.md#execution)。
+Activity 的专业定义说明某类活动的目的、输入、方法、真实条件及预期结果；一次实际 Activity 由真实参与者在具体条件下开展并产生实际影响。Action 是具体动作。Workflow 组织执行之间的条件、依赖和分支；Run 是实际一次运行。Execution Record 是原生定位的一次执行经过；专业活动和运行可以多对多，成功重跑不消除先前真实影响，不由运行工具名制造业务对象。一次通知确实送达、实际接责、执行首步和真正结果接续分别查证。操作回执不明先核真实外部作用，已完成不重复；在同一真实业务操作身份下，有据的目标端幂等或去重保护真实成立、当前有效输入及授权和安全条件也成立时，可在该保护范围内安全重试，其他有风险未明动作停止并交有权者处置。[实际恢复与接续](../chapters/work.md#resume)、[主定义](../chapters/foundations.md#outcomes)、[执行接续](../chapters/work.md#execution)。
 
 #### 工作产物、实际结果与交付物（Artifact、Outcome、Deliverable） {#term-outcome}
 Artifact 是已实际形成、能经适用条件复取的专业产物，包括候选、不符合的报告或实物。Outcome 是实际发生且具有业务意义的结果或状态改变，可能未达目标或产生负结果。过程结果、产品使用者真实所得以及价值和成本效果须分别辨认；“成果”可以泛指两类，但不能把记录、文件、报告或动作当已经发生的结果。Deliverable（交付物）是在特定委托中约定向某一方交付、能够按要求核实的内容，可以是一份产物、一组产物或约定需实现并证实的状态；中间 Artifact 不自动构成必须交给委托方的交付物。[主定义](../chapters/foundations.md#outcomes)、[实际委托范围](../chapters/work.md#commission)。
@@ -138,7 +144,7 @@ Artifact 是已实际形成、能经适用条件复取的专业产物，包括�
 Acceptance 是有权者针对真实固定对象、事先适用目的与独立证据作出的实际接收决定，可能采用、有限接收、退回或拒绝；失败报告可能被接收，受检产品仍可能被退回。Decision 是有权主体的真实选择，效力按对象、范围、条件及时间判；Status 标明实际对象当时状态，不能代替责任、实际证据或结果。独立专业判断、验收决策、开放和持续义务均分别成立。[主定义](../chapters/acceptance.md#decision)、[工作项接受](../chapters/work.md#acceptance)。
 
 #### 提案、建议、批准、采用决定、实际采用与替代（Proposal、Recommendation、Approval、Adoption Decision、Adoption、Supersession） {#term-decision}
-提案或建议提出拟议改变及专业依据；Approval 是有权主体对明确对象同意，可能是最终决定或某项条件；Adoption Decision（采用决定）确定选择哪些内容、范围及适用条件；Adoption（实际采用）是相关主体按相应条件选择并实际落地应用或使用。决定、实际采用及其有效结果分别取证；Supersession 是新决定改变指定重合范围的旧效力，保原合法未改变的约定。新内容的存在和采用一个版本不能自行使其它备选、承诺、授权或实际环境生效。[主定义](../chapters/rules.md#supersession)、[工程体系采用](../chapters/engineering.md#adoption)、[实际采用](../chapters/operation.md#adoption)、[需求基线](../chapters/requirements.md#baseline)。
+提案或建议提出拟议改变及专业依据；Approval 是有权主体对明确对象同意，可能是最终决定或某项条件；Adoption Decision（采用决定）确定选择哪些内容、范围及适用条件；Adoption（实际采用）是相关主体按相应条件实际落地应用或使用，既可能由主体自主采用，也可能根据有效组织安排采用；命令、权限开通或适用决定不等实际使用，不能据此推出本人自主偏好、实际贡献或收益。决定、实际采用及其有效结果分别取证；Supersession 是新决定改变指定重合范围的旧效力，保原合法未改变的约定。新内容的存在和采用一个版本不能自行使其它备选、承诺、授权或实际环境生效。[主定义](../chapters/rules.md#supersession)、[工程体系采用](../chapters/engineering.md#adoption)、[实际采用](../chapters/operation.md#adoption)、[需求基线](../chapters/requirements.md#baseline)。
 
 #### 证据、内容定位、取用、决定记录（Evidence、Content Location、Usage、Decision Record/Log） {#term-evidence}
 Evidence 是针对确切对象、时点、范围和主张实际可核的事实依据；Content Location 让人追到固定源、修订和必要内容而非浮动名称，例如具体仓库提交和路径。Usage 是实际活动按条件利用了某输入。Decision Record 记真实选择及作用范围，Decision Log 按实际议题组织或定位各真实决定，不造重复事实账或以日志身份代实际授权。查真用处和更新效力，当前无法取得处保未知。[主定义](../chapters/environment.md#records)、[规则变更](../chapters/rules.md#decisions)。
@@ -146,22 +152,25 @@ Evidence 是针对确切对象、时点、范围和主张实际可核的事实�
 ### 通用工程体系及实际采用 {#terms-engineering}
 
 #### 工程体系、项目采用、产品开发实践（Engineering System、Adoption、Product Development Practice） {#term-engineering-system}
-可独立复用的 Engineering System 由专业知识、规范、方法与实践、工程资产、实施机制及其治理维护构成，解决不同团队怎样采用和持续改善、而不必依赖某个专属产品。项目采用是本具体产品按真实用途和权源决定适用版本、组成、补充与限制，需在真实条件下使用并反馈，而非只整理材料；产品开发实践把实际工程与职责用于真实产品，反馈实证问题给相应基础维护者。[主定义](../chapters/foundations.md#engineering)、[实际采用](../chapters/engineering.md#adoption)。
+可独立复用的 Engineering System 由专业知识、规范、方法与实践、工程资产、实施机制及其治理维护构成，可形成有明确用途、适用条件、真实依赖、输入输出和可判接受边界的能力单元，并按共同语义及真实接口组合方法。须区别可交付的共用知识或资产、具体产品选定组合后形成的项目采用结果，以及该环境中实际实践取得的工程结果，实际产品所得另证。项目采用按产品真实用途与权源决定适用版本、组成、补充及限制，实际工程实践应有其使用与效果反馈。[共同关系](../chapters/foundations.md#engineering)、[独立工程能力单元](../chapters/engineering.md#capability-unit)、[实际采用基线](../chapters/engineering.md#adoption-baseline)、[方法组合与接口](../chapters/methods.md#composition)。
 
 #### 原则、政策、标准、规范（Principle、Policy、Standard、Norm） {#term-norm}
-原则说明取舍应保护的目的；政策规定适用的治理边界；标准为一类对象提供可以共同遵循的约定；规范明确适用主体、条件、要求和限制。当前团队规范强度以有效指令中的必须、禁止、建议分别判读，不以规范存在证明实际采用和执行，不把当前用户限制擅自移植到所有产品。外部原典的词义按原文件语境保真。[主定义](../chapters/rules.md#force)。
+原则说明取舍应保护的目的；政策规定适用的治理边界；标准为一类对象提供可以共同遵循的约定；规范明确适用主体、条件、要求和限制。当前团队规范强度以有效指令中的必须、禁止、建议分别判读，不以规范存在证明实际采用和执行，不把当前用户限制擅自移植到所有产品。外部原典的词义按原文件语境保真。工作规范规定实际参与主体怎样履责；通用工程规范可按真实条件采用，具体项目工作规范落实适用权限与协作条件；产品规格规定产品本身应具备的功能、质量属性、行为及条件。规范、专业知识与方法、实际决定、工作记录和当前权源/状态不是一个对象。[规范主定义](../chapters/rules.md#force)、[三域关系](../chapters/foundations.md#work-domains)、[实际记录](../chapters/environment.md#records)、[产品规格](../chapters/requirements.md#specification)。
 
 #### 方法、技术手段、规程、指南、专业实践（Method、Technique、Procedure、Guideline、Professional Practice） {#term-practice}
-方法是系统获得某种认识或结果的路径，技术手段解决具体操作问题，规程表达适用条件下的操作与处置，指南提供可选择的办法，Professional Practice（专业实践）是面对反复出现的专业问题、在明确条件下可反复采用及检验的工作方式。工具和技能可辅助实践，不自动拥有适用决定或实际效力。[主定义](../chapters/methods.md#purpose)、[三十项实践查阅](./results.md#practices)。
+方法是系统获得某种认识或结果的路径，技术手段解决具体操作问题，规程表达适用条件下的操作与处置，指南提供可选择的办法，Professional Practice（专业实践）是面对反复出现的专业问题、在明确条件下可反复采用及检验的工作方式。工具和技能可辅助实践，不自动拥有适用决定或实际效力。[主定义](../chapters/methods.md#purpose)、[方法接口与实际组合](../chapters/methods.md#method-interfaces)、[适用裁剪](../chapters/methods.md#tailoring)、[三十项实践查阅](./results.md#practices)。
 
 #### 工作环境、工作区（Work Environment、Workspace） {#term-work-environment}
-Work Environment 包括成员实际工作所需的身份、权限、资料、工具、资源、依赖和真实可用条件；Workspace 是具体平台组织资料、协作或执行位置。同一共享目录不等真实环境和控制权一致。读取、编辑、执行、发布与业务许可分别核，接任要真的取得必要条件，不能因工具支持某能力假定实际采用。[主定义](../chapters/environment.md#first-action)。
+Work Environment 是真实承担者开展具体工作所需的可用条件组合，包括资料、实际身份、权限、工具、设施、资源及依赖；Workspace 是具体设施中组织资料、协作或执行的位置，如资料空间、目录或工作树。环境可跨多个工作区及设施；同一共享目录、登录成功或工具可启动不等于具备实际所需条件、业务许可或独立验证能力。最小必要技术访问按实际主体、具体资源、动作、条件与期限配置，移交撤权的实际生效和在途工作另核；技术许可与业务授权不互推。[主定义](../chapters/environment.md#work-environment)、[环境条件交付](../chapters/environment.md#environment-delivery)。
 
 #### 配置项、修订、配置管理、运行配置（Configuration Item、Revision、Configuration Management、Runtime Configuration） {#term-configuration}
 配置项是基于实际用途选定需单独辨认和控制变更的对象；Revision 指其确定版本；Configuration Management 维护身份、实际组成、变更及适用状态，基线是正式选定比较参照；Runtime Configuration 指实际程序和请求真正使用的配置、依赖及观察条件。保存、传播、加载和真实使用不相同。[主定义](../chapters/implementation.md#trace)。
 
+#### 资源身份、版本前件与 If-Match（Resource Identity、If-Match） {#term-resource-identity}
+先确认业务对象及其真实资源身份，再查版本、授权和业务适用条件。HTTP If-Match 将所选资源的当前实体标签与请求前件比较；即使标签匹配，若此前已选错资源，版本前件仍可能满足而业务操作错误。不能据此推定业务对象、操作许可及实际更新结果均正确。[主定义](../chapters/solution.md#resource-identity)、[RFC 9110 原义](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.1)。
+
 #### 架构决定记录、意见征求与质量场景（ADR、RFC、Quality Scenario） {#term-architecture-decision}
-Architecture Decision Record 记录实际选择、理由与后果及其适用条件；项目 RFC（Request for Comments）可用于陈述拟议变更和征求意见，不能同互联网 RFC 标准文献混同或认为其均已采用。质量场景把特定条件、实际响应及可检验尺度用于质量判断。架构决定的专业证据、投入取舍与有权产品决策分别查证。[主定义](../chapters/solution.md#handoff)、[真实工程记录](../chapters/rules.md#agent-notes)。
+Architecture Decision Record（ADR）记录有持续专业影响的实际架构取舍、依据、条件、后果与效力及后续需重议的条件；经替代仍保真实历史，不由记录本身授业务权限。项目 Request for Comments（RFC）组织具体拟议变更、依据和征求意见，讨论不等有权决定，也不同于 RFC Editor 正式出版、来自多种文件流的 RFC 系列文献（并非所有 RFC 都是同一类标准）。Quality Scenario（质量场景）依据真实品质义务组织触发来源、刺激、环境、受影响对象、预期响应及可判断性质，不从候选行为倒填预期。[ADR及项目RFC主定义](../chapters/rules.md#decisions)、[质量场景主定义](../chapters/solution.md#quality-scenario)、[架构交验](../chapters/solution.md#handoff)。
 
 #### Agent Notes、技能包、PSTACK {#term-agent-notes}
 Agent Notes 是部分 Agent Harness 所采用的工程提案、选择、决定及理由的持久信息实践，活跃和历史记录的实际效力分别处理，不等对话记忆、日常状态或业务授权。Skill package 是可复用工程方法与资源的封装；Cursor PSTACK 是其工程实践/技能集合，Open Pstack 为社区移植并有版本与宿主差异，应核真实原件、实际加载、采用和效果，不把存在的技能当已具备能力。[主定义](../chapters/rules.md#agent-notes)、[方法与移植](../chapters/methods.md#port)、[实际来源](#sources-engineering)。
@@ -172,8 +181,8 @@ Agent Notes 是部分 Agent Harness 所采用的工程提案、选择、决定�
 #### 提交、合并请求、构建制品、发布候选（commit、Pull Request、Build Artifact、Release Candidate） {#term-build-artifact}
 Git commit 固定记录一次代码快照及历史关系，Pull Request 是呈递评议和请求合入一组具体修改的方式；Build Artifact 是由确定输入经实际制造形成、内容固定且来源可辨的文件或集合。候选制品是选作特定专业评议的对象，Release Candidate 是实际选作拟发布候选的对象及其适用版本、配置与条件。重复部署原制品与制造新对象不同；必要运输封装独有身份及摘要，完整展开应对应真实原制品，不能冒原件。合入、制造、实际受检、接收和公开各有证据。[主定义](../chapters/implementation.md#reproduce)、[交验](../chapters/acceptance.md#exposure)。
 
-#### 产品版本、发布、部署、开放与开放许可（Product Version、Release、Deployment、Launch、Release Authorization） {#term-release}
-Product Version 识别适用范围内持续说明的产品版本；Release 确定可供分发的具体制品与发行范围；Deployment 将真实制品和配置投入指定环境；部署范围与面向用户的开放范围各自成立。Release Authorization（开放许可）是有权者明确允许执行方在什么条件下向哪些用户实际开放服务；准许分发制品不等准许开放服务。Launch 阶段涵盖专业就绪、真实有权放行、实际开放及初期稳定；部署成功、用户取得、用户目的实现与长期价值分别判断。[主定义](../chapters/acceptance.md#opening)、[样例实际放行决定](./results.md#aws-l547)。
+#### 产品版本、制品发行、部署、发布阶段及开放许可（Product Version、Release、Deployment、Launch、Release Authorization） {#term-release}
+Product Version 识别适用范围内持续说明的产品版本；Release（制品发布或发行）按有权决定使具体版本及制品在适用发行范围内真实可获得，不只是确定待发范围，也不等于部署或用户实际使用；Deployment（部署）将真实制品和配置投入指定环境；发布（Launch）阶段涵盖专业就绪、有权放行、面向目标使用者实际开放及初期稳定。Release Authorization（开放许可）是有权者在明确条件、用户及范围内作出的真实决定，不等于部署或分发制品。实际用户取用、用途、长期效果各有证据。[阶段与概念主定义](../chapters/product.md#launch)、[实际开放判断](../chapters/acceptance.md#opening)、[样例实际放行决定](./results.md#aws-l547)。
 
 #### 回退、恢复、事件、弃用（Rollback、Recovery、Incident、Deprecation、Sunset） {#term-recovery}
 Rollback 恢复实际可依靠的已知组合；Recovery 使受影响服务重新达到所需实际能力，真正用户补救、遗留义务和根因纠正另查。Incident 是需要按实际影响处置的事件。HTTP Deprecation（弃用通知）与 Sunset（预计停止响应时点）依 [RFC 9745](https://www.rfc-editor.org/rfc/rfc9745)及[RFC 8594](https://www.rfc-editor.org/rfc/rfc8594)各自语义，两者并用时 Sunset 不早于 Deprecation；通知不自行变更有效承诺或证明现场已停止服务。[回退与恢复主定义](../chapters/service.md#recovery)、[回退控制](../chapters/acceptance.md#rollback)。
@@ -181,22 +190,22 @@ Rollback 恢复实际可依靠的已知组合；Recovery 使受影响服务重�
 ### 验证、运行与受益 {#terms-verification}
 
 #### 验证、确认、接受（Verification、Validation、Acceptance） {#term-vv}
-Verification 判定对象是否符合当前适用要求；Validation 判定对象在真实预期使用条件下能否满足需要；Acceptance 由真实有权者据实际预期、独立证据和固定对象作出接收/退回等决定。需求、原型与设计同样可开展相应活动，Verify 阶段主要面对实际候选去评判，不能用一个判断替代另外两个。[主定义](../chapters/acceptance.md#trial)、[接受](#term-acceptance)。
+Verification（验证）判断对象是否符合当前适用要求；Validation（确认）判断对象在预期使用条件下是否能满足真实需要；Acceptance（接受）由有权者据实际预期、独立证据和固定对象作出接收、有限接收、退回或拒绝的决定。需求、原型与设计同样可开展相应专业活动，Verify 阶段主要面对实际拟投入使用的确切产品组合。独立工程技术验证和产品侧独立评价、实际有权接受不得互代。[主定义](../chapters/acceptance.md#verification-validation-acceptance)、[接受](#term-acceptance)。
 
 #### 完成定义、接受条件、进入条件、退出信号（Definition of Done、Acceptance Criteria、Entry Criteria、Exit Signal） {#term-done}
-Definition of Done 是针对具体工作结果的适用完成判断；Acceptance Criteria 是针对具体接收对象与用途应观察到的结果及必要条件；Entry Criteria 是开始适用活动的真实前提，Exit Signal 是说明其实际完成或结束的可观察事实。满足条件与实际有权接受不同，不从外部卡片的要求产生本项目固定全球阶段闸口。[可测接受条件](./results.md#aws-l175)、[工作接收](../chapters/work.md#acceptance)。
+Definition of Done 是针对具体工作结果的适用完成判断；Acceptance Criteria 是针对具体接收对象与用途应观察到的结果及必要条件；Entry Criteria 是开始适用活动的真实前提，Exit Signal 是说明其实际完成或结束的可观察事实。满足条件与实际有权接受不同，不从外部卡片的要求推导本项目固定的全局阶段关口。[可测接受条件](./results.md#aws-l175)、[工作接收](../chapters/work.md#acceptance)。
 
-#### 测试依据、独立预期、覆盖与回归（Test Basis、Test Oracle、Coverage Item、Confirmation/Regression Testing） {#term-test}
-Test Basis 提供所要核验的有效约定、模型、契约和已证风险来源；Test Oracle 提供独立于受检实现的实际条件下预期和判断关系。Coverage Item 是需要识别并检查的具体对象或条件，列入设计、实际执行和具有辨别能力分别取证。Confirmation Testing 针对已知缺陷核修复效果；Regression Testing 核变化是否破坏仍需保护的行为，两者不等产品用途确认。实际未测、未知、不适用及失败分别说明，不能由测试数量推出接受。[主定义](../chapters/acceptance.md#evidence)、[实际范围](../chapters/acceptance.md#limits)。
+#### 测试依据、判定依据、预期与实际结果、覆盖与回归（Test Basis、Test Oracle、Expected Result、Actual Result、Coverage Item、Confirmation/Regression Testing） {#term-test}
+Test Basis（测试依据）是分析、设计测试所依据的有效知识；Test Oracle（测试判定依据）是确定预期结果的参考来源或判法；Expected Result（预期结果）是从适用依据与判法、在具体明确条件下推得的可观察预期行为；Actual Result（实际结果）是从真正受检对象按所述条件得到的实际观察，缺证不冒符合或功能缺失。Coverage Item（覆盖项）是按适用测试技术从测试条件确定、需要覆盖的具体属性、对象、条件或组合，例如等价分区、边界值、状态、转换或适用的结构对象；列入设计、实际执行和可辨错误分别取证。Confirmation Testing 针对已知缺陷核修复，Regression Testing 核变化是否破坏仍需保护的行为，两者不等产品用途确认。测试设计、执行和设施维护有各自真实工作及责任，访问环境不等专业决定或设施写权。[测试设计主定义](../chapters/acceptance.md#test-design)、[独立预期](../chapters/acceptance.md#expectation)、[实际范围](../chapters/acceptance.md#limits)、[测试设施与责任](../chapters/acceptance.md#test-infrastructure)。
 
 #### 用户验收与生产就绪评议（User Acceptance Testing、Production Readiness Review） {#term-uat-prr}
 User Acceptance Testing 由适任业务代表或真实适用使用者，在允许的条件下按实际任务验证产品是否满足用途；专业试用、证据汇总和有权签认分别查。Production Readiness Review 判断切实运行、值守、观测、停止与恢复条件是否具备，不自行授予发布或业务责任。[主定义](../chapters/acceptance.md#task)、[生产准备](../chapters/acceptance.md#authority)。
 
 #### Web 可访问性、浏览器支持范围和输入法（WCAG、WebDX Baseline、IME） {#term-web}
-Web Content Accessibility Guidelines（WCAG）提供可访问性专业准则与适用符合条件，声称等级需实际满足适用范围内的全部对应要求。WebDX Baseline 描述特定核心浏览器支持情况，不能替代实际用户设备、产品配置基线、辅助技术与输入条件；IME（Input Method Editor，输入法）组合输入和确认提交是不同过程，不以单次按键推出实际搜索。具体采用和验收依真实阅读需求与固定候选，非新增功能。[体验主定义](../chapters/experience.md#evidence)、[真实技术读路](../chapters/experience.md#access)。
+Web Content Accessibility Guidelines（WCAG）提供可访问性专业准则与适用符合条件，声称等级需实际满足适用范围内的全部对应要求。WebDX Baseline 描述特定核心浏览器支持情况，不能替代实际用户设备、产品配置基线、辅助技术与输入条件；IME（Input Method Editor，输入法）组合输入和确认提交是不同过程，不以单次按键推出实际搜索。具体采用和验收依真实阅读需求与固定候选，非新增功能。WCAG 2.2 对同一过程中的重复输入与可访问认证有具体适用要求及所列例外，认证方式的可访问性与安全强度、完整过程和业务权限分别判断。[进入与认证](../chapters/experience.md#entry-and-authentication)、[体验主定义](../chapters/experience.md#evidence)、[真实技术读路](../chapters/experience.md#access)。
 
 #### 服务、指标、目标、协议、错误预算（Service、SLI、SLO、SLA、Error Budget） {#term-service-level}
-Service 是按适用条件持续提供约定能力。Service Level Indicator 刻画某类实际服务表现；Service Level Objective 明确该指标的目标、适用范围与观察窗口；Service Level Agreement 是有关实际责任方适用的协议或服务承诺。Error Budget 依目标及真正分母计算容许偏离，不能豁免事故影响、旧义务或非可豁免限制。实际测量须定义分母、分子、时间窗、未知与处理范围，不凭接口返回或浏览记录宣布使用价值。[主定义](../chapters/service.md#coverage)。
+Service 是按适用条件持续提供约定能力。Service Level Indicator 刻画某类实际服务表现；Service Level Objective 明确该指标的目标、适用范围与观察窗口；Service Level Agreement 是有关实际责任方适用的协议或服务承诺。Error Budget 依目标及真正分母计算容许偏离，不能豁免事故影响、旧义务或非可豁免限制。实际测量须定义分母、分子、时间窗、未知与处理范围，不凭接口返回或浏览记录宣布使用价值。容量经济性还须辨明实际负载、瓶颈、余量与阈值，按真实结果分母分别比较平均成本、增量成本、业务单位成本及失败成本；工程测量、经济价值和实际因果贡献不可互推。比较实际负载须说明请求群、起止、成功、失败、合法拒绝、未结、外部到达与尾部差异，不只测成功样本；相同结果多次重试不增加业务分母。[工程诊断](../chapters/behavior.md#diagnosis)、[服务主定义](../chapters/service.md#coverage)、[容量经济](../chapters/operation.md#capacity-economics)。
 
 #### 最大可容忍中断、恢复时间目标、恢复点目标（MTD、RTO、RPO） {#term-recovery-objectives}
 MTD（Maximum Tolerable Downtime）是业务能承受的最大中断界限；RTO（Recovery Time Objective）是明确对象中断后应于何时达到约定恢复能力；RPO（Recovery Point Objective）是数据至少应恢复到何时或可容忍的时间缺口，不是需要再加到 RTO 上的一段执行耗时。预先按真实影响、能力、数据及既有责任确定；恢复后的真实业务与用户补救另有证据。[主定义](../chapters/service.md#recovery)。
@@ -216,10 +225,10 @@ Data Protection Impact Assessment 是依据适用法规评估个人数据处理�
 Coverage 说明实际涵盖哪些工作或条件；Participation 是谁在实际活动中作了何种专业贡献；Readiness 是资源、资料、能力、权源、实际环境与必要机制具备程度。不能由参与率、工具调用量、审批次数或覆盖一项工作推出另两项，更不能据此断言自主、任职有效或实际价值达到。[主定义](../chapters/autonomy.md#coverage)、[接任条件](../chapters/environment.md#handover)。
 
 #### 人参与与监督（Human-in-the-loop、Supervision） {#term-supervision}
-Human-in-the-loop 可指人提供关键专业判断、实际有权选择、监督或异常处理，具体职责须明确。Supervision 是持续发现关键偏差并依有效权限组织真处置，不只增加检查频率或提醒次数；它不能代替组织制度与工作机制，也不能仅凭人不介入认定工作正确。[主定义](../chapters/autonomy.md#conditions)。
+Human-in-the-loop 可指人提供关键专业判断、实际有权选择、监督或异常处理，具体职责须明确。Supervision 是持续发现关键偏差并依有效权限组织真处置，不只增加检查频率或提醒次数；它不能代替组织制度与工作机制，也不能仅凭人不介入认定工作正确。[主定义](../chapters/autonomy.md#conditions)、[人参与的真实作用](../chapters/autonomy.md#human-participation)。
 
 #### 后备处置与影子运行（Fallback、Shadow Operation） {#term-fallback}
-Fallback 是在原安排无法可靠继续时采取有效替代或保护措施，使实际影响限制在允许范围内；需要在实际作用点获证，恢复另取真实条件。Shadow Operation（影子运行）在不改变正式处理结果的适用条件下形成独立对照判断，能研究真实差异与能力，不直接证明实际现场已获成果或人员已获授权。[主定义](../chapters/autonomy.md#fallback)、[恢复](../chapters/service.md#recovery)。
+Fallback 是在原安排无法可靠继续时采取有效替代或保护措施，使实际影响限制在允许范围内；需要在实际作用点获证，恢复另取真实条件。Shadow Operation（影子运行）在相同授权材料和要求下独立形成对照答案，试验写入、通知及真实外部影响须隔离，正式处理和责任不变；正确差异、共同错误、遗漏及难样本分别观察，难样本不代表发生率。暂停或迟到均查真实时点、时限和影响；迟到最终答案若有确切依据可另行评价正确性，但不能计为及时履责，权限、故障保护、真实正式采用及实际效果仍各自取证。[后备处置](../chapters/autonomy.md#fallback)、[影子运行](../chapters/autonomy.md#shadow-operation)、[恢复](../chapters/service.md#recovery)。
 
 
 ## 专业原典与适用范围 {#sources}
@@ -253,7 +262,7 @@ Fallback 是在原安排无法可靠继续时采取有效替代或保护措施�
 - [OpenSpec 固定 28818247](https://github.com/Fission-AI/OpenSpec/blob/288182470c89874d098609396b98ce129ff4d4ab/docs/commands.md#L456-L475)、[AWS 架构决定记录方法](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html)、[DeepSeek Harness 固定工程笔记规则](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/README.zh.md)、[活跃记录](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/AGENTS.md)、[已实现记录](https://github.com/deepseek-ai/deepseek-harness/blob/9e7a0955611d0ce6ad198b8b750cbb90ee1d120b/.agents/notes/implemented/AGENTS.md)：提案、规格差异、实际决定、实施与历史的真实可追关系；不会自行创造项目授权或当前要求。
 - [Cursor PSTACK b7b93c36](https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack)、[poteto-mode 历史固定修订](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)、[Open Pstack 上游及版本说明](https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/UPSTREAM.md)、[《研发规范与实践》0.1 固定 aebf2e94](https://github.com/irideas/product-development-practices/tree/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0)：专业方法、规范与资产、观察和交验机制，辨认真实适用版本、上游与宿主差异。不宣本项目已采用全部外部技能或强制相同工具路径。
 - [Superpowers 完成声明验证](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)、[固定分工与评议技能](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md)：实际对象、独立规格和代码质量判断、相称复验。专业判断、真实接受和工作授权不能由工具自报替代。
-- [DeepSeek Harness 工作板真实源码](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/task-board.ts#L118-L228)、[其 GitHub 工作项管理说明](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.github/issue-management/README.zh.md#L25-L88)，[WorkerBots Work Board 固定实现](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts)及[实际 CLI 说明](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/docs/cli-reference.md#L249-L266)：持久工作项与运行身份、真实承接和接收、依赖与恢复控制不同，不能用运行 Task 代 Work Item。它们适合查成熟机制，不要求复制源实现。[本书工作管理](../chapters/work.md#work-set)。
+- [DeepSeek Harness 工作板真实源码](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/task-board.ts#L118-L228)、[其 GitHub 工作项管理说明](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.github/issue-management/README.zh.md#L25-L88)，[WorkerBots Work Board 固定实现](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts)及[实际 CLI 说明](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/docs/cli-reference.md#L249-L266)：持久工作项与运行身份、真实承接和接收、依赖与恢复控制不同，不能把外部工具局部 Task 专名（如 DeepSeek Harness 的 TeamTask、WorkerBots 实际 taskId）推广为本书通用工作对象或用运行身份代 Work Item。它们适合查成熟机制，不要求复制源实现。[本书工作管理](../chapters/work.md#work-set)。
 - [GitHub 官方资料](https://docs.github.com/)、[projen](https://github.com/projen/projen)、[cdk8s](https://cdk8s.io/docs/latest/)：原生版本、工作项、评议、流水线与制品分别承载事实，或以可管理的工程资产生成配置。GitHub 是本项目经真实采用的具体载体，不要求采用其他两个工具及其基础设施。
 
 ### 架构、系统行为及体验技术 {#sources-design}
