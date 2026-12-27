@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
-<title id="title">四项研究目的与三个独立研究方向</title><desc id="desc">四项共同目的指导工程体系、组织与能力、具体产品开发经营三个各可独立展开的研究。工程和组织分别被产品实际采用；实际使用、代价和未结责任反馈给三方面相应维护者。止损不等于停止履行已有义务。</desc>
-<!-- sources/core-2.mmd sha256:cf6743c096205588bc7ac48425be49c63094d88ffa5bf33f2e27d2de4c051690 -->
+<title id="title">四项研究目的与三个独立研究方向</title><desc id="desc">四项共同目的指导工程体系、组织与能力、具体产品开发经营三个各可独立展开的研究。工程和组织分别被产品实际采用；质量与实际效果相当、工作范围和条件可比时判断总投入；实际使用、代价和未结责任反馈给三方面相应维护者。止损不等于停止履行已有义务。</desc>
+<!-- sources/core-2.mmd sha256:50924816e88985f40af11bd1832dc19a729b78f4b9ac7dd1d1fba714b34ae0d2 -->
 <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#68839B"/></marker></defs><rect width="1200" height="1010" rx="18" fill="#F7FAFC" stroke="#D8E1EB"/><g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" fill="#25334A">
 <text x="600" y="44" font-size="29" font-weight="700" text-anchor="middle" fill="#25334A">四项研究目的与三个独立研究方向</text>
 <rect x="35" y="68" width="1130" height="177" rx="14" fill="#ECF4FD" stroke="#A6B7C6" stroke-width="1.5"/>
@@ -10,8 +10,9 @@
 <text x="185" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">或有据、及时止损</text>
 <rect x="330" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="460" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">可靠托付</text>
-<text x="460" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">质量相当时降低</text>
-<text x="460" y="190" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">人和团队总投入</text>
+<text x="460" y="163" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">质量与实际效果相当</text>
+<text x="460" y="183" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">工作范围和条件可比</text>
+<text x="460" y="203" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">降低人和团队总投入</text>
 <rect x="605" y="113" width="260" height="105" rx="12" fill="#FFFFFF" stroke="#91A7BD" stroke-width="1.5"/>
 <text x="735" y="142" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">接任与复用</text>
 <text x="735" y="167" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">同产品可接任</text>

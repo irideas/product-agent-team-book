@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1230" height="1270" viewBox="0 0 1230 1270" role="img" aria-labelledby="title desc">
-<title id="title">从真实专业活动到适用结果与后续责任</title><desc id="desc">通用工程体系和组织能力分别经实际采用成为两队的真实工作条件。产品目的、具体授权、胜任者及适用环境与输入共同约束每次专业活动。产物、实际结果及有权接受分别成立，是否实际开放、提供服务及用户效果亦分别验证；实际反馈改变具体产品、工程方法或组织责任和输入。</desc>
-<!-- sources/core-5.mmd sha256:60f0dcc89a9ebcbfb96b6de778617430bde538712fce20ca50551a5919871b1a -->
+<title id="title">从真实专业活动到适用结果与后续责任</title><desc id="desc">通用工程体系和组织能力分别经实际采用成为两队的真实工作条件。产品目的、具体授权、胜任者及适用环境与输入共同约束每次专业活动。产物、实际结果及接受决定分别成立；接受决定由实际有权接收者据原约与同物证据作出，可以接受、部分接受、退回或拒绝。是否实际开放、提供服务及用户效果亦分别验证；实际反馈改变具体产品、工程方法或组织责任和输入。</desc>
+<!-- sources/core-5.mmd sha256:0ee37e8d210cba8d0827f095c663c057c399df4d5f749790e38ee8dd669e66b6 -->
 <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#68839B"/></marker></defs><rect width="1230" height="1270" rx="18" fill="#F7FAFC" stroke="#D8E1EB"/><g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" fill="#25334A">
 <text x="615" y="44" font-size="29" font-weight="700" text-anchor="middle" fill="#25334A">从真实专业活动到适用结果与后续责任</text>
 <rect x="40" y="65" width="1150" height="210" rx="14" fill="#ECF4FD" stroke="#A6B7C6" stroke-width="1.5"/>
@@ -43,8 +43,8 @@
 <polyline points="755,594 755,625 910,625 910,653" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="830" y="617" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">取得或查明</text>
 <rect x="270" y="818" width="690" height="107" rx="12" fill="#EAF6EF" stroke="#91A7BD" stroke-width="1.5"/>
-<text x="615" y="847" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">Acceptance｜有权接收者</text>
-<text x="615" y="872" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">据原约与同物真实证据判断</text>
+<text x="615" y="847" font-size="20" font-weight="600" text-anchor="middle" fill="#25334A">Acceptance｜接受决定</text>
+<text x="615" y="872" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">实际有权接收者据原约与同物真实证据作出</text>
 <text x="615" y="895" font-size="17" font-weight="400" text-anchor="middle" fill="#25334A">接受、部分接受、退回或拒绝</text>
 <polyline points="320,757 320,785 440,785 440,818" fill="none" stroke="#68839B" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="410" y="775" font-size="15" font-weight="500" text-anchor="middle" fill="#385675">按用途与同物证据</text>

@@ -99,6 +99,7 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
   markdown: {
+    container: { customContainers: { 'book-case': '本书实录' } },
     config(md) {
       const render = md.renderer.rules.image!
       md.renderer.rules.image = (tokens, index, ...args) => {
@@ -174,7 +175,7 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
       text: group.text!,
       link: group.items![0].link!,
       activeMatch: '^(' + manuscripts(group.items!).map(file => '/' + file.slice(0, -3)).join('|') + ')(?:\\.html)?$'
-    })), { text: '宣讲 PDF', link: '/presentation.pdf', target: '_blank', rel: 'noopener noreferrer' }],
+    })), { text: '宣讲PDF（较早版）', link: '/presentation.pdf', target: '_blank', rel: 'noopener noreferrer' }],
     sidebarMenuLabel: '书目',
     returnToTopLabel: '回到顶部',
     skipToContentLabel: '跳到正文',
