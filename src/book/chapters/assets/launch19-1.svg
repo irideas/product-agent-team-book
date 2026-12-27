@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
-<title id="title">从有权开放到实际取得和接续责任</title><desc id="desc">有效承诺、旧约与保留决定和候选专业就绪意见支持有权者决定开放范围条件和限制，专业就绪意见还支持按部署许可核同一制品、配置和数据。开放范围条件与部署均成立才启用并查入口和资格；有适用流量机制时另证。实际可访问及任务所得、尚未切换者和既有业务分别观察；由有权者决定继续、收窄、暂停或恢复。有人实际接下运行责任继续补救，条件变化时重议。</desc><metadata>sha256:1ebb89892030bc00b37ac1901e13a7dc25c1da153e574450fc45e9a8505d57f8</metadata>
+<title id="title">从有权开放到实际取得和接续责任</title><desc id="desc">有效承诺、旧约与保留决定和候选专业就绪意见支持有权者决定开放范围条件和限制，专业就绪意见还支持按部署许可核同一制品、配置和数据。开放范围条件与部署均成立才启用并查入口和资格；有适用流量机制时另证。实际可访问及任务所得、尚未切换者和既有业务分别观察；由有权者决定继续、收窄、暂停或恢复。有人实际接下运行责任继续补救，条件变化时重议。</desc><metadata>sha256:5a5fdee05e7050b1ae0fb83e93899202b8a02720677354b1df19e99fb3d08cf5</metadata>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#52667C"/></marker></defs>
 <rect width="1200" height="790" rx="16" fill="#F8FAFD" stroke="#D8E1EB"/>
 <g font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" fill="#24364A"><text x="600" y="42" font-size="25" font-weight="600" text-anchor="middle">从有权开放到实际取得和接续责任</text>
@@ -16,9 +16,9 @@
 <path d="M898 272 V300 H700 V337" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="390" y="291" font-size="15" text-anchor="middle">开放条件成立</text>
 <text x="805" y="291" font-size="15" text-anchor="middle">部署条件成立</text>
-<rect x="100" y="478" width="405" height="72" rx="10" fill="#E9EFF9" stroke="#91A7BD" stroke-width="1.5"/><text x="302.5" y="521" font-size="18" font-weight="600" text-anchor="middle">实际可访问与用户任务所得</text>
+<rect x="100" y="478" width="405" height="72" rx="10" fill="#E9EFF9" stroke="#91A7BD" stroke-width="1.5"/><text x="302.5" y="509" font-size="18" font-weight="600" text-anchor="middle">分别观察</text><text x="302.5" y="533" font-size="16" font-weight="400" text-anchor="middle">实际可访问／用户任务所得</text>
 <rect x="695" y="478" width="405" height="72" rx="10" fill="#FFF5E4" stroke="#91A7BD" stroke-width="1.5"/><text x="897.5" y="521" font-size="18" font-weight="600" text-anchor="middle">尚未切换者与既有业务</text>
-<path d="M500 429 V453 H302 V478" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M500 429 V453 H302 V478" fill="none" stroke="#52667C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <path d="M700 429 V453 H898 V478" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
 <rect x="380" y="608" width="440" height="72" rx="10" fill="#E5F0ED" stroke="#91A7BD" stroke-width="1.5"/><text x="600" y="651" font-size="18" font-weight="600" text-anchor="middle">有权者决定继续、收窄、暂停或恢复</text>
 <path d="M302 550 V576 H500 V608" fill="none" stroke="#52667C" stroke-width="2" marker-end="url(#arrow)"/>
