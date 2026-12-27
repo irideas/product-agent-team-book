@@ -35,16 +35,16 @@
 ### 个人、组织、任职与权限 {#terms-organization}
 
 #### 个人、智能体与个人智能体（Person、Agent、Personal Agent） {#term-person-agent}
-Person 是实际参与、表达意图或作决定的自然人；本书 AI 技术语境的 Agent 是能够在条件范围内利用信息作判断并行动的智能体，区别于 Person；W3C 组织本体中的 foaf:Agent 是广义主体，包括自然人与组织，不能把外部类型约束机械套入本书（[相应原义](../chapters/organization.md#team-model)）。Personal Agent（个人智能体）是以个人为服务对象、在适用条件与授权范围内协作、工作和积累经验及成果的智能体主体，不是抽象能力或岗位。普通协助、一次明确委托与持续委任并不相同；理解个人意图、熟悉的 Bot 或操作工具的能力都不自行授予代表权。Bot 是平台上的自动化协作身份或入口，不必等同持续主体、会话、任职或真实业务许可。[主定义](../chapters/introduction.md#intro-benefits)、[协作安排](../chapters/delegation.md#arrangements)。
+Person 是实际参与、表达意图或作决定的自然人；本书 AI 技术语境的 Agent 是能够在条件范围内利用信息作判断并行动的智能体，区别于 Person；W3C 组织本体中的 foaf:Agent 是广义主体，包括自然人与组织，不能把外部类型约束机械套入本书（[相应原义](../chapters/organization.md#team-model)）。Personal Agent（个人智能体）是以个人为服务对象、在适用条件与授权范围内协作、工作和积累经验及成果的智能体主体，不是抽象能力或岗位。普通协助、一次具体工作承接与持续委任并不相同，可以按不同目的选择并存；是否需要团队是另一个判断。人可以直接组织适任专业团队，也可以只与个人智能体协作；理解个人智能体的潜在优势与真实兑现条件是本书的重点之一。理解个人意图、熟悉的 Bot 或操作工具的能力都不自行授予代表权。Bot 是平台上的自动化协作身份或入口，不必等同持续主体、会话、任职或真实业务许可。[主定义](../chapters/introduction.md#intro-benefits)、[个人协作](../chapters/delegation.md#personal-collaboration)、[协作安排](../chapters/delegation.md#arrangements)、[选择持续委任](../chapters/delegation.md#fit)。
 
 #### 人类负责人、产品负责团队与产品智能体团队（Human Owner、Product Owner Team、Product Agent Team） {#term-teams}
-Human Owner（人类负责人）承担实际产品责任，可亲自履责或按实际委任由代理人协助和代表，并保留其未授予的决定权。Product Owner Team（产品负责团队）在本书当前安排中由 Human Owner 与真实受任的 Delegate 小组构成，主动贯穿九阶段推进产品责任：发现、定义（Discover、Define）由产品负责团队主导组织研究与产品判断。适任 Product Agent Team（产品智能体团队）从早期提供专业反证；设计、规划、建设（Design、Plan、Build）由其承担专业主责，产品侧对适用工作项保持独立产品评价；从验证（Verify）起，本项目现行 Delegate 小组主责组织产品质量评价与实际接收，接续发布的放行评价、运行的主动使用与反馈及迭代的产品判断。技术验证、实际工程交付与运行仍由适任 Product Agent Team 承担。具体决定须核真实有效授权；阶段和人数不是硬性团队边界，不因人员兼任而可自签相应独立验收。[主定义](../chapters/organization.md#two-teams)。
+Human Owner（人类负责人）承担实际产品责任，可亲自履责或委托适任者协助与承担；如需代表行为另有真实授权，并保留未授予的决定权。Product Owner Team（产品负责团队）在本书当前安排中由 Human Owner 与真实受任的 Delegate 小组构成，受任小组可以由适任的人、个人智能体或各自具名的混合成员承担相应职责；人类产品负责侧并不因没有个人智能体而少承担产品责任。本书的这个两队安排并非通用产品责任的唯一实现。产品负责团队主动贯穿九阶段推进产品责任：发现、定义（Discover、Define）由产品负责团队主导组织研究与产品判断。适任 Product Agent Team（产品智能体团队）从早期提供专业反证；设计、规划、建设（Design、Plan、Build）由其承担专业主责，产品侧对适用工作项保持独立产品评价；从验证（Verify）起，本项目现行 Delegate 小组主责组织产品质量评价与实际接收，接续发布的放行评价、运行的主动使用与反馈及迭代的产品判断。技术验证、实际工程交付与运行仍由适任 Product Agent Team 承担。具体决定须核真实有效授权；阶段和人数不是硬性团队边界，不因人员兼任而可自签相应独立验收。[主定义](../chapters/organization.md#two-teams)。
 
 #### 产品负责人、产品发起人（Product Owner、Product Sponsor） {#term-product-owner}
 一般 Product Owner 是对具体产品及范围承担目标、价值、有效承诺、取舍与持续履责并组织独立评价和反馈的产品责任承担者；实际可由个人、受任负责人或有明确职责的协作安排履行，承担产品责任不自然取得全部批准权。本书当前 Human Owner 与受任 Delegate 小组是这一职能的具体组织实现。Scrum Guide 中一人承担的 Product Owner 是其特定框架角色；AWS 样例的 Product Owner 与 Product Sponsor 是其专业角色，分别关注价值/增量选择与战略/投入，均须核实际制度和授权。旧本书译作“产品赞助人”仅为早期同一 AWS 角色译名，当前统一为产品发起人。[通用产品责任主定义](../chapters/organization.md#product-owner)、[AWS产品负责人](./roles.md#role-2)、[AWS产品发起人](./roles.md#role-1)。
 
 #### 组织、团队、成员（Organization、Team、Agent Team、Member） {#term-member}
-Organization 是按共同目标、规则和权责形成成员参与及协作关系的组织；Team 是围绕共同工作目标和可判断整体结果组织起来的承担者及协作关系，可以跨组织或短期组成。一支团队可承接多个产品、项目或独立维护对象，一项产品亦可由多队分别履责；每一承担关系按实际对象、范围、结果、期间及接续分别判断。Agent Team 是有智能体实际参与专业工作和责任分工的 Team，也可有人类成员；多个模型调用、会话或岗位名不能证明团队真正成立。Member 表示主体在具体组织中的真实成员身份，memberOf 表示实际组织归属关系。组织成员身份、组织归属、Team 实际参与、具体工作承担、岗位任职及代表权分别查证，筹建、成立与受约束的专业工作开始也不能混同。[通用组织与团队主定义](../chapters/organization.md#team-model)、[岗位与成员关系](../chapters/organization.md#post-and-role)。
+Organization 是按共同目标、规则和权责形成成员参与及协作关系的组织；Team 是围绕共同工作目标组织起来、共同承担工作并对可判断的整体结果负责的群体，可以跨组织或短期组成。一支团队可承接多个产品、项目或独立维护对象，一项产品亦可由多队分别履责；每一承担关系按实际对象、范围、结果、期间及接续分别判断。Agent Team 是有智能体实际参与专业工作和责任分工的 Team，也可有人类成员；全部由人组成的 Team 不属于本书 Agent Team 技术语义；多个模型调用、会话或岗位名不能证明团队真正成立。Member 表示主体在具体组织中的真实成员身份，本书 memberOf 表示实际组织归属关系；外部 W3C org:memberOf 可表更广义关联或参与，不能据此推断本书真实 Member 身份。组织成员身份、组织归属、Team 实际参与、具体工作承担、岗位任职及代表权分别查证，筹建、成立与受约束的专业工作开始也不能混同。[通用组织与团队主定义](../chapters/organization.md#team-model)、[岗位与成员关系](../chapters/organization.md#post-and-role)。
 
 #### 岗位类别、岗位、专业角色（PostCategory、Post、Role） {#term-post-role}
 PostCategory 定义同类岗位稳定目的、通常职责、通常职权与答责对象；具体 Post 采用类别并细化实际范围。Post 是由有权个人或实际组织保留的持续责任位置，可能暂缺成员；组织岗位归实际组织，个人保留的岗位不必虚设组织。Role 是可独立于具体成员或岗位采用的专业贡献定义，其活动、能力和产物可供多个岗位采用，角色名不自行产生某一组织的决定权。[主定义](../chapters/organization.md#post-and-role)、[岗位职责](../chapters/organization.md#post-categories)。
@@ -53,7 +53,7 @@ PostCategory 定义同类岗位稳定目的、通常职责、通常职权与答�
 Delegate 是产品负责侧代理人岗位类别，稳定承担受任范围内产品责任的研究、协调与持续履责，本项目现行分工下由 Delegate 小组从 Verify 起主责组织独立产品评价直到迭代，并非每一成员或岗位天然取得全部决定权；实际具有约束力的代表决定及有权接收另核真实授权。Chief 是专业团队对已承诺整体结果进行统筹、分派、协调和交验组织的岗位，向真实委托责任方答责；Worker 向实际团队及 Chief 交有据的专业结果，保留独立异议。本书探索一个 Chief 统筹岗位与按需多个 Worker 岗位，实际人和 Agent 可以兼任适当岗位，非普遍人数制。Leader（小组负责人）可为实际组内协调分工，不据此设新岗位类别或取得外部代表权。[主定义](../chapters/organization.md#post-categories)。
 
 #### 岗位任职关系（Membership）与 ORG 的相关术语 {#term-membership}
-本书局部用 Membership 指实际主体与具体 Post 的任职关系，查真实任命依据、适用期间、职责与有效权限条件；当前成员的身份和既有任职效力各自成立。[主定义](../chapters/appointments.md#term)与[组织关系](../chapters/organization.md#post-and-role)。[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)中 org:Membership 是 Agent–Organization–Role 的组织参与关系，可选 memberDuring；该期间不等本书具体 Post 任职期或任命授权。holds 从主体指向 Post，heldBy 是反向；当真实 Post 所属组织与相应 Role 等关系具备时可按外部模型推知组织参与，不反推具体 Post 或代表权。postIn 是岗位所属实际组织，memberOf 是组织归属。本书个人保留 Post 不强造组织或新设 PostHolding 概念。禁止用外部同名术语替换真实任职证据。
+本书局部用 Membership 指实际主体与具体 Post 的任职关系，查真实任命依据、适用期间、职责与有效权限条件；当前成员的身份和既有任职效力各自成立。[主定义](../chapters/appointments.md#term)与[组织关系](../chapters/organization.md#post-and-role)。[W3C ORG](https://www.w3.org/TR/vocab-org/#relationship-between-posts-and-memberships)中 org:Membership 是 Agent–Organization–Role 的组织参与关系，可选 memberDuring；该期间不等本书具体 Post 任职期或任命授权。holds 从主体指向 Post，heldBy 是反向；当真实 Post 所属组织与相应 Role 等关系具备时可按外部模型推知组织参与，不反推具体 Post 或代表权。postIn 是岗位所属实际组织；本书 memberOf 表示真实组织归属，外部 org:memberOf 可表更广义的关联或参与，不能据此推定本书成员身份或实际任职。本书个人保留 Post 不强造组织或新设 PostHolding 概念。禁止用外部同名术语替换真实任职证据。
 
 #### 职责、主责与答责（Responsibility、Responsibility for Work、Accountability） {#term-responsibility}
 职责说明主体应承担哪些任务、结果与后果；工作主责针对具体真实工作、适用范围、实际生效与结束条件。Accountability 表示向真实有权责任方说明依据、实际履责及影响，接受相应专业审查和纠正义务。专业主责、共同贡献、组织权力、产品结果接收不相同。[主定义](../chapters/organization.md#responsibility)。
@@ -137,11 +137,11 @@ Work 是为实现或改变实际结果开展的有目的活动；Work Management
 #### 活动、动作与执行记录（Activity、Action、Execution Record、Workflow、Run） {#term-activity}
 Activity 的专业定义说明某类活动的目的、输入、方法、真实条件及预期结果；一次实际 Activity 由真实参与者在具体条件下开展并产生实际影响。Action 是具体动作。Workflow 组织执行之间的条件、依赖和分支；Run 是实际一次运行。Execution Record 是原生定位的一次执行经过；专业活动和运行可以多对多，成功重跑不消除先前真实影响，不由运行工具名制造业务对象。一次通知确实送达、实际接责、执行首步和真正结果接续分别查证。操作回执不明先核真实外部作用，已完成不重复；在同一真实业务操作身份下，有据的目标端幂等或去重保护真实成立、当前有效输入及授权和安全条件也成立时，可在该保护范围内安全重试，其他有风险未明动作停止并交有权者处置。[实际恢复与接续](../chapters/work.md#resume)、[主定义](../chapters/foundations.md#outcomes)、[执行接续](../chapters/work.md#execution)。
 
-#### 工作产物、实际结果与交付物（Artifact、Outcome、Deliverable） {#term-outcome}
-Artifact 是已实际形成、能经适用条件复取的专业产物，包括候选、不符合的报告或实物。Outcome 是实际发生且具有业务意义的结果或状态改变，可能未达目标或产生负结果。过程结果、产品使用者真实所得以及价值和成本效果须分别辨认；“成果”可以泛指两类，但不能把记录、文件、报告或动作当已经发生的结果。Deliverable（交付物）是在特定委托中约定向某一方交付、能够按要求核实的内容，可以是一份产物、一组产物或约定需实现并证实的状态；中间 Artifact 不自动构成必须交给委托方的交付物。[主定义](../chapters/foundations.md#outcomes)、[实际委托范围](../chapters/work.md#commission)。
+#### 工作产物、实际结果（Artifact、Outcome） {#term-outcome}
+Artifact 是已实际形成、能经适用条件复取的专业产物，包括候选、不符合的报告或实物。Outcome 是与目的相关、实际发生且可核实的事实或状态改变，可能未达目标或产生负结果。过程结果、产品使用者真实所得以及价值和成本效果须分别辨认；“成果”可以泛指两类，但不能仅凭记录存在或动作完成推出所述实际结果。具体工作需要交给谁、交到什么程度，按真实委托的范围及必要条件判断，不因产物存在就生出额外交付义务。[主定义](../chapters/foundations.md#outcomes)、[实际委托范围](../chapters/work.md#commission)。
 
 #### 接受、有权决定与状态（Acceptance、Decision、Status） {#term-acceptance}
-Acceptance 是有权者针对真实固定对象、事先适用目的与独立证据作出的实际接收决定，可能采用、有限接收、退回或拒绝；失败报告可能被接收，受检产品仍可能被退回。Decision 是有权主体的真实选择，效力按对象、范围、条件及时间判；Status 标明实际对象当时状态，不能代替责任、实际证据或结果。独立专业判断、验收决策、开放和持续义务均分别成立。[主定义](../chapters/acceptance.md#decision)、[工作项接受](../chapters/work.md#acceptance)。
+Acceptance 是有权者针对真实固定对象、事先适用目的与独立证据作出的实际接收决定，结论可以是接受、部分接受、退回或拒绝；接受一份负面评价不等受检产品合格，采用决定、实际采用及效果须分别取证。Decision 是有权主体的真实选择，效力按对象、范围、条件及时间判；Status 标明实际对象当时状态，不能代替责任、实际证据或结果。独立专业判断、验收决策、开放和持续义务均分别成立。[共同主定义](../chapters/foundations.md#outcomes)、[产品接受判断](../chapters/acceptance.md#decision)、[组织责任](../chapters/organization.md#responsibility)、[工作项接受](../chapters/work.md#acceptance)、[采用区别](#term-decision)。
 
 #### 提案、建议、批准、采用决定、实际采用与替代（Proposal、Recommendation、Approval、Adoption Decision、Adoption、Supersession） {#term-decision}
 提案或建议提出拟议改变及专业依据；Approval 是有权主体对明确对象同意，可能是最终决定或某项条件；Adoption Decision（采用决定）确定选择哪些内容、范围及适用条件；Adoption（实际采用）是相关主体按相应条件实际落地应用或使用，既可能由主体自主采用，也可能根据有效组织安排采用；命令、权限开通或适用决定不等实际使用，不能据此推出本人自主偏好、实际贡献或收益。决定、实际采用及其有效结果分别取证；Supersession 是新决定改变指定重合范围的旧效力，保原合法未改变的约定。新内容的存在和采用一个版本不能自行使其它备选、承诺、授权或实际环境生效。[主定义](../chapters/rules.md#supersession)、[工程体系采用](../chapters/engineering.md#adoption)、[实际采用](../chapters/operation.md#adoption)、[需求基线](../chapters/requirements.md#baseline)。
@@ -162,6 +162,9 @@ Evidence 是针对确切对象、时点、范围和主张实际可核的事实�
 
 #### 工作环境、工作区（Work Environment、Workspace） {#term-work-environment}
 Work Environment 是真实承担者开展具体工作所需的可用条件组合，包括资料、实际身份、权限、工具、设施、资源及依赖；Workspace 是具体设施中组织资料、协作或执行的位置，如资料空间、目录或工作树。环境可跨多个工作区及设施；同一共享目录、登录成功或工具可启动不等于具备实际所需条件、业务许可或独立验证能力。最小必要技术访问按实际主体、具体资源、动作、条件与期限配置，移交撤权的实际生效和在途工作另核；技术许可与业务授权不互推。[主定义](../chapters/environment.md#work-environment)、[环境条件交付](../chapters/environment.md#environment-delivery)。
+
+#### 智能体工作支撑设施、两类Harness（Agent Harness、Personal Agent Harness、Agent Team Harness） {#term-harness}
+Agent Harness 围绕智能体实际工作提供上下文与知识取得、工具行动条件、执行观察和必要接续等运行及工作支撑。[主定义](../chapters/environment.md#agent-harness)。Personal Agent Harness 直接面向个人与其个人智能体的普通协助、特定承接及持续协作；[面向个人的主定义](../chapters/environment.md#personal-agent-harness)。Agent Team Harness 面向多个实际共同承担者、真实专业工作和协作条件；[共同专业工作的主定义](../chapters/environment.md#agent-team-harness)。两类可共用设施，均不是智能体本身、全部工作环境或组织，不生成业务权力、团队成立或实际成果；使用设施与获得实际优势须另证。
 
 #### 配置项、修订、配置管理、运行配置（Configuration Item、Revision、Configuration Management、Runtime Configuration） {#term-configuration}
 配置项是基于实际用途选定需单独辨认和控制变更的对象；Revision 指其确定版本；Configuration Management 维护身份、实际组成、变更及适用状态，基线是正式选定比较参照；Runtime Configuration 指实际程序和请求真正使用的配置、依赖及观察条件。保存、传播、加载和真实使用不相同。[主定义](../chapters/implementation.md#trace)。
@@ -190,7 +193,7 @@ Rollback 恢复实际可依靠的已知组合；Recovery 使受影响服务重�
 ### 验证、运行与受益 {#terms-verification}
 
 #### 验证、确认、接受（Verification、Validation、Acceptance） {#term-vv}
-Verification（验证）判断对象是否符合当前适用要求；Validation（确认）判断对象在预期使用条件下是否能满足真实需要；Acceptance（接受）由有权者据实际预期、独立证据和固定对象作出接收、有限接收、退回或拒绝的决定。需求、原型与设计同样可开展相应专业活动，Verify 阶段主要面对实际拟投入使用的确切产品组合。独立工程技术验证和产品侧独立评价、实际有权接受不得互代。[主定义](../chapters/acceptance.md#verification-validation-acceptance)、[接受](#term-acceptance)。
+Verification（验证）判断对象是否符合当前适用要求；Validation（确认）判断对象在预期使用条件下是否能满足真实需要；Acceptance（接受）由有权者据实际预期、独立证据和固定对象作出接受、部分接受、退回或拒绝的决定。需求、原型与设计同样可开展相应专业活动，Verify 阶段主要面对实际拟投入使用的确切产品组合。独立工程技术验证和产品侧独立评价、实际有权接受不得互代。[主定义](../chapters/acceptance.md#verification-validation-acceptance)、[接受](#term-acceptance)。
 
 #### 完成定义、接受条件、进入条件、退出信号（Definition of Done、Acceptance Criteria、Entry Criteria、Exit Signal） {#term-done}
 Definition of Done 是针对具体工作结果的适用完成判断；Acceptance Criteria 是针对具体接收对象与用途应观察到的结果及必要条件；Entry Criteria 是开始适用活动的真实前提，Exit Signal 是说明其实际完成或结束的可观察事实。满足条件与实际有权接受不同，不从外部卡片的要求推导本项目固定的全局阶段关口。[可测接受条件](./results.md#aws-l175)、[工作接收](../chapters/work.md#acceptance)。
@@ -214,7 +217,7 @@ MTD（Maximum Tolerable Downtime）是业务能承受的最大中断界限；RTO
 Canary Release 是把真实变更限制于可辨范围先观察实际结果的专业办法；实际影响并不必然被前端入口或开关限定。需核共享状态、适用旧用户、可观测性和实际停止/回退权力，不从该术语提出本书必需功能或强制发布形态。[主定义](../chapters/acceptance.md#readiness)。
 
 #### 数据保护影响评估（DPIA） {#term-dpia}
-Data Protection Impact Assessment 是依据适用法规评估个人数据处理对人的权利、自由及风险的活动。实际触发条件、责任、保护与合规决定必须按真实法律、业务及处理情况判断，不能因采用某个外部方法擅加产品需求或冒真实合法结论。[主定义](../chapters/solution.md#privacy)、[源卡](./results.md#aws-l189)。
+Data Protection Impact Assessment 是针对个人数据处理可能带给自然人权利和自由的风险开展的影响评估。GDPR 确实适用时，依实际处理性质、范围、情境和目的，该处理很可能造成高风险，控制者须依法在处理前实施评估；依法适用例外另查。若评估显示缓解措施不足、仍有高残余风险，须在处理前依法咨询有权主管监管机构。内部签认不能替代法定咨询，未触发事前评估不免除其它适用义务；较严格组织规则、AWS原卡的特定实践要求各有独立适用依据。[主定义](../chapters/solution.md#dpia)、[外部源卡](./results.md#aws-l189)。
 
 ### 自主、监督与后备责任 {#terms-autonomy}
 
@@ -263,6 +266,7 @@ Fallback 是在原安排无法可靠继续时采取有效替代或保护措施�
 - [Cursor PSTACK b7b93c36](https://github.com/cursor/plugins/tree/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack)、[poteto-mode 历史固定修订](https://github.com/cursor/plugins/blob/d457567332aa6989e753ea289f30ea2bfbc80bc0/pstack/skills/poteto-mode/SKILL.md#L64-L68)、[Open Pstack 上游及版本说明](https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/UPSTREAM.md)、[《研发规范与实践》0.1 固定 aebf2e94](https://github.com/irideas/product-development-practices/tree/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0)：专业方法、规范与资产、观察和交验机制，辨认真实适用版本、上游与宿主差异。不宣本项目已采用全部外部技能或强制相同工具路径。
 - [Superpowers 完成声明验证](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md)、[固定分工与评议技能](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md)：实际对象、独立规格和代码质量判断、相称复验。专业判断、真实接受和工作授权不能由工具自报替代。
 - [DeepSeek Harness 工作板真实源码](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/packages/team/agent-team/src/task-board.ts#L118-L228)、[其 GitHub 工作项管理说明](https://github.com/deepseek-ai/deepseek-harness/blob/39163dd30f703a79079e2d2446545cff3c453738/.github/issue-management/README.zh.md#L25-L88)，[WorkerBots Work Board 固定实现](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/src/work-board.ts)及[实际 CLI 说明](https://github.com/andrewyng/openworker/blob/388767af406ce95e714aff6b99e2c2ff0a481066/workerbots/docs/cli-reference.md#L249-L266)：持久工作项与运行身份、真实承接和接收、依赖与恢复控制不同，不能把外部工具局部 Task 专名（如 DeepSeek Harness 的 TeamTask、WorkerBots 实际 taskId）推广为本书通用工作对象或用运行身份代 Work Item。它们适合查成熟机制，不要求复制源实现。[本书工作管理](../chapters/work.md#work-set)。
+- [OpenAI Codex 运行体系说明](https://developers.openai.com/blog/codex-as-a-platform)、[Anthropic 长时间运行智能体的 Harness 研究](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)：实际上下文与工具、执行状态、接续及失败处理依赖于运行支撑；实际业务权责和结果不由技术机制产生。两类Harness的适用目的和真实条件详见[工作支撑设施主定义](../chapters/environment.md#agent-harness)。
 - [GitHub 官方资料](https://docs.github.com/)、[projen](https://github.com/projen/projen)、[cdk8s](https://cdk8s.io/docs/latest/)：原生版本、工作项、评议、流水线与制品分别承载事实，或以可管理的工程资产生成配置。GitHub 是本项目经真实采用的具体载体，不要求采用其他两个工具及其基础设施。
 
 ### 架构、系统行为及体验技术 {#sources-design}
@@ -279,6 +283,7 @@ Fallback 是在原安排无法可靠继续时采取有效替代或保护措施�
 - [NIST SP 800-34 Rev.1 应急规划](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final)、[Google SRE 服务水平目标](https://sre.google/sre-book/service-level-objectives/)、[SRE Book](https://sre.google/sre-book/table-of-contents/)、[SRE Workbook](https://sre.google/workbook/table-of-contents/)：服务承诺、范围及分母、观察、恢复目标与真实处置。不存在因引用而自定本书 SLO、RTO/RPO、服务协议或数据采集功能。
 - [Canarying Releases](https://sre.google/workbook/canarying-releases/)、[Reliable Product Launches](https://sre.google/sre-book/reliable-product-launches/)、[Managing Incidents](https://sre.google/sre-book/managing-incidents/)、[复盘文化](https://sre.google/sre-book/postmortem-culture/)、[复盘实践](https://sre.google/workbook/postmortem-culture/)：受控开放、责任与真实停止、恢复、实际用户补救和根因分析。采用专业方法，不复述其它项目事故成本书案例。
 - [OSCAL Profile](https://pages.nist.gov/OSCAL/learn/concepts/layer/control/profile/)、[NIST SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final)、[CNIL 隐私影响评估](https://www.cnil.fr/en/privacy-impact-assessment-pia)、[Ireland DPC DPIA](https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-impact-assessments)：按真实权源辨控制选择、软件开发风险、实际数据处理与依法适用条件。不得据其通用方法擅增本书安全要求、审批或评估事项。
+- [GDPR 第35条](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=53)、[第36条](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32016R0679#page=54)、[欧委会数据保护义务说明](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/obligations_en#data-protection-impact-assessment-dpia)：实际适用的事前影响评估和事前咨询分别判断，非普遍适用于所有处理或所有项目的同一门槛。见[数据保护影响评估](../chapters/solution.md#dpia)。
 - [DORA 2025 Report](https://dora.dev/research/2025/dora-report/)：工程组织条件与实际研发效果的研究依据，不从统计关联推具体项目因果，更不从技术指标替代用户实际所得及总投入。[真实业务结果](../chapters/operation.md#decision)。
 
 ### 固定 AWS 产品团队样例-专业角色和阶段成果 {#sources-aws}

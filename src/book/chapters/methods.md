@@ -28,10 +28,12 @@
 
 一项真实方法的交接可以由下列关系理解：
 
-- 共同的专业对象和语义：例如已确定且有权的需求、真正受检的同一候选、实际工作结果、真实可接受的状态。两个方法虽使用同名“测试结果”，如一个仅表明某命令成功，另一个需要受检版本、专业预期和实际证据，它们的接口便不相容。
-- 目的及应保护的性质：设计明确适用承诺和真实取舍；实现落实这些承诺；独立验证判断它们在具体条件下是否成立。决定发布与真实运行又各有不同责任，不能把前一方法的结果冒作后一方法的结果。
-- 实际活动、承担者、资源和依赖：方法声明什么条件已经存在、怎样形成结果，适任人可以据此辨认必要输入、共同资源及自己的授权界线。共享资源、独立评价或真实交付前提会约束并行，不允许随意画出串行或并行关系。
-- 独立可用的专业输出：能够交给下一位承担者的实际原件、版本、结果、适用范围、独立判据与未履责事项。仅提供步骤说明不是前件成立；实际消费者必须能复取和理解同一结果。
+| 方法之间交什么 | 需要独立判断什么 |
+| --- | --- |
+| **共同对象与语义** | 已有权确定的要求、受检候选、实际结果及状态是否是同一个对象？若一方法只输出命令成功，后一方法需要独立预期和实际受检物，虽同称“测试结果”也不相容。 |
+| **目的及应保护的性质** | 设计的承诺和取舍、实现的实际行为、验证的专业判断是否共同贡献于真实产品目的？前者不能代后者，实际发布和运行责任也不同。 |
+| **活动、承担者、资源及依赖** | 适任者能否取得必要的前件与真实环境；哪些步骤独立、哪些必须等特定输入、评议或共享资源？真实条件决定并行，不因画图方便预置次序。 |
+| **独立可用的输出** | 是否交同一固定原件、版本、适用范围、独立判据和实际余责，供下一承担者取得、判断并继续？仅有步骤说明或作者自报，不是前件成立。 |
 
 例如产品的有效要求及设计方案交给验证专业人员时，可观察条件是共同接口而非当前实现值；设计者说明真实目的与可能影响判断的专业性质，独立测试分析者从有效依据查确切判定规则、推不同条件下预期及覆盖，实际执行者选择能观察该性质的合法入口，必要时由设施维护者保真正可用条件。后续使用方需要能够核同一受检对象及查明是否符合实际承诺，不将只证明接口可用的事实当产品确认或有权接收。若真实专业定义变化，应先核新源的实际效力及受影响的消费者，再判断旧验证资产哪些仍适用。详细[测试方法及独立职责](./acceptance.md#test-design)说明了怎样由Test Basis、Test Oracle推动具体Expected Result与观察，方法组合不把其中任一项冒完整产品结果。
 
@@ -88,7 +90,13 @@ PSTACK 的 [2026 年 11 月固定 Statechart](https://github.com/cursor/plugins/
 
 [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195)的澄清与设计方法帮助先确定真实范围，[实际规划](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md)、[并行分派](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md)、[工作树](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md)独立关注范围和实际资源；[测试驱动开发](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md)应先独立得出有效预期并确认失败确因应保护行为缺失，再实现和核证。缺资料、未获授权或环境错误不能冒预期的业务失败。独立规格符合性评议及实现质量评议所问问题不同，实际必要性及关联条件又需回真实产品用途，不能单由一种审查代所有接收。
 
-[形式化方法](./formal.md)适合精确、可定义及真实可能交叠的状态、权限、因果和约束；[Lint](./behavior.md#lint)适合可独立判断的某类静态工程性质；正常真实使用情况下的可操作性、实际正确性与用户所得则按具体工作从真实入口查证。选择方法以实际目标与必要性为准，不堆工具也不过度简化。
+| 当前专业问题 | 相称的方法 | 独立结果和未覆盖范围 |
+| --- | --- | --- |
+| 某一静态结构或依赖是否违约？ | [Lint 及其他静态检查](./behavior.md#lint) | 实际受检源/配置/规则/诊断，以及合法近邻；不证明真实运行效果。 |
+| 多条件、并发或状态转换是否允许真实坏路径？ | [形式化方法](./formal.md) | 有效前提、真实模型、所问性质、反例及有限覆盖；另查模型与真实实现映射。 |
+| 实际功能是否可用或改变了用户所得？ | 相称的独立真实运行、读者任务、用户证据 | 同一实际受检组合、独立预期和实际观察；用户所得及总投入须另以真实证据比较。 |
+
+选择方法以实际目标、必要输入和独立判断为准，既不堆工具，也不将某一局部技术成功外推到其他专业问题。
 
 [PSTACK 创建行为验证技能](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/create-verification-skill/SKILL.md)从真实用户入口建立可交接的功能与验证关系：实际目标、实例及版本、合法数据和身份、动作、独立预期、可观察终态、原证及退出清理。不是把同一提示换给另一个智能体复述。其[维护方法](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/maintain-verification-skill/SKILL.md)从真实源和现场识别已有及新入口，区分并行读源与共享实例的实际使用，未取得合法条件则记录真实缺口和影响。是否有建立或维护这种技能的必要，按[工程体系与实际采用](./engineering.md#evidence)判断。
 
@@ -104,4 +112,4 @@ PSTACK 的 [2026 年 11 月固定 Statechart](https://github.com/cursor/plugins/
 
 工作需要暂停、交还或切换成员时，[Pause Safely](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/pause-safely.md)与[Session Pickup](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/session-pickup.md)强调保护实际成果、限制和在途动作，接替前取原实物和真正有效的下一步；真实验收前不重做已正确部分。[Autopilot Stack](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/autopilot-stack.md)和[Shipping](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/shipping.md)规定的实际终点不同：Autopilot Stack 到真实受检的候选交回为止，不自行合入；Shipping 在实际合入许可、独立接受与真实依赖连续满足时才依次整合并读回实际目标。发生基底或补丁变化先核旧证据边界，再查受影响组合。工具流程不产生新的业务许可，也不能把局部正确结果强制等到整本最终书稿才能接续。
 
-专业方法真正有价值，要看另一位实际具备条件的承担者能否独立使用，以此前未能正确处理的实际差异和合法邻近辨明效果，是否避免已有知识浪费和反复纠偏；产品实际用户所得及总投入还须另证。
+专业方法真正有价值，要看另一位实际具备条件的承担者能否独立使用，以此前未能正确处理的实际差异和合法邻近辨明效果，是否避免已有知识浪费和反复纠偏。技能文件存在、在适用宿主可读取、被某次业务正确选中并加载、实际调用和取得预期结果，需要分别证据。强模型、复杂运行设施或较少提示不能自动保证这些条件；有无 Personal Agent 都应按真实质量、范围和总投入比较，最终产品实际用户所得仍须另证。
