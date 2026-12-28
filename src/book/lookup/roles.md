@@ -218,7 +218,7 @@
 
 [Project Manager](https://github.com/aws-samples/sample-claude-code-agents-for-product-teams/blob/55797ac5ec31797af12d50e199377c4d7e00d060/roles/project-manager.md)　把分散在各方手里的时间、资源和决定条件对齐。跟踪依赖时要能说出需要谁在何时提供什么。编制日程草案不能代替取得资源。
 
-原样例的项目经理角色说明把开放决定概括为 Sponsor-owned，明确不由项目经理批准；具体[开放决定原卡 L547](./results.md#aws-l547)则列 Product Owner 为 Primary owner，描述 Product Sponsor、Product Owner 与 Release Manager 共同承担决定。项目经理的明确相关主责是组织[开放决策材料 L546](./results.md#aws-l546)，不因此取得单独批准开放、预算或接受产品增量的权限。两处原义各有专业用途，应据真实组织有效授权确认决定方，而非把角色说明和原卡合成额外审批规则。
+原样例的项目经理角色说明把开放决定概括为 Sponsor-owned，明确不由项目经理批准；具体[开放决定原卡 L547](./results.md#aws-l547)则列 Product Owner 为 Primary owner，描述 Product Sponsor、Product Owner 与 Release Manager 共同承担决定。项目经理的明确相关主责是组织[开放决策材料 L546](./results.md#aws-l546)，不因此取得批准开放或预算的权限。增量接受也存在原典表述差异：[增量接受决定 L398](./results.md#aws-l398)原卡称产品负责人与项目经理共同正式接受，上述同版项目经理角色说明却明确排除接受增量及仲裁产品优先的职责，责任表仍列项目经理共同承担（R）、产品负责人主责（A）。项目经理可组织评议、协调交件并提供证据，但参与评议、共同承担或与产品负责人共同检查不因此产生单独或共同的正式接受权。实际接受须有有效约定、满足接受条件的证据及有权主体；另有真实有效授权的适任项目经理可以接受。应据真实组织有效授权确认决定方，而非把角色说明和原卡合成额外审批规则。
 
 **主责**　发现阶段的[初始项目说明](./results.md#aws-l135)、[领导层对问题与目标的共识](./results.md#aws-l136)。
 

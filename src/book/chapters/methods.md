@@ -57,7 +57,7 @@
 
 [PSTACK How](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/how/SKILL.md)从真正实现的调用、对象、运行条件认识机制，[Why](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/why/SKILL.md)从实际决定及其演进查找被采用的理由，[Teach](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/teach/SKILL.md)使解释可以被后续读者理解和运用。当前实现事实和历史决定理由分别取证，不能从今日最佳解释推过去的选择，找不到原据时需如实标未证。实际软件能做什么和作过什么承诺也分别取证。[W3C PROV-DM](https://www.w3.org/TR/prov-dm/)关于实体、活动及主体的来源关系，可用于追查原件来历，不替代工程或产品的权力与效力判断。
 
-**结构编辑**先核实际主张是否完整、主题间关系是否正确、文稿的叙述是否满足读者任务。专业校订核真实定义、专业事实、条件与论证；文字及交付校订再关注表述、术语一致、图注、实际排版、链接和查看能否传递同一意思。见[Editors Canada 结构编辑标准](https://editors.ca/publications/professional-editorial-standards/structural-editing/)和[0.1 的独立技术文稿审改方法](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/edit-technical-document/SKILL.md)。有条件独立试读时，让实际相符的非作者沿得到的合法材料，对本书真实事件判断哪些结果可接受、哪些后继应当等待、何种依据只能证明工程而不能证明内容。作者补一段解释并不表示原件可用，应将必要知识放回唯一主稿，再依真实需求核相应读路。
+**结构编辑**先核实际主张是否完整、主题间关系是否正确、文稿的叙述是否满足读者任务。专业校订核真实定义、专业事实、条件与论证；文字及交付校订再关注表述、术语一致、图注、实际排版、链接和查看能否传递同一意思。见[Editors Canada 结构编辑标准](https://editors.ca/publications/professional-editorial-standards/structural-editing/)及 [Google 技术写作的受众分析](https://developers.google.com/tech-writing/one/audience)。有条件独立试读时，让实际相符的非作者沿得到的合法材料，对本书真实事件判断哪些结果可接受、哪些后继应当等待、何种依据只能证明工程而不能证明内容。作者补一段解释并不表示原件可用，应将必要知识放回唯一主稿，再依真实需求核相应读路。
 
 主题和知识的长期维护也有实际用途。[KCS 的 Solve Loop](https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030)说明从真实请求起步，主动查找可复用知识、修订有问题的原处。既有可靠主定义足够，不因同义问法再写一份重复文稿。需要跨工具交换可采用有明确版本约定的格式，例如[Open Knowledge Format 规范](https://github.com/open-knowledge-format/open-knowledge-format/blob/dfef2d1572aba0f9a1b7d305f6cf02836b62cce1/SPEC.md)；格式提供交换及定位便利，不代正确事实、维护效力及真实阅读交付判断。
 
@@ -67,7 +67,7 @@
 
 本书#34退出错误工程目录和旧变更容器、#19修正真实派工与工作项入口、#50改正关系判断的真实反例，是三类具体、可查的改进工作。固定正式主干及 "[#50 真实接受](https://github.com/irideas/product-agent-team-book/issues/50#issuecomment-8086989061)"所述的有界配套，不能代#48整体采用、更不能代实际读者获得正确内容。保障措施必须能在原来发生问题的真实条件下防住错误，同时保合乎预期的相邻合法情形；没有证据证明某处故障，不以想象为依据扩大设备调查或发散新工具研发。
 
-[0.1 故障与性能分析](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/06-troubleshooting-and-performance-analysis.md)以及[Superpowers 的系统排查](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md)提供定位真实差别的专业方法。对软件运行、既有采样、智能体执行分别选择证据，不能把运行时间、等待协调或权限当作已定位软件错误。必要时核真实条件的性能和质量相当性，尤其不能靠排除故障结果、改变负载或把成本转移给他人来证明改善。详见[系统行为与诊断](./behavior.md#diagnosis)。
+[Superpowers 的系统排查](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md)提供定位真实差别的专业方法。对软件运行、既有采样、智能体执行分别选择证据，不能把运行时间、等待协调或权限当作已定位软件错误。必要时核真实条件的性能和质量相当性，尤其不能靠排除故障结果、改变负载或把成本转移给他人来证明改善。详见[系统行为与诊断](./behavior.md#diagnosis)。
 
 ## 取用一个移植版时，沿着调用查一次 {#port}
 
@@ -102,7 +102,7 @@ PSTACK 的 [2026 年 11 月固定 Statechart](https://github.com/cursor/plugins/
 
 ## 让没参加编写的人试用 {#transfer}
 
-[0.1 技能创作与维护方法](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/12-skills-authoring-and-maintenance.md#L33-L65)用能否独立委托、独立判断交件及核心专业判断能否保持一致来确定一个技能的范围。实际工作输入、推荐或必须的专业约束、可使用资产、真实输出、合法失败边界、缺条件时的接替和工作结束条件都需要清楚。可以根据实际能力组合多个相互独立的方法，并非把每个动作都编成一个技能包。
+划分技能范围时，应判断实际工作是否可由适任者独立承接、是否形成可独立判断的交件，以及核心专业判断能否保持一致；这与[工程能力单元](./engineering.md#capability-unit)的实际用途相承。实际工作输入、推荐或必须的专业约束、可使用资产、真实输出、合法失败边界、缺条件时的接替和工作结束条件都需要清楚。可以根据实际能力组合多个相互独立的方法，并非把每个动作都编成一个技能包。
 
 [Agent Skills 格式](https://agentskills.io/specification)可承载技能说明、必要参考、资产、模板和工具入口；包内的原始资料、依赖、版本和许可应当相称，并在真正需要它们的位置提供引用。给另一位适任成员取用的原件，应能让他从正常业务来辨别方法选择，以及采用之后独立形成可判结果。实际 #50 的正式接收包含有界、真实原件及调用条件和准入正反证据，历史记录称其自然调用；不能由此逐项认定每个技能均完成自然选中、全文读取和实际执行，也不代表所有宿主、所有未来请求或所有方法都自动生效。评价新技术或技能，先核评价本身能否给出不同结论，比较条件相当、质量和真实范围相当的工作，保遗漏及拒绝而不是删掉难样本。
 

@@ -3,10 +3,20 @@
   --vp-layout-max-width: 100%;
   --vp-sidebar-width: 17rem;
   --vp-nav-height: 5.5rem;
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #fafcff;
+  --vp-c-bg-soft: #f5f9fd;
   --vp-c-text-1: #222f3d;
   --vp-c-text-2: #465d73;
+  --vp-c-text-3: #526579;
   --vp-c-brand-1: #075e99;
-  --vp-sidebar-bg-color: #fafcff;
+  --vp-c-brand-2: #104d7d;
+  --vp-c-brand-3: #075e99;
+  --vp-c-brand-soft: #e7f4ff;
+  --vp-c-divider: #dce6ed;
+  --vp-c-gutter: var(--vp-c-divider);
+  --vp-sidebar-bg-color: var(--vp-c-bg-alt);
+  --vp-nav-bg-color: var(--vp-c-bg);
 }
 
 .VPNavBarTitle .title > span {
@@ -54,7 +64,7 @@
 .lookup-link[aria-current],
 .build-link[aria-current],
 .VPSidebarItem .link[aria-current="page"] {
-  background: #e5f2fc;
+  background: var(--vp-c-brand-soft);
   box-shadow: inset 3px 0 var(--vp-c-brand-1);
   padding-inline-start: .5rem;
   font-weight: 600;
@@ -79,8 +89,25 @@ body :focus-visible {
 .VPDoc .vp-doc :is(h1,h2,h3,h4) { text-wrap: pretty; }
 
 @media (min-width: 60rem) {
+  :root { --vp-sidebar-width: 15.5rem; }
+  .VPNavBar .container .VPNavBarTitle.has-sidebar { max-width: none; }
+  /* 书目独立滚动从页头下方开始，滚动条不穿过完整书名。 */
+  .VPSidebar:has(.book-sidebar-footer) {
+    top: calc(var(--vp-layout-top-height, 0px) + var(--vp-nav-height));
+    padding-top: 0;
+  }
+  .VPSidebar:has(.book-sidebar-footer) > .curtain { display: none; }
+  .VPNav .VPNavBar.has-sidebar::before {
+    inset-inline-start: 0;
+    background-color: var(--vp-nav-bg-color);
+  }
   .VPDoc.has-sidebar { padding-inline: 0; }
-  .VPDoc.has-sidebar .content { min-width: 0; padding-inline: 1.5rem; }
+  .VPDoc.has-sidebar .content { min-width: 0; padding-inline: 1rem; }
+  .VPDoc.has-sidebar .container > .content > .content-container {
+    width: 100%;
+    min-width: 0;
+    max-width: 64rem;
+  }
   .VPDoc.has-sidebar .aside { flex: 0 0 14rem; padding-inline: 0; }
   .VPDoc .aside-content { padding-inline-end: 1rem; }
 }

@@ -30,4 +30,4 @@ description: 对已受托的一项工作核接责条件、执行首步、暂停�
 
 接受（Acceptance）由有权接收者按原判据说明哪些结果已发生、能否采用、适用版本和余责。达到全部条件后交维护者闭合原项并读回。运行结束、作者自测、合入或全部子项完成都不能替代独立接受。
 
-中断恢复参考《研发规范与实践》0.1 的[接续方法](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/continue-development-work/SKILL.md)，用于核实先前操作是否生效。当次权限仍以实际委任为准。
+中断恢复按当前[变更规范](../../../docs/standards/change.md#工作项与接续)及原工作约定核实先前操作、实际接受和剩余责任是否成立。可参照公开的[PSTACK 安全暂停与接续方法](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/poteto-mode/playbooks/session-pickup.md)理解如何从已有实际结果继续。当次权限仍以实际委任为准。
