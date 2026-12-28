@@ -7,8 +7,8 @@
     "dev": "vitepress dev src/book --host 127.0.0.1 --port 47117",
     "build": "vitepress build src/book",
     "preview": "vite preview --config src/book/.vitepress/preview.mjs --outDir src/book/.vitepress/dist --host 127.0.0.1 --port 47117 --strictPort",
-    "test": "node --test --test-concurrency=1 test/admission.test.mjs test/sources.test.mjs test/frozen.test.mjs",
-    "test:site": "node --test test/site.test.mjs",
+    "test": "node --test --test-concurrency=1 test/admission.test.mjs test/frozen.test.mjs",
+    "test:site": "node -e \"throw new Error('No accepted new book source: site verification is unavailable on the engineering foundation.')\"",
     "check:frozen": "node --test test/frozen.test.mjs",
     "check": "npm test && npm run build && npm run test:site"
   },

@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: '24.22.1'
           package-manager-cache: false
-      - name: Check locked inputs, frozen distribution and reading baseline
+      - name: Verify the engineering foundation and frozen distribution (not book verification)
         shell: bash
         run: |
           set -euo pipefail
@@ -39,7 +39,13 @@ jobs:
           test "$(npm --version)" = 11.19.1
           git fetch --depth=1 --no-tags origin refs/tags/v1.0:refs/tags/v1.0 refs/heads/distribution/1.0:refs/remotes/origin/distribution/1.0
           npm ci --engine-strict --ignore-scripts --no-fund --no-audit
-          npm run check
+          # 此阶段只接入实际工程基础；其它src输入须经真实技术设计或完整书站验证，不得误纳入基础核验。
+          tracked=$(git ls-files -- src)
+          if grep -qEv '^(src/book/[.]vitepress/(config[.]mts|preview[.]mjs|theme/(FigureDialog[.]vue|index[.]ts|reading[.]css))|src/book/public/mark[.]svg)$' <<< "$tracked"; then
+            echo 'Source outside the engineering foundation is present; resolve the reviewed technical scope or restore the independently reviewed book-source and site checks before merging.' >&2
+            exit 1
+          fi
+          npm test
           git diff --exit-code HEAD
           untracked=$(git ls-files --others --exclude-standard)
           test -z "$untracked"
