@@ -5,7 +5,7 @@ description: 在本仓按既有约定登记或核对 GitHub Issue、父子、直
 
 # 维护同一工作项的 GitHub 原件
 
-以 Issue 承载工作项（Work Item）。从[项目入口](../../../AGENTS.md)、[变更规范](../../../docs/standards/change.md)和当期采用规则取得真实仓库、当前项目、指定维护者、允许的动作及[独立预期](../work-item-planning/SKILL.md)。手上只有现状时可以报告读数，不能从读数生成验收预期。工具调用按[官方 gh](../gh/SKILL.md)。命令中的占位符均须换成真实值。
+以 Issue 承载工作项（Work Item）。从[项目入口](../../../AGENTS.md)取得现行本产品开发规范与实践、工程文档及当期采用规则，核真实仓库、当前项目、指定维护者、允许的动作及[独立预期](../work-item-planning/SKILL.md)。手上只有现状时可以报告读数，不能从读数生成验收预期。工具调用按[官方 gh](../gh/SKILL.md)。命令中的占位符均须换成真实值。
 
 ## 先读原对象
 
@@ -48,7 +48,7 @@ query Verify($owner: String!, $repo: String!, $number: Int!, $after: String) {
 
 ## 核对标签与里程碑
 
-按[当前项目规则](../../../docs/standards/change.md#标签与里程碑)确定交付分类和目标，再与原 Issue 的 `labels`、`milestone` 比较。先查仓库已有值，按需分别或组合筛选，纳入已关闭项。
+按当前有效的本产品开发规范与实践及实际产品目标确定交付分类和目标，再与原 Issue 的 `labels`、`milestone` 比较。先查仓库已有值，按需分别或组合筛选，纳入已关闭项。
 
 ```text
 gh api --paginate repos/<所有者/仓库>/labels
@@ -62,7 +62,7 @@ gh issue list -R <所有者/仓库> --state all --label "<标签名>" --mileston
 
 ## 从登记到实际接收
 
-按[只读检查](../../../docs/standards/change.md#维护者的只读检查)从可信主干取匹配的 `scripts/admission.mjs` 和调用约定。传原址、项目节点、期望状态、核准修订时间，再依次传直接整项先决、直属父、直属子、直接后继。列表用英文逗号，确无传 `none`。保留当次返回和退出码，切换修订后重取。脚本不校验标签、里程碑、非阻塞关联、授权范围覆盖或实际接收，须另核。
+从实际已核准工程版本取匹配的[准入脚本](../../../scripts/admission.mjs)与现行工程文档的调用约定。该脚本只接受 Backlog、Todo、In progress 三种预期状态，其余状态直接从原生 Issue 和 Project 双端读回，不把不支持状态的脚本拒绝当成平台错误。传原址、项目节点、期望状态、核准修订时间，再依次传直接整项先决、直属父、直属子、直接后继。列表用英文逗号，确无传 `none`。保留当次返回和退出码，切换修订后重取。脚本不校验标签、里程碑、非阻塞关联、授权范围覆盖或实际接收，须另核。
 
 - Backlog 核登记，允许未完前件。`registrationOnly` 为真不能开工。Todo 仅表示选入安排。实际派工前按 Todo 核直接先决全部完成等平台执行条件，再核真实前件、受任和资源。已在办时禁止重派。其他状态按原生实况核对，不为通过检查回改状态。
 - 只由维护者根据[具名实接或交件](../work-execution-and-handoff/SKILL.md)从原 Issue 写状态。按真实意图调用 `mutation($issue:ID!,$status:ID!){updateIssue(input:{id:$issue,statusId:$status}){issue{id updatedAt state stateReason status{name}}}}`，核返回的 Issue 及项目自动同步。首步后 In progress 再核当次准入。交可评候选后 In review，退回原项须重新接责。同步延迟先复读同一对象和事件，禁止从项目再写一遍。
