@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1140" viewBox="0 0 800 1140" role="img" aria-labelledby="title desc">
-<title id="title">个人、个人智能体与按需组织的专业团队怎样开展产品工作</title><desc id="desc">人表达目的、提供资料及适用授权，保留依法或实际委托约定归己的决定；Personal Agent研究、协助及交回结果，受任者只在真实有权范围内判断。无需团队时，人可直接承担胜任且获准的工作，个人智能体可普通协助、一次承接或持续受任；仅协助时实际责任仍由真正承担者负责。确需不同专业共同承担时，人可按权直接组织或委托，个人智能体仅在受托范围内协助组织适任团队；成立共同专业工作条件后团队实际开展，有智能体实际承担专业工作才称智能体团队。两路都可按实际条件进入具体产品工作；通用工程能力与组织及能力是分别独立建设的基础，经实际选择采用和真实责任、胜任、适用任职等条件提供支撑。满足有权及适用条件才实际提供产品或服务；用户取得及价值另据真实使用与效果观察。</desc>
-<!-- sources/core-1.mmd sha256:ade297292aa6ece9d5391dbaf14b522851cb818db0f93d6ec844f510a930d0a4 -->
+<title id="title">个人、个人智能体与按需组织的专业团队怎样开展产品工作</title><desc id="desc">人表达目的、提供资料及适用授权，保留依法或实际委托约定归己的决定；Personal Agent研究、协助及交回结果，受任者只在真实有权范围内判断。无需团队时，人可直接承担胜任且获准的工作，个人智能体可普通协助、一次承接或持续受任；仅协助时实际责任仍由真正承担者负责。确需多个实际承担者共同工作时，人可按权直接组织或委托；个人智能体可协助组织，也可在适任、实际承接或持续委任、有效授权和工作条件成立时负责组织、协调并推进已约定的工作；成立共同专业工作条件后团队实际开展，有智能体实际承担专业工作才称智能体团队。两路都可按实际条件进入具体产品工作；通用工程能力与组织及能力是分别独立建设的基础，经实际选择采用和真实责任、胜任、适用任职等条件提供支撑。满足有权及适用条件才实际提供产品或服务；用户取得及价值另据真实使用与效果观察。</desc>
+<!-- sources/core-1.mmd sha256:22a15ca4edc1cd509375d152fd755125a0c08bba690395f2bceb03fca9b87913 -->
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L7 4 L0 8 Z" fill="#536E87"/></marker></defs>
 <rect width="800" height="1140" rx="18" fill="#F8FAFC" stroke="#D6E0EA"/>
 <g font-family="'Noto Sans SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif" fill="#243348">
@@ -38,8 +38,8 @@
 <text x="506" y="386" text-anchor="middle" font-size="18" font-weight="400" fill="#465C74">或委托</text>
 <rect x="601" y="309" width="160" height="101" rx="12" fill="#F0EBFA" stroke="#9AAFC1" stroke-width="1.5"/>
 <text x="681" y="337" text-anchor="middle" font-size="22" font-weight="700" fill="#243348">个人智能体</text>
-<text x="681" y="362" text-anchor="middle" font-size="17" font-weight="400" fill="#465C74">仅在受托范围</text>
-<text x="681" y="386" text-anchor="middle" font-size="18" font-weight="400" fill="#465C74">协助组织</text>
+<text x="681" y="362" text-anchor="middle" font-size="17" font-weight="400" fill="#465C74">协助或受托组织</text>
+<text x="681" y="386" text-anchor="middle" font-size="18" font-weight="400" fill="#465C74">按权协调推进</text>
 <path d="M119 410 V429 H138 V448" fill="none" stroke="#536E87" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <path d="M294 410 V429 H274 V448" fill="none" stroke="#536E87" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
 <path d="M506 410 V429 H525 V448" fill="none" stroke="#536E87" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>

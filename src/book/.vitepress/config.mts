@@ -98,6 +98,7 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/mark.svg' }]],
   markdown: {
     container: { customContainers: { 'book-case': '本书实录' } },
     config(md) {
@@ -138,6 +139,7 @@ const bookConfig = (bookBuild: BookBuild | null) => defineConfigWithTheme<BookTh
     }]
   },
   themeConfig: {
+    logo: { src: '/mark.svg', alt: '' },
     sidebar,
     lookup,
     bookBuild,

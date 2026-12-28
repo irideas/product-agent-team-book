@@ -34,4 +34,4 @@ description: 从授权范围规划或重排完整已知工作集，起草、审�
 
 先按价值、风险、实际可并行性、资源和时限排顺序，给出近期选择与剩余预测的条件。交[原生维护](../github-work-issue/SKILL.md)登记完整已知待办。选入 Todo 与具备执行条件分别判断。范围、交付或依赖变化时，保留原已接事实，重算受影响顺序、容量、时点与余责，交接前复核相邻项。计划本身不代派工。
 
-方法参考《研发规范与实践》0.1 的[依赖编排](https://github.com/irideas/product-development-practices/blob/aebf2e94169a5a8dbb409e09a90ae4c26f05e5b0/skills/plan-dependent-development-work/SKILL.md)和 PSTACK 的[可验证单元](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-sequence-verifiable-units/SKILL.md)。借用输入排序和逐段检验的方法，检查步骤与提交次数不决定工作项数量。
+依赖编排按当前[变更规范](../../../docs/standards/change.md#先核范围与登记)及原工作约定执行。方法参考 PSTACK 的[可验证单元](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/principle-sequence-verifiable-units/SKILL.md)。借用输入排序和逐段检验的方法，检查步骤与提交次数不决定工作项数量。

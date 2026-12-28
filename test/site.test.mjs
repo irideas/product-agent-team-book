@@ -56,9 +56,9 @@ function checkAssignments(results, roles) {
         assert.equal(id, 'role-8', '缺阶段标识')
         assert.doesNotMatch(paragraph, /^<strong>(?:主责|共同承担)<\/strong>/, '赋责段缺阶段标识')
         assert.equal(explanatory.has(id), false, '重复专业说明段')
-        assert.deepEqual(numbers, [547, 546], '项目经理专业说明引用范围')
-        assert.deepEqual(cardRefs(fullParagraph, './results.html'), [547, 546], '项目经理说明引用身份')
-        for (const n of numbers) assert.equal(stageOf.get(n), 'launch', '项目经理说明原典阶段 L' + n)
+        assert.deepEqual(numbers, [547, 546, 398], '项目经理专业说明引用范围')
+        assert.deepEqual(cardRefs(fullParagraph, './results.html'), [547, 546, 398], '项目经理说明引用身份')
+        assert.deepEqual(numbers.map(n => stageOf.get(n)), ['launch', 'launch', 'build'], '项目经理说明原典阶段')
         explanatory.set(id, fullParagraph)
         continue
       }
