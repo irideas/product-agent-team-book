@@ -5,7 +5,7 @@ description: 在本仓按既有约定登记或核对 GitHub Issue、父子、直
 
 # 维护同一工作项的 GitHub 原件
 
-以 Issue 承载工作项（Work Item）。从[项目入口](../../../AGENTS.md)取得现行本产品开发规范与实践、工程文档及当期采用规则，核真实仓库、当前项目、指定维护者、允许的动作及[独立预期](../work-item-planning/SKILL.md)。手上只有现状时可以报告读数，不能从读数生成验收预期。工具调用按[官方 gh](../gh/SKILL.md)。命令中的占位符均须换成真实值。
+以 Issue 承载工作项（Work Item）。从[项目入口](../../../AGENTS.md)取得当期实际有权采用范围的《产品开发规范》、工程文档及相应有效后令，核真实仓库、当前项目、指定维护者、允许的动作及[独立预期](../work-item-planning/SKILL.md)。手上只有现状时可以报告读数，不能从读数生成验收预期。工具调用按[官方 gh](../gh/SKILL.md)。命令中的占位符均须换成真实值。
 
 ## 先读原对象
 
@@ -48,7 +48,7 @@ query Verify($owner: String!, $repo: String!, $number: Int!, $after: String) {
 
 ## 核对标签与里程碑
 
-按当前有效的本产品开发规范与实践及实际产品目标确定交付分类和目标，再与原 Issue 的 `labels`、`milestone` 比较。先查仓库已有值，按需分别或组合筛选，纳入已关闭项。
+按项目入口所指当期实际有权采用范围的《产品开发规范》、相应有效后令及实际产品目标确定交付分类和目标，再与原 Issue 的 `labels`、`milestone` 比较。先查仓库已有值，按需分别或组合筛选，纳入已关闭项。
 
 ```text
 gh api --paginate repos/<所有者/仓库>/labels

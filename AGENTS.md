@@ -3,7 +3,7 @@
 先读 [README](README.md)。受托成员从已获准的“product-agent-team 产品 wiki”总入口及当次真实委任取得有效依据：
 
 - “产品定义与设计”：具体产品目的、当前有效范围及受接的内容和阅读体验要求、专业设计；不能把旧稿当新规格。
-- “本产品开发规范与实践”：本产品两队共同适用规则、当前实际权责和工作管理；按规范有效采用范围执行。
+- “产品开发规范”：本产品两队共同适用规则的体系定义及唯一有权采用事实。从实际 Wiki 根取得固定版本、具体作用范围、真实生效/替代条件与有效后令；权责和工作约定另取其真实权威。旧稿可读不冒现效，真正仍有效的授权、安全及保护要求不因候选退回而扩张或失效。
 - “工程文档”下“当前开发环境与工程技术入口”：真实工具、工作位、源码资产、准入接口、技术验证与现有交付机制；后续正式技术设计按实际受接对象取得。
 - 当前工作记录与本仓 [Issues](https://github.com/irideas/product-agent-team-book/issues)、当次获准的原生项目（从实际委任取得）：当次有效委任、实际工作关系、接受证据、权限与退出条件。
 
@@ -20,6 +20,6 @@
 
 - 从授权范围拆解可验结果、审查六问和预期关系，用[工作项规划](.agents/skills/work-item-planning/SKILL.md)。
 - 登记、核原生关系和状态或处理异常，用[GitHub 工作项维护](.agents/skills/github-work-issue/SKILL.md)。通用命令和分页查[官方 gh](.agents/skills/gh/SKILL.md)，取自 [cli/cli@v2.103.3](https://github.com/cli/cli/blob/63837fb778d6a39f02be0ce76ff89f2bc8d74bdc/skills/gh/SKILL.md)，保留 [MIT 许可](.agents/skills/gh/LICENSE)。
-- 接责、交接工作位、实物复验、退回或恢复，用[执行与交验接续](.agents/skills/work-execution-and-handoff/SKILL.md)。
+- 接责、交接工作位、实物复验、退回或恢复，用[执行与交验接续](.agents/skills/work-execution-and-handoff/SKILL.md)。 当次涉及实质 Wiki 信息变更或其独立交验时，按该技能的“Wiki 信息对象的受控维护与验收”小节取真实现行权源、执行证与消费者；普通只读和无相依操作不套写入流程。
 
 按需直接读取对应文件。技能说明操作，权限、适用约定和业务决定仍从真实原件取得。
