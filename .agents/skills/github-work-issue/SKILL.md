@@ -17,7 +17,8 @@ gh project view <项目号> --owner <所有者> --format json
 gh project item-list <项目号> --owner <所有者> --limit <取数上限> --format json
 ```
 
-- 查重覆盖当前和已关闭项。列表有上限，搜索会滞后。按真实仓库、编号、URL 和节点 ID 对应，勿用标题相同代替同项。先由工作分解给出父、全部直属子、直接先决和直接后继，再取两端明细。
+- **新独立成果登记前置**（含调整已有范围以新增独立结果）。按[工作项规划](../work-item-planning/SKILL.md)的真实预期和查重差额核身份：已有目标父时读取其完整直属子（含已关闭），同时查唯一原生项目的完整工作集内同目的原项（含已关闭及必要历史替代），独立无父项也查全工作集。`gh project item-list` 的固定上限、筛选视图或搜索命中不能证明全量；从真实 ProjectV2 的 `items(first: 100, after: $after)` 取 `totalCount`、`pageInfo`、行 ID、`isArchived`、`content.__typename` 及 Issue 身份、契约、状态、修订，按游标逐页核齐。明确辨认 PR、草稿等已知非 Issue 对象，必要时核其是否对应现有结果；真实内容不可取、缺页、读中修订变化或权限不全均不得当作无重复。必要旧替代或已退出项目的对应原项按原生同仓 Issue 历史和真实替代关系核查，可用 `gh api --paginate 'repos/<所有者/仓库>/issues?state=all&per_page=100'`，分开 PR 和 Issue。按仓库、编号、URL 和节点 ID 对应，勿用题名相同代替同项。
+- 可复用可信完整底账与截至登记前可核实的真实相关增量，核其权限、分页、对象范围和修订；不足则补取完整原生事实。疑似同项查实际六问、关系、交验对象、接收及余责；已有对应主项则不新建，无法排除实际对应重复只暂停其新建，保不相依工作。不以登记后准入通过冒登记前查重。普通既有项状态维护、无结果范围变化的修正不为此全板重查。先由工作分解给出父、全部直属子、直接先决和直接后继，再核两端明细。
 - 对 `subIssues`、`blockedBy`、`blocking` 比较 `nodes` 数量与 `totalCount`。原生 CLI 分别最多返回 100、50、50 条。超限用 `gh api graphql` 对相应连接取 `first`、`after` 和 `pageInfo{hasNextPage endCursor}`，逐页收齐，核节点唯一、总数、修订和反向。任一连接还有下一页就单独续取。无权限、缺页、错误、读中变更或游标重复时报告未证，不当空集合。
 - 用下例分别读取本项和真实对端。这里的 Issue 状态与关闭原因、项目字段值及子项完成比例用途不同。项目归属还要反查项目行，核唯一非归档身份、字段和选项。表格与看板是同一项目的视图。
 
@@ -40,7 +41,7 @@ query Verify($owner: String!, $repo: String!, $number: Int!, $after: String) {
 
 下列写操作只用于当次已授权且核明缺口的对象。GraphQL 操作通过 `gh api graphql -f query=<单一操作文本> -f 变量名=<节点ID>` 逐个传变量。节点 ID 取自原生对象，勿混用 Issue 编号和项目字段值。每次都查错误及目标实际结果。
 
-1. **登记**。按[六问](../../../.github/ISSUE_TEMPLATE/work-item.yml)核已定契约和公开边界。“前件与影响”开头连续写完整两句，如 `直属父工作项：无。直接整项先决：#12。`（示例）。确无填 `无`，多个先决用顿号分隔，第二个句号后再写理由。关系未明可先登记 Backlog 身份并说明待核点，禁止填 `无` 或 `none` 代替未知。补明前不能声称登记核验通过或开工。确需新建才用 `gh issue create -R <所有者/仓库> --title <标题> --body-file -` 从标准输入送入已核正文。有真实父项、前件才分别加 `--parent <父号>`、`--blocked-by <先决编号列表>`。查 Auto-add 原生事件、唯一项目项和 Backlog。状态空或项目缺挂时先查传播和权限，勿重复添加。
+1. **登记**。按[六问](../../../.github/ISSUE_TEMPLATE/work-item.yml)核已定契约和公开边界。“前件与影响”开头连续写完整两句，如 `直属父工作项：无。直接整项先决：#12。`（示例）。确无填 `无`，多个先决用顿号分隔，第二个句号后再写理由。关系未明但新独立结果已按上述登记前置守卫核明时，可先登记 Backlog 身份并说明待核点，禁止填 `无` 或 `none` 代替未知。补明前不能声称登记核验通过或开工。满足上述新独立成果登记前置、确需新建才用 `gh issue create -R <所有者/仓库> --title <标题> --body-file -` 从标准输入送入已核正文。有真实父项、前件才分别加 `--parent <父号>`、`--blocked-by <先决编号列表>`。查 Auto-add 原生事件、唯一项目项和 Backlog。状态空或项目缺挂时先查传播和权限，勿重复添加。
 2. **组成**。先查子项旧父和父项原有子项。已有正确父则不再写。有冲突先核变更决定。确认无父且获准补录，可用 GraphQL `mutation($parent:ID!,$child:ID!){addSubIssue(input:{issueId:$parent,subIssueId:$child,replaceParent:false}){issue{id} subIssue{id}}}`，使用双方的节点 ID。核父列子、子指父。不要用可替换旧父的快捷操作盲补。
 3. **直接整项先决**。在后项用 `gh issue edit <后项号> -R <所有者/仓库> --add-blocked-by <先决编号列表>`。核后项 blockedBy 和前项 blocking 都有同一条边。已完成前件仍保留关系。修正错误关系时只对确证的差额用相应移除操作，再核两端及受影响项。
 4. **关联**。共同候选或局部接口确需关联时用 `mutation($a:ID!,$b:ID!){addRelatesTo(input:{issueId:$a,relatedIssueId:$b}){issue{id} relatedIssue{id}}}`，从两方 `relatesTo` 读回。它无方向，也不证明实际交位。历史补关系前后比较原状态、关闭原因、关闭时间及项目读数，只写指定关系。
