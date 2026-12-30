@@ -189,7 +189,7 @@ function checkInstance(want, row, report) {
   links.forEach((link, i) => {
     if (required.includes(link)) return
     if (extra.has(link)) report('supplementary-link', { actualLink: i }, 0)
-    else report('unexpected-link', { actualLink: i })
+    else report('review-needed', { actualLink: i }, 3)
   })
 }
 

@@ -435,3 +435,65 @@ test('未预列引用 / 混合、自证、截断、漂移仍优先于漏项和�
     check(f, 3)
   }
 })
+
+for (const [name, link] of [['历史原证', 'page_history#event'], ['现行取路', 'page_current#route']]) {
+  test('实例附加关联 / ' + name + '未预列时单列待判，独立确认后归补证', () => {
+    const f = fixture()
+    assert.deepEqual(check(f, 0).reviewNeeded, [])
+    f.rows[1].links.push(link)
+    const receipt = check(f, 3)
+    assert.deepEqual(receipt.errors, [])
+    assert.deepEqual(receipt.supplementaryEvidence, [])
+    assert.deepEqual(receipt.reviewNeeded.map(e => [e.section, e.index, e.actualLink, e.reason, e.code]),
+      [['instances', 1, 3, 'review-needed', 3]])
+    assert.ok(!JSON.stringify(receipt).includes(link))
+    f.expected.instances[1].supplementaryEvidence = [{ link, evidence: 'page_review#scope' }]
+    const approved = check(f, 0)
+    assert.deepEqual(approved.reviewNeeded, [])
+    assert.deepEqual(approved.supplementaryEvidence.map(e => e.reason), ['supplementary-link'])
+  })
+}
+
+test('实例附加关联 / 规则与实例同时待判，各自保实读位置', () => {
+  const f = fixture()
+  f.refs.unshift({ ...f.refs[7], reference: 'page_other#route' })
+  f.rows[0].links.push('page_history#event')
+  const receipt = check(f, 3)
+  assert.deepEqual(receipt.errors, [])
+  assert.deepEqual(receipt.reviewNeeded.map(e => [e.section, e.actualRef, e.actualLink, e.reason]), [
+    ['rules', 0, undefined, 'review-needed'], ['instances', undefined, 3, 'review-needed']
+  ])
+})
+
+test('实例附加关联 / 待判不能抵消漏项、错主源、重复或余责丢失', () => {
+  for (const [change, reason] of [
+    [row => row.links.shift(), 'missing-link'],
+    [row => { row.primary = 'page/block/thread-a' }, 'wrong-primary'],
+    [row => row.links.push('work'), 'duplicate-link'],
+    [row => row.links.pop(), 'missing-link']
+  ]) {
+    const f = fixture()
+    const row = f.rows[1]
+    change(row)
+    row.links.push('page_extra#observation')
+    const receipt = check(f, 2, reason)
+    assert.deepEqual(receipt.errors.map(e => e.reason), [reason])
+    assert.deepEqual(receipt.reviewNeeded.map(e => e.actualLink), [row.links.length - 1])
+  }
+})
+
+test('实例附加关联 / 混合、自证、截断及漂移优先于已证漏项', () => {
+  for (const change of [
+    f => { f.actual.authority = f.expected.authority },
+    f => { f.expected.instanceBasis = f.actual.source },
+    f => { f.actual.truncated = true },
+    f => { f.actual.after = 'changed' }
+  ]) {
+    const f = fixture()
+    f.rows[1].links[2] = 'page_extra#observation'
+    change(f)
+    const receipt = check(f, 3)
+    assert.deepEqual(receipt.reviewNeeded, [])
+    assert.ok(receipt.errors.length > 0)
+  }
+})
