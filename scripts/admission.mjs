@@ -299,6 +299,9 @@ export function inspect(args, fetchPage = read) {
   }
 }
 
+// 结构比较复用同一只读入口与约定，不改变八参数准入。
+export { read, repo, states, contract, same, aligned, acyclic }
+
 if (import.meta.main) {
   const result = inspect(process.argv.slice(2))
   console.log(JSON.stringify({ ...result, observedAt: new Date().toISOString() }))

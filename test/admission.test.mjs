@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { inspect } from '../scripts/admission.mjs'
+import { compare } from '../scripts/work-structure.mjs'
 
 // 纯本地夹具，不读登录、看板或网络。六问直接取自受审的表单。
 const labels = [...readFileSync('.github/ISSUE_TEMPLATE/work-item.yml', 'utf8')
@@ -331,4 +332,163 @@ test('原项跨项目分页不漏当前板，不掩盖第二次挂板或未读�
   const other = related()
   other.dep.blocking.totalCount++
   assert.equal(other.check().code, 3)
+})
+
+// 只用本地对象模拟原生响应。计划独立列明结果和边，不从响应生成。
+function structure() {
+  const {data, rows} = related()
+  const project = {id:args[1], number:1}
+  const milestone = {id:'m1', number:1, title:'交验', state:'OPEN'}
+  const plan = {
+    repository:nameWithOwner, project, version:'v1', mode:'accepted', source:'例案', review:'独立复核记录',
+    goals:[{...milestone}], items:[
+      {number:123456, parent:1, blockedBy:[2]},
+      {number:1, parent:null, blockedBy:[]},
+      {number:2, parent:null, blockedBy:[]},
+      {number:3, parent:123456, blockedBy:[]},
+      {number:4, parent:null, blockedBy:[123456]}
+    ].map(i => ({...i, id:'i'+i.number, goal:'交验', labels:['内容','工程']}))
+  }
+  const board = Object.assign(data.node, {number:1, updatedAt:args[3]})
+  const repository = {nameWithOwner, milestones:list({...milestone, issues:{totalCount:5}})}
+  const body = fixture().repository.issue.body
+  for (const r of rows) {
+    r.updatedAt = args[3]
+    const i = r.content
+    Object.assign(i, {__typename:'Issue', title:'交件', issueType:null, milestone:{...milestone},
+      projectItems:list({id:r.id,isArchived:false,project:{id:args[1],closed:false}}),
+      assignees:list(), labels:list({id:'a',name:'工程'}, {id:'b',name:'内容'})})
+    if (!i.body) i.body = body
+  }
+  rows[3].content.body = body.replace(empty, '直属父工作项：#123456。直接整项先决：无。')
+  rows[4].content.body = body.replace(empty, '直属父工作项：无。直接整项先决：#123456。')
+  const fetch = (_, q) => structuredClone(q.includes('query Goals') ? {repository} : {node:board})
+  const check = (target = [], read = fetch) => compare(plan, target, read)
+  return {plan, board, repository, rows, item:rows[0].content, check, fetch}
+}
+
+test('独立顶级、真实组成、跨项先决、多标签和无账号指派；试算不授业务许可', () => {
+  const {plan, check, item, repository} = structure()
+  assert.equal(check(['2','Done',args[3]]).code, 0)
+  const na = {notApplicable:'独立维护，不归本里程碑或标签'}
+  Object.assign(plan.items[0], {goal:na, labels:na})
+  repository.milestones.nodes[0].issues.totalCount--
+  item.labels = list()
+  item.milestone = null
+  item.stateReason = 'REOPENED'
+  plan.mode = 'trial'
+  const result = check()
+  assert.equal(result.code, 0)
+  assert.equal(result.businessPermission, false)
+  assert.match(result.reason, /非正式/)
+  assert.equal(check(['2','In review',args[3]]).code, 2)
+  assert.equal(check(['2','Done','2026-01-02T00:00:00Z']).code, 2)
+})
+
+for (const [name, change, error] of [
+  ['失去归属', x => { x.item.milestone = null }, '里程碑不符'],
+  ['同名旧目标', x => { x.item.milestone.id = 'old' }, '里程碑不符'],
+  ['目标混入旧成员', x => { x.repository.milestones.nodes[0].issues.totalCount++ }, '成员数'],
+  ['原生目标缺失', x => { x.repository.milestones = list() }, '不存在'],
+  ['漏标签', x => { x.item.labels = list() }, '标签'],
+  ['等数错标签', x => { x.item.labels.nodes[1].name = '其它' }, '标签'],
+  ['误派共享账号', x => { x.item.assignees = list({id:'a',login:'shared'}) }, '账号'],
+  ['旧身份误入', x => { x.plan.items.pop() }, '计划外活动行'],
+  ['漏父反向', x => { x.rows[1].content.subIssues = list() }, 'subIssues'],
+  ['两边同时漏', x => { x.rows[2].content.blocking = x.item.blockedBy = list() }, 'blockedBy'],
+  ['组成兼先决', x => { x.plan.items[0].blockedBy = [1] }, '重叠'],
+  ['混合循环', x => { x.plan.items[2].blockedBy = [1] }, '成环'],
+  ['未同态', x => { x.item.status.name = 'Backlog' }, '原生'],
+  ['错闭因', x => { x.rows[2].content.stateReason = 'NOT_PLANNED' }, '关闭原因'],
+  ['错项目', x => { x.board.number++ }, '项目身份'],
+  ['另有活动板', x => { x.item.projectItems = list(...x.item.projectItems.nodes,
+    {id:'other', isArchived:false, project:{id:'old', closed:false}}) }, '反向活动项目'],
+  ['错仓', x => { x.item.url = 'https://github.com/other/repo/issues/123456' }, '仓库地址']
+]) {
+  test('结构差异：' + name, () => {
+    const x = structure()
+    change(x)
+    const result = x.check()
+    assert.equal(result.code, 2)
+    assert.ok(result.errors.some(s => s.includes(error)))
+  })
+}
+
+test('项目和标签完整续页；截断、循环游标、读中变化及访问受限不报相符', () => {
+  const {item, fetch, check, plan} = structure()
+  const tail = item.labels.nodes.pop()
+  item.labels.pageInfo = {hasNextPage:true, endCursor:'next'}
+  const more = ({after}, q) => {
+    if (q.includes('query More')) return {node:{id:item.id, updatedAt:item.updatedAt,
+      labels:{...list(tail),totalCount:2}}}
+    const part = fetch({}, q)
+    if (part.node) {
+      const items = part.node.items
+      items.nodes = after ? items.nodes.slice(1) : items.nodes.slice(0,1)
+      if (!after) items.pageInfo = {hasNextPage:true,endCursor:'more'}
+    }
+    return part
+  }
+  assert.equal(check([], more).code, 0)
+  assert.equal(check([], (_,q) => more({},q)).code, 3)
+  assert.equal(check([], () => { throw Error() }).code, 3)
+  item.labels.pageInfo.hasNextPage = false
+  assert.equal(check().code, 3)
+  item.labels = list(...item.labels.nodes, tail)
+  let round = 0
+  assert.equal(check([], (v,q) => {
+    const part = fetch(v,q)
+    if (part.node && ++round === 2) part.node.items.nodes[0].content.title += '新'
+    return part
+  }).code, 3)
+  plan.review = ''
+  assert.equal(check().code, 3)
+})
+
+// 关前、关后与重读变更仍用同一计划。不能因上一次匹配放过错行或错修订。
+test('实质变更与关前关后复核同一项、同一版计划和新修订', () => {
+  const {rows, item, plan, check} = structure()
+  const change = (name, state, reason, updatedAt) => {
+    Object.assign(item, {state, stateReason:reason, updatedAt, status:{name}})
+    Object.assign(rows[0].fieldValueByName, {name, optionId:'id-' + name})
+    return [String(item.number), name, updatedAt]
+  }
+  const before = change('In review', 'OPEN', null, args[3])
+  const first = check(before)
+  assert.equal(first.code, 0)
+  const after = change('Done', 'CLOSED', 'COMPLETED', '2026-01-02T00:00:00Z')
+  const last = check(after)
+  assert.equal(last.code, 0)
+  assert.equal(last.planSHA256, first.planSHA256)
+  assert.notEqual(last.snapshotSHA256, first.snapshotSHA256)
+  assert.equal(check(before).code, 2)
+  item.projectItems.nodes[0].id = 'different'
+  assert.equal(check(after).code, 2)
+  item.projectItems.nodes[0].id = rows[0].id
+  plan.items[0].id = 'retired'
+  assert.equal(check(after).code, 2)
+  plan.items[0].labels = []
+  assert.equal(check(after).code, 3)
+})
+
+for (const [name, body] of [['空正文', ''], ['纯空白正文', ' \t\r\n ']]) {
+  test('结构比较：可见' + name + '是六问合同实差', () => {
+    const {item, check} = structure()
+    item.body = body
+    const result = check()
+    assert.equal(result.code, 2)
+    assert.deepEqual(result.errors, ['#123456 六问或关系声明不符'])
+    assert.equal(result.businessPermission, false)
+  })
+}
+
+test('结构比较：正文为 null、缺字段或访问受限时仍未证', () => {
+  const {item, check} = structure()
+  item.body = null
+  assert.equal(check().code, 3)
+  delete item.body
+  assert.equal(check().code, 3)
+  const result = structure().check([], () => { throw Error('forbidden') })
+  assert.equal(result.code, 3)
+  assert.equal(result.businessPermission, false)
 })
