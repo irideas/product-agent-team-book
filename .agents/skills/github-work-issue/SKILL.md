@@ -66,7 +66,11 @@ gh issue list -R <所有者/仓库> --state all --label "<标签名>" --mileston
 从实际已核准工程版本取匹配的[准入脚本](../../../scripts/admission.mjs)与现行工程文档的调用约定。该脚本只接受 Backlog、Todo、In progress 三种预期状态，其余状态直接从原生 Issue 和 Project 双端读回，不把不支持状态的脚本拒绝当成平台错误。传原址、项目节点、期望状态、核准修订时间，再依次传直接整项先决、直属父、直属子、直接后继。列表用英文逗号，确无传 `none`。保留当次返回和退出码，切换修订后重取。脚本不校验标签、里程碑、非阻塞关联、授权范围覆盖或实际接收，须另核。
 
 - Backlog 核登记，允许未完前件。`registrationOnly` 为真不能开工。Todo 仅表示选入安排。实际派工前按 Todo 核直接先决全部完成等平台执行条件，再核真实前件、受任和资源。已在办时禁止重派。其他状态按原生实况核对，不为通过检查回改状态。
-- 只由维护者根据[具名实接或交件](../work-execution-and-handoff/SKILL.md)从原 Issue 写状态。按真实意图调用 `mutation($issue:ID!,$status:ID!){updateIssue(input:{id:$issue,statusId:$status}){issue{id updatedAt state stateReason status{name}}}}`，核返回的 Issue 及项目自动同步。首步后 In progress 再核当次准入。交可评候选后 In review，退回原项须重新接责。同步延迟先复读同一对象和事件，禁止从项目再写一遍。
+- 状态以原 Issue 为准。指定维护者从唯一有效采用记录和当次授权、[具名实接或交件](../work-execution-and-handoff/SKILL.md)核清适用项目、工作项和允许的状态转换。首步后转 In progress，交可评候选后转 In review，退回原项须重新接责。
+  1. **先核原生状态。** 需要变更时先写原 Issue，调用 `mutation($issue:ID!,$status:ID!){updateIssue(input:{id:$issue,statusId:$status}){issue{id updatedAt state stateReason status{name}}}}`。实读同一 Issue 的修订、状态与开闭原因，再查目标项目中该 Issue 唯一未归档行。已同态不再写。
+  2. **自动同步时只写 Issue。** 有延迟先复读原对象和事件。仅凭暂时不一致、等待超时或同步能力未知，不补写项目。
+  3. **仅在确无自动同步且明确获准配对时**，复核原 Issue 仍为本次预期值、唯一项目行仍有差额，才用 `gh project item-edit --project-id <项目节点> --id <项目行节点> --field-id <状态字段节点> --single-select-option-id <同名状态选项ID>` 补齐该行。选项取自该项目的状态字段，不用 Issue 状态 ID，不反向改 Issue。
+  4. **两端更新不具原子性。** 任一步失败或结果不明先读回两端，保留已成事实，不盲重试。修订漂移、身份不明或仍失配时暂停相依动作，按原工作项核清授权与剩余差额。确认两端同态后，适用准入的状态须以最新核准修订和原独立预期重新通过相应准入，才能按其范围继续。
 - **状态可能同时关闭或重开 Issue。** 只有整体接受和退出证据齐备才转 Done 并确认 CLOSED / COMPLETED / Done。终止或重复按真实原因办理，Duplicate 另取原项 ID，按原生 `stateInput` 提供重复目标。停靠保留真实状态和恢复条件。不能借变更状态修复关系或让合并自动关单。
 
 交回原项地址与修订、实读关系差额、维护动作、双端事实、未证项及下一合法动作。证据可回查即可，勿另造状态台账。
