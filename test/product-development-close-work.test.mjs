@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-import { diagnoseNativeClose, interpretReadOnly } from '../scripts/product-development-close-work.mjs'
+import { diagnoseNativeClose, interpretReadOnly, observeNativeReadiness, createProjectReadiness } from '../scripts/product-development-close-work.mjs'
 
 // Explicit artificial number/opaque identifiers. No actual GitHub mutation
 // or live target is used in this test; injected read seam captures fixed argv.
@@ -78,4 +78,100 @@ test('invalid invocation never calls read adapter, no write mode, help only',()=
   }
   const h=spawnSync(process.execPath,[script,'--help'],{encoding:'utf8'})
   assert.equal(h.status,0);assert.match(h.stdout,/No mutation/)
+})
+
+function extended(){
+  const x=fixture(), i=x.raw.data.repository.issue
+  i.body='fictional contract body not to print'
+  i.lastEditedAt='2029-12-31T00:00:00Z';i.parent=null
+  for(const k of ['subIssues','blockedBy','blocking','relatesTo'])i[k]={totalCount:0}
+  i.projectItems.nodes[0].updatedAt='2030-01-01T00:00:00Z'
+  return x
+}
+const explicitTarget={number,issue:'fiction-issue',project:'fiction-project'}
+function nativeReceipt(){return {binding:{requestId:'request-fixture',actor:'operator-fixture',work:'work-fixture',contract:'fixed-contract-fixture',scope:'whole-work',mode:'current',asOf:null,target:explicitTarget},
+  channel:'native',provider:'book-native-readiness-provider',purpose:'inspect-close-readiness',action:'read-bound-source',
+  verdict:'ALLOW',effective:true,source:'fiction-source',permission:'fiction-permission',revision:'fiction-grant-revision',
+  accessReceipt:'fiction-access-receipt',sourceIdentity:'github:book-project-native',sourceVersion:'native-readiness-v1',sourceScope:'whole-work',
+  capability:'authorized-content',validFrom:new Date(Date.now()-10000).toISOString(),validUntil:new Date(Date.now()+10000).toISOString()}}
+test('expanded native binding independently reads same body and row before/after, no raw body',async()=>{
+  const x=extended(),calls=[],access=[]
+  const responses=[x.first,x.raw,structuredClone(x.raw),x.last]
+  const receipt=nativeReceipt()
+  const o=await observeNativeReadiness(explicitTarget,{read:args=>{calls.push(args);return responses[calls.length-1]},
+    access:receipt,resolveAccess:a=>{access.push(a);return structuredClone(receipt)}})
+  assert.equal(o.complete,true);assert.equal(o.readiness,'UNKNOWN');assert.equal(o.nativeMutationAvailable,false)
+  assert.equal(o.issue.lastEditedAt,'2029-12-31T00:00:00.000Z')
+  assert.equal(o.project.updatedAt,'2030-01-01T00:00:00.000Z')
+  assert.equal(o.issue.bodyBytes,Buffer.byteLength(x.raw.data.repository.issue.body))
+  assert.match(o.issue.bodySha256,/^[a-f0-9]{64}$/)
+  assert.equal(o.coverage.relationships,true);assert.equal(o.coverage.fullBusinessRelationsVerified,false)
+  assert.equal(o.automation.automaticAbsenceProven,false)
+  assert.ok(!JSON.stringify(o).includes(x.raw.data.repository.issue.body))
+  assert.equal(calls.length,4);assert.equal(access.length,4)
+  assert.ok(calls[1].find(a=>a.includes('query NativeReadiness')&&a.includes('lastEditedAt body')))
+  assert.ok(calls.every(a=>a.every(v=>!/\bmutation\b|item-edit|closeIssue|updateIssue/.test(v))))
+  console.log('NATIVE_READINESS_FIXTURE '+JSON.stringify({calls: calls.map(a=>a.slice(0,2)),access,observation:o}))
+})
+test('body, project version or identity drift refusal and no automatic related-target dereference',async()=>{
+  for(const mode of ['body','row','identity','related']){
+    const x=extended(),raw2=structuredClone(x.raw),calls=[]
+    if(mode==='body')raw2.data.repository.issue.body='changed body'
+    if(mode==='row')raw2.data.repository.issue.projectItems.nodes[0].updatedAt='2030-01-02T00:00:00Z'
+    if(mode==='identity')x.first.id='different-issue'
+    if(mode==='related'){
+      x.raw.data.repository.issue.blocking.totalCount=2
+      raw2.data.repository.issue.blocking.totalCount=2
+    }
+    const responses=[x.first,x.raw,raw2,x.last]
+    const receipt=nativeReceipt()
+    const o=await observeNativeReadiness(explicitTarget,{read:args=>{calls.push(args);return responses[calls.length-1]},access:receipt,resolveAccess:()=>structuredClone(receipt)})
+    assert.equal(o.readiness,'UNKNOWN')
+    if(mode==='related'){
+      assert.equal(o.complete,true);assert.equal(o.coverage.relationships,false)
+      assert.equal(o.coverage.relationCounts.blocking,2)
+      assert.equal(calls.length,4);assert.ok(calls[1].some(a=>a.includes('blocking(first:1){totalCount}')))
+    }else{assert.equal(o.complete,false);if(mode==='identity')assert.equal(calls.length,1)}
+  }
+})
+test('each native read needs live trusted access; no default body retrieval from caller target',async()=>{
+  const x=extended();let c=0,g=0
+  const no=await observeNativeReadiness(explicitTarget,{read:()=>{c++;return x.first}})
+  assert.equal(no.complete,false);assert.equal(c,0)
+  const responses=[x.first,x.raw,structuredClone(x.raw),x.last]
+  const receipt=nativeReceipt()
+  const o=await observeNativeReadiness(explicitTarget,{read:()=>responses[c++],access:receipt,
+    resolveAccess:()=>{g++;return g<3?structuredClone(receipt):{...receipt,verdict:'DENY'}}})
+  assert.equal(o.complete,false); assert.equal(c,2);assert.equal(g,3)
+  // The first authorized body read actually happened; a revoked access grant
+  // prevents the second call, rather than pretending the earlier read was zero.
+  const script=fileURLToPath(new URL('../scripts/product-development-close-work.mjs',import.meta.url))
+  const cli=spawnSync(process.execPath,[script,'--readiness','--issue',String(number),'--allow'],{encoding:'utf8'})
+  assert.equal(cli.status,3);assert.equal(JSON.parse(cli.stdout).reason,'trusted-readiness-source-composition-unavailable')
+})
+test('real static native composition uses guarded fixed port and cannot invent missing independent providers',async()=>{
+  const x=extended(),calls=[], gates=[]
+  const auth=nativeReceipt(),request=auth.binding
+  const controller=createProjectReadiness({ports:{},read:args=>{calls.push(args)
+    return structuredClone([x.first,x.raw,x.raw,x.last][(calls.length-1)%4])},
+    resolveAccess:q=>{gates.push(q);return structuredClone(auth)}})
+  const o=await controller.inspect(request)
+  assert.equal(o.readiness,'UNKNOWN');assert.equal(o.reason,'current-contract-provider-unresolved')
+  assert.equal(o.actionAuthorized,false);assert.equal(calls.length,8);assert.equal(gates.length,12)
+  console.log('PROJECT_READINESS_FIXTURE '+JSON.stringify({calls:calls.map(a=>a.slice(0,2)),gateCount:gates.length,result:o}))
+})
+
+test('untrusted boolean/callback or a fake resolver without an installed transport cannot fetch body',async()=>{
+  const receipt=nativeReceipt(),x=extended()
+  let transportCalls=0, gateCalls=0
+  const bool=await observeNativeReadiness(explicitTarget,{read:()=>{transportCalls++;return x.first},
+    beforeRead:()=>true})
+  assert.equal(bool.complete,false);assert.equal(transportCalls,0)
+  const fakeGrant=await observeNativeReadiness(explicitTarget,{read:()=>{transportCalls++;return x.first},
+    access:receipt,resolveAccess:()=>{gateCalls++;return true}})
+  assert.equal(fakeGrant.complete,false);assert.equal(transportCalls,0);assert.equal(gateCalls,1)
+  const noInstalled=createProjectReadiness({ports:{},resolveAccess:()=>{gateCalls++;return structuredClone(receipt)}})
+  const no=await noInstalled.inspect(receipt.binding)
+  assert.equal(no.readiness,'UNKNOWN');assert.equal(no.reason,'trusted-source-port-unavailable')
+  assert.equal(gateCalls,1)
 })

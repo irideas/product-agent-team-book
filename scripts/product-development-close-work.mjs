@@ -1,4 +1,6 @@
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { createCloseReadiness } from '../packages/product-development-spec-toolkit/close-work-readiness.mjs'
 import { pathToFileURL } from 'node:url'
 import { parseStrictJson } from '../packages/product-development-spec-toolkit/index.mjs'
 
@@ -104,11 +106,123 @@ export function diagnoseNativeClose(number, read = readGh) {
   } catch { return unknown('native-read-unavailable') }
 }
 
+
+// Expanded readiness observations are separate from the adopted earlier
+// metadata-only command. Body text is never printed or used as a contract
+// version. Relationship presence/counts are read only on the authorized
+// native issue; nonzero relationships need distinct legal coverage, not
+// automatic dereference of other (possibly protected) issues.
+const readinessRoute=Object.freeze({provider:'book-native-readiness-provider',
+  sourceIdentity:'github:book-project-native',sourceVersion:'native-readiness-v1'})
+const readinessQuery = query
+  .replace('query Native(', 'query NativeReadiness(')
+  .replace('id url updatedAt state stateReason closedAt status{id name} viewerCanSetStatus',
+    'id url updatedAt lastEditedAt body state stateReason closedAt status{id name} viewerCanSetStatus parent{__typename} subIssues(first:1){totalCount} blockedBy(first:1){totalCount} blocking(first:1){totalCount} relatesTo(first:1){totalCount}')
+  .replace('nodes{id isArchived project{id number','nodes{id isArchived updatedAt project{id number')
+const digest=value=>createHash('sha256').update(value).digest('hex')
+const canonicalInstant=x=>typeof x==='string'&&Number.isFinite(Date.parse(x))?new Date(x).toISOString():null
+const readinessQueryArgs=number=>['api','graphql','-f','query='+readinessQuery,'-f','owner='+repository.owner,
+  '-f','repo='+repository.name,'-F','number='+number,'-F','project='+repository.project]
+const unavailable=reason=>({complete:false,readiness:'UNKNOWN',reason,readOnly:true,nativeMutationAvailable:false})
+
+const nativeAccessValid=(a,target,at)=>a&&a.channel==='native'&&a.provider===readinessRoute.provider&&
+  a.purpose==='inspect-close-readiness'&&a.action==='read-bound-source'&&a.verdict==='ALLOW'&&a.effective===true&&
+  a.capability==='authorized-content'&&['whole-work','native-body-observation'].includes(a.sourceScope)&&
+  a.sourceIdentity===readinessRoute.sourceIdentity&&a.sourceVersion===readinessRoute.sourceVersion&&
+  ['source','permission','accessReceipt','revision'].every(k=>nonempty(a[k]))&&
+  same(a.binding?.target,target)&&nonempty(a.binding?.work)&&nonempty(a.binding?.actor)&&
+  ['current','historical'].includes(a.binding.mode)&&a.binding.scope==='whole-work'&&
+  (a.binding.mode==='current'?a.binding.asOf===null:canonicalInstant(a.binding.asOf)!==null)&&
+  Date.parse(a.validFrom)<=at&&at<Date.parse(a.validUntil)
+
+/**
+ * This read-only transport seam is for an actual trusted composition root.
+ * No live body-fetching GH transport is installed by default; raw flags and
+ * a boolean callback cannot obtain content. An externally installed transport
+ * must be authorized separately and re-resolve the exact access receipt on
+ * each actual read. Raw JS with ambient process permissions is not sandboxed.
+ */
+export async function observeNativeReadiness(target,{read,access,resolveAccess}={}){
+  if(!target||!goodNumber(target.number)||!nonempty(target.issue)||!nonempty(target.project)||
+      typeof read!=='function'||typeof resolveAccess!=='function'||
+      !nativeAccessValid(access,target,Date.now()))return unavailable('trusted-native-target-access-unresolved')
+  async function step(args,kind){
+    const fresh=await resolveAccess({binding:access.binding,channel:'native',provider:readinessRoute.provider,
+      purpose:'inspect-close-readiness',action:'read-bound-source'})
+    if(!nativeAccessValid(fresh,target,Date.now())||!same(fresh,access))throw new Error('native-access-unresolved')
+    return await read(args)
+  }
+  try{
+    const first=await step(issueArgs(target.number),'identity-and-status')
+    if(first?.id!==target.issue||first.number!==target.number)return unavailable('native-identity-before-content-mismatch')
+    const raw=await step(readinessQueryArgs(target.number),'contract-and-row-observation')
+    if(raw?.errors?.length||raw?.data?.repository?.issue?.id!==target.issue||
+        raw?.data?.user?.projectV2?.id!==target.project)
+      return unavailable('native-contract-or-project-unresolved')
+    const raw2=await step(readinessQueryArgs(target.number),'contract-and-row-reobservation')
+    const last=await step(issueArgs(target.number),'identity-and-status-reobservation')
+    if(!same(raw,raw2))return unavailable('native-contract-row-or-relation-drift')
+    const base=interpretReadOnly(target.number,first,raw,last)
+    if(base.coverage?.completeForSelectedQueries!==true||base.target.issue!==target.issue||
+      base.target.project!==target.project)return unavailable('native-coverage-or-version-unresolved')
+    const i=raw.data.repository.issue,p=raw.data.user.projectV2
+    const row=i.projectItems.nodes.find(x=>x.id===base.target.item)
+    const updatedAt=canonicalInstant(i.updatedAt),rowUpdatedAt=canonicalInstant(row?.updatedAt)
+    const lastEditedAt=i.lastEditedAt===null?null:canonicalInstant(i.lastEditedAt)
+    if(typeof i.body!=='string'||!updatedAt||!rowUpdatedAt||
+      (i.lastEditedAt!==null&&!lastEditedAt))return unavailable('native-body-or-row-version-unresolved')
+    const counts=Object.fromEntries(['subIssues','blockedBy','blocking','relatesTo'].map(k=>[k,i[k]?.totalCount]))
+    if(!Object.values(counts).every(x=>Number.isSafeInteger(x)&&x>=0)||
+      !(i.parent===null||i.parent?.__typename==='Issue'))
+      return unavailable('native-relation-count-coverage-unresolved')
+    const relation={parentPresent:i.parent!==null,...counts}
+    const relationshipCoverage=!relation.parentPresent&&Object.values(counts).every(x=>x===0)
+    // No body text or arbitrary linked target is returned. These hashes bind
+    // actual observations, not facts of professional acceptance or authorization.
+    const body=Buffer.from(i.body,'utf8')
+    return {
+      complete:true,readiness:'UNKNOWN',reason:'native-observation-only-independent-provider-required',
+      sourceIdentity:readinessRoute.sourceIdentity,sourceVersion:readinessRoute.sourceVersion,
+      observedAt:new Date().toISOString(),
+      target:base.target,
+      issue:{...base.issue,status:base.issue.status.name,statusId:base.issue.status.id,updatedAt,lastEditedAt,bodySha256:digest(body),bodyBytes:body.length},
+      project:{...base.project,updatedAt:rowUpdatedAt},
+      coverage:{uniqueActiveRow:true,statusMapping:true,selectedEvents:true,workflows:true,
+        beforeAfterMatch:true,relationships:relationshipCoverage,
+        relationCounts:relation,workflowTriggerFiltersVisible:false,
+        fullBusinessRelationsVerified:false},
+      relationDigest:digest(JSON.stringify(relation)),
+      eventDigest:digest(JSON.stringify(i.timelineItems)),
+      workflowDigest:digest(JSON.stringify(p.workflows)),
+      mappingDigest:digest(JSON.stringify({statuses:raw.data.repository.planningStatuses,field:p.field})),
+      automation:base.automation,automatic:'UNKNOWN',readOnly:true,nativeMutationAvailable:false
+    }
+  }catch{return unavailable('native-read-or-access-unavailable')}
+}
+
+/** Bind actual project transport to the trusted per-read access resolver.
+ * The actual independent C/D/F ports are supplied by the composition root,
+ * not by CLI flags, unsigned documents, or an unverified source envelope.
+ */
+export function createProjectReadiness({resolveAccess,ports,read}){
+  // The fixed project route is not a real permission provider. A composition
+  // root that does not have an externally authorized content transport cannot
+  // acquire it from a callback claiming ALLOW or from the old metadata path.
+  const native=typeof read==='function'?{...readinessRoute,async read({binding,access}){
+    return observeNativeReadiness(binding.target,{read,access,resolveAccess})
+  }}:undefined
+  return createCloseReadiness({resolveAccess,ports:{C:ports?.C,D:ports?.D,F:ports?.F,native}})
+}
+
 function cli(args) {
   if (args.length===1 && args[0]==='--help') {
     console.log('Usage: node scripts/product-development-close-work.mjs --read-only --issue NUMBER')
     console.log('Explicit current access authority is required BEFORE use. No mutation or business closure permission is available.')
+    console.log('Readiness requires a trusted configured source/access composition; CLI flags do not install that authority.')
     return 0
+  }
+  if(args[0]==='--readiness'){
+    console.log(JSON.stringify(unknown('trusted-readiness-source-composition-unavailable')));return 3
   }
   if (args.length!==3 || args[0]!=='--read-only' || args[1]!=='--issue' ||
       !/^[1-9][0-9]{0,9}$/.test(args[2])) {
