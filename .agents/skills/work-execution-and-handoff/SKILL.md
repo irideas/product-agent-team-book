@@ -15,6 +15,19 @@ description: 对已受托的一项工作核接责条件、执行首步、暂停�
 2. 按拟做的第一步核工具、权限、材料、基底和可用环境。工程工作从实际仓根核 `git worktree list --porcelain`、`git rev-parse --show-toplevel --git-common-dir HEAD`、`git status --short --branch` 和真实目标远端。查未交差异、旧写者与在途操作，确认唯一写位。只读原件可以先做，不能据此抢占待交的写域。
 3. 派前条件齐备后亲自做获准的第一步。在既有授权记录具名交回实取版本、已做动作和时间、可做范围、所等局部接口、下一次可核的交件。由指定维护者按当期有权采用的[状态维护方式](../github-work-issue/SKILL.md)办理 In progress，实读原 Issue 与唯一项目行同态、当次准入通过后，再从首步结果继续。已有在办事实则接剩余工作，不重派。同一工作项（Work Item）可有多次具体承接关系（Assignment）及实际活动（Activity）；实际运行（Run）、尝试（Attempt）或会话（Session）各有其执行身份，不是另一个工作项。
 
+## 项目运行目录的准备、受控写入与退出
+
+仅当本次获权活动确需主动落盘运行输入、临件或结果时，从已正式采用的设备专项及共同工程规则取得真实项目根、非 Git 运行区、唯一获权工程工作树和本次具名责任。普通只读、内存分析、合法代码编辑与真正不可控的工具自然缓存不套运行目录创建流程。不得自行改设备权限、全局 TEMP/TMP、另建工作树，或以另一个运行目录绕过当前占用。
+
+在已核实际唯一工作树根执行 `node scripts/run-boundary.mjs <claim|inspect|mkdir|write|child-env|exit>`，从标准输入传入明确 JSON。各操作共用 `context`（真实绝对 projectRoot、worktree、workHead、workId、runId、responsible、purpose、authorityReceipt、exitCondition、inputs 的 reference/version/sha256），只将当次真实权源及接责证的引用传入，不传凭据。工具核当前物理路径及 Git 对象并生成/复取本地 run.json；项目根及运行区须同时具备确切 Git 非仓诊断、真实祖先无相关 Git 标记和物理身份一致，仅退出码 128 不构成非仓证明；权限、所有权、损坏或其它未知诊断停止相依操作。Git 诊断语言仅在本次子进程内固定，不改设备或仓库配置。合法链接工作树从实际 Git 顶层、登记、共享 Git 目录、管理目录与双向指针物理同物确认，不以字符串相似代物理关系。该文件记录运行证和首次实际运行目录物理身份链，不授业务、写入、删除或平台权限，也不是原生工作状态。复制同摘要清单到不同物理目录、原绑定缺失或变化均保原物并退回核查，不自动升级或重建清单。
+
+- claim 只独占新具名目录；同名已存在不自动接管。inspect 取实际原 manifest 摘要及当前子对象。确有换任时，另传真实接任的 handoff（原 manifestSha256、previousResponsible、previousAuthorityReceipt、currentAuthorityReceipt、handoffReceipt、releaseEvidence、dependencyEvidence），并从正式原证核实际权源、原写者停止、未交结果、活依赖与未知，不以填字段证明权能。工具不能撤销旧责任者外部权限，不能把沿用旧上下文的调用误认为仍获权。
+- mkdir/write 的 target 须是本次 run 内明确普通绝对路径；write 传 canonical contentBase64 并仅独占新建，不默认覆写；输入/结果、身份与字节摘要须按用途记录和独立取用。child-env 只给该次合法子进程可选 TEMP/TMP，工具不保证该进程的全部输出受限。
+- exit 传真实已观察的 manifestSha256、permissionReceipt、noDependencyEvidence、精确 files（target/bytes/sha256/durableReceipt）及可选 emptyDirectories、removeRun；removeRun 缺省为 false，只有布尔 true 才可请求整个 run 退出，拒绝字符串等误型。仅当地依赖、保全、确切许可成立后逐普通文件退出，未知/额外物、未交和失败先保。显式整 run 空目录退出时 manifest 最后处理，不递归清父或其它 run。独立交验所需原件及真实回执归相应合法权威。
+- 工具结果 observed 只证明当次受控入口真实观察（authorizationVerifiedByTool:false），refused 不放行，unknown 或部分作用先保实物和已发生回执，重新取证后由有权接手人处置，不盲重试；若已产生部分退出而清单或空目录操作失败，必须从外部真实工作证和现场取结果，不自动重建或冒完整恢复。真实路径、Windows 重解析点、物理对象及写后读回均需确认；单次预检、同目录名或同管理员身份不证明所有独占、竞态零作用、rawfs 或平台硬拦。任意其他命令/工具可能旁路，不能以本工具绿灯扩大权限或省略独立判定。
+
+独立工程验证须从真实唯一工作树根执行 `node --test test/run-boundary.test.mjs`，明确提供实际获权的 `RUN_BOUNDARY_TEST_CONTEXT`（上述运行身份及当前工作位，真实测试授权回执），实际测试的输入、夹具、输出及具名运行均留在获权的项目 runs，不使用系统临时目录做项目夹具。按实际受检入口核正常同物 I/O、真实非仓与异常同退出码的区分、合法 Git 工作位、拒目标、真实独占竞争、失败中断和接任、未知保留与确切退出；本局部试验不代高影响动作控制、完整工程构建或产品接受。
+
 ## 在原事实处继续
 
 - **局部输入**。明确生产者、消费者、固定对象、交接位置及何时可用。各稿能独立阅读不保证组合后引证可达。接入前取回同一修订，查差异、目标与写位释放，组合后对新对象重验受影响路径。
