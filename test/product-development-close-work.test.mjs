@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import {createHash} from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { diagnoseNativeClose, interpretReadOnly, observeNativeReadiness, createProjectReadiness } from '../scripts/product-development-close-work.mjs'
 
@@ -174,4 +175,88 @@ test('untrusted boolean/callback or a fake resolver without an installed transpo
   const no=await noInstalled.inspect(receipt.binding)
   assert.equal(no.readiness,'UNKNOWN');assert.equal(no.reason,'trusted-source-port-unavailable')
   assert.equal(gateCalls,1)
+})
+
+test('project trusted composition passes v2 C inventory, D local unknown scope, F partial conditions without a write transport',async()=>{
+  const x=extended(), auth=nativeReceipt(), request=auth.binding, r=x.raw.data.repository, i=r.issue,p=x.raw.data.user.projectV2
+  const b={work:request.work,contract:request.contract,scope:request.scope}
+  const hash=v=>createHash('sha256').update(v).digest('hex')
+  const nativeBasis={issue:i.id,project:p.id,item:'fiction-row',field:'fiction-field',
+    issueRevision:'2030-01-01T00:00:00.000Z',lastEditedAt:'2029-12-31T00:00:00.000Z',bodySha256:hash(i.body),
+    rowRevision:'2030-01-01T00:00:00.000Z',optionId:'fiction-review',
+    relationDigest:hash(JSON.stringify({parentPresent:false,subIssues:0,blockedBy:0,blocking:0,relatesTo:0})),
+    eventDigest:hash(JSON.stringify(i.timelineItems)),workflowDigest:hash(JSON.stringify(p.workflows)),
+    mappingDigest:hash(JSON.stringify({statuses:r.planningStatuses,field:p.field}))}
+  const conditionKinds=['prerequisite','successor','exit','relation','prerequisite']
+  const contract={binding:b,effective:true,source:'actual-synthetic-contract',acceptance:'fiction-acceptance',
+    nativeIssue:i.id,nativeProject:p.id,expected:[{id:'expected-a',type:'Outcome',necessity:'REQUIRED',scope:'whole-outcome',
+      criteria:['criterion-a'],obligations:[{criterion:'criterion-a',obligation:'obligation-a'}]},
+      {id:'conditional-b',type:'Artifact',necessity:'CONDITIONAL',scope:'scope-b',criteria:['criterion-b'],
+        obligations:[{criterion:'criterion-b',obligation:'obligation-b'}],applies:false,applicabilityEvidence:'PRIVATE-CONDITIONAL-B'}],
+    conditions:conditionKinds.map((kind,n)=>({id:'condition-'+n,kind}))}
+  const payloads={C:{contract,fulfilments:[],absenceObservations:[],actualVersions:[]},
+    D:{evaluations:[],evaluationAuthorities:[],evidenceAccess:[]},
+    F:{conditions:[{binding:b,id:'condition-0',kind:'prerequisite',state:'SATISFIED',evidence:'condition-observation'}],
+      decision:null,authorization:null,occupancy:null}}
+  const observed=[],accesses=[],nativeCalls=[],grants={native:auth},ports={}
+  let displayLocator=nativeBasis.item
+  for(const channel of ['C','D','F']){
+    const provider='fixture-provider-'+channel,sourceIdentity='fixture-source-'+channel,sourceVersion='fixed-source-v2',
+      scope=channel==='C'?'whole-work':'partial-'+channel
+    grants[channel]={...structuredClone(auth),channel,provider,sourceIdentity,sourceVersion,sourceScope:scope,source:'actual-grant-'+channel}
+    ports[channel]={provider,sourceIdentity,sourceVersion,read({access}){
+      observed.push(channel)
+      const e={channel,provider,binding:structuredClone(request),sourceIdentity,sourceVersion,accessReceipt:access.accessReceipt,accessRevision:access.revision,
+        sourceProof:'source-proof-'+channel,coverageProof:'coverage-proof-'+channel,acquisitionProof:'acquisition-proof-'+channel,
+        complete:false,authorityRevision:'current-authority',observedAt:new Date().toISOString(),nativeBasis:structuredClone(nativeBasis),
+        payload:structuredClone(payloads[channel]),sourceRef:{type:'source-'+channel,namespace:'fixture',objectId:'object-'+channel,
+          version:sourceVersion,locator:'anchor-'+channel,scope,use:'current',asOf:null},
+        applicability:{verdict:'APPLICABLE',sourceIdentity,sourceVersion,locator:'anchor-'+channel,scope,use:'current',asOf:null,
+          decisionRef:'adoption#'+channel,authoritySourceRef:'authority#'+channel,effectiveFrom:'2020-01-01T00:00:00.000Z',effectiveUntil:null}}
+      if(channel==='C'){
+        e.contractVersionRef={type:'ContractVersion',work:b.work,scope:b.scope,version:b.contract,source:contract.source,
+          sourceIdentity,sourceVersion,locator:'anchor-C',authorityRevision:'current-authority',decisionRef:'adoption#C',
+          authoritySourceRef:'authority#C',use:'current',asOf:null,evidence:'actual-contract-observation'}
+        e.inventoryCoverage={binding:b,sourceIdentity,sourceVersion,contractSource:contract.source,authorityRevision:'current-authority',
+          use:'current',asOf:null,complete:true,coverageEvidence:'actual-full-inventory-proof'}
+        e.applicabilityPresentations=[{binding:structuredClone(request),audience:request.actor,purpose:'present-applicability-evidence-locator',
+          result:'conditional-b',expectedScope:'scope-b',sourceIdentity,sourceVersion,authorityRevision:'current-authority',
+          applicabilityEvidence:'PRIVATE-CONDITIONAL-B',projectionEvidence:'independent-display-relation',locator:displayLocator,
+          verdict:'ALLOW',permissionSource:'display-authority',permission:'display-permission',permissionRevision:'display-version',
+          permissionReceipt:'display-receipt',validFrom:'2020-01-01T00:00:00.000Z',validUntil:'2099-01-01T00:00:00.000Z'}]
+      }
+      if(channel==='D')e.partialObservations=[{observationId:'local-report',binding:b,authorityRevision:'current-authority',
+        result:'expected-a',criterion:'criterion-a',obligation:'obligation-a',expectedScope:'whole-outcome',
+        actualObject:{type:'Evidence',namespace:'fixture',objectId:'local-evidence',version:null,locator:'local-object-anchor'},
+        actualScope:{id:null,locator:'actual-local-span'},scopeRelation:'UNKNOWN',scopeRelationEvidence:null,
+        sourceReportedJudgement:'SATISFIED',sourceEvidenceLocator:'independent-report#anchor',reviewer:'reviewer-x',
+        evaluationAuthorityLocator:null,evidenceAccessLocator:null}]
+      return e
+    }}
+  }
+  const control=createProjectReadiness({ports,read:args=>{nativeCalls.push(args);return structuredClone([x.first,x.raw,x.raw,x.last][(nativeCalls.length-1)%4])},
+    resolveAccess:q=>{accesses.push(q.channel);return structuredClone(grants[q.channel])}})
+  const o=await control.inspect(request)
+  assert.equal(o.readiness,'UNKNOWN');assert.equal(o.diagnosticSchemaVersion,2);assert.equal(o.coverage.expectedSetKnown,true)
+  assert.equal(o.contractVersionKnown,true);assert.equal(o.coverage.evaluationRows[0].wholeJudgement,'UNKNOWN')
+  const local=o.coverage.evaluationRows[0].partialObservations[0]
+  assert.equal(local.bindingStatus,'MATCHED');assert.equal(local.actualScope.id,null);assert.equal(local.scopeRelation,'UNKNOWN')
+  assert.equal(o.coverage.conditionRows.length,5);assert.equal(o.coverage.conditionRows[0].sourceReportedState,'SATISFIED')
+  assert.equal(o.coverage.conditionRows.filter(y=>y.structuralCoverage==='MISSING').length,4)
+  assert.equal(o.coverage.conditionCoverageComplete,false)
+  assert.equal(o.actionAuthorized,false);assert.equal(o.nativeMutationAvailable,false);assert.equal(o.dependentRelease,false)
+  assert.deepEqual(observed,['C','D','F','C','D','F']);assert.equal(nativeCalls.length,8)
+  assert.equal(accesses.length,24)
+  assert.ok(nativeCalls.every(a=>a.every(v=>!/\bmutation\b|item-edit|closeIssue|updateIssue/.test(v))))
+  assert.ok(!JSON.stringify(o).includes(i.body))
+  assert.equal(o.coverage.expectedResults[1].applicabilityEvidenceLocator,nativeBasis.item)
+  assert.equal(o.coverage.expectedResults[1].applicable,'NOT_APPLICABLE')
+  displayLocator=auth.revision
+  const withheld=await control.inspect(request)
+  assert.equal(withheld.readiness,'UNKNOWN')
+  assert.equal(withheld.coverage.expectedResults[1].applicabilityEvidenceLocator,null)
+  assert.equal(withheld.coverage.expectedResults[1].applicable,'NOT_APPLICABLE')
+  assert.ok(!JSON.stringify(withheld).includes(auth.revision))
+  assert.equal(nativeCalls.length,16);assert.equal(observed.length,12);assert.equal(accesses.length,48)
+  console.log('PROJECT_DIAGNOSTIC_V2_FIXTURE '+JSON.stringify({nativeCalls:nativeCalls.map(a=>a.slice(0,2)),professionalCalls:observed,accesses,result:o,withheld}))
 })

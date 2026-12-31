@@ -34,6 +34,12 @@ const observation = await readiness.inspect(boundRequest)
 
 The separate `assessClose` and `createCloseWorkControl` interface in [close-work.mjs](../close-work.mjs) consumes actual task conditions and the trusted structured protocol's authority/native/observer ports. It is used in the package's synthetic effect tests. Do not load it as a real write path from the read-only project composition. A real effect needs separately installed and actually approved native transport, independent actual receipt/readback, and the current actual authority; no such real write transport is supplied by this package.
 
+## 逐义务诊断的可信接入（0.2.0 目标契约）
+
+[准备性规格](../specs/close-readiness.md) 定义带 diagnosticSchemaVersion:2 与 coverage 的目标只读输出。原无版本输出、native-readiness-v1、真实受权 transport 和已有完整 D/F 事实契约需保持可区分；在实现可验证前不要当作现成能力。可信组成根的工作是独立取得/绑定真实合同完整义务清单、专业实际观察、评价权与合法证、相依条件，以及前后实际适用与访问事实，不是通过 caller 组装“通过”结果或拿任务 status 代合同。
+
+若 C 只缺实际结果而已真持有整份固定合同，独立真实合同清单覆盖与 C 整体 complete 分立；只知版本而未证清单时明确未知。真实完整的诊断库存允许 CONDITIONAL 明确 `applies:null,applicabilityEvidence:null` 表示适用未证，保持清单可知、输出 required:null/applicable:UNKNOWN，不以 null 通过原完整 assessClose；真实适用证定位只经可信 C envelope 可选 `applicabilityPresentations` 逐记录（具体类型见[准备性规格](../specs/close-readiness.md)）和当前实际受众绑定的独立展示许可，核同工作/合同/义务/源版/真实表示关系、显示时效后以 `applicabilityEvidenceLocator: SafeAtom|null` 输出。非 caller 传受众或 ALLOW，也非原内容读权或原私证；错、缺、拒及展示漂移均 null，原私证的真实适用判断保持，词法安全不授许可。D 的 optional partialObservations 从真实 D 专业观察分别提供具体受检对象、实检作用范围和安全证定位、实际局部判词及其权/证关系，不混入完整 Eval，也不将多个局部范围自动并集成为完整结果。同一合法来源/b/必要稳定键匹配时 bindingStatus=MATCHED，actualScope.id=null 或 scopeRelation=UNKNOWN 仍合法关联局部，非作用包含/评价权/whole 满足；错身份、权未证或来源漂移不得假关联。F 按真实 C 条件对应实际报告；只有一项证时其余逐项缺证，不以 conditions 非空冒覆盖。各源不完整仍可在自身有权作用内真实观察，别为补齐去碰未获权对象。输出消费方按 coverage 的实际已知/局部/缺/冲突读取；只给真实授权的安全诊断，sourceRef 统一在 sources，原始正文/额外自由文本不能透传。由权限许可的读、具体专业评价的权与实际证、机械投影、最终行为授权分别成立；诊断不会授权关闭。
+
 ## Reproduce safe examples and tests
 
 The runnable examples of a genuinely separate simulated authority/source/observer and the actual local effects are [test/toolkit.test.mjs](../test/toolkit.test.mjs), [test/close-work.test.mjs](../test/close-work.test.mjs) and [test/close-work-readiness.test.mjs](../test/close-work-readiness.test.mjs); all are included in the package's `npm test`. They exercise fake stable identities and actual non-sensitive data, not private or production objects. Project integration tests and their explicit fixture preparation are described in [README](../README.md). No hidden transport, system temporary file or new permission should be generated to get a green test.
