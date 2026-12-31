@@ -1,0 +1,17 @@
+{
+  "name": "product-development-spec-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic, declared-scope Product Development Specs diagnostics",
+  "exports": {
+    ".": "./index.mjs",
+    "./cli": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/toolkit.test.mjs"
+  }
+}

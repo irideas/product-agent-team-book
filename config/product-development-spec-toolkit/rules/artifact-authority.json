@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "domainId": "artifact-authority",
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "authority-reference-consumer",
+      "version": "1.0.0",
+      "scopeId": "declared-artifact-authority-relations",
+      "triggers": [
+        "before-formal-handoff",
+        "before-formal-authority-use",
+        "before-formal-historical-reference-use"
+      ],
+      "effect": "diagnostic-only",
+      "description": "核对独立预期与实读固定版的权威入口、必要规则引用、类型、版次、取路、用途及已声明关系；变更、缺证、冲突与未预列关系单列。不给业务授权，不读取引用目标，不代替专业含义、完整覆盖或实际生效判断。历史用途另按合法历史时点的固定权源声明及当前获权取得，不冒当前。",
+      "checker": {
+        "id": "authority-reference-v2",
+        "version": "2.0.0"
+      }
+    }
+  ]
+}

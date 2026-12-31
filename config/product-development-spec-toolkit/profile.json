@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "profileId": "book-authority-diagnostics",
+  "version": "1.0.0",
+  "projectKey": "product-agent-team-book",
+  "purpose": "本项目正式交件和正式权威引用前，诊断独立权源预期与真实受检版本之间的已声明必要关系，仅用于该机械检查。",
+  "include": [
+    {
+      "path": "rules/artifact-authority.json",
+      "domainId": "artifact-authority",
+      "version": "1.0.0"
+    }
+  ],
+  "triggers": [
+    {
+      "id": "before-formal-handoff",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "id": "before-formal-authority-use",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "id": "before-formal-historical-reference-use",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "id": "ordinary-independent-research",
+      "requiredRuleIds": []
+    }
+  ]
+}
