@@ -1,12 +1,17 @@
 import type { ConfigEnv } from 'vite'
 import { defineConfigWithTheme, type DefaultTheme } from 'vitepress'
+import path from 'node:path'
+import { requireBookSourceSelection, installBookReferenceGuard } from './book-source-selection.mjs'
 
 // 此处保留已经形成的通用站点技术配置方法；当前没有已接收的新版书目或查阅输入。
 function manuscripts(items: DefaultTheme.SidebarItem[]): string[] {
-  return items.flatMap(({ link, items }) => [
-    ...(link ? [link.slice(1) + (link.endsWith('/') ? 'index.md' : '.md')] : []),
-    ...manuscripts(items ?? [])
-  ])
+  return items.flatMap(({ link, items }) => {
+    if (link && !/^\/(?:[a-z0-9][a-z0-9-]*\/)*[a-z0-9][a-z0-9-]*\/?$/.test(link)) {
+      throw new Error('Invalid selected book navigation route.')
+    }
+    return [...(link ? [link.slice(1) + (link.endsWith('/') ? 'index.md' : '.md')] : []),
+      ...manuscripts(items ?? [])]
+  })
 }
 
 type Lookup = DefaultTheme.SidebarItem & { text: string; link: string }
@@ -28,20 +33,42 @@ function buildIdentity(started: Date): BookBuild {
 
 // 后继实际技术设计认可这些机制后，由获准的新书目和查阅对象提供真实参数。
 // 此工厂不决定专业内容范围、阅读任务或是否允许制造。
-export function configureBook({ command }: ConfigEnv, sidebar: DefaultTheme.SidebarItem[], lookup: Lookup) {
+export async function configureBook({ command }: ConfigEnv, sidebar: DefaultTheme.SidebarItem[], lookup: Lookup, selection: unknown) {
+  // A real host must first establish the accepted complete source, separate
+  // publication authority, and current controlled projection. The default
+  // exported configuration below still cannot load any book.
+  const plan = await requireBookSourceSelection(selection)
+  if (command !== 'build') throw new Error('Accepted-source development serving is not enabled by this construction slice.')
   const referencePages = manuscripts([lookup])
-  const readingSearchPages = new Set([...manuscripts(sidebar), ...referencePages])
-  const selected = new Set([...readingSearchPages, 'changelog.md'])
+  const readingPages = manuscripts(sidebar)
+  const sameSet = (actual: string[], expected: string[]) => actual.length === expected.length &&
+    new Set(actual).size === actual.length && actual.every(x => expected.includes(x))
+  if (!sameSet(referencePages, plan.lookup) || !sameSet(readingPages, plan.reading)) {
+    throw new Error('Book navigation and the admitted source inventory differ.')
+  }
+  const readingSearchPages = new Set([...readingPages, ...referencePages])
+  const runRoot = path.dirname(plan.srcDir)
   // 只在实际构建配置这次求值时取时；预览和旧原件不重新取时。
   const bookBuild = command === 'build' ? buildIdentity(new Date()) : null
   return defineConfigWithTheme<BookTheme>({
+  srcDir: plan.srcDir,
+  srcExclude: plan.srcExclude,
+  // No automatic nested config discovery or arbitrary path rewrite.
+  additionalConfig: {},
+  outDir: path.join(runRoot, 'build-output'),
+  cacheDir: path.join(runRoot, 'framework-cache'),
   lang: 'zh-CN',
   title: '探索 Personal Agent 组织 Agent Team 开展自主产品开发',
   appearance: false,
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/mark.svg' }]],
   markdown: {
+    html: false,
+    attrs: false,
+    include: false,
+    snippet: false,
     container: { customContainers: { 'book-case': '本书实录' } },
     config(md) {
+      installBookReferenceGuard(md, plan)
       const render = md.renderer.rules.image!
       md.renderer.rules.image = (tokens, index, ...args) => {
         const image = render(tokens, index, ...args)
@@ -58,23 +85,20 @@ export function configureBook({ command }: ConfigEnv, sidebar: DefaultTheme.Side
     }
   },
   vite: {
+    publicDir: plan.publicDir,
+    cacheDir: path.join(runRoot, 'vite-cache'),
     server: { strictPort: true },
     plugins: [{
       name: 'selected-book-pages',
-      apply: 'serve',
-      configureServer(server) {
-        // 开发服务器默认对任意 .html 返回同一个外壳，亦可直接请求未选的旧稿。
-        server.middlewares.use((req, res, next) => {
-          const path = decodeURI((req.url ?? '').split('?')[0]).slice(1)
-          const inReading = path.startsWith('chapters/') || path.startsWith(lookup.link.slice(1))
-          const extensionlessPage = inReading && !path.startsWith('chapters/assets/') && !path.endsWith('/') &&
-            !path.split('/').at(-1)?.includes('.')
-          if (!path.endsWith('/') && !/\.(html|md)$/.test(path) && !extensionlessPage) return next()
-          const file = path.endsWith('/') ? path + 'index.md' : extensionlessPage ? path + '.md' : path.replace(/\.html$/, '.md')
-          if (selected.has(file)) return next()
-          res.statusCode = 404
-          res.end('Not Found')
-        })
+      enforce: 'pre',
+      async buildStart() {
+        // Still a cooperative current-run boundary, not an OS sandbox.
+        await requireBookSourceSelection(selection)
+      },
+      configResolved(config) {
+        if (path.resolve(config.publicDir) !== path.resolve(plan.publicDir)) {
+          throw new Error('Vite public resource root differs from the admitted projection.')
+        }
       }
     }]
   },
