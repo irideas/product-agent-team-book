@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800" role="img" aria-labelledby="figure-title figure-description" xml:lang="zh-CN">
+<title id="figure-title">查到同一项准备结果，各自回到哪里</title>
+<desc id="figure-description">想知道项目经理在发布阶段负责什么，可以从职业选阶段，也可以从阶段选职业。两种查法都能找到他主责的准备工作。若先从“协调开放评议并核准备情况”这项活动查起，也能找到要达到的结果。想知道证据怎样才够，可以从“发布准备与受控开放”这项实践进入。两条路都查“开放判断准备已充分”，共用第23章第1节的解释。
+
+项目经理组织准备。独立材料包是判断所用的工件。即使有文件，缺少关键风险情况仍可能准备不足。只有本次适用最小可行产品的加速方式、负有相应职责的产品负责人和技术负责人已实际直接商议是否开放、判断依据充分，才可省独立材料包。双方能联系、只谈过部署或已谈开放却缺依据，都不满足条件。
+
+另一项结果是有权者决定是否开放。职业参照由产品负责人主责，产品发起人和发布经理共同承担。谁能对本次范围作决定，须另核授权及保留事项。准备充分可以支持准许、暂缓或附条件开放。若项目经理的准备职责被接到开放决定上，即使打开的是同一节，也会误导读者。
+
+看完解释退一步，先回到准备结果中刚才打开解释的地方。下一步随原路走。直接从职业交点来的，回项目经理在发布阶段的主责选择处。经过活动详情的，先回活动中打开结果的地方，再回原交点。由实践来的，回原实践问题。键盘焦点应落在各次实际选择处，读者能从那里继续。只回职业总表会丢失阶段。若直接打开目标，没有这次来路，就从当前内容或目录继续。</desc>
+<defs>
+  <marker id="solid-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#44566b"/></marker>
+  <marker id="read-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#126092"/></marker>
+  <marker id="return-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#21634d"/></marker>
+</defs>
+<style>
+  text { font-family: "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif; fill:#172d43; font-size:24px; }
+  .title { font-size:42px; font-weight:700; }
+  .subtitle { font-size:24px; fill:#435970; }
+  .section { font-size:29px; font-weight:700; fill:#153f64; }
+  .heading { font-size:28px; font-weight:700; }
+  .strong { font-size:24px; font-weight:700; }
+  .body { font-size:24px; }
+  .small { font-size:23px; }
+  .muted { font-size:23px; fill:#435970; }
+  .legend { font-size:23px; font-weight:600; }
+  .line-label { font-size:23px; font-weight:600; paint-order:stroke; stroke:#fff; stroke-width:7px; stroke-linejoin:round; }
+  .return-label { font-size:23px; font-weight:600; fill:#21634d; paint-order:stroke; stroke:#fff; stroke-width:7px; stroke-linejoin:round; }
+  .warn { font-size:23px; font-weight:600; fill:#862b27; }
+  .background { fill:#f4f7fb; }
+  .panel { fill:#fff; stroke:#c9d6e2; stroke-width:2; }
+  .entry { fill:#eaf3fb; stroke:#7cabc7; stroke-width:2; }
+  .practice { fill:#eef7f3; stroke:#7fae99; stroke-width:2; }
+  .activity { fill:#fff; stroke:#7cabc7; stroke-width:2; }
+  .central { fill:#d8edf9; stroke:#17648c; stroke-width:3; }
+  .artifact { fill:#fff7e8; stroke:#c89948; stroke-width:2; }
+  .decision { fill:#eaeef8; stroke:#8a99c3; stroke-width:2; }
+  .target { fill:#fff; stroke:#17648c; stroke-width:3; }
+  .subpanel { fill:#f9fbfd; stroke:#c9d6e2; stroke-width:2; }
+  .warning { fill:#fff4f1; stroke:#c98b83; stroke-width:2; }
+  .pill { fill:#fff; stroke:#8a99c3; stroke-width:1.5; }
+  .position { fill:#f1f7f5; stroke:#8ab8a3; stroke-width:2; }
+  .return-row { fill:#fff; stroke:#c9ddd4; stroke-width:1.5; }
+  .relation,.read,.return { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .relation { stroke:#44566b; stroke-width:3; }
+  .read { stroke:#126092; stroke-width:3.5; }
+  .return { stroke:#21634d; stroke-width:3; stroke-dasharray:10 8; }
+  .divider { stroke:#c9d6e2; stroke-width:2; }
+</style>
+<rect x="0" y="0" width="1200" height="1800" rx="0" class="background"/>
+<g id="heading-and-legend">
+<text x="52" y="66" class="title" text-anchor="start">查到同一项准备结果，各自回到哪里</text>
+<text x="52" y="105" class="subtitle" text-anchor="start">第19章 · 职业与实践共用知识，实际来路分别保留</text>
+<path d="M55 145 H115" class="relation" marker-end="url(#solid-arrow)"/>
+<text x="128" y="153" class="legend" text-anchor="start">责任 / 依据 / 对象</text>
+<path d="M431 145 H491" class="read" marker-end="url(#read-arrow)"/>
+<text x="503" y="153" class="legend" text-anchor="start">查：读者实际选择</text>
+<path d="M821 145 H881" class="return" marker-end="url(#return-arrow)"/>
+<text x="894" y="153" class="legend" text-anchor="start">本次返回：沿原触发处</text>
+</g>
+<rect x="36" y="176" width="1128" height="1106" rx="20" class="panel"/>
+<text x="58" y="214" class="section" text-anchor="start">01  两条来路，共用一项准备结果</text>
+<g id="career-practice-entries">
+<rect x="56" y="238" width="530" height="90" rx="16" class="entry"/>
+<text x="80" y="271" class="strong" text-anchor="start">职业问题</text>
+<text x="80" y="306" class="heading" text-anchor="start">项目经理在发布阶段主责什么？</text>
+<rect x="650" y="238" width="494" height="90" rx="16" class="practice"/>
+<text x="674" y="271" class="strong" text-anchor="start">实践问题</text>
+<text x="674" y="306" class="strong" text-anchor="start">发布准备与受控开放，证据怎样才够？</text>
+<path d="M320 328 V370" class="read" marker-end="url(#read-arrow)"/>
+<text x="330" y="358" class="line-label" text-anchor="start">查职责</text>
+<path d="M900 328 V370" class="read" marker-end="url(#read-arrow)"/>
+<text x="912" y="358" class="line-label" text-anchor="start">查实践</text>
+<rect x="56" y="370" width="530" height="90" rx="16" class="entry"/>
+<text x="80" y="405" class="heading" text-anchor="start">项目经理 × 发布阶段（Launch）</text>
+<text x="80" y="439" class="small" text-anchor="start">职业查阶段 / 阶段查职业：同一交点</text>
+<rect x="650" y="370" width="494" height="90" rx="16" class="practice"/>
+<text x="674" y="405" class="heading" text-anchor="start">P19  发布准备与受控开放</text>
+<text x="674" y="439" class="small" text-anchor="start">本次实践问题：证据怎样才够？</text>
+<path d="M265 460 V505" class="relation" marker-end="url(#solid-arrow)"/>
+<text x="280" y="493" class="line-label" text-anchor="start">主责</text>
+<rect x="56" y="505" width="444" height="105" rx="16" class="activity"/>
+<text x="80" y="547" class="heading" text-anchor="start">协调开放评议并核准备情况</text>
+<text x="80" y="583" class="muted" text-anchor="start">组织准备，不等于批准</text>
+<path d="M280 610 V655 H466 V706" class="relation" marker-end="url(#solid-arrow)"/>
+<text x="357" y="645" class="line-label" text-anchor="middle">要达到</text>
+<path d="M500 555 H520 V706" class="read" marker-end="url(#read-arrow)"/>
+<text x="512" y="630" class="line-label" text-anchor="end">查准备结果</text>
+<path d="M586 415 H610 V706" class="read" marker-end="url(#read-arrow)"/>
+<text x="622" y="522" class="line-label" text-anchor="start">直接查准备结果</text>
+<path d="M946 460 V647 H732 V706" class="read" marker-end="url(#read-arrow)"/>
+<text x="959" y="575" class="line-label" text-anchor="start">查准备结果</text>
+</g>
+<g id="three-distinct-professional-objects">
+<rect x="55" y="706" width="280" height="116" rx="16" class="artifact"/>
+<text x="195" y="746" class="heading" text-anchor="middle">独立材料包</text>
+<text x="195" y="781" class="body" text-anchor="middle">工件（Artifact）</text>
+<rect x="430" y="706" width="340" height="116" rx="16" class="central"/>
+<text x="600" y="746" class="heading" text-anchor="middle">开放判断准备已充分</text>
+<text x="600" y="781" class="small" text-anchor="middle">唯一准备结果（Outcome）</text>
+<rect x="865" y="706" width="280" height="116" rx="16" class="decision"/>
+<text x="1005" y="746" class="heading" text-anchor="middle">是否开放的决定</text>
+<text x="1005" y="781" class="small" text-anchor="middle">另一项实际结果</text>
+<path d="M335 766 H430" class="relation" marker-end="url(#solid-arrow)"/>
+<text x="382" y="744" class="line-label" style="font-size:21px;stroke-width:4px" text-anchor="middle">提供依据</text>
+<path d="M770 766 H865" class="relation" marker-end="url(#solid-arrow)"/>
+<text x="818" y="744" class="line-label" style="font-size:21px;stroke-width:4px" text-anchor="middle">支持判断</text>
+</g>
+<g id="evidence-package-conditions">
+<rect x="55" y="846" width="447" height="408" rx="16" class="subpanel"/>
+<text x="76" y="883" class="heading" text-anchor="start">省独立材料包：同时满足</text>
+<text x="76" y="927" class="strong" text-anchor="start">①</text>
+<text x="109" y="927" class="body" text-anchor="start"><tspan x="109" dy="0">本次最小可行产品的</tspan><tspan x="109" dy="29">加速方式适用</tspan></text>
+<text x="76" y="1002" class="strong" text-anchor="start">②</text>
+<text x="109" y="1002" class="body" text-anchor="start"><tspan x="109" dy="0">具责的产品负责人和技术负责人</tspan><tspan x="109" dy="29">已实际直接商议是否开放</tspan></text>
+<text x="76" y="1077" class="strong" text-anchor="start">③</text>
+<text x="109" y="1077" class="body" text-anchor="start">判断依据充分</text>
+<path d="M76 1095 H481" class="divider"/>
+<text x="76" y="1124" class="warn" text-anchor="start"><tspan x="76" dy="0">反例：能联系却未谈；仅谈部署；</tspan><tspan x="76" dy="28">谈过开放却依据不足。</tspan></text>
+<text x="76" y="1190" class="strong" text-anchor="start"><tspan x="76" dy="0">文件齐但关键风险情况不明，</tspan><tspan x="76" dy="29">仍可能准备不足。</tspan></text>
+</g>
+<g id="actual-explanation-and-common-return">
+<path d="M568 822 V937" class="read" marker-end="url(#read-arrow)"/>
+<text x="578" y="870" class="line-label" text-anchor="start">查判断依据</text>
+<path d="M744 937 V822" class="return" marker-end="url(#return-arrow)"/>
+<text x="734" y="906" class="return-label" text-anchor="end">本次返回 ①</text>
+<rect x="519" y="937" width="276" height="118" rx="16" class="target"/>
+<text x="657" y="971" class="heading" text-anchor="middle">23.1</text>
+<text x="657" y="1004" class="body" text-anchor="middle"><tspan x="657" dy="0">什么证据足以</tspan><tspan x="657" dy="29">作决定（准备解释）</tspan></text>
+<rect x="519" y="1090" width="276" height="164" rx="16" class="warning"/>
+<text x="657" y="1127" class="warn" text-anchor="middle">反例：准备误接决定</text>
+<text x="657" y="1167" class="body" text-anchor="middle"><tspan x="657" dy="0">即使打开同一节，</tspan><tspan x="657" dy="30">仍查错了实际结果。</tspan></text>
+</g>
+<g id="decision-authority-and-choices">
+<rect x="815" y="846" width="330" height="408" rx="16" class="subpanel"/>
+<text x="836" y="883" class="heading" text-anchor="start">决定的参照分工</text>
+<text x="836" y="920" class="body" text-anchor="start"><tspan x="836" dy="0">产品负责人主责</tspan><tspan x="836" dy="29">产品发起人、发布经理</tspan><tspan x="836" dy="29">共同承担</tspan></text>
+<rect x="831" y="1010" width="298" height="82" rx="10" class="decision"/>
+<text x="980" y="1043" class="strong" text-anchor="middle">当次有效授权及保留事项</text>
+<text x="980" y="1075" class="small" text-anchor="middle">限定具体决定者和范围</text>
+<rect x="830" y="1108" width="76" height="39" rx="8" class="pill"/>
+<text x="868" y="1135" class="strong" text-anchor="middle">准许</text>
+<rect x="913" y="1108" width="76" height="39" rx="8" class="pill"/>
+<text x="951" y="1135" class="strong" text-anchor="middle">暂缓</text>
+<rect x="996" y="1108" width="133" height="39" rx="8" class="pill"/>
+<text x="1062" y="1135" class="strong" text-anchor="middle">附条件开放</text>
+<text x="836" y="1179" class="strong" text-anchor="start">准备充分仍可暂缓</text>
+<text x="836" y="1212" class="warn" text-anchor="start"><tspan x="836" dy="0">材料、组织行为或查阅</tspan><tspan x="836" dy="27">均不能推导批准权</tspan></text>
+</g>
+<rect x="36" y="1302" width="1128" height="478" rx="20" class="panel"/>
+<g id="actual-return-positions">
+<text x="58" y="1340" class="section" text-anchor="start">02  只恢复实际走过的查阅路径</text>
+<text x="58" y="1376" class="subtitle" text-anchor="start">每次恢复相应触发处和可接续的键盘焦点；下方都是位置，不是新增成果。</text>
+<rect x="66" y="1400" width="330" height="68" rx="16" class="position"/>
+<text x="231" y="1442" class="heading" text-anchor="middle">23.1 中的准备解释</text>
+<rect x="670" y="1400" width="464" height="68" rx="16" class="position"/>
+<text x="902" y="1429" class="strong" text-anchor="middle">准备结果中本次</text>
+<text x="902" y="1457" class="strong" text-anchor="middle">打开解释的位置</text>
+<path d="M396 1434 H670" class="return" marker-end="url(#return-arrow)"/>
+<text x="533" y="1425" class="return-label" text-anchor="middle">本次返回 ①</text>
+<rect x="66" y="1491" width="262" height="64" rx="16" class="return-row"/>
+<text x="197" y="1532" class="strong" text-anchor="middle">职业：直接选结果</text>
+<path d="M328 1523 H512" class="return" marker-end="url(#return-arrow)"/>
+<text x="420" y="1514" class="return-label" text-anchor="middle">本次返回 ②</text>
+<rect x="512" y="1491" width="622" height="64" rx="16" class="position"/>
+<text x="823" y="1532" class="body" text-anchor="middle">回原交点：发布阶段的主责选择处</text>
+<rect x="66" y="1570" width="262" height="64" rx="16" class="return-row"/>
+<text x="197" y="1611" class="strong" text-anchor="middle">职业：经过活动详情</text>
+<path d="M328 1602 H472" class="return" marker-end="url(#return-arrow)"/>
+<text x="400" y="1593" class="return-label" text-anchor="middle">返回 ②</text>
+<rect x="472" y="1570" width="289" height="64" rx="16" class="position"/>
+<text x="616" y="1611" class="body" text-anchor="middle">回活动引出结果处</text>
+<path d="M761 1602 H884" class="return" marker-end="url(#return-arrow)"/>
+<text x="822" y="1593" class="return-label" text-anchor="middle">返回 ③</text>
+<rect x="884" y="1570" width="250" height="64" rx="16" class="position"/>
+<text x="1009" y="1611" class="body" text-anchor="middle">再回原交点</text>
+<rect x="66" y="1649" width="262" height="64" rx="16" class="return-row"/>
+<text x="197" y="1690" class="strong" text-anchor="middle">实践：P19</text>
+<path d="M328 1681 H512" class="return" marker-end="url(#return-arrow)"/>
+<text x="420" y="1672" class="return-label" text-anchor="middle">本次返回 ②</text>
+<rect x="512" y="1649" width="622" height="64" rx="16" class="position"/>
+<text x="823" y="1690" class="body" text-anchor="middle">只回本次原实践问题</text>
+<text x="66" y="1741" class="warn" text-anchor="start">反例：返回职业总表，仍丢失发布阶段。</text>
+<text x="66" y="1768" class="strong" text-anchor="start">无可靠同版来路：保留当前目标和继续入口，不猜上一步。</text>
+</g>
+</svg>
