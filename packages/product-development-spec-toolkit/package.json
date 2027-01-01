@@ -12,6 +12,6 @@
     "node": ">=24.0.0"
   },
   "scripts": {
-    "test": "node --test --test-concurrency=1 test/toolkit.test.mjs test/close-work.test.mjs test/close-work-readiness.test.mjs test/formal-reference-handoff.test.mjs"
+    "test": "node --test --test-concurrency=1 test/toolkit.test.mjs test/close-work.test.mjs test/close-work-readiness.test.mjs test/formal-reference-handoff.test.mjs test/source-metadata-observation.test.mjs"
   }
 }

@@ -18,18 +18,21 @@ node scripts/product-development-lint.mjs --profile config/product-development-s
 
 关项与准备性为可信组成根中的实际 ESM API，见 [组成根说明](docs/composition.md) 和以下规格。从根执行实际已有的 `node scripts/product-development-close-work.mjs --help` 可取得只读入口；真实 metadata 只读命令需先有实际授权，不能作为关项或准备性证明。未建立真实可信来源/运输不默认获取 body，不伪造 READY。
 
+声明式来源元信息观察在包内独立使用：repo-relative ESM `import {observeDeclaredSourceMetadata} from "./packages/product-development-spec-toolkit/source-metadata-observation.mjs"`（仓根调用者），传实际获权取得的固定 UTF-8 bytes、独立 expected 原件身份/版本/字节/SHA-256、明确格式及可选字面 targets。见[完整输入、示例、覆盖及错误契约](specs/source-metadata-observation.md)。接口不获取文件或 URL、不判断权限或当前效力、不调用旧检查器，无 CLI；使用者先核实际许可，部分/未知不得冒完整，是否实际需要此能力从正式权源另判。
+
 ## 规格和验证
 
 - [包及共同契约](specs/toolkit.md)
 - [权威关系诊断](specs/authority-reference.md)
+- [声明式来源元信息观察](specs/source-metadata-observation.md)（包内 repo-relative ESM 纯观察接口、真实固定字节及范围诊断；不作为必跑门）
 - [工作关项及传播](specs/close-work.md)
 - [工作关项准备性](specs/close-readiness.md)
 - [正式引用交件](specs/formal-reference-handoff.md)
 - [可信组成根](docs/composition.md)
 
-在包目录 `npm test` 实际覆盖 `test/toolkit.test.mjs`、`test/close-work.test.mjs`、`test/close-work-readiness.test.mjs`、`test/formal-reference-handoff.test.mjs` 四组，仅合成/决定性验证；不创建真实工作、写 GitHub 或启用产品。
+在包目录 `npm test` 实际覆盖 `test/toolkit.test.mjs`、`test/close-work.test.mjs`、`test/close-work-readiness.test.mjs`、`test/formal-reference-handoff.test.mjs`、`test/source-metadata-observation.test.mjs` 五组，仅合成/决定性验证；不创建真实工作、写 GitHub 或启用产品。
 
-从仓根进行完整 Toolkit 验证（包全部四组及三个根真实项目接线）：
+从仓根进行完整 Toolkit 验证（包全部五组及四个根真实项目接线）：
 ```sh
 npm run test:toolkit
 ```
