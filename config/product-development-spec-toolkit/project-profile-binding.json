@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "projectKey": "product-agent-team-book",
+  "professionalProfileKey": "book-development-profile",
+  "declaredProfessionalProfileVersion": "3",
+  "declaration": "candidate",
+  "projection": {
+    "profilePath": "profile.json",
+    "profileId": "book-authority-diagnostics",
+    "profileVersion": "1.0.0",
+    "domainPath": "rules/artifact-authority.json",
+    "domainId": "artifact-authority",
+    "domainVersion": "1.0.0",
+    "ruleId": "authority-reference-consumer",
+    "ruleVersion": "1.0.0",
+    "scopeId": "declared-artifact-authority-relations",
+    "checkerId": "authority-reference-v2",
+    "checkerVersion": "2.0.0",
+    "effect": "diagnostic-only"
+  },
+  "triggers": [
+    {
+      "trigger": "before-formal-handoff",
+      "mode": "current",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "trigger": "before-formal-authority-use",
+      "mode": "current",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "trigger": "before-formal-historical-reference-use",
+      "mode": "historical",
+      "requiredRuleIds": [
+        "authority-reference-consumer"
+      ]
+    },
+    {
+      "trigger": "ordinary-independent-research",
+      "mode": "independent",
+      "requiredRuleIds": []
+    }
+  ]
+}
