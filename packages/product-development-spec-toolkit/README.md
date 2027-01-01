@@ -14,6 +14,8 @@ node scripts/product-development-lint.mjs --profile config/product-development-s
 
 对实际适用的正式交件/引用，使用该 CLI 的 `--stdin` 传入独立合法取得的严格 JSON `{expected,actual}`，或 `--expected <获权绝对路径> --actual <获权绝对路径>` 两份独立原件。0/2/3 分别表达机械匹配或不适用、已证差、未知，没有任何行动授权含义。[权威关系规格](specs/authority-reference.md) 给出完整输入。
 
+正式引用交件为可信宿主中的仓内 ESM `createFormalReferenceHandoff`，固定项目接线 `createProjectFormalReferenceHandoff` 复用既有权威诊断的实际配置/同版 CLI；仅合成 Pages 作用与独立证的受控接口，不安装真实 Pages 写端口或宣称当前正式采用。详见 [正式引用交件规格](specs/formal-reference-handoff.md) 与 [组成根说明](docs/composition.md)。
+
 关项与准备性为可信组成根中的实际 ESM API，见 [组成根说明](docs/composition.md) 和以下规格。从根执行实际已有的 `node scripts/product-development-close-work.mjs --help` 可取得只读入口；真实 metadata 只读命令需先有实际授权，不能作为关项或准备性证明。未建立真实可信来源/运输不默认获取 body，不伪造 READY。
 
 ## 规格和验证
@@ -22,11 +24,12 @@ node scripts/product-development-lint.mjs --profile config/product-development-s
 - [权威关系诊断](specs/authority-reference.md)
 - [工作关项及传播](specs/close-work.md)
 - [工作关项准备性](specs/close-readiness.md)
+- [正式引用交件](specs/formal-reference-handoff.md)
 - [可信组成根](docs/composition.md)
 
-在包目录 `npm test` 实际覆盖 `test/toolkit.test.mjs`、`test/close-work.test.mjs`、`test/close-work-readiness.test.mjs` 三组，仅合成/决定性验证；不创建真实工作、写 GitHub 或启用产品。
+在包目录 `npm test` 实际覆盖 `test/toolkit.test.mjs`、`test/close-work.test.mjs`、`test/close-work-readiness.test.mjs`、`test/formal-reference-handoff.test.mjs` 四组，仅合成/决定性验证；不创建真实工作、写 GitHub 或启用产品。
 
-从仓根进行完整 Toolkit 验证（包全部三组及两个根真实项目接线）：
+从仓根进行完整 Toolkit 验证（包全部四组及三个根真实项目接线）：
 ```sh
 npm run test:toolkit
 ```

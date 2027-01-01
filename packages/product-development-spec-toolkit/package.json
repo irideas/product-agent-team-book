@@ -1,6 +1,6 @@
 {
   "name": "product-development-spec-toolkit",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Deterministic, declared-scope Product Development Specs diagnostics",
@@ -12,6 +12,6 @@
     "node": ">=24.0.0"
   },
   "scripts": {
-    "test": "node --test --test-concurrency=1 test/toolkit.test.mjs test/close-work.test.mjs test/close-work-readiness.test.mjs"
+    "test": "node --test --test-concurrency=1 test/toolkit.test.mjs test/close-work.test.mjs test/close-work-readiness.test.mjs test/formal-reference-handoff.test.mjs"
   }
 }
