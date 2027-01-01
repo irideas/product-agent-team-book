@@ -3,6 +3,7 @@ import { useData, useRouter } from 'vitepress'
 import { h, nextTick, onMounted } from 'vue'
 import FigureDialog from './FigureDialog.vue'
 import './reading.css'
+import { citationAddress, installCitationHistory } from './citation-history.mjs'
 
 // 只认本次同标签跳转中的原引证。链接文字和目的相同时再用所在节区分。
 function citations() {
@@ -41,77 +42,116 @@ function resumeVisibleText(restoredLink?: HTMLAnchorElement) {
   }
 }
 
-function resumeCitation(router: ReturnType<typeof useRouter>) {
-  let source: { origin: string, section: string, text: string, target: string } | undefined
-  // 原生 go 调用 before，历史遍历只调用 after。刷新后不保留来源。
-  let returning = false
-  // 仅跟踪仍由本次自动返焦持有的链接。读者移开再选回，就不再接管。
-  let restoredLink: HTMLAnchorElement | undefined
-  router.onBeforeRouteChange = href => {
-    returning = false
-    source = undefined
-    const link = document.activeElement
-    if (!(link instanceof HTMLAnchorElement) || !link.hash || link.classList.contains('header-anchor')) return
-    if (link.origin !== location.origin || link.search || link.href !== new URL(href, location.href).href) return
-    const citation = citations().find(item => item.link === link)
-    if (citation) source = {
-      origin: location.href, section: citation.section, text: link.innerText, target: link.href
-    }
-  }
-  // VitePress 在 window 捕获点击并调用 before，同址时只滚动。只为本次
-  // 真实正文引证补上它省略的原生历史步，按路由器的格式保存来源滚动位置。
-  document.addEventListener('click', event => {
-    if (!event.isTrusted || !event.defaultPrevented || event.button !== 0 ||
-      event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
-    const link = event.target instanceof Element && event.target.closest('a')
-    if (!link || link !== document.activeElement || !source || link.href !== source.target ||
-      source.origin !== source.target || !link.closest('main p, main li, main td')) return
-    history.replaceState({ ...history.state, scrollPosition: window.scrollY }, '')
-    history.pushState({}, '', link.href)
-  })
+type CitationOccurrence = {
+  version: string, page: string, origin: string, target: string,
+  section: string, ordinal: number, inventory: string[]
+}
 
-  // 同址无法从 URL 区别去程和后退。仅在浏览器真实遍历时复用同一份来源。
-  window.addEventListener('popstate', event => {
-    // 地址栏直接换锚等空状态不经路由器的 after，不能遗留一次后退。
-    returning = event.state !== null
-    if (!returning) source = undefined
-  })
-  router.onAfterRouteChange = () => {
-    const backNavigation = returning
-    returning = false
-    if (!source) {
-      // 路由器在 nextTick 才恢复滚动。换页时此刻占位可能还在视口顶部。
-      if (backNavigation && history.state?.scrollPosition > 0) {
-        const active = document.activeElement
-        nextTick(() => {
-          if (window.scrollY > 0 && document.activeElement === active) resumeVisibleText(restoredLink)
-        })
-      }
-      return
-    }
-    if (!backNavigation && location.href === source.target) return
-    const back = source
-    source = undefined
-    if (location.href !== back.origin) return
-    const active = document.activeElement
-    // 同页查证时框架恢复滚动，但焦点可留在刚查过的标题。只接回这一次，
-    // 不抢走读者已移到其他链接、菜单或控件上的焦点。
-    const target = new URL(back.target)
-    const atHeading = target.pathname === location.pathname &&
-      active?.matches('main :is(h2,h3)') && target.hash === '#' + active.id
-    const atOrigin = target.pathname === location.pathname &&
-      active?.matches('main :is(h2,h3)') && location.hash === '#' + active.id
-    if (!atHeading && !atOrigin && active !== document.body && !isRoutePlaceholder(active)) return
-    const matches = citations().filter(({ section, link }) =>
-      section === back.section && link.href === back.target && link.innerText === back.text)
-    if (matches.length !== 1) return
-    const { link } = matches[0]
-    link.focus({ preventScroll: true })
-    if (document.activeElement === link) {
-      restoredLink = link
-      link.addEventListener('blur', () => { restoredLink = undefined }, { once: true })
-    }
+function resumeCitation(router: ReturnType<typeof useRouter>, data: ReturnType<typeof useData>) {
+  const cleanUrls = data.site.value.cleanUrls === true
+  const address = (href: string) => citationAddress(href, location.href, cleanUrls)
+  const build = () => {
+    const v = data.theme.value.bookBuild?.at
+    return typeof v === 'string' && v ? v : null
   }
+  // The build gate, not this code, selects the real complete accepted source.
+  // A build identity here separates document occurrences; it grants nothing.
+  function routeMatches(href: string) {
+    if (!build() || address(location.href) !== href) return false
+    try {
+      const url = new URL(href), p = data.page.value
+      const routeURL = new URL(router.route.path, location.origin)
+      if (!p.relativePath || p.isNotFound || router.route.data.relativePath !== p.relativePath ||
+          routeURL.origin !== url.origin || router.route.query !== url.search ||
+          router.route.hash !== decodeURIComponent(url.hash)) return false
+      const pageURL = new URL('/' + p.relativePath.replace(/\.md$/, ''), location.origin)
+      return new URL(address(pageURL.href) || 'about:blank').pathname === url.pathname &&
+        new URL(address(routeURL.href) || 'about:blank').pathname === url.pathname
+    } catch { return false }
+  }
+  const eligible = (link: HTMLAnchorElement) =>
+    link.hash && !link.search && link.origin === location.origin &&
+    !link.classList.contains('header-anchor') && !link.hasAttribute('target') &&
+    !link.hasAttribute('download') && !link.closest('.vp-raw') &&
+    !!link.closest('main p, main li, main td') && !!address(link.href)
+  const sectionLinks = (section: string) => citations().filter(item =>
+    item.section === section && eligible(item.link)
+  ).map(item => item.link)
+  const inventory = (links: HTMLAnchorElement[]) =>
+    links.map(link => JSON.stringify([link.innerText,address(link.href)]))
+  function heading(hash: string) {
+    try {
+      const id=decodeURIComponent(hash.slice(1))
+      if(!id) return null
+      const hits=Array.from(document.querySelectorAll<HTMLElement>('main :is(h1,h2,h3,h4,h5,h6)')).filter(node=>node.id===id)
+      return hits.length===1 ? hits[0] : null
+    } catch { return null }
+  }
+  let restoredLink: HTMLAnchorElement | undefined
+  let automatic = false
+  const neutral = (active: Element | null) => active===document.body ||
+    isRoutePlaceholder(active) || active===heading(location.hash)
+  const api = installCitationHistory({
+    router, history, location, navigation: (window as Window & {navigation?: unknown}).navigation,
+    cleanUrls, makeId: () => crypto.randomUUID(),
+    readVersion: build, routeMatches,
+    confirmDestination: (_source: CitationOccurrence, href: string) => !!heading(new URL(href).hash),
+    readScroll: () => window.scrollY,
+    schedule: (action: () => void) => nextTick(() => requestAnimationFrame(() => requestAnimationFrame(action))),
+    restoreSource: (source: CitationOccurrence) => {
+      if (source.page!==data.page.value.relativePath || source.version!==build()) return false
+      const links=sectionLinks(source.section)
+      if (JSON.stringify(inventory(links))!==JSON.stringify(source.inventory)) return false
+      const link=links[source.ordinal]
+      if (!link || address(link.href)!==source.target || !link.isConnected || !link.getClientRects().length ||
+          link.closest('[inert]')) return false
+      const active=document.activeElement
+      const target=new URL(source.target)
+      const nativeHeading=target.pathname===location.pathname && active===heading(target.hash)
+      if(active!==link&&!neutral(active)&&!nativeHeading) return false
+      const rect=link.getBoundingClientRect()
+      automatic=true
+      try {
+        if(rect.top<0||rect.bottom>innerHeight)link.scrollIntoView({block:'nearest',inline:'nearest'})
+        link.focus({preventScroll:true})
+        if(document.activeElement!==link)return false
+        restoredLink=link
+        link.addEventListener('blur',()=>{if(restoredLink===link)restoredLink=undefined},{once:true})
+        return true
+      } finally { automatic=false }
+    },
+    fallback: () => {
+      if(!(history.state?.scrollPosition>0))return
+      automatic=true
+      try {resumeVisibleText(restoredLink)} finally{automatic=false}
+    }
+  })
+  // The actual router captures the click on window first and enters go/before
+  // synchronously; document capture sees the trusted prevented activation
+  // before the awaited native history write. No other hook claims a citation.
+  document.addEventListener('click', event => {
+    if (!event.isTrusted || !event.defaultPrevented || event.button!==0 ||
+      event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+    const link=event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a') : null
+    if (!(link instanceof HTMLAnchorElement)||!eligible(link)) return
+    const found=citations().find(item=>item.link===link)
+    const v=build(), origin=address(location.href), target=address(link.href)
+    if(!found?.section||!v||!origin||!target||!heading('#'+encodeURIComponent(found.section)))return
+    const links=sectionLinks(found.section), ordinal=links.indexOf(link)
+    if(ordinal<0)return
+    api.activate({version:v,page:data.page.value.relativePath,origin,target,
+      section:found.section,ordinal,inventory:inventory(links)})
+  }, {capture:true})
+  // A capture observer runs before the locked router's async popstate path.
+  window.addEventListener('popstate',api.onPopState,{capture:true})
+  window.addEventListener('hashchange',api.onHashChange,{capture:true})
+  for(const event of ['pointerdown','keydown','wheel','touchstart']) {
+    window.addEventListener(event,()=>api.observeUserActivity(),{capture:true})
+  }
+  document.addEventListener('focusin',event=>{
+    const node=event.target instanceof Element?event.target:null
+    if(!automatic&&!neutral(node))api.observeUserActivity()
+  },{capture:true})
 }
 
 // 原生搜索先聚焦输入再启用焦点陷阱；Esc卸载该输入后有时仅余BODY。
@@ -186,9 +226,10 @@ export default {
   },
   setup() {
     const router = useRouter()
+    const data = useData()
     // 直接进入或刷新节链接时保留原生滚动。用户已操作则不抢回焦点。
     onMounted(() => {
-      resumeCitation(router)
+      resumeCitation(router, data)
       resumeSearchTrigger()
       if (!location.hash) return
       const entry = location.href
